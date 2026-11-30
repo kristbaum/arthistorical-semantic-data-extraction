@@ -1,6 +1,6 @@
 <noinclude><templatedata>
 {
-	"description": "Erzeugt eine Bildquellen-Box auf der Bildbeschreibungsseite mit vollständiger Bandangabe, Dropbox-Link und Bildnachweis.",
+	"description": "Erzeugt eine Bildquellen-Box auf der Bildbeschreibungsseite mit vollständiger Bandangabe, Link zum Original (Digitalisat der UB Heidelberg bzw. Dropbox) und Bildnachweis.",
 	"params": {
 		"Band": {
 			"label": "Band",
@@ -11,7 +11,7 @@
 		},
 		"Chunk": {
 			"label": "Chunk",
-			"description": "Nummer des PDF-Chunks innerhalb des Bandes. Leer lassen – dann wird kein Link angezeigt.",
+			"description": "Nummer des PDF-Chunks innerhalb des Bandes. Leer lassen – dann wird kein Link angezeigt. Für Band 1, 2, 3-1, 3-2 und 4 nicht nötig: dort wird immer auf das Digitalisat der UB Heidelberg (Originalseitenvon) verlinkt.",
 			"type": "number",
 			"suggested": true,
 			"example": "2"
@@ -42,7 +42,7 @@
 </templatedata></noinclude><div style="background-color:var(--background-color-notice-subtle,#eaf3fb); border-left:4px solid var(--border-color-progressive,#3a6ea5); color:var(--color-base,inherit); padding:0.5em 1em; margin:0 0 1em 0; font-size:0.9em;">
 '''Urheberrechtshinweis:''' Dieses Bild ist urheberrechtlich geschützt und darf ohne ausdrückliche Genehmigung des Rechteinhabers nicht weiterverwendet werden.
 
-'''Quelle:''' {{BandString|{{{Band}}}}}, S. {{{Originalseitenvon}}}{{#ifeq:{{{Originalseitenvon}}}|{{{Originalseitenbis}}}||–{{{Originalseitenbis}}}}}{{#if:{{{Chunk|}}}|  [https://www.dropbox.com/preview/CbDD_Dienstordner/literatur/altes%20corpus/chunked/chunked/{{#switch:{{{Band}}}|31=Band03-1|32=Band03-2|121=Band12-1|122=Band12-2|#default=Band{{padleft:{{{Band}}}|2|0}}}}_chunk{{padleft:{{{Chunk}}}|3|0}}.pdf#page={{{Chunkseite|}}} Original (Passwortgeschützt)]}}
+'''Quelle:''' {{BandString|{{{Band}}}}}, S. {{{Originalseitenvon}}}{{#ifeq:{{{Originalseitenvon}}}|{{{Originalseitenbis}}}||–{{{Originalseitenbis}}}}}{{#if:{{#switch:{{{Band}}}|1|2|31|32|4=1}}| [https://digi.ub.uni-heidelberg.de/diglit/cbdd_bd{{#switch:{{{Band}}}|31=3_1|32=3_2|#default={{{Band}}}}}/?page_query={{{Originalseitenvon}}}&action=pagesearch Original]|{{#if:{{{Chunk|}}}|  [https://www.dropbox.com/preview/CbDD_Dienstordner/literatur/altes%20corpus/chunked/chunked/{{#switch:{{{Band}}}|31=Band03-1|32=Band03-2|121=Band12-1|122=Band12-2|#default=Band{{padleft:{{{Band}}}|2|0}}}}_chunk{{padleft:{{{Chunk}}}|3|0}}.pdf#page={{{Chunkseite|}}} Original (Passwortgeschützt)]}}}}
 
 '''Bildnachweis:''' {{#switch: {{{Band}}}
 | 1   = Photographische Aufnahmen: Wolf-Christian von der Mülbe
