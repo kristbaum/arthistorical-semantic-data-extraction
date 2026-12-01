@@ -48,7 +48,28 @@ no paraphrase, no modernised spelling, no expanded abbreviations.
    the user says to redo.
 
 For more than ~5 articles, work one article at a time; offer to fan a large
-run out over subagents (one band each) only if the user wants that.
+run out over subagents only if the user wants that.
+
+**Parallel runs (subagents).** List the work with
+`prepare.py --target "$TARGET_ROOT" --band {Band} --list N` and give each
+subagent 2–4 *consecutive* articles (neighbours share PDF pages, and the
+per-page files in `data/cache/page_images/` — `…_crop.png`, `…_captions.png`,
+`…_overview.jpg` — are overwritten by whoever renders that page last; agents
+must Read them right after creating them or copy them to their own scratch
+directory). Each subagent:
+- reads this SKILL.md and follows §4 for its articles;
+- writes its report sections to `{target}/_report_parts/{Lemma}.md`, never to
+  `_cleaning_report.md` (concurrent appends get lost);
+- does not edit the skill or `src/`, but returns improvement suggestions.
+
+When all are done, merge the parts and refresh the statistics in one step:
+```bash
+uv run python .claude/skills/clean-cbd-skill/scripts/report_stats.py \
+    "{target}/_cleaning_report.md" --merge-parts "{target}/_report_parts" --apply
+```
+Then review a sample of the agents' output (templates, captions, galleries)
+and run `check_preservation.py --band` and `check_support.py` over the whole
+target band yourself.
 
 ### Work quietly
 
@@ -147,6 +168,24 @@ Art Thronaufbau bildet`).
 The article has usually been built from Surya's reading order, so a page with
 many `ORDER` stretches and a few layout `BLOCK`s is normal and not a reason to
 open the scan by itself.
+
+**Check for text in neither OCR** — pass 1 sometimes *invents* text, and
+`ocr_diff.py` (which compares the OCRs with each other) can miss it:
+```bash
+uv run python .claude/skills/clean-cbd-skill/scripts/check_support.py \
+    "data/formatted/{Band}/{Lemma}.wiki"
+```
+It prints every stretch of ≥ 8 words of the article that occurs in neither
+OCR of the article's pages. Seen so far: a whole invented description
+(Band01 Törringkapelle, 91 words: »… die vier Evangelisten darstellen …« for a
+hunting scene), the model's own notes left in the text (Polling Bibliothek:
+»Korrekturen an OCR Fehlern … aus Transkribus«, »Entfernte Scanfragmente«),
+apologetic filler (Iffeldorf: »… aufgrund des Scanfragments nicht vollständig
+rekonstruierbar«), and text of the neighbouring article. Replace invented text
+by the printed one (from the OCRs, check the spot on the scan) and log it as
+`SLIP`; a long list of hits on a page the helper did not search usually means
+the printed page range in the template is off — check `find_sources.py`.
+After cleaning the script must print `[OK]`.
 
 Read only the passages you need to resolve; do not re-transcribe the article.
 When both OCRs agree against the formatted text, follow the OCRs — the
@@ -330,8 +369,11 @@ in the template already.
   vorhanden ist`). Also delete bare page numbers and footer lines.
 - **Sentences split by an image or page break**: rejoin them and move the
   `[[File:…]]` line to where §3.11 puts it.
-- **Citation split across lines**: `Luc: 10. U` + `34. wiedergegebene` →
-  `Luc. 10,34 wiedergegebene` — verify against the OCR page.
+- **Citation split across lines or pages**: join the halves, but keep the
+  printed form — a citation inside an inscription is part of the quotation:
+  `Luc: 10. U` + `34. wiedergegebene` → `Luc: 10. V: 34. wiedergegebene`
+  (Klosterapotheke p007: the scan shows italic `V:` = Vers, the OCRs read
+  `U`/`O:`). Crop the spot (§2.1) before normalising anything.
 - **Headings left over from splitting** (main task 1): the articles were cut
   from the volumes automatically, and the cut often kept a heading that
   belongs to the neighbour — the next article's place or title as the last
@@ -579,6 +621,9 @@ room, person and painting in the article.
   caption (its own part, before `und B<sub>1</sub> …`), else the bold caps
   title of the entry, else the text before the first `;` (Asch: `B Huldigung
   an die Immaculata; …`), else a short entry as a whole.
+  A caps title is re-cased for `titel` (`VERHERRLICHUNG MARIENS` →
+  `Verherrlichung Mariens`): each word as the article spells it elsewhere,
+  function words lower, the rest capitalised.
 - **Articles without identifier entries**: each bold caps title opening a
   paragraph in such a section becomes
   `'''{{Entität|ENGELSTURZ|rolle=Deckenbild|titel=Engelsturz|bild=…}}'''`.
@@ -657,10 +702,17 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
 
 ## 4. Procedure per article
 
-1. Read the article. Run `check_headings.py "$SRC"` (§3.14) for leftover
-   headings, entry headings and labels, `ocr_diff.py` (§2) for the doubtful spots and, if
-   the article has images, `page_images.py` (§2.2) and read the captions
-   sheet. `find_sources.py --grep` gives the full readings of one spot when
+1. Read the article and gather everything in one call:
+   ```bash
+   uv run python .claude/skills/clean-cbd-skill/scripts/prepare.py \
+       --target "$TARGET_ROOT" --band {Band}        # next article not yet cleaned
+   uv run python .claude/skills/clean-cbd-skill/scripts/prepare.py "$SRC"   # a given one
+   ```
+   It prints the body with line numbers, `check_headings.py` (§3.14) for leftover
+   headings, entry headings and labels, `ocr_diff.py` (§2) for the doubtful
+   spots without the ORDER lines, `check_support.py` (§2) for invented text and,
+   if the article has images, `page_images.py` (§2.2). Then read the captions
+   sheet. For long articles redirect the output to a scratch file and Read it. `find_sources.py --grep` gives the full readings of one spot when
    the diff context is too short.
 2. Decide which spots need the scan by §2.1 — usually none or a few per
    article — and look at those (overview for layout, crop for small print).
@@ -725,6 +777,9 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
    OCR fix, restored caption). Anything else is a mistake — restore it.
    `WARN images reordered` is expected when §3.11 moved images — confirm each
    move follows a caption identifier or the printed reading order.
+   A `FAIL` for length is acceptable only when you removed text on purpose
+   (invented text, a duplicated neighbour paragraph) and logged it.
+   Then `check_support.py "$TARGET"` must print `[OK]`.
 6. Tag the abbreviations on the verified result (§3.12) and review every
    `SUSPECT` line; unwrap false matches and re-run `check_preservation.py`
    (it reads `{{Abk|…}}` as the plain abbreviation, so it must stay `[OK]`
@@ -748,7 +803,7 @@ a human must look at:
 ## Band01 / Andechs, Ehem. Benediktinerabtei, Ehem. Klosterapotheke
 - LEFTOVER: last line »== HAGNBERG ==« (next article's place) — removed.
 - CHECK p008: »F<sub>3</sub> ist kein Emblem« — the book probably means F<sub>4</sub>; left as printed.
-- UNSURE p007: »Luc: 10. U 34.« read as »Luc. 10,34«.
+- UNSURE p007: »Luc: 10. U 34.« — scan not readable at this spot.
 - FOREIGN: last paragraph »G1 … Misere.« may belong to the next article.
 - SCAN p008: »A<sub>4</sub>« (Surya) vs »Al« (Transkribus) — scan shows A<sub>4</sub>.
 - CAPTION p011 img003: »Joseph W« → »W<sub>1</sub> St. Joseph« (from scan).
@@ -758,11 +813,37 @@ a human must look at:
 - RESTORED p023: »… das bedeutendste Heiltum von Andechs. Sie ist mit einem …« — line dropped by Surya, from Transkribus.
 - MISSING p024: photo »S<sub>4</sub> Hl. Michael« has no crop.
 - BADCROP p024 img002: crop cuts across two cartouches and the text.
+- SLIP p009: signature »Mathee Gindter« restored (pass 1: »Mattheus«).
+- OCR p009: »Ornamenstuckrahmung« → »Ornamentstuckrahmung« (Transkribus).
+- LAYOUT p012: page-break fragment »nen (Ripa …« rejoined to »bezeichnen (Ripa …«.
+- ENTITY: »Saal« marked as Raum for the Langhaus (fresco A).
 ```
 
-Never put such notes into the article itself. Finish with a short summary to
-the user — a few lines, no per-edit detail: articles cleaned, skipped (meta /
-existing), failed checks, the number of report entries, and the path to the
+**Pick the most specific tag** — the statistics are counted from them:
+`SLIP` (pass-1 LLM change reverted: year, name, spelling, inserted word,
+invented heading), `OCR` (misread word fixed from the other OCR), `LAYOUT`
+(running header, page-break fragment, label run into a line, entry made a
+heading, duplicated text), `SCAN` (anything settled on the scan), `CHECK`
+only for what fits nowhere else or was left as printed. Start each section
+with `## {Band} / {Lemma}` exactly — the stats script keys on it.
+
+Never put such notes into the article itself.
+
+**Statistics.** After the last article of a run, refresh the summary block at
+the bottom of the report — a table of error kinds and tags with shares and
+some insights (captions fixed, LLM slips, scans used, open items):
+```bash
+uv run python .claude/skills/clean-cbd-skill/scripts/report_stats.py \
+    "{target}/_cleaning_report.md" --apply
+```
+It replaces its own earlier block (between `<!-- stats:start -->` and
+`<!-- stats:end -->`), so new article sections can simply be appended to the
+end of the file; the script moves the block below them. Never edit the block
+by hand.
+
+Finish with a short summary to the user — a few lines, no per-edit detail:
+articles cleaned, skipped (meta / existing), failed checks, the number of
+report entries, two or three numbers from the statistics, and the path to the
 report.
 
 ---
