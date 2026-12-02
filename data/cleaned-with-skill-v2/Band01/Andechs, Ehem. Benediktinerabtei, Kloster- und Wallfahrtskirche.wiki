@@ -122,7 +122,7 @@ Sehr bezeichnend für den Rokoko-Stil ist die Wandlung des illusionistischen Bil
 
 {{Entität|S<sub>4</sub>|rolle=Deckenbild|titel=Hl. Michael – das Wunder am Monte Gargano|id=rf757wp4}} '''HL. MICHAEL – DAS WUNDER AM MONTE GARGANO''' In bergiger Landschaft, vor dem Eingang zu einer Höhle, stürzt ein Edelmann, vom Pfeil getroffen, in die Arme seiner beiden Diener. Im Hintergrund, unter einer Gruppe hoher Bäume, beobachtet eine weitere Person händeringend das Geschehen. Vor der Höhle kniet ein Stier. Im Bildvordergrund liegen ein Köcher mit Pfeilen und ein Jagdhorn. Über der Szene schwebt Michael mit seinem Attribut, der Waage. Zimmermann nimmt hier ein Thema auf, das er bereits 1743 als Teil der großen Kuppel in Berg am Laim (München) gestaltete. Die Gruppe des Edelmanns und der Diener ist in Andechs fast identisch, nur seitenverkehrt wiedergegeben.
 
-S<sub>a–f</sub> '''ARMA CHRISTI''' In den sechs Kartuschen des nördlichen und südlichen Seitenschiffs jeweils zwei Putti mit Leidenswerkzeugen auf einer Wolke vor Goldgrund. Dieser besteht aus einem ockerfarbenen Fond mit aufgetragenen goldenen Punkten.
+{{Entität|S<sub>a–f</sub>|rolle=Deckenbild|titel=Arma Christi|id=lq5knql0}} '''ARMA CHRISTI''' In den sechs Kartuschen des nördlichen und südlichen Seitenschiffs jeweils zwei Putti mit Leidenswerkzeugen auf einer Wolke vor Goldgrund. Dieser besteht aus einem ockerfarbenen Fond mit aufgetragenen goldenen Punkten.
 
 <gallery mode="packed" heights="160">
 File:Band01_chunk006_p025_img001.jpg|S<sub>a</sub>
@@ -198,17 +198,17 @@ S<sub>4</sub> '''HL. MICHAEL – DAS WUNDER AM MONTE GARGANO''' Ein reicher Bür
 
 S<sub>a–f</sub> '''ARMA CHRISTI''' Putti präsentieren
 
-S<sub>a</sub> Rohr und Steinsitz (?)
+{{Entität|S<sub>a</sub>|rolle=Deckenbild|titel=Rohr und Steinsitz|bild=Band01_chunk006_p025_img001.jpg|id=z0jihfjk}} Rohr und Steinsitz (?)
 
-S<sub>b</sub> Dornenkrone und Schilfrohr
+{{Entität|S<sub>b</sub>|rolle=Deckenbild|titel=Putti mit Dornenkrone und Schilfrohr|bild=Band01_chunk006_p023_img002.jpg|id=mim1obn7}} Dornenkrone und Schilfrohr
 
-S<sub>c</sub> Kreuz und Nägel
+{{Entität|S<sub>c</sub>|rolle=Deckenbild|titel=Putti mit Kreuz und Nägeln|bild=Band01_chunk006_p023_img003.jpg|id=saez6oze}} Kreuz und Nägel
 
-S<sub>d</sub> Schwamm und Lanze
+{{Entität|S<sub>d</sub>|rolle=Deckenbild|titel=Putti mit Schwamm und Lanze|bild=Band01_chunk006_p024_img001.jpg|id=bp2fkxxe}} Schwamm und Lanze
 
-S<sub>e</sub> Geißelsäule
+{{Entität|S<sub>e</sub>|rolle=Deckenbild|titel=Geißelsäule|id=nd71utwh}} Geißelsäule
 
-S<sub>f</sub> Kelch und Sudarium
+{{Entität|S<sub>f</sub>|rolle=Deckenbild|titel=Kelch und Sudarium|bild=Band01_chunk006_p025_img002.jpg|id=vg12lpir}} Kelch und Sudarium
 
 === Christliche Tugenden ===
 

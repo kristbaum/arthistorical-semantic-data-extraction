@@ -1,0 +1,63 @@
+{{Artikel
+|Band=1
+|Chunk=2
+|Chunkseite=8
+|Originalseitenvon=62
+|Originalseitenbis=63
+|Lemma=Egling a. d. Paar, Kapelle St. Ulrich
+|Meta=
+|Typ=Sakral
+|Ort=Egling a. d. Paar
+|davor=Egling a. d. Paar, Pfarrkirche St. Vitus
+|danach=Ellighofen, Filialkirche St. Stephan
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Kapelle St. Ulrich|rolle=Bauwerk|id=qimio4fo}}, Pfarrei und Gemeinde Egling, Diözese Augsburg; z. Z. der Ausmalung mit der Pfarrei Egling Kloster Ettal inkorporiert, Gericht Landsberg
+
+'''Patrozinium:''' St. Ulrich
+
+'''Zum Bauwerk:''' Der im Kern noch spätromanische Bau wurde im 18. Jh. barock umgestaltet. – {{Entität|Saalbau|rolle=Raum|id=v65lwlxq}} (7,40 × 5,30 m) mit eingezogenem {{Abk|AR}}, im W {{Entität|Empore|rolle=Raum|id=ft57cicb}}
+
+'''Autor und Entstehungszeit:''' Die starke Ähnlichkeit des Mittelfreskos A mit der Oberpartie von Fresko B in Hausen bei Geltendorf (1795 signiert) läßt auf den gleichen Maler schließen: {{Entität|Johann Baptist Anwander|rolle=Maler|id=g0f7do9h}} aus Augsburg (vgl. Müller-Hahl). Die beiden Bischöfe sind bis auf die Farben ihrer Kleidung fast identisch, auch bei den begleitenden Engeln finden sich Wiederholungen. Ähnliche Typen, wie auch die gleiche blauweiß-ocker abgestimmte Farbgebung und geringe Illusion finden sich ebenso in den anderen Johann Baptist Anwander zuzuschreibenden Fresken: Hechenwang (Fresko C), Adelshausen, Zell und Eresried (beide {{Abk|OB}} {{Abk|LKr.}} Fürstenfeldbruck). Die tafelbildmäßige Projektion, die kühle Farbigkeit und die verfestigte Modellierung, die zum Erstarren der Bewegung führt, lassen eine Datierung ins letzte Jahrzehnt des 18. Jh. zu, wofür auch die Trachten und Uniformen des linken Emporenbildes sprechen. Man kann wohl das Jahr des 1798 von {{Entität|J. G. Weyland|rolle=Maler|id=w3o51ut7}} signierten Hochaltarbildes als Entstehungszeit annehmen. Anwander können auch die Fresken an der Emporenbrüstung zugeschrieben werden. (Angaben zum Künstler s. Hausen bei Geltendorf)
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flachdecke mit Hohlkehle
+
+'''Rahmen:''' Stuckprofil
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:''' Höhe 4,40 m; 3,40 × 3,20
+
+'''Erhaltungszustand und Restaurierungen:''' 1930 Renovierung der Kapelle durch N. Fischer. Der Zustand von Hauptfresko (A) und Emporenbildern (EB<sub>1–3</sub>) ist gut; die Evangelistenbilder (A<sub>1–4</sub>) zeigen Wasserschäden und Risse (A<sub>2</sub>).
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=St. Ulrich|bild=Band01_chunk002_p007_img001.jpg|id=s57m7ajs}} '''ST. ULRICH''' Das Fresko ist in geringer Untersicht gegeben. Auf Wolken sitzt der Heilige im Bischofsornat und weist mit der Rechten auf das im Strahlenkranz schwebende Siegeskreuz. Der Heilige ist von ihn verehrenden Putto-Engeln umgeben. Ein kniender Engel hält das Buch mit dem Fisch. Siegeskreuz (Schlacht auf dem Lechfeld) und Fisch sind die spezifischen Attribute des Heiligen.
+
+[[File:Band01_chunk002_p007_img001.jpg|thumb|A St. Ulrich]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|id=rcrtjdrc}} '''EVANGELISTEN''' In den Kartuschen sind die vier Evangelisten wiedergegeben: {{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band01_chunk002_p007_img002.jpg|id=jfut4802}} Matthäus, {{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Johannes|id=pfbggu3v}} Johannes, {{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Lukas|id=h0crget7}} Lukas und {{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Markus|bild=Band01_chunk002_p007_img004.jpg|id=mgltl3n9}} Markus.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk002_p007_img002.jpg|A<sub>1</sub> Matthäus
+File:Band01_chunk002_p007_img003.jpg
+File:Band01_chunk002_p007_img004.jpg|A<sub>4</sub> Markus
+</gallery>
+
+{{Entität|EB<sub>1–3</sub>|rolle=Deckenbild|titel=St. Joseph und Ulrich-Szenen|bild=Band01_chunk002_p007_img005.jpg|id=gcky34py}} Das Mittelmedaillon ({{Entität|EB<sub>2</sub>|rolle=Deckenbild|titel=St. Joseph|id=r7l0fc0p}}) zeigt den hl. Joseph. Die beiden seitlichen breitgestreckten Darstellungen zeigen uns unbekannte Ulrich-Szenen: wie er beim Mahle einen fürstlich gekleideten Mann wegen eines Enthaupteten ermahnt ({{Entität|EB<sub>3</sub>|rolle=Deckenbild|id=nwfgcsfi}}) und wie er eine Dorfbevölkerung mitsamt dem Pfarrer vor einem feindlichen Heer errettet – möglicherweise eine Anspielung auf ein zeitgenössisches Ereignis, auf das Trachten und Uniformen (napoleonisch?) schließen lassen ({{Entität|EB<sub>1</sub>|rolle=Deckenbild|id=owj4ak7b}}).
+
+[[File:Band01_chunk002_p007_img005.jpg|thumb|EB<sub>1–3</sub> St. Joseph und Ulrich-Szenen]]
+
+== Quellen und Literatur ==
+
+* Steichele-Schröder, Bd 2, S. 458.
+
+* KDB I OB (1), S. 526.
+
+* Müller-Hahl, Bernhard, (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1966, S. 449.

@@ -1,0 +1,100 @@
+{{Artikel
+|Band=1
+|Chunk=8
+|Chunkseite=23
+|Originalseitenvon=393
+|Originalseitenbis=396
+|Lemma=Burggen, Pfarrkiche St. Stephan
+|Meta=
+|Typ=Sakral
+|Ort=Burggen
+|davor=Bernbeuren, Kapelle Mariä Heimsuchung
+|danach=Burggen, Kapelle St. Anna
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=vmnizip8}}, Diözese Augsburg; z. Z. der Ausmalung hatte das Hochstift Augsburg das Präsentationsrecht auf die Pfarrei, bischöfliches Pflegamt Füssen
+
+'''Patrozinium:''' St. Stephan
+
+'''Zum Bauwerk:''' Die gotische Anlage wurde 1679/83 unter Leitung des Wessobrunner Maurermeisters {{Entität|Johann Gannemacher|rolle=Baumeister|id=umlndtlb}} umgebaut. 1777/78 abermalige Umgestaltung unter Maurermeister {{Entität|Nigg|rolle=Baumeister|id=p8woppr8}} aus Füssen und Innenausstattung. Chronogramm am Chorbogen: StephanVs DIspVtans / CoMparVerat / pLenVs spIrItV sanCto (= 1778). – Fünfjochiges pilastergegliedertes {{Entität|{{Abk|LHs}}|rolle=Raum|id=t5nhnw81}}, eingezogener quadratischer {{Entität|{{Abk|AR}}|rolle=Raum|id=bv694hww}} mit dreiseitigem Schluß; im W {{Entität|Doppelempore|rolle=Raum|id=kq8fbawc}}.
+
+'''Autor und Entstehungszeit:''' Signatur in A an der vorderen Stufe rechts: Franc. Xaveri. Bernhard. de / Eggenthall pinxit. 1778. {{Entität|Franz Xaver Bernhardt|rolle=Maler|id=z65hdy1c}} (*1726 †1780 in Eggental) entstammt einer Malerfamilie aus Murnau, von der sich ein Mitglied in Wessobrunn mit einer Tochter des {{Entität|Mathias Schmuzer|rolle=Person|id=r5vjozse}} verheiratete. Ein Sohn aus dieser Ehe, {{Entität|Joseph Bernhardt|rolle=Person|id=arkhngk6}}, ließ sich als Maler in Eggental nieder, von ihm erlernte wohl dessen Sohn Franz Xaver das Malerhandwerk (Wille, Fuchs). Die stilistische Verwandtschaft zu den Fresken {{Entität|Franz Anton|rolle=Person|id=yb9i7970}} und {{Entität|Johann Jakob Zeillers|rolle=Person|id=bgjlablo}} legen die Vermutung nahe, Franz Xaver Bernhardt sei auch ein Schüler dieser beiden Meister gewesen (vgl. das Fresko B mit Bernbeuren, Pfarrkirche, Fresko D).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Flachtonne mit Stichkappen, {{Abk|AR}} flache Pendentifkuppel
+
+'''Rahmen:''' A imitierter Profilrahmen, A<sub>1–6</sub> imitierte Rocailleornamentkartuschen, B, B<sub>1–4</sub> Stuckprofil
+
+'''Technik:''' Fresko; A, B polychrom, A<sub>1, 2, 5, 6</sub>, EB<sub>1–5</sub> monochrom karmin, A<sub>3, 4</sub> monochrom ocker, B<sub>1–4</sub> monochrom grünlich ocker
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Stich !! Maße
+|-
+| A || 10,70 m || || 10,80 × 6,70
+|-
+| B || 10,60 m || 0,90 m || Ø 8,50
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Restaurierung laut Inschrift in A Restauriert: Maierle 1892 / Konserviert 1955. 1955 Abnahme der starken Übermalungen durch A. Dasser und Einstimmung der Zwickelbilder. In A verkittete Risse; der Kopf Gottvaters erneuert; A<sub>1–6</sub> starke Feuchtigkeitsflecken und Fehlstellen; in B verkittete und offene Risse; B<sub>1–4</sub> erhebliche Übermalungen.
+
+[[File:Band01_chunk008_p022_img002.jpg|thumb]]
+
+== Beschreibung ==
+
+{{Entität|A|rolle=Deckenbild|titel=Disputation des hl. Stephanus|bild=Band01_chunk008_p023_img001.jpg|id=b1tmyjik}} '''DISPUTATION DES HL. STEPHANUS''' Das einansichtige Fresko hat seinen Betrachterstandpunkt unterhalb des westlichen Bilddrittels. Vom östlichen Bildrand steigt eine breite Treppenanlage zu einer gewaltigen Portalarchitektur auf, unter welcher der Hohe Rat versammelt ist. Der Hohepriester thront unter einem Baldachin, die Schriftgelehrten sind auf den Treppenstufen gruppiert und wenden sich erregt gestikulierend dem Diakon zu. Dieser steht in ihrer Mitte, Blick und Gebärde zum Himmel gerichtet. Im Himmel thront, von Engeln umgeben, die Hl. Dreifaltigkeit: Gottvater neben der Weltkugel, Christus mit dem Kreuz und die Taube des Hl. Geistes in heller Strahlenglorie. Von der Dreifaltigkeitsgruppe schwebt ein Engel mit der Dornenkrone Christi zu der irdischen Szene herab.
+
+Die Komposition ist symmetrisch: Stephanus, Engel und Geistestaube markieren die Mittelachse. Die irdische Szenerie und die Himmelsgruppe sind in zwei gegeneinandergerichteten Dreiecken angeordnet, wobei das östliche durch den hochaufragenden Portikus die Gesamtkomposition beherrscht. In der Architektur ist Höhenillusion angestrebt. Jedoch sieht man die Figuren von dem Standpunkt, von dem aus die Architektur »richtig« zu stehen scheint, verzerrt, wodurch sich eine Dikrepanz zwischen figürlicher Darstellung und architektonischer Illusion ergibt. Der originale Farbcharakter des Freskos ist beeinträchtigt, die Farben sind durch Restaurierung milchig-grau und stumpf geworden. In Wolken und Architekturen herrscht milchiges Braunrosa vor, das wie die ockergelben, grau-blauen und mattrosa Farben der Kleider eine unbunte Gesamtwirkung hervorruft.
+
+[[File:Band01_chunk008_p023_img001.jpg|thumb|A Disputation des hl. Stephanus]]
+
+{{Entität|A<sub>1–6</sub>|rolle=Deckenbild|titel=Szenen aus der Apostelgeschichte und Wunder nach dem Tod des hl. Stephanus|id=punfynpc}} Szenen aus der Apostelgeschichte und Wunder nach dem Tod des hl. Stephanus, mit Inschriftbändern
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Die Apostl Erwähleten Stephanum|bild=Band01_chunk008_p023_img002.jpg|id=csdm8k8g}} Die Apostl Erwähleten Stephanum: act. 6. 5. Stephanus wird von den Aposteln zum Diakon ausgewählt. Er steht in ihrer Mitte; Strahlen vom Himmel fallen auf ihn nieder.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Sie betheten und Legten ihme die Händ Auf|bild=Band01_chunk008_p023_img003.jpg|id=ln1jrsc5}} Sie betheten und Legten ihme die Händ Auf. act. VI. 6. Stephanus kniet unter den Aposteln auf einer Stufe, einer von ihnen weiht ihn durch die Handauflegung.
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Der Hailige Stephanus Ist mit dreien Cronen gezieret worden|bild=Band01_chunk008_p023_img004.jpg|id=hb0l0xyp}} Der Hailige Stephanus Ist mit dreien Cronen gezieret worden. Stephanus kniet auf Wolken, in Strahlen über ihm schweben eine Dornen-, eine Gold- und eine Sternenkrone.
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=In gegen warth der H:Reliquien stephani ist der Teufl aus einer besesnen getrieben worden|bild=Band01_chunk008_p023_img005.jpg|id=a130sg17}} in gegen warth der H:Reliquien stephani ist der Teufl aus einer besesnen getrieben worden. Ein Bischof – Augustinus – hält den von Strahlen umgebenen Reliquienschrein über eine vor ihm kniende fürstlich gekleidete Frau; ihrem Mund entfliegt ein Drache.
+
+{{Entität|A<sub>5</sub>|rolle=Deckenbild|titel=Die auf dem altar stephani gestandtne blumen machten die Krancke gesund|bild=Band01_chunk008_p023_img006.jpg|id=jx1b0djt}} die auf dem altar stephani gestandtne blumen machten die Krancke gesund. Ein Mann bringt einer Frau Blumen ans Krankenbett, die sich daraufhin an seiner Hand aufrichtet.
+
+{{Entität|A<sub>6</sub>|rolle=Deckenbild|titel=Diese blumen machten ein blindes Weib sehend|bild=Band01_chunk008_p023_img007.jpg|id=b1dscz4p}} Diese blumen machten ein blindes Weib sehend. Eine Frau mit Blindenstock richtet den Blick gegen die von einem Mann hochgehaltenen Blumen.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk008_p023_img002.jpg|A<sub>1</sub>
+File:Band01_chunk008_p023_img003.jpg|A<sub>2</sub>
+File:Band01_chunk008_p023_img004.jpg|A<sub>3</sub>
+File:Band01_chunk008_p023_img005.jpg|A<sub>4</sub>
+File:Band01_chunk008_p023_img006.jpg|A<sub>5</sub>
+File:Band01_chunk008_p023_img007.jpg|A<sub>6</sub>
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Abendmahl|bild=Band01_chunk008_p023_img008.jpg|id=d0osbk6e}} '''ABENDMAHL''' Die Diskrepanz zwischen illusionistischer Architektur und figürlicher Darstellung ist im Kuppelfresko noch auffälliger als in Fresko A. Über dem Kuppelkranz ist eine umlaufende ornamental-architektonische Attikazone überzeugend imitiert. Der in Untersicht wiedergegebene Bildschauplatz, ein Kuppelraum, fußt jedoch nicht auf dieser Attikazone, sondern ist ohne vermittelnde Motive einansichtig – mit der Basis im O – ins Bildfeld gesetzt. Die Attikazone hat daher nur die Funktion eines Rahmens, ähnlich wie bei einem Tafelbild.
+
+In einem gewölbten Raum, durch dessen Bogenöffnungen man in einen zweiten, dahinterliegenden Kuppelraum blickt, sitzen die Apostel um Christus am Tisch, zu dem vier breite Stufen hinaufführen. Nach rückwärts ist der Bildschauplatz teilweise durch Vorhänge, zur Seite durch ein Geschirrbord begrenzt. Auf den Stufen liegen Krüge und Schalen verstreut. Zu Christus, der segnend das Brot bricht und zum Himmel aufblickt, schwebt auf einer Wolkenbank ein Engel hinab, ein Putto zu seiner Seite hebt den lichtumstrahlten Hostienkelch empor.
+
+Die Anwendung der aus der Quadratura herstammenden illusionistischen Sockelzone, wie sie hier in Burggen und in Bernbeuren Bernhardt malt, ist der süddeutschen Malerei fremd, bzw. tritt im süddeutschen Raum erst im späteren 18. Jh. auf, als der Einfluß der österreichischen Deckenmalerei geltend wird. Sie ist ein charakteristisches Kompositionselement der österreichischen Deckenmalerei. Das bekannteste Beispiel auf bayerischem Gebiet, die Kuppel der Klosterkirche Ettal (1752, {{Abk|OB}} {{Abk|LKr.}} Garmisch-Partenkirchen), ist auch von dem österreichischen Maler Johann Jakob Zeiller geschaffen. An Zeillers Architekturdarstellungen erinnert aber auch der Säulenportikus in A. Er ist mit der Portalanlage im Kuppelfresko der Abteikirche in Ottobeuren (1756, {{Abk|Schw}}., {{Abk|LKr.}} Unterallgäu) fast identisch.
+
+[[File:Band01_chunk008_p023_img008.jpg|thumb|B Abendmahl; B<sub>1–4</sub> Evangelisten]]
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|bild=Band01_chunk008_p023_img008.jpg|id=e1z8dprl}} Evangelisten in Ganzfigur mit ihren Attributen auf Wolken, {{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Matthäus|id=wne88v2h}} Matthäus, {{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Johannes|id=cqzgbv2d}} Johannes, {{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Lukas|id=h568yxey}} Lukas, {{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Markus|id=zm0f54i6}} Markus.
+
+{{Entität|EB<sub>1–5</sub>|rolle=Deckenbild|titel=Darstellungen des AT und NT|id=i6tcncct}} Darstellungen des AT und NT an der oberen (EB<sub>1–2</sub>) und der unteren (EB<sub>3–5</sub>) Emporenbrüstung, {{Entität|EB<sub>1</sub>|rolle=Deckenbild|titel=David psallens|id=afdklrrv}} David psallens – auf die Musikempore bezogen –, {{Entität|EB<sub>2</sub>|rolle=Deckenbild|titel=Schlüsselübergabe an Petrus|id=riexskt1}} Schlüsselübergabe an Petrus ({{Abk|Mt}} 16,19), {{Entität|EB<sub>3</sub>|rolle=Deckenbild|titel=Christus und die Ehebrecherin|id=b1orryy7}} Christus und die Ehebrecherin (Jo 8,1–11), {{Entität|EB<sub>4</sub>|rolle=Deckenbild|titel=Lasset die Kindlein zu mir kommen|id=wazq8uo4}} Lasset die Kindlein zu mir kommen ({{Abk|Mc}} 10,13–16), {{Entität|EB<sub>5</sub>|rolle=Deckenbild|titel=Vertreibung der Händler aus dem Tempel|id=ye3ziar3}} Vertreibung der Händler aus dem Tempel (Jo 2,13–22) – christologische Szenen, die die Bedeutung der Kirche Christi herausstellen. (Keine Abbildungen)
+
+'''Ergänzungen zur Ikonographie:''' Die {{Abk|LHs}}-Fresken beziehen sich thematisch auf den Kirchenpatron St. Stephanus (25. Dez.). A<sub>1–2</sub> zeigen in abgekürzter Darstellung Erwählung und Weihe des ersten Diakons nach dem 6. Kapitel der Apostelgeschichte. Das Hauptfresko A schildert nach Kapitel 7 die Disputation des Heiligen vor dem Hohen Rat in dem Augenblick, da die Pharisäer gegen ihn ergrimmten und »knirschten mit den Zähnen gegen ihn. Er aber, erfüllt von Heiligem Geiste, blickte zum Himmel, sah die Herrlichkeit Gottes und Jesus zur Rechten Gottes stehen und rief: Seht, ich sehe den Himmel offen und den Menschensohn stehen zur Rechten Gottes« (Act. 7,54–56, siehe dazu Johannes Bihler, Die Stephanusgeschichte, München 1963). Die Dornenkrone in Händen des Engels deutet das Martyrium des ersten Blutzeugen Stephanus als Imitatio Christi. Sie spielt, ebenso wie die in A<sub>3</sub> wiedergegebenen drei Kronen, auf den Beinamen des Stephanus, Krone der Martyrer, an.
+
+Die Ikonographie des vor dem Hohen Rat stehenden Stephanus erinnert stark an die des zwölfjährigen Jesus im Tempel.
+
+In A<sub>4–6</sub> sind Wunderheilungen dargestellt, die durch Augustinus überliefert sind (Aurelius Augustinus, De civitate Dei, Liber 22, {{Abk|Cap.}} 8, {{Abk|PL}}, Bd 41 = S. Aurelii Augustini Opera, Bd 7, Sp. 766–70, Nr. 10, 13, 22; deutsche Übertragung in: Bibliothek der Kirchenväter, Des Aurelius Augustinus Ausgewählte Schriften 3, Bd 28, Kempten-München 1916, S. 454–62). Eine junge Frau, die auf einen Fluch der Mutter hin zusammen mit ihren zehn Geschwistern von Gliederzittern befallen worden war, wurde in Hippo angesichts der von Augustinus neuerworbenen Reliquie des hl. Stephanus geheilt (A<sub>4</sub>). – Ein vornehmer Mann, Martialis, der christlichen Religion abgeneigt, wurde von einer Krankheit durch Blumen geheilt, die sein gläubiger Schwiegersohn vom Altar des hl. Stephanus auf das Krankenbett gelegt hatte. Martialis – im Fresko ist eine Frau dargestellt – wurde durch seine Heilung bekehrt (A<sub>5</sub>). – Eine blinde Frau ließ sich zu Bischof Praeiectus führen, der unter großem Zulauf des Volkes eine Relique des hl. Stephanus nach Aquae Tibilitanae brachte. Sie reichte Blumen dar, die mit der Reliquie berührt wurden, erhielt sie zurück, führte sie an die Augen und wurde sehend (A<sub>6</sub>).
+
+Das {{Abk|AR}}-Fresko bezieht sich mit der Abendmahlsdarstellung auf die Einsetzung des Altarsakraments, das am Altar darunter gefeiert wird, hervorgehoben noch durch den vom Putto hochgehaltenen Hostienkelch. Diese Darstellung kommt im späten 18. Jh. in Altarräumen häufiger vor.
+
+Literatur siehe S. 402

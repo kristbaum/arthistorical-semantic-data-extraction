@@ -1,0 +1,121 @@
+{{Artikel
+|Band=1
+|Chunk=2
+|Chunkseite=18
+|Originalseitenvon=86
+|Originalseitenbis=86
+|Lemma=Hagenheim, Filialkirche Unsere Liebe Frau
+|Meta=
+|Typ=Sakral
+|Ort=Hagenheim
+|davor=Greifenberg, Schlosskapelle St. Georg
+|danach=Hausen bei Geltendorf, Pfarrkirche St. Nikolaus
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=u5zewwp3}}, Gemeinde und Pfarrei Hofstetten, Diözese Augsburg; z. Z. der Ausmalung Pfarrkirche, auf die Kloster Wessobrunn das Präsentationsrecht hatte, Gericht Landsberg
+
+'''Patrozinium:''' Unsere Liebe Frau
+
+'''Zum Bauwerk:''' Die im Kern gotische Anlage wurde im Auftrag von Abt {{Entität|Thassilo Boelzl|rolle=Auftraggeber|id=hpdqp6w2}} von Wessobrunn (1706–42) unter Pfarrer {{Entität|Matthias Miller|rolle=Person|id=zjyb4oll}} 1726–29 erweitert und anläßlich des 100jährigen Bestehens der 1629 gegründeten Rosenkranzbruderschaft neu ausgestattet. – {{Entität|Saalbau|rolle=Raum|id=qzpoe550}} zu 4 Jochen (15,80 × 7,60) mit eingezogenem, halbrund geschlossenem {{Entität|{{Abk|AR}}|rolle=Raum|id=xp9dvcc2}} (7,00 × 6,00); im W Empore.
+
+'''Autor und Entstehungszeit:''' Die durch Übermalungen stark beeinträchtigten Deckenbilder dürften aus der Zeit des barocken Umbaus stammen. Wilhelm Neu schreibt die Gemälde dem Oberfinninger Maler {{Entität|Caspar Schäffler|rolle=Maler|id=azyuuf9x}} (*1700 †1770) zu. Formale Übereinstimmungen der Altarraumkuppelbilder in Hagenheim und in Reisch, einem ebenfalls ungesicherten und überarbeiteten Werk dieses Malers, reichen nicht für eine stilkritische Zuschreibung aus.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, B, C, 1–14) Flachdecke mit Hohlkehle, {{Abk|AR}} (D, D<sub>1–4</sub>) Ovalkuppel über Pendentifs mit flachem Spiegel
+
+'''Rahmen:''' Stuckprofil
+
+'''Technik:''' Öl?; sämtliche Deckenbilder polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 6,50 m || 2,00 × 2,00
+|-
+| B || 6,50 m || 2,60 × 2,00
+|-
+| C || 6,50 m || 2,00 × 2,00
+|-
+| D || 6,80 m || 3,70 × 2,80
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Erste Restaurierung 1800 (KDB). 1914 fand eine durchgreifende Renovierung der Deckenbilder statt (Inschrift am Chorbogen Ren. 1914), bei der alle, insbesondere aber die Hauptszenen des Langhauses, stark übermalt wurden. Während diese über die Bildthematik hinaus in keiner Hinsicht mehr an den originalen Bestand erinnern, weisen das Chordeckenbild D und die Medaillons formal und stilistisch noch barocke Substanz auf. Die Bilder sind jedoch nur noch in ihrem ikonographischen Zusammenhang von Interesse und werden nicht abgebildet.
+
+== Bildabfolge ==
+
+Das Programm ist durch die Rosenkranzbruderschaft bestimmt. Der Emporenbereich zeigt Szenen aus dem Leben des hl. Dominikus, die Chorkuppel die Rosenkranzspende an die hll. Dominikus und Katharina. Das mittlere Langhausdeckenbild B ist zugleich inhaltlicher Mittelpunkt für die darum angeordneten Medaillons, deren szenische Darstellungen den freudenreichen, den schmerzhaften und den glorreichen Rosenkranz wiedergeben, den das Hauptbild C mit der Krönung Mariens beschließt.
+
+{{Entität|A|rolle=Deckenbild|titel=Predigt des Dominikus|id=otf1xk2j}} Predigt des Dominikus
+
+{{Entität|EB<sub>1–3</sub>|rolle=Deckenbild|titel=Szenen aus dem Leben des hl. Dominikus|id=spc5xsbb}} Szenen aus dem Leben des hl. Dominikus
+
+{{Entität|B|rolle=Deckenbild|titel=Immaculata|id=dxbqikqk}} Immaculata
+
+1–5 nördliche Hohlkehle von O nach W – Der freudenreiche Rosenkranz
+
+{{Entität|1|rolle=Deckenbild|titel=Verkündigung|id=tfqst6xu}} Verkündigung – Den du, o Jungfrau, vom Heiligen Geist empfangen hast
+
+{{Entität|2|rolle=Deckenbild|titel=Heimsuchung|id=ktt78kpb}} Heimsuchung – Den du, o Jungfrau, zu Elisabeth getragen hast
+
+{{Entität|3|rolle=Deckenbild|titel=Geburt Christi|id=wxfpcy62}} Geburt Christi – Den du, o Jungfrau, geboren hast
+
+{{Entität|4|rolle=Deckenbild|titel=Darbringung im Tempel|id=bphtiulx}} Darbringung im Tempel – Den du, o Jungfrau, im Tempel aufgeopfert hast
+
+{{Entität|5|rolle=Deckenbild|titel=Der zwölfjährige Jesus im Tempel|id=tzl2ch5t}} Der zwölfjährige Jesus im Tempel – Den du, o Jungfrau, im Tempel wiedergefunden hast
+
+6–10 südliche Hohlkehle von W nach O – Der schmerzhafte Rosenkranz
+
+{{Entität|6|rolle=Deckenbild|titel=Ölberg|id=t8eoiqyp}} Ölberg – Der für uns Blut geschwitzt hat
+
+{{Entität|7|rolle=Deckenbild|titel=Geißelung|id=pale15yu}} Geißelung – Der für uns gegeißelt worden ist
+
+{{Entität|8|rolle=Deckenbild|titel=Dornenkrönung|id=t67ycste}} Dornenkrönung – Der für uns mit Dornen gekrönt worden ist
+
+{{Entität|9|rolle=Deckenbild|titel=Kreuztragung|id=vuuodkby}} Kreuztragung – Der für uns das schwere Kreuz getragen hat
+
+{{Entität|10|rolle=Deckenbild|titel=Kreuzannagelung|id=do34y90d}} Kreuzannagelung – Der für uns gekreuzigt worden ist
+
+11–14 Medaillons um B, C – Der glorreiche Rosenkranz
+
+{{Entität|11|rolle=Deckenbild|titel=Auferstehung|id=j7l8ku65}} Auferstehung – Der von den Toten auferstanden ist
+
+{{Entität|12|rolle=Deckenbild|titel=Himmelfahrt|id=sm63nhe4}} Himmelfahrt – Der in den Himmel aufgefahren ist
+
+{{Entität|13|rolle=Deckenbild|titel=Pfingsten|id=y2ke7mq1}} Pfingsten – Der uns den Heiligen Geist gesandt hat
+
+{{Entität|14|rolle=Deckenbild|titel=Himmelfahrt Mariens|id=iompauc7}} Himmelfahrt Mariens – Der dich, o Jungfrau, in den Himmel aufgenommen hat
+
+{{Entität|C|rolle=Deckenbild|titel=Krönung Mariens|id=q389cxj9}} Krönung Mariens – Der dich, o Jungfrau, im Himmel gekrönt hat.
+
+{{Entität|D|rolle=Deckenbild|titel=Rosenkranzspende|id=lh6w72db}} Rosenkranzspende
+
+{{Entität|D<sub>1</sub>|rolle=Deckenbild|titel=Auge Gottes|id=s9qe7jgt}} (östlich) Auge Gottes
+
+{{Entität|D<sub>2</sub>|rolle=Deckenbild|titel=Anna Selbdritt|id=m6w7wmfz}} Anna Selbdritt
+
+{{Entität|D<sub>3</sub>|rolle=Deckenbild|titel=Der hl. Antonius in der Wüste|id=kr8rcu8z}} Der hl. Antonius in der Wüste (modern)
+
+{{Entität|D<sub>4</sub>|rolle=Deckenbild|titel=Anna lehrt Maria|id=gzq9v8mn}} Anna lehrt Maria
+
+Über den Eingängen im {{Abk|LHs}} zwei Wandkartuschen
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Jesus schreibt vor den Pharisäern in den Sand|id=a3wk05eq}} (nördlich) Jesus schreibt vor den Pharisäern in den Sand
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Tempelaustreibung|id=atevdxez}} (südlich) Tempelaustreibung
+
+An die Kanzelbrüstung sind – relativ gut erhalten – die vier Evangelisten gemalt.
+
+== Quellen und Literatur ==
+
+* KDB I OB (1), S. 528 f.
+
+* Neu, Wilhelm, Johann Caspar Schäffler – ein vergessener Maler des Lech-Ammerseegebietes, in: Lechisarland 1962, S. 42.
+
+* Müller-Hahl, Bernhard (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1966, S. 488.

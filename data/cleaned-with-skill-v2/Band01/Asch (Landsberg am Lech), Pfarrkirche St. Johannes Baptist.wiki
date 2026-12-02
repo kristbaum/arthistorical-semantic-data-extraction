@@ -54,7 +54,7 @@
 
 Inschriftkartusche zwischen A und B: PER / MARIAM / AD / JESUM.
 
-{{Entität|B|rolle=Deckenbild|titel=Huldigung an die Immaculata|id=ooc516dr}} Huldigung an die Immaculata; einansichtige Darstellung einer nach oben offenen zentralen Scheinarchitektur, durch deren fünf Öffnungen seitlich die Vertreter der vier Erdteile (verunklärt), in der Mitte der geistlichen und weltlichen Stände (mit Porträts) hereinblicken. Inschrift auf den Fenstersockeln EX HOC / BEATAM / ME / DICENT - OMNES / GENERATIONES / LUCA IV 48 (= Luc 1,48).
+{{Entität|B|rolle=Deckenbild|titel=Huldigung an die Immaculata|id=ooc516dr}} Huldigung an die Immaculata; einansichtige Darstellung einer nach oben offenen zentralen Scheinarchitektur, durch deren fünf Öffnungen seitlich die Vertreter der vier Erdteile (verunklärt), in der Mitte der geistlichen und weltlichen Stände (mit Porträts) hereinblicken. Inschrift auf den Fenstersockeln EX HOC / BEATAM / ME / DICENT – OMNES / GENERATIONES / LUCA IV 48 (= Luc 1,48).
 
 {{Entität|C|rolle=Deckenbild|titel=Vision des Johannes auf Patmos (Apoc 12)|id=wg43wa8s}} Vision des Johannes auf Patmos ({{Abk|Apoc}} 12); das apokalyptische Weib und St. Michael als Bezwinger des Drachens. Inschrift am Chorbogen: ECCE AGNUS DEI/ECCE QUI TOLLIT / PECCATA MUNDI (= Jo 1,29; neu).
 

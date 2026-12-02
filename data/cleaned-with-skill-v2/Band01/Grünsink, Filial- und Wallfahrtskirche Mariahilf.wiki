@@ -1,0 +1,121 @@
+{{Artikel
+|Band=1
+|Chunk=7
+|Chunkseite=13
+|Originalseitenvon=322
+|Originalseitenbis=325
+|Lemma=Grünsink, Filial- und Wallfahrtskirche Mariahilf
+|Meta=
+|Typ=Sakral
+|Ort=Grünsink
+|davor=Diemendorf, Filialkirche St. Margareta
+|danach=Hadorf, Filialkirche St. Johann Baptist
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Filial- und Wallfahrtskirche|rolle=Bauwerk|id=kx39yi4t}}, Pfarrei und Gemeinde Weßling, Diözese Augsburg; z. Z. der Ausmalung Herrschaft Seefeld
+
+'''Patrozinium:''' Mariahilf
+
+'''Zum Bauwerk:''' Die Wallfahrtskapelle wurde 1762 unter Pfarrer und Dekan {{Entität|Joseph Anton Steiner|rolle=Person|id=n4xjhgli}} von Weßling erbaut; Weihe 1763. Wahrscheinlich war damals nur der östliche Teil der heute bestehenden Kirche, ein quadratischer {{Entität|Gemeinderaum|rolle=Raum|id=pzv32dsg}} mit dreiseitig geschlossenem {{Entität|{{Abk|AR}}|rolle=Raum|id=jg5e9at9}}, vorhanden. Die große, höhere westliche {{Entität|Vorhalle|rolle=Raum|id=rk5r3v7k}} ist wohl um oder vor 1774 gleichzeitig mit dem Glockenturm errichtet worden.
+
+'''Auftraggeber:''' Die Grafen Törring-Seefeld haben Bau und Ausstattung der Wallfahrtskirche sehr unterstützt (Heindl). Das Törringwappen mit dem Georgiritterkreuz (in vereinfachter Form) am östlichen Bogen der Vorhalle weist auf {{Entität|Anton Clemens Graf von Törring-Seefeld|rolle=Auftraggeber|id=ft8is9hh}} (*1725 †1812, Herrschaftsinhaber von Seefeld seit 1766) als Auftraggeber des Vorhallenfreskos A hin.
+
+'''Autor und Entstehungszeit:''' A ist im O an einer Stufe signiert: Joseph Ott. pinxit. 1776. Signatur in der SO-Ecke von Fresko B: H. Kirzinger / pinx. 1764. Stilistisch gehören zu diesem Deckengemälde auch die Bilder des Chores (C und C<sub>1–4</sub>). {{Entität|Hans (Johann) Kirzinger|rolle=Maler|id=jnx0b8x7}} (*um 1746 †1797 München) war der Schüler des {{Entität|Franz Kirzinger|rolle=Person|id=wik754ai}} und vermutlich dessen Neffe (frdl. Mitt. Peter von Bomhard, Erzbischöfl. Ordinariatsarchiv München).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A Flachkuppel; B Korbbogentonne, nach O abgerundet; C Korbbogentonne, in ein dreiteiliges Klostergewölbe übergehend
+
+'''Rahmen:''' A imitierter Stuckrahmen; B Stuckprofil; C Stuckprofil mit gemalten Rocaillekartuschen
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 6,55 m || 5,40 × 6,10
+|-
+| B || 4,70 m || 3,90 × 3,70
+|-
+| C || 4,15 m || 1,70 × 1,25
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Erste Restaurierung 1869, letzte Restaurierung 1962. Die originale Farbigkeit ist in allen Fresken beeinträchtigt. Die Farben haben weitgehend ihre Leuchtkraft verloren und wirken verwaschen. Fresko A ist relativ gut erhalten. Deutlich sichtbar gekittete Risse in B, B<sub>1</sub>, B<sub>2</sub>, C, C<sub>3</sub>, C<sub>4</sub>; geringfügige Fehlstellen finden sich in B, B<sub>1–4</sub> und C, C<sub>1–4</sub>.
+
+[[File:Band01_chunk007_p012_img001.jpg|thumb]]
+
+== Beschreibung ==
+
+{{Entität|A|rolle=Deckenbild|titel=Mariä Himmelfahrt|bild=Band01_chunk007_p012_img002.jpg|id=oow5y1ns}} '''MARIÄ HIMMELFAHRT''' Starke Untersicht: Beobachterstandort unterhalb des westlichen Bilddrittels. Der Sarkophag mit den Aposteln steht im Vordergrund wie an einer Rampe. Dahinter fällt der Schauplatz steil ab. Die irdische Szene ist einansichtig angelegt; der Himmel jedoch ist in etwa einer Himmelskuppel angenähert, ein Wolkenkranz mit Engeln wirkt in diesem Sinne.
+
+Die terrestrische Zone nimmt nur den östlichen Bildrand ein, ein einfacher Grasstreifen zu beiden Seiten des Sarkophags mit Felsbrocken, Bäumen und Zaunresten. In der Mitte erhebt sich auf Stufen der mächtige Steinsarg, auf dem noch das weiße Bahrtuch liegt. Um den Sarg sind elf Apostel versammelt, pathetisch bewegte Gestalten. Sie blicken zum Himmel auf. Dort wird Maria von Wolken und Engeln emporgetragen. In der Glorie erscheint die Taube des Hl. Geistes und sendet ihre Strahlen auf Maria. In den Wolken thronen Gottvater und Christus; Engel tragen Kreuz und Weltkugel.
+
+Der Farbcharakter des Bildes ist zart und kühl; viele Grautöne und mit Grau gebrochene helle Farben.
+
+[[File:Band01_chunk007_p012_img002.jpg|thumb|A Mariä Himmelfahrt]]
+
+{{Entität|B|rolle=Deckenbild|titel=Marienvotivbild|bild=Band01_chunk007_p013_img005.jpg|id=r0v9dmse}} '''MARIENVOTIVBILD''' Die Figuren erscheinen hinter dem Rahmen wie hinter einer Brüstung, in Dreiviertelfigur. Dadurch wird die Darstellung in Untersicht weitgehend vermieden. In einem Bett, das mit der Rückseite zum Betrachter steht, liegt ein Kranker, daneben kniet eine betende Frau. Links ein Krüppel. In der Mitte steht ein betendes Kind, dessen Mutter ein zweites im Arm hält. Mit einer bittenden Geste empfiehlt sie ihre Kinder der hl. Maria. Nach rechts schließt ein Bauer mit Kuh die Gruppe der Bittflehenden ab. – Darüber schwebt ein Putto, der auf das Marienmonogramm im Rocaillerahmen weist, das von zwei Engeln in den Wolken getragen wird.
+
+Spruchband unter dem Monogramm: Zu Dir o Maria rufen wir. – Das Deckenbild ist ein ins Große gesteigertes volkstümliches Votiv, bunt und ländlich-naiv.
+
+[[File:Band01_chunk007_p013_img005.jpg|thumb|B Marienvotivbild]]
+
+{{Entität|C|rolle=Deckenbild|titel=Marienkrönung|bild=Band01_chunk007_p013_img006.jpg|id=pdgq2490}} '''MARIENKRÖNUNG''' Einansichtige, in Untersicht gegebene Himmelsszene. Auf Wolken sitzend, krönen Gottvater und Christus Maria. Über der erhobenen Krone schwebt die Taube des Hl. Geistes. Maria, in der Haltung der zum Himmel Auffahrenden, nimmt die Mitte des Bildes ein.
+
+[[File:Band01_chunk007_p013_img006.jpg|thumb|C Marienkrönung mit C<sub>1</sub> Mariä Tod; C<sub>2</sub> Mariä Himmelfahrt; C<sub>3</sub> Mariä Vermählung; C<sub>4</sub> Mariä Heimsuchung]]
+
+B<sub>1–4</sub> und C<sub>1–4</sub> Szenen aus dem Marienleben
+
+== Ikonographie ==
+
+Die Thematik der Kirche ist marianisch: Grünsink ist eine Marienwallfahrt. Die Szene der Himmelfahrt kommt zweimal vor: in B<sub>2</sub> und A; die große Darstellung in A kam erst durch die Ausmalung des späteren Anbaus hinzu.
+
+Die kleinen Marienszenen in den Kartuschen sind um die Fresken B und C ohne chronologisches System angeordnet.
+
+Alle Szenen sind durch Bildunterschriften im Kartuschrahmen bezeichnet.
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Verkündigung|bild=Band01_chunk007_p013_img001.jpg|id=tyevb0g3}} Maria verkündig-/ung ({{Abk|Lc}} 1,26–38) Der Engel, eine Lilie in Händen, weist auf den Hl. Geist, der seine Strahlen auf die kniende Maria sendet.
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Flucht nach Ägypten|bild=Band01_chunk007_p013_img002.jpg|id=lbz8vcyd}} Maria fliechet nach Egypten ({{Abk|Mt}} 2,13–15) Maria mit dem Kind in Begleitung des hl. Joseph.
+
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Mariä Geburt|id=ig95zcrp}} Mariä Geburt. Drei Frauen wickeln das neugeborene Kind in Windeln. Dahinter steht der Vater Joachim, Gott dankend.
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Mariä Tempelgang|bild=Band01_chunk007_p013_img004.jpg|id=xadzhugm}} Maria Opfer-/ung. Maria, begleitet von Joachim und Anna, betritt den Tempel. Sie wird empfangen von einem Hohenpriester und einem kerzentragenden Knaben. Dahinter auf einem Altar befinden sich die Gesetzestafeln.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk007_p013_img001.jpg|B<sub>1</sub> Verkündigung
+File:Band01_chunk007_p013_img002.jpg|B<sub>2</sub> Flucht nach Ägypten
+File:Band01_chunk007_p013_img004.jpg|B<sub>4</sub> Mariä Tempelgang
+</gallery>
+
+[[File:Band01_chunk007_p013_img003.jpg|thumb]]
+
+{{Entität|C<sub>1</sub>|rolle=Deckenbild|titel=Mariä Tod|bild=Band01_chunk007_p013_img006.jpg|id=b0aldf8f}} Maria Stirbt. Drei Apostel sind am Sterbebett Mariens versammelt, darunter links Johannes und in der Mitte Petrus.
+
+{{Entität|C<sub>2</sub>|rolle=Deckenbild|titel=Mariä Himmelfahrt|bild=Band01_chunk007_p013_img006.jpg|id=i2mk8b5e}} Maria Himmelfahrt. Maria, einen Sternenkranz ums Haupt, eine Lilie als Symbol der Reinheit in Händen, steigt zum Himmel auf.
+
+{{Entität|C<sub>3</sub>|rolle=Deckenbild|titel=Mariä Vermählung|bild=Band01_chunk007_p013_img006.jpg|id=x8ru5l1h}} Maria vermehlung Joseph, den grünenden Stab in Händen, wird von einem Hohenpriester mit Maria vermählt.
+
+{{Entität|C<sub>4</sub>|rolle=Deckenbild|titel=Mariä Heimsuchung|bild=Band01_chunk007_p013_img006.jpg|id=dc8w3mpk}} Maria Heimsuchung ({{Abk|Lc}} 1,39–56) Maria, in der Bildmitte, trifft auf Elisabeth, rechts ein Begleiter.
+
+Die Marienszenen Kirzingers sind in Themenstellung und bildlicher Wiedergabe volkstümlich naiv. Bezeichnend für den erzählfreudigen, erbaulichen Stil ist die Einbeziehung der aus apokryphen Quellen stammenden Marienszenen. In dieser Hinsicht entspricht der Zyklus der Erbauungsliteratur der Zeit; ein im 18. Jh. im süddeutschen Raum sehr verbreitetes Marienbuch war z. B.: Josephus Cetti S. J., Vergrößerter Marianischer Tugend-Spiegel allen andächtigen Verehrern Mariae zur Nachfolgung fürgestellt . . ., Würzburg <sup>2</sup>1746. Die später hinzugekommene Himmelfahrtsdarstellung Otts ist mehr einem höfisch-repräsentativen Stil verpflichtet.
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 370 f. (Weßling).
+
+* Heindl, Emmeram, Die Marienwallfahrt Grünsink in Oberbayern, in: Kalender für Katholische Christen 58, 1898, S. 59–64.
+
+* KDB I OB (1), S. 874.
+
+* Gernhardt, Ludwig, Grünsink, in: Heimatgeschichtliche Beilage zum Land- und Seeboten, (Starnberg) 23. 12. 1933.
+
+* Thieme-Becker, Bd 26, S. 86 (s. v. Ott).
+
+* Warncke, Fritz, Maria in der »Grünen Senke«, in: Bayerische Heimat, Sonntagsbeilage des Münchner Merkur, 22./23. 7. 1950.

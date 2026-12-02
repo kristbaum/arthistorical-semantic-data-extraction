@@ -1,0 +1,54 @@
+{{Artikel
+|Band=1
+|Chunk=7
+|Chunkseite=13
+|Originalseitenvon=326
+|Originalseitenbis=326
+|Lemma=Hadorf, Filialkirche St. Johann Baptist
+|Meta=
+|Typ=Sakral
+|Ort=Hadorf
+|davor=Grünsink, Filial- und Wallfahrtskirche Mariahilf
+|danach=Inning a. Ammersee, Pfarrkirche St. Johann Baptist
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=w4zblpxo}}, Pfarrei Steinebach, Diözese Augsburg; z. Z. der Ausmalung zur Pfarrei Erling gehörig, die dem Kloster Andechs inkorporiert war, Gericht Weilheim
+
+'''Patrozinium:''' St. Johann Baptist
+
+'''Zum Bauwerk:''' Der mittelalterliche Bau wurde im 18. Jh. – wohl mit Hilfe des Klosters Andechs – umgestaltet und neu ausgestattet. Einfacher, rechteckiger, ungegliederter Saalbau; eingezogener {{Abk|AR}} mit dreiseitigem Schluß; im W Empore. Der Raum ist sehr breit und niedrig ({{Entität|{{Abk|LHs}}|rolle=Raum|id=vnza086c}}: 5,05 m hoch, 9,10 lang, 7,75 breit). Das {{Abk|LHs}}-Fresko ist aus der Mitte des Gewölbes nach O verschoben.
+
+'''Autor und Entstehungszeit:''' Signatur in der SO-Ecke des Deckenbildes am Treppengeländer: F. Gaullrapp. pin. {{Entität|Franz Seraph Gaulrapp|rolle=Maler|id=tbrjw8ac}} oder Galrapp, *um 1715 in Alling bei Fürstenfeldbruck †3. 11. 1800 in München als Stadtkammermaler (seit 1770), lernte bei {{Entität|Cosmas Damian Asam|rolle=Person|id=rfd96dnz}} – vielleicht während dessen Tätigkeit in Fürstenfeldbruck – und war seit 1742 Bürger und Maler in München. Seine drei Söhne wurden gleichfalls Maler (frdl. Mitt. Peter von Bomhard, Erzbischöfl. Ordinariatsarchiv München). – Wegen seiner Komposition, gewisser Übernahmen aus dem Spätwerk von {{Entität|Matthäus Günther|rolle=Person|id=lahfvw1z}} und einer allgemeinen klassizistischen Grundhaltung dürfte das Fresko in das 8. Jahrzehnt des 18. Jh. zu datieren sein.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flache Korbbogentonne
+
+'''Rahmen:''' Stuckprofil
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:''' Höhe 5,05 m; 5,65 × 4,10
+
+'''Erhaltungszustand und Restaurierungen:''' 1963 letzte Restaurierung. Bis auf leichte Haarrisse ist der Zustand gut.
+
+[[File:Band01_chunk007_p014_img001.jpg|thumb|Tod Johannes’ des Täufers]]
+
+== Beschreibung und Ikonographie ==
+
+'''{{Entität|TOD JOHANNES DES TÄUFERS|rolle=Deckenbild|titel=Tod Johannes’ des Täufers|bild=Band01_chunk007_p014_img001.jpg|id=dkfrzgqt}}''' ({{Abk|Mt}} 14, 6–11) Obwohl die Architekturanlage noch barocke Elemente aufweist, haben wir hier eine Reduktion auf eine rein »historische« Szenerie, wobei sogar auf eine Himmelsöffnung verzichtet wurde. Die Reste des Illusionismus, Verkürzungen und Untersichten, stehen im Zwiespalt zum rein erzählenden Inhalt des Bildes. Der Bildaufbau gleicht einer zweiszenigen Simultanbühne: auf zwei Ebenen spielt sich das historische Geschehen ab, in seinem Ablauf genau und naiv-ausführlich geschildert. Auf einem Podest aus quadergemauerten Stufen erhebt sich in zwei Stockwerken der architektonische Schauplatz. Unten der Kerker, ein niedriger, gewölbter Raum mit vergittertem Fenster. Hier hat der Henker soeben den Täufer geköpft, das Haupt übergibt er Salome. Salome ist reich gekleidet und in Begleitung zweier Frauen.
+
+Rechts unten, nur angedeutet durch ein geschwungenes steinernes Treppengeländer, führen Stufen ins Obergeschoß. Salome, zum zweitenmal auf dem Bild erscheinend, trägt das Haupt des Täufers nach oben, ihre Schleppe wird von einem Edelknaben getragen.
+
+Auf der oberen Bühne, rechts und links begrenzt von aufragenden Architekturteilen, ist das Gastmahl des Herodes dargestellt, auf einer Art Terrasse unter freiem Himmel. Bildparallel ein weißgedeckter Tisch, an dem Herodes, neben ihm wohl noch einmal Salome und weitere Gäste sitzen.
+
+Die bestimmende Farbe der Architekturen ist Gelbgrau. In den Gewändern sind scharf konturierte, isolierte und in sich abgestufte Buntwerte von Blau, Gelb und Rosenholz.
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 362 f.
+* Thieme-Becker, Bd 13, S. 133 (s. v. Galrapp).

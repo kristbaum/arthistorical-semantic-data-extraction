@@ -48,13 +48,20 @@ Der Schauplatz wird farblich bestimmt durch die aufeinander abgestimmten, hellen
 
 {{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Liturgische Geräte|id=cz6deach}} '''LITURGISCHE GERÄTE'''
 
-{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Putto mit Rauchfaß|id=u0rbhd0o}} Putto mit Rauchfaß
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Putto mit Rauchfaß|bild=Band01_chunk007_p003_img005.jpg|id=u0rbhd0o}} Putto mit Rauchfaß
 
-{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Putto mit Weihwasserkessel und Wedel|id=ho63jbah}} Putto mit Weihwasserkessel und Wedel
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Putto mit Weihwasserkessel und Wedel|bild=Band01_chunk007_p003_img003.jpg|id=ho63jbah}} Putto mit Weihwasserkessel und Wedel
 
-{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Putto mit Kelch|id=v69hmrv0}} Putto mit Kelch
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Putto mit Kelch|bild=Band01_chunk007_p003_img002.jpg|id=v69hmrv0}} Putto mit Kelch
 
-{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Putto mit Abtkreuz und Abtstab|id=vba12kgj}} Putto mit Abtkreuz und Abtstab
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Putto mit Abtkreuz und Abtstab|bild=Band01_chunk007_p003_img004.jpg|id=vba12kgj}} Putto mit Abtkreuz und Abtstab
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk007_p003_img005.jpg|A<sub>1</sub> Putto mit Rauchfaß
+File:Band01_chunk007_p003_img003.jpg|A<sub>2</sub> Putto mit Weihwasserkessel
+File:Band01_chunk007_p003_img002.jpg|A<sub>3</sub> Putto mit Kelch
+File:Band01_chunk007_p003_img004.jpg|A<sub>4</sub> Putto mit Abtsinsignien
+</gallery>
 
 == Ikonographie ==
 

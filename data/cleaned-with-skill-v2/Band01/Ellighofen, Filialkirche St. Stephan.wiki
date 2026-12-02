@@ -1,0 +1,92 @@
+{{Artikel
+|Band=1
+|Chunk=2
+|Chunkseite=9
+|Originalseitenvon=64
+|Originalseitenbis=65
+|Lemma=Ellighofen, Filialkirche St. Stephan
+|Meta=
+|Typ=Sakral
+|Ort=Ellighofen
+|davor=Egling a. d. Paar, Kapelle St. Ulrich
+|danach=Eresing, Pfarrkirche St. Ulrich
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=gr515m5p}}; Gemeinde Erpfting, Pfarrei Unterdießen, Diözese Augsburg; z. Z. der Ausmalung Herrschaft Unterdießen
+
+'''Patrozinium:''' St. Stephan
+
+'''Zum Bauwerk:''' Bau um 1500, im mittleren 18. Jh. Umgestaltung des Inneren und der Langhausfenster. – Einfacher {{Entität|Saal|rolle=Raum|id=ej4002jq}} zu drei Achsen, eingezogener {{Entität|{{Abk|AR}}|rolle=Raum|id=k1ylghgu}} zu zwei Achsen mit dreiseitigem Schluß; im W Empore
+
+'''Autor und Entstehungszeit:''' Signatur in A: Jo A: Mörz / 1756. Dieser Maler ist wahrscheinlich identisch mit dem in {{Abk|Thieme-Becker}} genannten {{Entität|Joseph Anton Merz|rolle=Maler|id=p2azawjv}}, der, 1681 in Marktoberdorf geboren, im frühen 18. Jh. in der Umgebung Straubings tätig war, wo sich die Malerfamilie verzweigte. Unter anderem arbeitete er mit {{Entität|Johann Adam Schöpf|rolle=Person|id=ie0qmcgl}} zusammen, als dessen Lehrer er vermutet wird ({{Abk|Thieme-Becker}}, s. v. Merz (März), Bd 24, S. 425 f. und s. v. Schöpf, Bd 30, S. 234). Nach 1734 verliert sich seine Spur. Möglicherweise kehrte er in seine Heimatgegend zurück. Außer Ellighofen freskierte er hier auch die Pfarrkirche von Leeder, wo er als Maler von Unterdießen auftritt (Deutsche Gaue... Kaufbeuren).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Flachtonne mit Stichkappen, {{Abk|AR}} Stichkappentonne, im O abgemuldet
+
+'''Rahmen:''' Stuckprofil
+
+'''Technik:''' Fresko; A, B polychrom, A<sub>1–4</sub> monochrom ocker
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 5,60 m || 6,30 × 3,10
+|-
+| B || 5,30 m || 2,00 × 2,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Reinigung und Restaurierung der Deckengemälde 1957 durch Hotter. Zahlreiche verkittete Risse, Übermalungen, besonders in B (Christus-Gottvatergruppe)
+
+[[File:Band01_chunk002_p008_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Steinigung des hl. Stephanus|bild=Band01_chunk002_p008_img002.jpg|id=nwg1r68f}} '''STEINIGUNG DES HL. STEPHANUS''' ({{Abk|Act}} 7,57 bis 59) Schauplatz des Martyriums ist eine weite, hügelige Wiesenlandschaft vor den Toren der Stadt Jerusalem. Stephanus im Diakonsgewand kniet im Zentrum des Bildes mit ausgebreiteten Armen und zum Himmel gewandtem Blick. Vier wütende Männer umgeben ihn, die Steine auf ihn schleudern. Von links aus dem Hintergrund kommen Zuschauer einen Hügel herab. Im Vordergrund, in der Art von Repoussoirfiguren, Soldaten und ein junger Römer mit einem roten Mantel neben sich, in dem vielleicht Saulus zu erkennen ist. Der Himmel ist hell, von wenigen zarten Wolken durchzogen; eine Himmelserscheinung fehlt.
+
+Die Darstellung ist einfach und konventionell, einfallslos in Farbigkeit und Komposition und in den Einzelheiten oft ungeschickt. Die Farbigkeit ist typisch für Freskanten minderer Qualität: Der fahle ocker-grünliche Hintergrundston bestimmt die Gesamtfarbigkeit und läßt Karminrot und Blau als Buntfarben nicht zum Leuchten kommen.
+
+Bei Figuren und Architekturen fehlt jede Verkürzung und Untersicht. An die spezifischen Eigenheiten eines Deckengemäldes erinnert nur noch die vorderste Zone mit den dunklen, wie eine Rampe an den Bildrahmen geschobenen Felspartien.
+
+[[File:Band01_chunk002_p008_img002.jpg|thumb|A Steinigung des hl. Stephanus]]
+
+{{Entität|B|rolle=Deckenbild|titel=Vision des hl. Stephanus|bild=Band01_chunk002_p008_img003.jpg|id=tj4jt0si}} '''VISION DES HL. STEPHANUS''' ({{Abk|Act}} 7,55–56) Vor einer öden Landschaft kniet im Vordergrund Stephanus mit gekreuzten Armen und zum Himmel gewandtem Blick. Über ihm erscheinen auf Wolken Christus mit Kreuz und Gottvater mit Zepter und Weltkugel. Auf die hier veranschaulichte Schriftstelle beziehen sich die Inschriften über und unter dem Bild: VIDIT CeeLos APERTOS und Am Kreuz beständig hoffen macht uns den Himmel offen (letztere möglicherweise aus dem 19. Jh.).
+
+[[File:Band01_chunk002_p008_img003.jpg|thumb|B Vision des hl. Stephanus]]
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Hl. Stephanus|id=a9es6icu}} Hl. Stephanus A<sub>1</sub> zeigt den Heiligen mit gefalteten Händen und Nimbus zwischen Wolken, eine abgekürzte Gloriendarstellung
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Bekehrung des Paulus|id=kh7rmmhq}} Bekehrung des Paulus ({{Abk|Act}} 9,3–7). Diese Szene ist inhaltlich mit der Stephanusgeschichte insofern verbunden, als Saulus, der Christenverfolger, nach der Schrift bei der Steinigung zugegen war und die Kleider der Zeugen hütete ({{Abk|Act}} 7,57).
+
+[[File:Band01_chunk002_p008_img004.jpg|thumb]]
+
+{{Entität|A<sub>a–b</sub>|rolle=Deckenbild|titel=Emblematische Bilder ohne Lemmata|id=lmpx3qsz}} Emblematische Bilder ohne Lemmata
+
+{{Entität|A<sub>a</sub>|rolle=Deckenbild|bild=Band01_chunk002_p008_img005.jpg|id=e8yy6l9d}} zeigt zwei Wanderer, die vor den Strahlen der Sonne fliehen. Dieses Bild bezieht sich kaum auf Stephanus, sondern wahrscheinlich auf Saulus als den Verfolger der Kirche, der wohl in A bildlich wiedergegeben ist. Die Strahlen der Sonne, die alles erleuchten, werden in der Emblematik als Bild für Christus als Richter gebraucht ({{Abk|Picinelli}}, s. v. sol, {{Abk|Lib.}} 1, Nr. 67, 71).
+
+{{Entität|A<sub>b</sub>|rolle=Deckenbild|bild=Band01_chunk002_p008_img007.jpg|id=dezjmcvt}} zeigt einen Bären am Bienenkorb. Eine mögliche Erklärung gibt {{Abk|Picinelli}} (s. v. ursus, {{Abk|Lib.}} 5, Nr. 668): Wenn der Bär an einer Schwäche der Augen und des Gesichts leidet, so geht er zum Bienenkorb und läßt sich in die Zunge stechen; durch das dadurch vergossene Blut wird der Kopf erleichtert und der Bär gewinnt die Sehkraft wieder. Bei {{Abk|Picinelli}} steht dieses Bild für »calamitas utilis«, auch für den unter Irrenden Erleuchteten. Auch dieses Emblem weist sinngemäß mehr auf Saulus-Paulus als auf Stephanus hin. Saulus erblindet nach dem Visionsereignis vor Damaskus ({{Abk|Act}} 9,8) und erlangte erst durch die Taufe, die vollzogene Bekehrung zu Christus, sein Augenlicht wieder ({{Abk|Act}} 9,18–19). Auf Stephanus wäre folgende Deutung denkbar: Durch die Leiden und Verfolgungen, die der Heilige erdulden mußte, wurde er fähig, den Himmel zu sehen ({{Abk|Act}} 7,55–56).
+
+A<sub>a–b</sub> sind demnach emblematische Anspielungen auf die in A<sub>2</sub> dargestellte Bekehrungsszene, A<sub>b</sub> könnte auch auf die in A und B dargestellten Stephanus-Szenen bezogen werden.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk002_p008_img005.jpg|A<sub>a</sub>
+File:Band01_chunk002_p008_img007.jpg|A<sub>b</sub>
+</gallery>
+
+[[File:Band01_chunk002_p008_img006.jpg|thumb]]
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 164.
+
+* Fürst, Conrad, Das Fuchstal, Kaufbeuren 1880, S. 125–129.
+
+* Leeder (o. V.), in: Deutsche Gaue, Gemeindebeschreibungen des Bezirksamtes Kaufbeuren 1923 ff.
+
+* Breuer, Tilmann, Stadt- und Landkreis Kaufbeuren (= Kurzinventar der Bayerischen Kunstdenkmale), München 1960, S. 93 f.

@@ -1,0 +1,21 @@
+## Band01 / Hechenwang, Filialkirche St. Martin
+- RESTORED p022: second paragraph of D »Über den Bittflehenden thront St. Martin in Wolken … den geteilten Mantel des Heiligen dar.« — dropped by pass 1 (present in Surya and Transkribus, visible on the overview).
+- RESTORED p022 img003: crop dropped by pass 1, added (B<sub>1</sub> Traum Martins).
+- RESTORED p022 img004: crop dropped by pass 1, added (B<sub>2</sub> Martin-Szene).
+- RESTORED p022 img006: crop dropped by pass 1, added (C Auferweckung eines Toten).
+- GALLERY B<sub>1</sub>, B<sub>2</sub> (p022 img003/img004) after entry B<sub>2</sub>.
+- CAPTION p022 img001: »B1 Traum Martins« → »A Heilung eines Besessenen«.
+- CAPTION p022 img002: »C Auferweckung eines Toten« → »B Himmelfahrt Mariens«.
+- CAPTION p022 img005: »D. St. Martin …« → »D St. Martin Patron der Kranken«; moved after the restored D paragraph.
+- CAPTION p023 img001: grid of the eight emblems, printed labels only → »a; b; c; d; e; f; g; h«, placed after entry h; emblem entries a–h marked by hand as Deckenbild (titel = Latin lemma, shared image).
+- NOCAPTION p021 img003: floor plan, no caption; moved from mid-sentence (»auf das | Fresko«) to the end of Befund.
+- SLIP p022: inscription »IN NAMEN GOTTES« → »IN NA/MENN GO/TTE[S]« as printed (both OCRs, scan).
+- SCAN p022: »quer ovalen« → »querovalen« (line-break hyphen on the scan).
+- SCAN p023: »»Acceptum Com- MUNICAT ORBI«« → »»Acceptum Communicat Orbi«« (small caps, as »Dabit Uberiores«); »refers.s« kept — printed with a raised s.
+- OCR p022: Maße »10,60 m: 4,20« and »9,30 m: 5,30« → »;« (Transkribus, scan); Maße as table.
+- OCR p022: »Da die beider … sind können« → »Da die beiden … sind, können« (Transkribus).
+- OCR p023: »latei nische« → »lateinische«; missing periods after »verglichen«, »Bischofs Martin«, »verfolgt«; »Wurzeln Schwert« → »Wurzeln – Schwert« (Transkribus).
+- OCR p023: »Debio Call OR (1064) C 200« → »Dehio-Gall OB (1964), S. 283.« (Transkribus, overview) on its own line; »-, Unbekannte Frühwerke« → »–, …«; missing period »S. 386.«.
+- LAYOUT: »Bi«/»B2« → B<sub>1</sub>/B<sub>2</sub>, entry titles bolded, »a-h« → »a–h«.
+- LEFTOVER: last lines »----« and »HEINRICHSHOFEN« (next article's place) — removed.
+- ENTITY: »Wilhelm Neu« (researcher who attributed the building) not marked; »Chor« marked as Raum (= AR of fresco D).

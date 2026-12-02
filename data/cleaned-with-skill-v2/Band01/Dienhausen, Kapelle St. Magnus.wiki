@@ -42,7 +42,7 @@
 
 == Beschreibung und Ikonographie ==
 
-Auf Wolken stehend ist der {{Entität|hl. Benedikt|rolle=Deckenbild|titel=Hl. Benedikt|bild=Band01_chunk001_p019_img001.jpg|id=iznvz6p1}} dargestellt, als Ordensgründer der Benediktiner — St. Mang in Füssen war Benediktinerabtei. Neben ihm sind seine Attribute zu sehen, Buch, Abtstab und Giftbecher mit Schlange. Er trägt die schwarze Benediktinerkutte; sein Haupt umgeben lichte Strahlen. Seitlich erscheinen aus den Wolken Engelsköpfchen.
+Auf Wolken stehend ist der {{Entität|hl. Benedikt|rolle=Deckenbild|titel=Hl. Benedikt|bild=Band01_chunk001_p019_img001.jpg|id=iznvz6p1}} dargestellt, als Ordensgründer der Benediktiner – St. Mang in Füssen war Benediktinerabtei. Neben ihm sind seine Attribute zu sehen, Buch, Abtstab und Giftbecher mit Schlange. Er trägt die schwarze Benediktinerkutte; sein Haupt umgeben lichte Strahlen. Seitlich erscheinen aus den Wolken Engelsköpfchen.
 
 == Quellen und Literatur ==
 
