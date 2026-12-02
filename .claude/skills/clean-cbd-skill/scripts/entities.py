@@ -60,6 +60,7 @@ _ANY_TPL_RE = re.compile(r"\{\{" + _TPL_NAMES + r"\|(?:1=)?(" + _INNER + r")" + 
 _OLD_LINK_RE = re.compile(r"\[\[:(?:File|Datei):[^|\]]*\|([^\]]*)\]\]")
 _QID_RE = re.compile(r"\|qid=(Q\d+)")
 _TITEL_RE = re.compile(r"\|titel=([^|{}]*)")
+_BILD_RE = re.compile(r"\|bild=([^|{}]*)")
 _ROLLE_RE = re.compile(r"\|rolle=([^|{}]*)")
 _ID_RE = re.compile(r"\|id=([a-z0-9]+)")
 # every Entität template, for the id pass
@@ -68,18 +69,21 @@ ROLLEN = ("Bauwerk", "Raum", "Auftraggeber", "Maler", "Stuckateur", "Baumeister"
           "Stecher", "Kistler", "Vergolder", "Person", "Deckenbild")
 
 _IDENT = r"[A-Z]{1,2}(?:<sub>\d+</sub>)?"
-_HEAD_IDENT = r"(?:[A-Z]{1,2}(?:<sub>\d+(?:–\d+)?</sub>)?|\d{1,2})"
+# subscripts are numbers or letters: A<sub>1–4</sub>, W<sub>a–b</sub>
+_SUBS = r"(?:\d+|[a-f])(?:–(?:\d+|[a-f]))?"
+_HEAD_IDENT = rf"(?:[A-Z]{{1,2}}(?:<sub>{_SUBS}</sub>)?|\d{{1,2}})"
 # an entry head, or the first identifier of a list head (»EU, EU<sub>1–4</sub> …«)
 _HEAD_RE = re.compile(
-    rf"^({_HEAD_IDENT})(?=\s+(?:'''|\(|[A-ZÄÖÜ])|,\s+{_HEAD_IDENT}[\s,])")
-_SUB_RE = re.compile(r"(?<![\w:|=])([A-Z]{1,2}<sub>\d+</sub>)(?![\w–-])")
+    rf"^({_HEAD_IDENT}|[a-h])(?=\s+(?:'''|\(|[A-ZÄÖÜ])|,\s+{_HEAD_IDENT}[\s,])")
+_SUB_RE = re.compile(r"(?<![\w:|=])([A-Z]{1,2}<sub>(?:\d+|[a-f])</sub>)(?![\w–-])")
 _LINK_OR_TPL_RE = re.compile(r"\[\[[^\]]*\]\]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}")
 _DETAIL_RE = re.compile(r"\b(?:Ausschnitt|Detail|Teilansicht)\b")
 _PLAN_RE = re.compile(r"\b(?:Übersicht|Grundriss|Grundriß|Schnitt)\b")
 _GALLERY_OPEN_RE = re.compile(r"<gallery\b[^>]*>")
 _TITLE_HEAD_RE = re.compile(r"^'''([A-ZÄÖÜ0-9][^'a-zäöüß]{2,})'''(?=\s)")
 _BOLD_AFTER_HEAD_RE = re.compile(r"^\s*(?:\(keine Abbildung\)\s*)?'''([^']+)'''")
-_NEXT_FIELD_RE = re.compile(r"\s*(?:\bund\b|;)\s*(?=[A-Z]{1,2}(?:<sub>|\s))")
+# »… und B<sub>1</sub> …«, »… mit C<sub>1–4</sub> Evangelisten«, »…; B …«
+_NEXT_FIELD_RE = re.compile(r"\s*(?:\bund\b|\bmit\b|;)\s*(?=[A-Z]{1,2}(?:<sub>|\s))")
 _ABK_RE = re.compile(r"\{\{Abk\|([^|}]*)(?:\|([^|}]*))?[^}]*\}\}")
 _NOT_PAINTINGS_RE = re.compile(
     r"^(?:Befund|Quellen|Literatur|Spezialliteratur|Nachrichten in den Quellen|"
@@ -96,7 +100,13 @@ _LOWER_WORDS = {
     "bei", "ein", "eine", "einer", "eines", "einem", "nach", "vor", "für",
     "unter", "durch", "ohne", "gegen",
 }
-_SEP_RE = re.compile(r"(\s+|[–/,;:()»«›‹]+)")
+_SEP_RE = re.compile(r"(\s+|[–/,;:()»«›‹-]+)")
+# German-only words: their presence marks a German title (else: Latin sentence case)
+_LATIN_WORDS = {"et", "in", "ab", "ad", "non", "sed", "sic", "de", "ex", "cum", "per",
+                "est", "ut", "nec", "me", "te", "sub", "pro", "omnia", "omne", "nisi"}
+_LATIN_ENDINGS = ("que", "unt", "atur", "itur", "etur", "bus", "orum", "arum", "ibus")
+_GERMAN_MARKERS = {"der", "die", "das", "des", "dem", "den", "und", "mit", "zum", "zur",
+                   "vom", "über", "für", "eine", "einer", "eines"}
 
 
 def decaps(titel: str | None, body: str) -> str | None:
@@ -121,12 +131,19 @@ def decaps(titel: str | None, body: str) -> str | None:
         key = core.casefold()
         if key in seen:
             new = seen[key].most_common(1)[0][0]
-        elif key in _LOWER_WORDS:
+        elif key in _LOWER_WORDS or latin:
             new = key
         else:
             new = core[:1] + core[1:].lower()
         new += w[len(core):]
         return new[:1].upper() + new[1:] if i == 0 else new
+
+    words = [w.rstrip(".").casefold() for w in _SEP_RE.split(titel)
+             if w and not _SEP_RE.fullmatch(w)]
+    # a Latin lemma (»NICHIL AB AEQUORE SUGIT«) gets sentence case, not title case
+    latin = (len(words) >= 2 and not _GERMAN_MARKERS & set(words)
+             and not any(w in seen for w in words)
+             and any(w in _LATIN_WORDS or w.endswith(_LATIN_ENDINGS) for w in words))
 
     out, i = [], 0
     for part in _SEP_RE.split(titel):
@@ -165,7 +182,8 @@ def image_map(body: str) -> dict[str, tuple[str, str]]:
     out: dict[str, tuple[str, str, bool]] = {}
     for fname, full in _captioned_files(body):
         # one crop, two printed captions: »EU<sub>1</sub> Caritas; EU<sub>2</sub> Spes«
-        for caption in re.split(rf";\s+(?={_HEAD_IDENT}(?:\s|;|$))", full):
+        # also »C Marienkrönung mit C<sub>1</sub> Mariä Tod«, »… und B<sub>1</sub> …«
+        for caption in re.split(rf"(?:;|\s+und|\s+mit)\s+(?={_HEAD_IDENT}(?:\s|;|$))", full):
             m = re.match(rf"({_HEAD_IDENT})(?:\s+|$)", caption)
             if not m:
                 continue
@@ -173,6 +191,11 @@ def image_map(body: str) -> dict[str, tuple[str, str]]:
             if m.group(1) not in out or (out[m.group(1)][2] and not detail):
                 # "Kreuzabnahme und A<sub>1–4</sub> Szenen …" -> "Kreuzabnahme"
                 own = _NEXT_FIELD_RE.split(caption[m.end():], 1)[0].strip()
+                if re.fullmatch(rf"(?:[\s,;]*{_HEAD_IDENT})*[\s,;]*", own):
+                    # »B<sub>2</sub> B<sub>4</sub>«: identifiers only, no title
+                    for extra in re.findall(_HEAD_IDENT, own):
+                        out.setdefault(extra, (fname, "", detail))
+                    own = ""
                 out[m.group(1)] = (fname, own, detail)
     return {k: (v[0], v[1]) for k, v in out.items()}
 
@@ -181,6 +204,8 @@ def _sd(text: str, rolle: str, titel: str | None = None, bild: str | None = None
         qid: str | None = None, ref: str | None = None) -> str:
     first = f"1={text}" if "=" in _plain(text) else text
     titel = _plain(titel).strip().rstrip(".").strip() if titel else None
+    if titel and titel[0].islower():
+        titel = titel[0].upper() + titel[1:]
     return ("{{" + TPL + f"|{first}|rolle={rolle}"
             + (f"|titel={titel}" if titel else "")
             + (f"|bild={bild}" if bild else "")
@@ -188,7 +213,7 @@ def _sd(text: str, rolle: str, titel: str | None = None, bild: str | None = None
             + (f"|id={ref}" if ref else "") + "}}")
 
 
-def _strip(body: str) -> tuple[str, dict[tuple[str, str], dict[str, str]]]:
+def _strip(body: str, keep: frozenset = frozenset()) -> tuple[str, dict[tuple[str, str], dict[str, str]]]:
     """Remove the templates this script makes (all Bauwerk, identifier and
     title-head Deckenbild ones) and old file links; keep their qid and titel
     (keyed by role and shown text)."""
@@ -199,13 +224,15 @@ def _strip(body: str) -> tuple[str, dict[tuple[str, str], dict[str, str]]]:
         rolle = (_ROLLE_RE.search(params) or [None, ""])[1]
         line_start = body.rfind("\n", 0, m.start()) + 1
         title_head = body[line_start:m.start()] == "'''"
-        ours = rolle == "Bauwerk" or (rolle == "Deckenbild" and (
+        # an existing Bauwerk template stays as it is (hand fixes survive)
+        ours = (rolle == "Deckenbild" and text not in keep and (
             re.fullmatch(_HEAD_IDENT, text) or title_head))
         if not ours:
             # hand-made: keep, but under the current template name
             return re.sub(r"^\{\{" + _TPL_NAMES + r"\|", "{{" + TPL + "|", m.group(0))
         k = kept.setdefault((rolle, text), {})
-        for name, rx in (("qid", _QID_RE), ("titel", _TITEL_RE), ("id", _ID_RE)):
+        for name, rx in (("qid", _QID_RE), ("titel", _TITEL_RE), ("id", _ID_RE),
+                         ("bild", _BILD_RE)):
             v = rx.search(params)
             if v and v.group(1).strip():
                 k.setdefault(name, v.group(1).strip())
@@ -247,6 +274,11 @@ def _entry_title(rest: str) -> str | None:
         return None  # »Zentrale Untersicht; …« describes the view, not the subject
     # drop citations: »Geißelung Jesu (Mt 27,27 u. Par.)« -> »Geißelung Jesu«
     plain = re.sub(r"\s*\([^()]*\d[^()]*\)", "", plain).strip()
+    # position notes »(östlich)« at the start, »(modern)« at the end
+    plain = re.sub(r"^\([^()]*\)\s*|\s*\((?:modern|neu|erneuert|übermalt)\)$", "", plain).strip()
+    # Bildabfolge lists: »3 Verkündigung – Ave gratia plena …«
+    if " – " in plain and len(plain.split(" – ", 1)[0]) <= 60:
+        return plain.split(" – ", 1)[0]
     head = plain.split(";", 1)[0]
     if ";" in plain and len(head) <= 80 and ". " not in head:
         return head
@@ -264,16 +296,18 @@ def _outside_markup(text: str):
     yield pos, text[pos:]
 
 
-def mark_body(body: str) -> str:
-    body, kept = _strip(body)
+def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
+    original = body
+    body, kept = _strip(body, _keep)
     qid = lambda rolle, text: kept.get((rolle, text), {}).get("qid")  # noqa: E731
     ref = lambda rolle, text: kept.get((rolle, text), {}).get("id")  # noqa: E731
     old_titel = lambda text: kept.get(("Deckenbild", text), {}).get("titel")  # noqa: E731
+    old_bild = lambda text: kept.get(("Deckenbild", text), {}).get("bild")  # noqa: E731
     images = image_map(body)
     lines = body.split("\n")
 
     # --- classify lines: section, gallery, skippable -------------------------
-    section, in_gallery, info = "", False, []
+    section, in_gallery, info, sections = "", False, [], []
     for line in lines:
         s = line.strip()
         if _GALLERY_OPEN_RE.match(s):
@@ -284,7 +318,15 @@ def mark_body(body: str) -> str:
         if re.match(r"^==[^=].*==$", s):
             section = s.strip("= ")
         paint = bool(section) and not _NOT_PAINTINGS_RE.match(section)
-        info.append((skip, paint))
+        info.append((skip, paint, section))
+        sections.append(section)
+    # no painting section at all (Bernbeuren Pfarrkirche: the book prints the
+    # entries under »Befund« without a »Beschreibung« heading): entry heads in
+    # Befund count
+    if not any(p for _s, p, _sec in info):
+        info = [(sk, sec == "Befund" and bool(_HEAD_RE.match(ln)), sec)
+                for (sk, _p, sec), ln in zip(info, lines)]
+    info = [(sk, p) for sk, p, _sec in info]
 
     # --- candidates for each painting: (priority, line, start, end, ident) ----
     cand: dict[str, tuple] = {}
@@ -308,15 +350,28 @@ def mark_body(body: str) -> str:
             for m in _SUB_RE.finditer(chunk):
                 if paint:
                     offer(m[1], 1, li, off + m.start(1), off + m.end(1))
-                elif m[1] in images:
+                elif m[1] in images and sections[li] and not re.match(
+                        r"Befund|Quellen|Literatur", sections[li]):
+                    # not in the lead labels, Befund or the bibliography
                     offer(m[1], 2, li, off + m.start(1), off + m.end(1))
+
+    # an identifier template the automatic pass would not re-create was made by
+    # hand (Bauerbach: »in D wiedergegebene Szene«) — keep it as it is
+    if not _keep:
+        lost = frozenset(t for (r, t) in kept if r == "Deckenbild"
+                         and re.fullmatch(_HEAD_IDENT, t) and t not in cand)
+        if lost:
+            return mark_body(original, lost)
 
     # --- wraps per line: (start, end, replacement) ----------------------------
     wraps: dict[int, list] = {}
     for ident, (prio, li, start, end) in cand.items():
         bild, cap = images.get(ident, (None, None))
+        bild = bild or old_bild(ident)
         titel = old_titel(ident) or cap or decaps(
-            _entry_title(lines[li][end:]) if prio == 0 else None, body)
+            # »A<sub>1–2</sub>, B<sub>1–4</sub> runde Medaillons«: skip the list tail
+            _entry_title(re.sub(rf"^(?:,\s*{_HEAD_IDENT})+", "", lines[li][end:]))
+            if prio == 0 else None, body)
         if not bild and titel:
             # caption printed without identifier: »Antoniuswunder« under entry A
             bild = next((f for f, c in _captioned_files(body)
@@ -335,20 +390,23 @@ def mark_body(body: str) -> str:
             if m and m[1] not in seen:
                 seen.add(m[1])
                 bild, cap = _title_image(body, m[1])
+                bild = bild or old_bild(m[1])
                 rep = "'''" + _sd(m[1], "Deckenbild", old_titel(m[1]) or cap or decaps(m[1], body), bild,
                                   qid("Deckenbild", m[1]), ref("Deckenbild", m[1])) + "'''"
                 wraps.setdefault(li, []).append((0, m.end(), rep))
 
     # building: first sentence of the first plain paragraph of the body
     for li, line in enumerate(lines):
+        if "rolle=Bauwerk" in body:
+            break  # already marked (by an earlier run or by hand): keep it
         if info[li][0] or line.startswith(("{{", "<")):
             continue
         if line.startswith("'''"):
             break  # labels before any plain line: the article has no lead
         if info[li][1] or li and any(re.match(r"^==", x) for x in lines[:li]):
             break  # first paragraph is already inside a section: no lead
-        # up to the first , or ; outside parentheses: »Törringkapelle (auch Jäger-, …)«
-        m = re.match(r"^((?:[^,;()]|\([^()]*\)){3,160}?)(?=[,;]|\s*$)", line)
+        # up to the first , ; or ( : »Törringkapelle (auch Jäger-, …)« -> »Törringkapelle«
+        m = re.match(r"^([^,;(]{3,160}?)(?=\s*[,;(]|\s*$)", line)
         if m:
             name = m.group(1).rstrip()
             wraps.setdefault(li, []).append(

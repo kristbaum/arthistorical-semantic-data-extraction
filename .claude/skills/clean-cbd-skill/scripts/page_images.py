@@ -220,6 +220,28 @@ def main() -> None:
     captions = {m.group(1).strip(): m.group(2).split("|")[-1].strip()
                 if m.group(2).count("|") > 1 else ""
                 for m in _FILE_LINE_RE.finditer(body)}
+    # gallery lines »File:…jpg|caption« inside <gallery> … </gallery>
+    for g in re.findall(r"<gallery[^>]*>(.*?)</gallery>", body, flags=re.S):
+        for line in g.splitlines():
+            m = re.match(r"\s*(?:File|Datei):([^|]+)(?:\|(.*))?$", line)
+            if m:
+                captions[m.group(1).strip()] = (m.group(2) or "").strip()
+    # crops of the article's pages that no article of the band embeds (dropped
+    # by pass 1): locate them too, so they can be restored (SKILL §2.2)
+    try:
+        file_re = re.compile(r"(?:\[\[|^)(?:File|Datei):([^|\]\n]+)", re.M)
+        used = set()
+        for other in args.article.parent.glob("*.wiki"):
+            used |= {f.strip() for f in file_re.findall(other.read_text(encoding="utf-8"))}
+        for cdir, stem, _p in find_pages(args.article.parent.name, int(fields["Chunk"]),
+                                         int(fields["Originalseitenvon"]),
+                                         int(fields.get("Originalseitenbis")
+                                             or fields["Originalseitenvon"])):
+            page = (cdir / "wiki" / f"{stem}.wiki").read_text(encoding="utf-8")
+            for f in {f.strip() for f in file_re.findall(page)} - used - set(captions):
+                captions[f] = "UNUSED-CROP (in no article — dropped by pass 1?)"
+    except (KeyError, ValueError, OSError):
+        pass
     if not captions:
         print("no [[File:…]] in this article")
         return

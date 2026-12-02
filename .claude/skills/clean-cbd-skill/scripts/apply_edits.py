@@ -42,6 +42,14 @@ def main() -> None:
     errors = []
     for i, (old, new) in enumerate(edits, 1):
         n = body.count(old)
+        if n == 0:
+            # raw OCR blocks often carry trailing spaces (»Wedel  «) that the
+            # old text copied from the listing lacks: match without them
+            # (finalize.py strips trailing whitespace anyway)
+            trim = lambda s: re.sub(r"[ \t]+(?=\n|$)", "", s)  # noqa: E731
+            if trim(body).count(trim(old)) == 1:
+                body, old = trim(body), trim(old)
+                n = 1
         if n != 1:
             errors.append(f"edit {i}: old text found {n}× — {old[:70]!r}")
             continue

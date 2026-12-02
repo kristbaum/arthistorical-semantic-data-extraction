@@ -18,6 +18,7 @@ Picks the article(s) and prints, per article: the body with line numbers,
 from __future__ import annotations
 
 import argparse
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -25,6 +26,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(HERE))
 
 from articles.helpers import iter_formatted_articles, parse_article_file  # noqa: E402
 
@@ -59,8 +61,64 @@ def show(path: Path) -> None:
     print("##### headings");  run("check_headings.py", path)
     print("##### ocr_diff");  run("ocr_diff.py", path, drop="ORDER")
     print("##### support (article text in neither OCR)"); run("check_support.py", path)
+    print("##### lint"); lint(path, text)
     if "[[File:" in text:
         print("##### page_images"); run("page_images.py", path)
+
+
+_SECTION_WORDS = ("Beschreibung", "Ikonographie", "Befund", "Literatur",
+                  "Quellen und Literatur", "Beschreibung und Ikonographie",
+                  "Ergänzungen zur Ikonographie", "Bildabfolge")
+_FILE_RE = re.compile(r"(?:\[\[|^)(?:File|Datei):([^|\]\n]+)", re.M)
+
+
+def lint(path: Path, text: str) -> None:
+    """Structural problems the other checks miss."""
+    _tpl, fields, body = parse_article_file(text)
+    found = False
+    for i, line in enumerate(body.splitlines(), 1):
+        s = line.strip()
+        # an unclosed link swallows the rest of the article into its caption
+        if s.startswith("[[") and s.count("[[") > s.count("]]"):
+            print(f"  UNCLOSED  body line {i}: {s[:90]}")
+            found = True
+        # body text that ended up in a caption (Hurlach p005 img002, Arnried)
+        m = re.match(r"\[\[(?:File|Datei):[^|\]]*\|thumb\|(.*?)\]*$", s)
+        if m and (len(m.group(1)) > 90 or re.search(r"[a-zäöüß]{3}\. [A-ZÄÖÜ]", m.group(1))):
+            print(f"  CAPTION-TEXT  body line {i}: caption looks like body text: {m.group(1)[:70]}…")
+            found = True
+        # a section title that lost its == ==
+        if s.rstrip(":") in _SECTION_WORDS:
+            print(f"  BARE-HEADING  body line {i}: »{s}« — make it `== {s.rstrip(':')} ==`")
+            found = True
+    # crops Surya made on the article's pages that no article embeds
+    try:
+        from find_sources import find_pages
+        band, chunk = path.parent.name, int(fields["Chunk"])
+        von = int(fields["Originalseitenvon"])
+        bis = int(fields.get("Originalseitenbis") or von)
+        used = set()
+        for p in path.parent.glob("*.wiki"):
+            used |= {f.strip() for f in _FILE_RE.findall(p.read_text(encoding="utf-8"))}
+        pages = find_pages(band, chunk, von, bis)
+        mine = {(cdir.name, stem) for cdir, stem, _p in pages}
+        # crops this article embeds from pages outside its printed range
+        for f in sorted({f.strip() for f in _FILE_RE.findall(body)}):
+            m = re.match(r"(.+_chunk\d+)_(p\d+)_img\d+", f)
+            if m and (m[1], m[2]) not in mine:
+                print(f"  FOREIGN-CROP  {f} is printed outside this article's pages "
+                      f"(S. {von}–{bis}) — does it belong to the neighbour?")
+                found = True
+        for cdir, stem, _printed in pages:
+            page = (cdir / "wiki" / f"{stem}.wiki").read_text(encoding="utf-8")
+            for f in sorted({f.strip() for f in _FILE_RE.findall(page)} - used):
+                print(f"  UNUSED-CROP  {f} is on {cdir.name}/{stem} but in no article "
+                      "of the band — probably dropped by pass 1 (§3.11)")
+                found = True
+    except (KeyError, ValueError, OSError) as exc:
+        print(f"  (crop check skipped: {exc})")
+    if not found:
+        print("  [OK]")
 
 
 def main() -> None:

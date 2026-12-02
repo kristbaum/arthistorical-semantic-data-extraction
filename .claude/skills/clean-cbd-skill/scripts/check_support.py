@@ -51,6 +51,9 @@ def strip_markup(body: str) -> str:
     image lines and galleries dropped."""
     body = re.sub(r"<gallery.*?</gallery>", " ", body, flags=re.S)
     body = re.sub(r"^\[\[(?:File|Datei):.*$", " ", body, flags=re.M)
+    # wikitables: drop the markup and header row, keep the cell contents
+    body = re.sub(r"^(?:\{\|.*|\|-.*|\|\}.*|!.*)$", " ", body, flags=re.M)
+    body = re.sub(r"^\|\s?|\s?\|\|\s?", " ", body, flags=re.M)
     for _ in range(3):  # {{Entität|{{Abk|LHs}}|…}} – innermost first
         body = re.sub(r"\{\{Abk\|([^{}|]*)(?:\|[^{}]*)?\}\}", r"\1", body)
         body = re.sub(r"\{\{Entität\|(?:1=)?([^{}|]*)(?:\|[^{}]*)?\}\}", r"\1", body)
@@ -77,16 +80,101 @@ def unsupported(art: list[str], grams: set[tuple[str, ...]], minimum: int):
         i = j
 
 
+_CAPTION_RE = re.compile(r"^(?:\[\[(?:File|Datei):[^|\]]*(?:\|thumb)?\|([^\]]*)\]\]|(?:File|Datei):[^|\n]*\|(.*))$", re.M)
+
+
+def missing(path: Path, fields: dict, body: str, minimum: int) -> list[tuple[str, str]]:
+    """Stretches of >= minimum words that the OCR has but the article lacks.
+
+    Walks each OCR stream (Surya, Transkribus) page by page, marks the words
+    whose trigram occurs in the article (body + captions), and reports the
+    uncovered stretches between the first and the last covered word — the
+    article's own part of the pages, not the neighbours'. A Surya stretch
+    must be confirmed by Transkribus (half its trigrams), so OCR garbage and
+    page furniture drop out; a Transkribus-only stretch is reported when it is
+    longer (Surya often drops lines, and the article inherits the gap)."""
+    art = words(strip_markup(body)) + [w for m in _CAPTION_RE.finditer(body)
+                                       for w in words(m.group(1) or m.group(2) or "")]
+    agrams = {tuple(art[k:k + 3]) for k in range(len(art) - 2)}
+    band, chunk = path.parent.name, int(fields["Chunk"])
+    von = int(fields["Originalseitenvon"])
+    bis = int(fields.get("Originalseitenbis") or von)
+    streams: dict[str, list[str]] = {"surya": [], "trkb": []}
+    for cdir, stem, _p in find_pages(band, chunk, von, bis):
+        for key in streams:
+            src = source_paths(cdir, stem)[key]
+            if src and src.exists():
+                streams[key] += words(src.read_text(encoding="utf-8"))
+    # text of the neighbouring articles (template davor/danach), formatted or cleaned
+    ngrams: set[tuple[str, ...]] = set()
+    for key in ("davor", "danach"):
+        name = (fields.get(key) or "").strip()
+        for root in (path.parent, REPO_ROOT / "data" / "formatted" / band):
+            nb = root / f"{name}.wiki"
+            if name and nb.exists():
+                _t, _f, nbody = parse_article_file(nb.read_text(encoding="utf-8"))
+                nw = words(strip_markup(nbody))
+                ngrams |= {tuple(nw[k:k + 3]) for k in range(len(nw) - 2)}
+    tgrams = {tuple(streams["trkb"][k:k + 3]) for k in range(len(streams["trkb"]) - 2)}
+    sgrams = {tuple(streams["surya"][k:k + 3]) for k in range(len(streams["surya"]) - 2)}
+    out = []
+    for key, other, need in (("surya", tgrams, minimum), ("trkb", sgrams, minimum + 4)):
+        w = streams[key]
+        cov = [False] * len(w)
+        for i in range(len(w) - 2):
+            if tuple(w[i:i + 3]) in agrams:
+                cov[i] = cov[i + 1] = cov[i + 2] = True
+        if not any(cov):
+            continue
+        first, last = cov.index(True), len(cov) - 1 - cov[::-1].index(True)
+        i = first
+        while i <= last:
+            if cov[i]:
+                i += 1
+                continue
+            j = i
+            while j <= last and not cov[j]:
+                j += 1
+            seg = w[i:j]
+            if len(seg) >= need:
+                g = [tuple(seg[k:k + 3]) for k in range(len(seg) - 2)]
+                conf = sum(x in other for x in g) / max(1, len(g))
+                if sum(x in ngrams for x in g) >= 0.4 * len(g):
+                    i = j
+                    continue  # the neighbour's text
+                wordy = sum(x.isalpha() and len(x) >= 4 for x in seg) / len(seg)
+                if key == "trkb" and wordy < 0.6:
+                    i = j
+                    continue  # Transkribus garbage (captions, page furniture)
+                if key == "surya" and conf >= 0.5 or key == "trkb" and conf < 0.5:
+                    out.append((key, " ".join(seg)))
+            i = j
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("article", type=Path, nargs="+")
     ap.add_argument("--min", type=int, default=8, help="shortest stretch to report (words)")
+    ap.add_argument("--missing", action="store_true",
+                    help="reverse check: OCR text inside the article's part of the pages "
+                         "that the article lacks (dropped passages)")
     args = ap.parse_args()
 
     found = False
     for path in args.article:
         _tpl, fields, body = parse_article_file(path.read_text(encoding="utf-8"))
+        if args.missing:
+            hits = missing(path, fields, body, args.min)
+            if not hits:
+                print(f"[OK] {path}")
+                continue
+            found = True
+            print(f"[MISSING] {path}: {len(hits)} OCR stretch(es) not in the article")
+            for key, text in hits:
+                print(f"  {key:5s} {len(text.split()):4d} w  »{text[:200]}{' …' if len(text) > 200 else ''}«")
+            continue
         band = path.parent.name
         chunk = int(fields["Chunk"])
         von = int(fields["Originalseitenvon"])

@@ -38,6 +38,9 @@ def main() -> None:
     parser.add_argument("--box", help="x1,y1,x2,y2 as fractions")
     parser.add_argument("--col", choices=sorted(COLS))
     parser.add_argument("--rows", default="0,1", help="y1,y2 fractions for --col")
+    parser.add_argument("--out", type=Path,
+                        help="output PNG (default: the shared …_crop.png in the cache; "
+                             "use your own path in parallel runs)")
     args = parser.parse_args()
 
     if args.box:
@@ -55,9 +58,9 @@ def main() -> None:
         crop = crop.resize((MAX_W, round(crop.height * MAX_W / crop.width)))
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     stem = args.scan.stem.replace(".jpg", "")
-    out = OUT_DIR / f"{stem}_crop.png"
+    out = args.out or OUT_DIR / f"{stem}_crop.png"
     crop.save(out)
-    print(f"{out.relative_to(REPO_ROOT)}  {crop.width}×{crop.height} px "
+    print(f"{(out.relative_to(REPO_ROOT) if out.resolve().is_relative_to(REPO_ROOT) else out)}  {crop.width}×{crop.height} px "
           f"(~{round(crop.width * crop.height / 750)} tokens)")
 
 

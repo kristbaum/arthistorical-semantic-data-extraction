@@ -224,6 +224,7 @@ How to look:
    uv run python .claude/skills/clean-cbd-skill/scripts/scan_crop.py \
        data/extracted/{chunk}/pages/{chunk}_p{NNN}.jpg --col R1 --rows 0.2,0.31
    # or --box x1,y1,x2,y2 as fractions of the spread; columns L1 L2 R1 R2
+   # parallel runs: --out "$SCRATCH/crop.png" (the default file is shared)
    ```
    Then Read `data/cache/page_images/{chunk}_p{NNN}_crop.png`. Locate the
    rows from the overview or from the line position in the Transkribus file
@@ -266,9 +267,16 @@ Reading the sheet:
 - A caption can also stand to the lower right of a tall image, so the strip
   only catches its edge (Fürstenzimmer p006 img003 `A₂ Genius`) — look at the
   overview.
-- In the overview, look for **pictures without a red box**: Surya missed them
-  (Band01 Aich p010: the `A₁ Matthäus` medallion has no crop). They cannot be
-  added — log `MISSING`.
+- In the overview, look for **pictures without a red box**. First check the
+  `UNUSED-CROP` lines of `prepare.py`'s lint: pass 1 often *dropped* crops
+  that Surya made, and those show no box either (Band01 Sakristei p003
+  img002–005, Egling St. Vitus six medallions, Bauerbach floor plan). A
+  dropped crop that belongs to this article is **added** (§3.11 caption and
+  position rules, then re-run `page_images.py` to confirm) and logged
+  `RESTORED pNNN imgNNN: crop dropped by pass 1, added`; `check_preservation.py`
+  reports it as `WARN images restored from the Surya page`. Only a picture
+  with no crop anywhere (Band01 Aich p010: the `A₁ Matthäus` medallion) is
+  `MISSING`.
 - Look also for **red boxes that do not fit a picture** — a crop that cuts
   across two pictures and the text column. Keep the image (the set must not
   change), give it no caption and log `BADCROP` so it can be re-cropped.
@@ -299,6 +307,11 @@ but keep real compound hyphens (`Hell-Dunkel-Kontrasten`, `Barock-Stuck`).
 - `×` (not `X`/`x`) between dimensions: `7,95 × 4,75 m`.
 - Restore lost `†` and `*` in life dates: `(*1735 München †1791 München)`,
   `(Profeß 1758 †1797)` — check the Surya page, which usually kept them.
+  No space after the sign, also before »um«: `*um 1715`, `†nach 1780`.
+- `finalize.py` (via `src/articles/postprocess.py`) already turns `—` and a
+  spaced ` - ` into ` – `, `<sub>1-4</sub>` into `<sub>1–4</sub>` and
+  `A<sub>1</sub>–4` / `A<sub>1</sub>–<sub>4</sub>` into `A<sub>1–4</sub>`, and keeps
+  a spaced ellipsis `. . .` — no need to edit those by hand.
 - Spaces: `z. Z.`, `z. B.`, `S. 334 f.`, `Bd 1` (as printed — the book writes
   `Bd` without a period), no space before `,.;:!?`, one space after.
 
@@ -333,6 +346,9 @@ becomes a table.
   (`… Bibliothek. D<sub>3</sub> Abluor non Obruor …`), split them.
 - A standalone caps line that introduces a group (`EMBLEME.`, `STUCK`,
   `ORNAMENTMALEREI`) becomes `=== Embleme ===` (title case, no period).
+- An emblem lemma or Latin inscription that opens an entry in caps
+  (`A<sub>1</sub> MATREM ASTRA SOLUMQUE CANUNT. …`) is bolded like a caps title,
+  with its own period inside the bold.
 
 ### 3.5 Quellen und Literatur as bullets (pass-2 rule 5, extended)
 One `* ` bullet per entry. `finalize.py` puts a bullet on every line of the
@@ -385,7 +401,15 @@ in the template already.
   `check_headings.py` lists the candidates (§3.14).
 - **Text from a neighbouring article** (the head of the next lemma, or the
   tail of the previous one, often right after such a leftover heading) — do
-  not delete; log it as `FOREIGN` in the report (§5).
+  not delete; log it as `FOREIGN` in the report (§5). Exception: if the same
+  text is already in the neighbour's article, delete the duplicate and log
+  `LEFTOVER` (Törringkapelle). An image of the neighbour likewise stays and
+  is logged `FOREIGN` (lint: `FOREIGN-CROP`, unless both share the spread).
+- **The book's list of buildings of a place** at the top of the first article
+  (»Kapelle Maria-Eich Pfarrhof S. 76«): if the place has its own overview
+  article (Band01 »Andechs, Ehem. Benediktinerabtei«), it belongs there and is
+  formatted as a list; otherwise it is navigation the wiki provides anyway —
+  delete it and log `LEFTOVER`.
 
 ### 3.9 Section labels (new)
 `check_headings.py --apply` fixes the plain cases (`Erhaltungszustand:` →
@@ -447,7 +471,13 @@ image to its description, so check **every** caption against the
 - Two captions printed side by side under one crop that holds both pictures
   are joined with `; `:
   `S<sub>1</sub> Die Stola des hl. Johannes; S<sub>b</sub> Putti mit …`.
-  The image goes to the entry of the first identifier.
+  The image goes to the entry of the first identifier. The same for one crop
+  holding a grid of pictures that are labelled only by identifier:
+  `A<sub>1</sub>; A<sub>2</sub>; …; A<sub>6</sub>` (Antdorf), placed after the
+  last of those entries; `finalize.py` links every listed identifier to it.
+- An overview photo without identifier whose caption lists several fields
+  (»Altarraumgewölbe: D …; D<sub>1–4</sub> …; E …«) goes after the last
+  entry it lists.
 - If the strip shows no caption and the overview shows none either, leave the
   image without one and log `NOCAPTION`. Never invent a caption from the
   description text.
@@ -503,6 +533,10 @@ image to its description, so check **every** caption against the
   `mode="packed"` shows the captions under the images (never use
   `packed-hover` / `packed-overlay`, which hide them). No `thumb`, no `[[ ]]`,
   one `File:` line per image, no blank lines inside.
+- A `BADCROP` image of a series stays outside the gallery, as a caption-less
+  `thumb` right after it.
+- Wall paintings (W, W<sub>a</sub> …) are `rolle=Deckenbild` too — the role
+  stands for »painting« here; the field letter tells where it is.
 - Log each gallery as `GALLERY <identifiers>` in the report.
 
 **Links** — don't type them. `finalize.py` (§4 step 4) builds the painting
@@ -539,7 +573,7 @@ exactly as spelled in the table (`LKr.`, `Mayer-Westermayer`, `Lc` before
 Literatur ==` section, headings, links, templates, bold titles and labels,
 and `<sub>`. The text shown by a `{{Entität|…}}` is tagged like
 running text; its `rolle=`/`bild=`/`qid=` are not. It applies the context rules from the data (Bible books only
-before chapter,verse; `f.`/`v.` only after a number; `F.`/`H.` only before
+before a chapter number — `Lc 1,26`, `Gen 9)`, also `Act. 7,54`; `f.`/`v.` only after a number; `F.`/`H.` only before
 one). Keys marked `manuell` (`S`, `W`, `O`, `x`) are never tagged.
 
 ```bash
@@ -661,7 +695,15 @@ caption, delete it and run `finalize.py` again.
 - **One painting with neither identifier nor printed title**: wrap the phrase
   that names its subject in the first Beschreibung sentence, with title and
   image: `der {{Entität|hl. Benedikt|rolle=Deckenbild|titel=Hl. Benedikt|bild=Band01_chunk001_p019_img001.jpg}}`.
-  `finalize.py` leaves such hand-made painting templates alone.
+  `finalize.py` leaves such hand-made painting templates alone — also a
+  hand-made template on a bare identifier the automatic pass would not mark
+  (Bauerbach: »Die in {{Entität|D|…}} wiedergegebene Szene«). A hand-set
+  `bild=` on an automatic template is kept like `titel`/`qid`/`id`, and an
+  existing `rolle=Bauwerk` template is never rebuilt (fix it by hand if the
+  automatic one is too long).
+- **No Beschreibung heading** (the book prints the entries right under
+  Befund, Bernbeuren Pfarrkirche): `finalize.py` then treats entry heads in
+  Befund as paintings; don't add a heading the book lacks.
 
 `check_preservation.py` reads a template as its shown text, so marking never
 shows up as a lost or added word.
@@ -710,8 +752,16 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
    ```
    It prints the body with line numbers, `check_headings.py` (§3.14) for leftover
    headings, entry headings and labels, `ocr_diff.py` (§2) for the doubtful
-   spots without the ORDER lines, `check_support.py` (§2) for invented text and,
-   if the article has images, `page_images.py` (§2.2). Then read the captions
+   spots without the ORDER lines, `check_support.py` (§2) for invented text, a
+   **lint** section and, if the article has images, `page_images.py` (§2.2).
+   The lint lists `UNCLOSED` `[[File:` links (the rest of the article then
+   hides inside the caption — Burggen St. Stephan), `BARE-HEADING` section
+   titles without `== ==` (make them headings, log LAYOUT) and `UNUSED-CROP`
+   crops of the article's pages that no article embeds (§2.2), `CAPTION-TEXT`
+   captions that are really body text (move the text back, §3.11) and
+   `FOREIGN-CROP` crops from pages outside the article. For a page without
+   images (no overview), use `scan_crop.py PAGE --box 0,0,1,1 --out …`.
+   Then read the captions
    sheet. For long articles redirect the output to a scratch file and Read it. `find_sources.py --grep` gives the full readings of one spot when
    the diff context is too short.
 2. Decide which spots need the scan by §2.1 — usually none or a few per
@@ -771,8 +821,10 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
    uv run python .claude/skills/clean-cbd-skill/scripts/check_preservation.py \
        --orig-root data/formatted --clean-root {target} --band {Band}
    ```
-   `FAIL` (template changed, image lost/added, length off by >25 %) must be
-   fixed. For `CHECK` lines, every lost or added word/number must be
+   `FAIL` (template changed, image lost or added, length off by >25 %) must be
+   fixed — except a length FAIL from text you removed on purpose and logged
+   (invented text, a duplicated neighbour paragraph). Restored crops
+   (§2.2) show as `WARN images restored from the Surya page`, not FAIL. For `CHECK` lines, every lost or added word/number must be
    explainable by a rule above (removed header, signature, rejoined hyphen,
    OCR fix, restored caption). Anything else is a mistake — restore it.
    `WARN images reordered` is expected when §3.11 moved images — confirm each

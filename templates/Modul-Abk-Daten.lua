@@ -150,6 +150,7 @@ return {
 		["Mc"] = { voll = "Evangelium sec. Marcum (Markus-Evangelium)", typ = "bibel", kontext = "kapitel" },
 		["Lc"] = { voll = "Evangelium sec. Lucam (Lukas-Evangelium)", typ = "bibel", kontext = "kapitel" },
 		["Io"] = { voll = "Evangelium sec. Ioannem (Johannes-Evangelium)", typ = "bibel", kontext = "kapitel" },
+		["Jo"] = { voll = "Evangelium sec. Ioannem (Johannes-Evangelium)", typ = "bibel", kontext = "kapitel" },
 		["Act"] = { voll = "Actus Apostolorum (Apostelgeschichte des Lukas)", typ = "bibel", kontext = "kapitel" },
 		["Rom"] = { voll = "Epistola ad Romanos (Römerbrief)", typ = "bibel", kontext = "kapitel" },
 		["1 Cor"] = { voll = "1 Epistola ad Corinthios (1. Korintherbrief)", typ = "bibel", kontext = "kapitel" },
@@ -171,6 +172,9 @@ return {
 		["1 Io"] = { voll = "1 Epistola Ioannis (1. Johannesbrief)", typ = "bibel", kontext = "kapitel" },
 		["2 Io"] = { voll = "2 Epistola Ioannis (2. Johannesbrief)", typ = "bibel", kontext = "kapitel" },
 		["3 Io"] = { voll = "3 Epistola Ioannis (3. Johannesbrief)", typ = "bibel", kontext = "kapitel" },
+		["1 Jo"] = { voll = "1 Epistola Ioannis (1. Johannesbrief)", typ = "bibel", kontext = "kapitel" },
+		["2 Jo"] = { voll = "2 Epistola Ioannis (2. Johannesbrief)", typ = "bibel", kontext = "kapitel" },
+		["3 Jo"] = { voll = "3 Epistola Ioannis (3. Johannesbrief)", typ = "bibel", kontext = "kapitel" },
 		["Iudae"] = { voll = "Epistola Iudae (Judasbrief)", typ = "bibel", kontext = "kapitel" },
 		["Apoc"] = { voll = "Apocalypsis (Offenbarung des Johannes)", typ = "bibel", kontext = "kapitel" },
 		-- bibl

@@ -78,7 +78,7 @@ Current consumers: `src/run_pass2.py`, `src/articles/format_articles.py`,
 ## Deterministic vs. LLM formatting
 
 `src/articles/postprocess.py` holds the **deterministic** MediaWiki cleanups
-(spaces before punctuation, blank-line normalisation, one blank line around
+(spaces before punctuation, dash normalisation, blank-line normalisation, one blank line around
 `== headings ==`). Anything needing language judgment stays in the LLM prompt in
 `run_pass2.py`. Keep that split: if a rule can be a regex/line transform, move it
 to `postprocess.py` rather than asking the model.

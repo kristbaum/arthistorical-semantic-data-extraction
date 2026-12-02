@@ -47,10 +47,12 @@ def _printed_pages(wiki_page: Path) -> list[int]:
 
 
 def _chunk_dirs(band: str, first_chunk: int) -> list[Path]:
-    """The article's chunk and the following one (articles may cross chunks)."""
+    """The article's chunk, the following one (articles may cross chunks) and
+    the previous one (|Chunk= is sometimes one too high: Band01 Eching starts
+    on the last page of chunk001, the template says Chunk=2)."""
     return [
         d
-        for n in (first_chunk, first_chunk + 1)
+        for n in (first_chunk - 1, first_chunk, first_chunk + 1)
         if (d := EXTRACTED / f"{band}_chunk{n:03d}").is_dir()
     ]
 

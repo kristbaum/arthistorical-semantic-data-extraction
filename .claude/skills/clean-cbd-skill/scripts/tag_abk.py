@@ -98,7 +98,8 @@ def _context_ok(key: str, ctx: str, text: str, start: int, end: int) -> bool:
     if ctx == "nach_zahl":
         return bool(re.search(r"\d\s?$", before))
     if ctx == "kapitel":
-        return bool(re.match(r"\s\d{1,3}(?:,\s?\d|\s?[);\]])", after))
+        # »Lc 1,26«, also with a period after the key: »Act. 7,54«
+        return bool(re.match(r"\.?\s\d{1,3}(?:,\s?\d|\s?[);\]])", after))
     return True
 
 

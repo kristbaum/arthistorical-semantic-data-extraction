@@ -36,6 +36,19 @@ sys.path.insert(0, str(REPO_ROOT / "src"))
 
 from articles.helpers import parse_article_file  # noqa: E402
 
+
+_CROP_RE = re.compile(r"^(?P<chunk>.+_chunk\d+)_(?P<page>p\d+)_img\d+\.\w+$")
+
+
+def _on_surya_page(fname: str) -> bool:
+    """True if the crop is embedded on its own Surya page
+    (data/extracted/{chunk}/wiki/{pNNN}.wiki)."""
+    m = _CROP_RE.match(fname)
+    if not m:
+        return False
+    page = REPO_ROOT / "data" / "extracted" / m["chunk"] / "wiki" / f"{m['page']}.wiki"
+    return page.exists() and fname in page.read_text(encoding="utf-8")
+
 # [[File:X.jpg|thumb|…]] and, inside <gallery>, lines "File:X.jpg|caption"
 _FILE_RE = re.compile(r"(?:\[\[|^[ \t]*)(?:File|Datei):([^|\]\n]+)", re.M)
 # the |thumb / |mini option disappears when an image moves into a gallery
@@ -114,9 +127,16 @@ def compare(orig_text: str, clean_text: str, max_ratio: float) -> tuple[list[str
         added = Counter(c_files) - Counter(o_files)
         if lost:
             report.append(f"BLOCK images lost: {_fmt(lost)}")
-        if added:
-            report.append(f"BLOCK images added: {_fmt(added)}")
-        blocking = True
+            blocking = True
+        # a crop that exists on its Surya page was dropped by pass 1 and restored
+        # (log it as RESTORED); anything else is a typo or an invented file name
+        restored = Counter({f: n for f, n in added.items() if _on_surya_page(f)})
+        unknown = added - restored
+        if restored:
+            report.append(f"WARN  images restored from the Surya page: {_fmt(restored)}")
+        if unknown:
+            report.append(f"BLOCK images added: {_fmt(unknown)}")
+            blocking = True
     elif o_files != c_files:
         report.append("WARN  images reordered")
 
