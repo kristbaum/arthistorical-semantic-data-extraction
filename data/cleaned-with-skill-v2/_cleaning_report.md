@@ -12,7 +12,7 @@ Not finished articles are cleaned again from the source on the next run.
 
 ## Open for a human
 
-### Images to re-crop (24)
+### Images to re-crop (23)
 
 - [Band01 / Aich, Wallfahrtskirche Maria Aich](<_report_parts/Band01/Aich, Wallfahrtskirche Maria Aich.md>)
   - `MISSING` p010: medallion »A<sub>1</sub> Matthäus« has no crop (entity has titel but no bild).
@@ -43,8 +43,6 @@ Not finished articles are cleaned again from the source on the next run.
   - `MISSING` p025: no full crop of »A<sub>2</sub> Philippus«.
 - [Band01 / Hohenfurch, Pfarrkirche Mariä Himmelfahrt](<_report_parts/Band01/Hohenfurch, Pfarrkirche Mariä Himmelfahrt.md>)
   - `BADCROP` p005 img004: sub-crop of the lower half of the Daniel cartouche (img003) — kept in the gallery without caption.
-- [Band01 / Hohenpeißenberg, Gnadenkapelle der Pfarr- und Wallfahrtskirche Mariä Himmelfahrt](<_report_parts/Band01/Hohenpeißenberg, Gnadenkapelle der Pfarr- und Wallfahrtskirche Mariä Himmelfahrt.md>)
-  - `MISSING` p008: the photos »B<sub>1</sub> Abigail« / »B<sub>2</sub> Rebekka« (left page 414, top left) have no crop at all; p008 img001 in »Iffeldorf, Pfarrkirche Hll. Vitus und Margareta« is that article's floor plan (checked on the overview 2026-12-02), not these photos. Needs a new crop, caption »B<sub>1</sub> Abigail; B<sub>2</sub> Rebekka«, placed after the B<sub>1</sub>/B<sub>2</sub> entries.
 - [Band01 / Holzhausen bei Buchloe, Pfarrkirche St. Johann Baptist und Johann Evangelist](<_report_parts/Band01/Holzhausen bei Buchloe, Pfarrkirche St. Johann Baptist und Johann Evangelist.md>)
   - `BADCROP` p002 img004: crop is the first six lines of text in column R2, not a picture — kept without caption after entry B, should be removed from the image set.
   - `MISSING` p003: photo »B<sub>2</sub> Hermann Joseph« (printed beside B<sub>1</sub>) has no crop.
@@ -66,6 +64,13 @@ Not finished articles are cleaned again from the source on the next run.
 - [Band01 / Kienberg, Kapelle St. Michael](<_report_parts/Band01/Kienberg, Kapelle St. Michael.md>)
   - `TODO` the book prints the place as »KIRNBERG« (page head p014, text »Hofbesitzer in Kirnberg«); the lemma/|Ort= say »Kienberg« — template left unchanged, lemma may need correcting.
 
+### Re-cut images to upload (2)
+
+`python -m src.mediawiki.upload_images --recrops` (dry run first with `--dry-run`).
+
+- new file `Band01_chunk009_p008_img101.jpg` (Band01/Hohenpeißenberg, Gnadenkapelle der Pfarr- und Wallfahrtskirche Mariä Himmelfahrt)
+- new file `Band01_chunk009_p008_img102.jpg` (Band01/Hohenpeißenberg, Gnadenkapelle der Pfarr- und Wallfahrtskirche Mariä Himmelfahrt)
+
 ## Statistics
 
 **54 articles** (Band01: 54), **565 report entries**, 10.5 per article on average.
@@ -81,12 +86,13 @@ Not finished articles are cleaned again from the source on the next run.
 | LLM pass-1 slips | 45 | 8 % | 29 (54 %) |
 | Entity decisions | 43 | 8 % | 38 (70 %) |
 | Image placement | 35 | 6 % | 28 (52 %) |
-| Image crops | 24 | 4 % | 15 (28 %) |
+| Image crops | 23 | 4 % | 14 (26 %) |
 | Splitting leftovers | 12 | 2 % | 11 (20 %) |
 | Printed oddities (kept) | 9 | 2 % | 9 (17 %) |
 | Other | 6 | 1 % | 6 (11 %) |
 | Abbreviations | 2 | 0 % | 2 (4 %) |
 | Template / source data | 2 | 0 % | 2 (4 %) |
+| Image crops fixed | 1 | 0 % | 1 (2 %) |
 | Unresolved | 1 | 0 % | 1 (2 %) |
 
 ### By tag
@@ -104,17 +110,19 @@ Not finished articles are cleaned again from the source on the next run.
 | `SLIP` | 33 | 6 % | 20 | LLM pass-1 slip reverted |
 | `NOCAPTION` | 25 | 4 % | 21 | no caption printed |
 | `BADCROP` | 15 | 3 % | 12 | **needs re-crop** |
-| `MISSING` | 9 | 2 % | 9 | **needs re-crop** |
+| `MISSING` | 8 | 1 % | 8 | **needs re-crop** |
 | `LEFTOVER` | 8 | 1 % | 8 | splitting leftover removed |
 | `ABK` | 2 | 0 % | 2 | abbreviation tagging |
 | `TODO` | 2 | 0 % | 2 | **needs a fix outside the text** |
 | `MOVED` | 2 | 0 % | 2 | text/images moved to or from a neighbour |
 | `UNSURE` | 1 | 0 % | 1 | **needs review** |
 | `BARE-HEADING` | 1 | 0 % | 1 |  |
+| `ADDED` | 1 | 0 % | 1 | missing image cut from the scan (MISSING fixed) |
 
 ### Insights
 
 - **Captions**: 211 images got a new or corrected caption, in 48 of 54 articles (89 %); 38 images have no caption of their own in the book; 43 galleries built.
 - **LLM pass-1 slips** (changed years or names, modernised spelling, inserted words, invented headings) in 29 articles (54 %) — the formatted text is not reliable without the OCR cross-check.
 - **Scan consulted** in 34 articles (63 %); **text restored from Transkribus** (dropped by Surya) in 22 (41 %).
+- **Crops**: 0 bad crops re-cut and 1 missing images added from the scan; 23 still open (4 % fixed).
 - Most entries: *Band01 / Egling a. d. Paar, Pfarrkirche St. Vitus* (27).

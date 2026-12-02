@@ -71,6 +71,8 @@ MEANING = {
     "FOREIGN": "**needs review**",
     "TODO": "**needs a fix outside the text**",
     "MOVED": "text/images moved to or from a neighbour",
+    "RECROPPED": "bad crop re-cut from the scan (BADCROP fixed)",
+    "ADDED": "missing image cut from the scan (MISSING fixed)",
 }
 OPEN_GROUPS = [
     ("Images to re-crop", ("MISSING", "BADCROP", "LOWMATCH")),
@@ -97,6 +99,8 @@ TAG_KIND = {
     "UNSURE": "Unresolved",
     "TODO": "Template / source data",
     "MOVED": "Splitting leftovers",
+    "RECROPPED": "Image crops fixed",
+    "ADDED": "Image crops fixed",
 }
 # For CHECK / SCAN: first matching rule wins.
 KEYWORD_KIND = [
@@ -320,6 +324,12 @@ def stats(articles) -> list[str]:
     out.append(f"- **Scan consulted** in {len(scans)} articles ({pct(len(scans), n_art)}); "
                f"**text restored from Transkribus** (dropped by Surya) in "
                f"{len(restored)} ({pct(len(restored), n_art)}).")
+    fixed = tags["RECROPPED"] + tags["ADDED"]
+    still = tags["BADCROP"] + tags["MISSING"]
+    if fixed or still:
+        out.append(f"- **Crops**: {tags['RECROPPED']} bad crops re-cut and {tags['ADDED']} missing "
+                   f"images added from the scan; {still} still open "
+                   f"({pct(fixed, fixed + still)} fixed).")
     out.append(f"- Most entries: *{busiest[0]}* ({len(busiest[1])}).")
     if clean:
         out.append(f"- No entry at all: {len(clean)} articles ({pct(len(clean), n_art)}).")
@@ -366,6 +376,19 @@ def build(target: Path) -> str:
             by_article[a].append(f"  - `{t}` {x}")
         for a, items in by_article.items():
             out += [f"- {link(target, paths[a], a)}", *items]
+        out.append("")
+    # crops cut by recrop.py that still have to go to the wiki
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from recrop import load as load_recrops
+    todo = [e for e in load_recrops() if not e.get("uploaded")]
+    if todo:
+        any_open = True
+        out += [f"### Re-cut images to upload ({len(todo)})", "",
+                "`python -m src.mediawiki.upload_images --recrops` "
+                "(dry run first with `--dry-run`).", ""]
+        for e in todo:
+            what = "new version of" if e["mode"] == "replace" else "new file"
+            out.append(f"- {what} `{e['file']}` ({e['article']})")
         out.append("")
     if not any_open:
         out += ["Nothing open.", ""]

@@ -311,7 +311,45 @@ Reading the sheet:
   `MISSING`.
 - Look also for **red boxes that do not fit a picture** — a crop that cuts
   across two pictures and the text column. Keep the image (the set must not
-  change), give it no caption and log `BADCROP` so it can be re-cropped.
+  change), give it no caption and log `BADCROP` so it can be re-cropped —
+  or re-cut it yourself (next point).
+- **Re-cutting bad and missing crops** (`recrop.py`). `page_images.py`
+  detects the photos on each page of the article (`pictures.py`) and prints
+  hints; the overview then shows the detected photos as green boxes `R0`,
+  `R1` … (bottom right corner):
+  `REGION Rn … photo without a crop — MISSING?`,
+  `REGION Rn … only partly covered by imgNNN — BADCROP?`,
+  `CROP imgNNN: cuts across Rn — BADCROP`, `CROP imgNNN: holds text`.
+  They are hints: the detector misses line drawings and vignetted medallions,
+  can merge two touching pictures and flags the neighbour article's photos
+  on a shared spread. Confirm each on the overview first. Then:
+  ```bash
+  S=.claude/skills/clean-cbd-skill/scripts
+  # BADCROP: a new version of the same file — the article does not change
+  uv run python $S/recrop.py cut "$TARGET" pNNN --region R3 --replace img006 --out "$SCRATCH"
+  # MISSING: a new file …_img101.jpg — insert it like any image (§3.11)
+  uv run python $S/recrop.py cut "$TARGET" pNNN --region R0 --new --out "$SCRATCH"
+  # no green box on the picture: give the box by eye from the overview,
+  # fractions of the spread; it is snapped to the picture's edge
+  uv run python $S/recrop.py cut "$TARGET" pNNN --frac 0.05,0.15,0.26,0.37 --new --out "$SCRATCH"
+  ```
+  Read the printed preview (~900 px, cheap). Right → log it; wrong → **one**
+  more try with a corrected `--frac`; still wrong →
+  `recrop.py undo <file>` and log `BADCROP`/`MISSING` as before.
+  **Budget — give up quickly:** at most 2 cuts per picture and 4 pictures
+  per article; skip floor plans and drawings (only photos), pictures that
+  belong to the neighbour article, and BADCROP crops that only duplicate a
+  good one (they are logged, not re-cut — §2.2 overlapping crops). A
+  `--replace` keeps the old caption and position; a `--new` crop gets the
+  printed caption from the sheet and its place by §3.11, after which
+  `finalize.py` picks it as the field's `bild` (a single-field photo wins
+  over a shared one). Log a fix as
+  `RECROPPED pNNN imgNNN: <what was wrong> — re-cut (Rn)` or
+  `ADDED pNNN img101: »<caption>« — cut from the scan, placed after …`;
+  `check_preservation.py` reports the new file as
+  `WARN images newly cut from the scan`. The files go to `data/recrops/`
+  and are uploaded by a human (`python -m src.mediawiki.upload_images
+  --recrops`); the global report lists those not yet uploaded.
 - One crop can hold **two pictures** (a fresco with the cartouche below it, two
   medallions side by side); the book then prints their captions side by side
   under it.
@@ -958,6 +996,8 @@ the done stamp last:
 - RESTORED p023: »… das bedeutendste Heiltum von Andechs. Sie ist mit einem …« — line dropped by Surya, from Transkribus.
 - MISSING p024: photo »S<sub>4</sub> Hl. Michael« has no crop.
 - BADCROP p024 img002: crop cuts across two cartouches and the text.
+- RECROPPED p015 img006: crop cut into A<sub>4</sub> — re-cut to A<sub>3</sub> alone (R3).
+- ADDED p008 img101: »B<sub>1</sub> Abigail« — cut from the scan, gallery after B<sub>2</sub>.
 - SLIP p009: signature »Mathee Gindter« restored (pass 1: »Mattheus«).
 - OCR p009: »Ornamenstuckrahmung« → »Ornamentstuckrahmung« (Transkribus).
 - LAYOUT p012: page-break fragment »nen (Ripa …« rejoined to »bezeichnen (Ripa …«.
@@ -971,7 +1011,9 @@ the done stamp last:
 invented heading), `OCR` (misread word fixed from the other OCR), `LAYOUT`
 (running header, page-break fragment, label run into a line, entry made a
 heading, duplicated text), `SCAN` (anything settled on the scan), `CHECK`
-only for what fits nowhere else or was left as printed, `TODO` for a fix a
+only for what fits nowhere else or was left as printed. A crop problem you
+fixed with `recrop.py` is `RECROPPED` (was BADCROP) or `ADDED` (was
+MISSING), never both for one picture. `TODO` for a fix a
 human must make outside the text (wrong lemma, `|Ort=`, `|Chunk=` or other
 template field, a source page missing) — the skill never changes the template
 itself. The entries tagged `MISSING`, `BADCROP`, `LOWMATCH`, `UNSURE`,

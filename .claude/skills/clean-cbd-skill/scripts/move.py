@@ -34,7 +34,9 @@ A move has two halves, each done when the files say so:
 from __future__ import annotations
 
 import argparse
+import fcntl
 import json
+from contextlib import contextmanager
 import re
 import sys
 from collections import Counter
@@ -42,6 +44,18 @@ from datetime import datetime
 from pathlib import Path
 
 LEDGER = "_moves.jsonl"
+
+
+@contextmanager
+def locked(path: Path):
+    """Exclusive lock for a read-modify-write of a ledger (parallel agents)."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path.with_suffix(".lock"), "w") as fh:
+        fcntl.flock(fh, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(fh, fcntl.LOCK_UN)
 _FILE_RE = re.compile(r"(?:\[\[|^[ \t]*)(?:File|Datei):([^|\]\n]+)", re.M)
 _WORD_RE = re.compile(r"[^\W\d_]{3,}")
 
@@ -238,9 +252,11 @@ def main() -> int:
     args = ap.parse_args()
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     if args.cmd == "add":
-        return cmd_add(args.target, args.src_from, args.src_to, args.block, args.note)
+        with locked(args.target / LEDGER):
+            return cmd_add(args.target, args.src_from, args.src_to, args.block, args.note)
     if args.cmd == "check":
-        return cmd_check(args.target)
+        with locked(args.target / LEDGER):
+            return cmd_check(args.target)
     return cmd_list(args.target, args.article)
 
 

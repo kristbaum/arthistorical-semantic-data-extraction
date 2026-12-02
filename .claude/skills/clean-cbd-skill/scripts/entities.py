@@ -191,22 +191,26 @@ def _captioned_files(body: str):
 def image_map(body: str) -> dict[str, tuple[str, str]]:
     """identifier → (file, caption without identifier): the first full view,
     an »Ausschnitt«/»Detail« only when the field has no full view."""
-    out: dict[str, tuple[str, str, bool]] = {}
+    # rank (detail, shared): a full view of this field alone beats a crop shared
+    # with other fields (»B Esthers Gastmahl; B<sub>1</sub> und B<sub>2</sub>«),
+    # which beats a detail
+    out: dict[str, tuple[str, str, tuple[bool, bool]]] = {}
     for fname, full in _captioned_files(body):
         # one crop, two printed captions: »EU<sub>1</sub> Caritas; EU<sub>2</sub> Spes«
         # also »C Marienkrönung mit C<sub>1</sub> Mariä Tod«, »… und B<sub>1</sub> …«
-        for caption in re.split(rf"(?:;|\s+und|\s+mit)\s+(?={_HEAD_IDENT}(?:\s|;|$))", full):
+        parts = re.split(rf"(?:;|\s+und|\s+mit)\s+(?={_HEAD_IDENT}(?:\s|;|$))", full)
+        for caption in parts:
             m = re.match(rf"({_HEAD_IDENT})(?:\s+|$)", caption)
             if not m:
                 continue
-            detail = bool(_DETAIL_RE.search(caption))
-            if m.group(1) not in out or (out[m.group(1)][2] and not detail):
+            detail = (bool(_DETAIL_RE.search(caption)), len(parts) > 1)
+            if m.group(1) not in out or detail < out[m.group(1)][2]:
                 # "Kreuzabnahme und A<sub>1–4</sub> Szenen …" -> "Kreuzabnahme"
                 own = _NEXT_FIELD_RE.split(caption[m.end():], 1)[0].strip()
                 if re.fullmatch(rf"(?:[\s,;]*{_HEAD_IDENT})*[\s,;]*", own):
                     # »B<sub>2</sub> B<sub>4</sub>«: identifiers only, no title
                     for extra in re.findall(_HEAD_IDENT, own):
-                        out.setdefault(extra, (fname, "", detail))
+                        out.setdefault(extra, (fname, "", (detail[0], True)))
                     own = ""
                 out[m.group(1)] = (fname, own, detail)
     return {k: (v[0], v[1]) for k, v in out.items()}

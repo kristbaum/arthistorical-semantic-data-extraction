@@ -10,7 +10,10 @@ data/cache/page_images/:
 
   {chunk}_{pNNN}_overview.jpg   the spread, downscaled, every image boxed and
                                 labelled img001, img002 … — shows where each
-                                image sits relative to the text columns
+                                image sits relative to the text columns; when
+                                there are crop hints, the detected photo
+                                regions are drawn in green (R0, R1 …) for
+                                recrop.py
   {chunk}_{pNNN}_captions.png   one strip per image: the printed line(s)
                                 directly below it at full resolution, i.e. the
                                 caption as printed (»A1 Himmel«)
@@ -35,6 +38,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from find_sources import REPO_ROOT, find_pages, source_paths  # noqa: E402
+from pictures import compare, find_regions, gray_of  # noqa: E402
 
 sys.path.insert(0, str(REPO_ROOT / "src"))
 from articles.helpers import parse_article_file  # noqa: E402
@@ -59,9 +63,12 @@ def fetch_images(names: list[str], refresh: bool = False) -> dict[str, Path | No
     IMG_CACHE.mkdir(parents=True, exist_ok=True)
     result: dict[str, Path | None] = {}
     todo = []
+    from recrop import local_file
     for n in names:
         p = IMG_CACHE / n
-        if p.exists() and not refresh:
+        if local_file(n):  # re-cropped by recrop.py: the new version counts
+            result[n] = local_file(n)
+        elif p.exists() and not refresh:
             result[n] = p
         else:
             todo.append(n)
@@ -164,11 +171,18 @@ def _font(size: int):
         return ImageFont.load_default()
 
 
-def write_overview(scan: Image.Image, boxes: dict[str, tuple], path: Path) -> None:
+def write_overview(scan: Image.Image, boxes: dict[str, tuple], path: Path,
+                   regions: list | None = None) -> None:
     f = OVERVIEW_EDGE / max(scan.size)
     ov = scan.convert("RGB").resize((round(scan.width * f), round(scan.height * f)))
     d = ImageDraw.Draw(ov)
     font = _font(28)
+    # detected photo regions (pictures.py), green, labelled R0 … at the bottom right
+    for i, (x1, y1, x2, y2) in enumerate(regions or []):
+        b = [round(v * f) for v in (x1, y1, x2, y2)]
+        d.rectangle(b, outline=(0, 150, 0), width=2)
+        d.rectangle([b[2] - 52, b[3] - 32, b[2], b[3]], fill=(0, 150, 0))
+        d.text((b[2] - 48, b[3] - 30), f"R{i}", fill="white", font=font)
     for label, (x1, y1, x2, y2) in boxes.items():
         b = [round(v * f) for v in (x1, y1, x2, y2)]
         d.rectangle(b, outline=(220, 0, 0), width=4)
@@ -235,6 +249,17 @@ def overlaps(boxes: dict[str, tuple]) -> list[str]:
     return out
 
 
+def _page_crops(chunk: str, stem: str, have: set[str]) -> list[str]:
+    """Crops of the page that this article does not list (embedded elsewhere)
+    — they count as covering their picture for the MISSING hints."""
+    wiki = REPO_ROOT / "data" / "extracted" / chunk / "wiki" / f"{stem}.wiki"
+    names = set(re.findall(rf"({re.escape(chunk)}_{stem}_img\d+\.jpg)",
+                           wiki.read_text(encoding="utf-8") if wiki.exists() else ""))
+    from recrop import load
+    names |= {e["file"] for e in load() if e["chunk"] == chunk and e["page"] == stem}
+    return sorted(names - have)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("article", type=Path)
@@ -278,7 +303,9 @@ def main() -> None:
     scans = {(c.name, stem): source_paths(c, stem)["scan"]
              for c, stem, _ in find_pages(band, chunk, von, bis)}
 
-    by_page: dict[tuple[str, str], list[str]] = {}
+    # every page of the article, also those without an image in it: a photo
+    # with no crop at all (MISSING) can sit on any of them
+    by_page: dict[tuple[str, str], list[str]] = {k: [] for k in scans}
     for name in captions:
         m = _IMG_NAME_RE.match(name)
         if m:
@@ -292,34 +319,51 @@ def main() -> None:
     for (chunk_name, stem), names in sorted(by_page.items()):
         scan_path = scans.get((chunk_name, stem)) or source_paths(
             REPO_ROOT / "data" / "extracted" / chunk_name, stem)["scan"]
-        print(f"\n{chunk_name}/{stem}  scan: "
-              f"{scan_path.relative_to(REPO_ROOT) if scan_path else '—'}")
         if not scan_path:
-            for n in names:
-                print(f"  {n}: no scan")
+            if names:
+                print(f"\n{chunk_name}/{stem}  scan: —")
+                for n in names:
+                    print(f"  {n}: no scan")
             continue
         scan = Image.open(scan_path)
         spread = scan.width > scan.height
+        out: list[str] = []
         boxes = {}
         for n in sorted(names):
             label = n.rsplit("_", 1)[-1].split(".")[0]  # img001
             if files.get(n) is None:
-                print(f"  {label}  not on the wiki — cannot locate")
+                out.append(f"  {label}  not on the wiki — cannot locate")
                 continue
             score, box = locate(scan, Image.open(files[n]))
             boxes[label] = box
             side = ("L" if (box[0] + box[2]) / 2 < scan.width / 2 else "R") if spread else "-"
             flag = "" if score >= 0.6 else "  LOW MATCH — check the overview"
             cap = captions[n] or "(no caption)"
-            print(f"  {label}  page {side}  box {box}  score {score:.2f}{flag}\n"
-                  f"          article caption: {cap}")
-        for line in overlaps(boxes):
-            print(line)
+            out.append(f"  {label}  page {side}  box {box}  score {score:.2f}{flag}\n"
+                       f"          article caption: {cap}")
+        out += overlaps(boxes)
+        # photos without a crop, crops that miss their photo (hints, §2.2);
+        # crops of the page embedded in other articles count as covering
+        regions = find_regions(scan)
+        page_crops = dict(boxes)
+        others = _page_crops(chunk_name, stem, set(names))
+        got = fetch_images(others) if others else {}
+        for other, path in got.items():
+            if path:
+                page_crops[other.rsplit("_", 1)[-1].split(".")[0]] = locate(scan, Image.open(path))[1]
+        hints = compare(regions, page_crops, own=set(boxes), gray=gray_of(scan))
+        out += hints
+        if not names and not hints:
+            continue  # a page without images of this article and nothing missing
+        print(f"\n{chunk_name}/{stem}  scan: {scan_path.relative_to(REPO_ROOT)}")
+        print("\n".join(out))
         base = OUT_DIR / f"{chunk_name}_{stem}"
-        write_overview(scan, boxes, base.with_name(base.name + "_overview.jpg"))
-        write_captions(scan, boxes, base.with_name(base.name + "_captions.png"))
+        write_overview(scan, boxes, base.with_name(base.name + "_overview.jpg"),
+                       regions if hints else None)
         print(f"  overview: {base.relative_to(REPO_ROOT)}_overview.jpg")
-        print(f"  captions: {base.relative_to(REPO_ROOT)}_captions.png")
+        if boxes:
+            write_captions(scan, boxes, base.with_name(base.name + "_captions.png"))
+            print(f"  captions: {base.relative_to(REPO_ROOT)}_captions.png")
 
 
 if __name__ == "__main__":

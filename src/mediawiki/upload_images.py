@@ -27,9 +27,20 @@ And a ``user-password.py`` (kept out of version control):
 
 Or set the PYWIKIBOT_USERNAME / PYWIKIBOT_PASSWORD environment variables.
 
+Updating
+--------
+``--update`` uploads a new version of a file that already exists on the wiki
+(default: skip existing files). ``--recrops`` takes its images not from the
+``processed_images`` folders but from ``data/recrops/recrops.jsonl``, the
+ledger of crops the clean-cbd-skill cut from the page scans (recrop.py):
+entries with mode ``replace`` become a new version of the existing file,
+mode ``new`` a new file; uploaded entries are marked ``"uploaded": true``.
+
 Usage
 -----
     python -m src.mediawiki.upload_images [--dry-run] [--band BAND] [--verbose]
+    python -m src.mediawiki.upload_images --update [--band BAND]     # re-upload existing
+    python -m src.mediawiki.upload_images --recrops [--dry-run]      # skill re-crops
     python -m src.mediawiki.upload_images --wiki-url https://badwcbd-lab.srv.mwn.de/api.php
 
 Configuration
@@ -38,6 +49,7 @@ Change WIKI_URL below to point at your MediaWiki API endpoint.
 """
 
 import argparse
+import json
 import re
 import sys
 from pathlib import Path
@@ -46,6 +58,8 @@ import pywikibot
 
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 EXTRACTED_DIR = REPO_ROOT / "data" / "extracted"
+RECROP_DIR = REPO_ROOT / "data" / "recrops"
+RECROP_LEDGER = RECROP_DIR / "recrops.jsonl"
 
 # ── Default wiki URL — override with --wiki-url ──────────────────────────────
 DEFAULT_WIKI_URL = "https://badwcbd-lab.srv.mwn.de/api.php"
@@ -166,6 +180,41 @@ def iter_images(band_filter: str | None = None):
             yield img_path, meta, description
 
 
+def _load_recrops() -> list[dict]:
+    if not RECROP_LEDGER.exists():
+        return []
+    return [json.loads(l) for l in RECROP_LEDGER.read_text(encoding="utf-8").splitlines()
+            if l.strip()]
+
+
+def _mark_uploaded(name: str) -> None:
+    entries = _load_recrops()
+    for e in entries:
+        if e["file"] == name:
+            e["uploaded"] = True
+    RECROP_LEDGER.write_text(
+        "".join(json.dumps(e, ensure_ascii=False) + "\n" for e in entries), encoding="utf-8")
+
+
+def iter_recrops(band_filter: str | None = None):
+    """Yield (image_path, meta, description) for re-crops not yet uploaded."""
+    for e in _load_recrops():
+        if e.get("uploaded"):
+            continue
+        meta = parse_image_filename(e["file"])
+        if meta is None or (band_filter and not meta["band"].startswith(band_filter)):
+            continue
+        path = RECROP_DIR / e["file"]
+        if not path.exists():
+            print(f"  MISSING FILE: {path}", file=sys.stderr)
+            continue
+        meta["recrop_mode"] = e["mode"]
+        orig_von, orig_bis = get_original_pages(meta["chunk_dir_name"], meta["page"])
+        description = build_description(meta["band"], meta["chunk"], meta["page"],
+                                        orig_von, orig_bis)
+        yield path, meta, description
+
+
 # ── Upload ────────────────────────────────────────────────────────────────────
 
 
@@ -176,8 +225,14 @@ def upload_all(
     band_filter: str | None,
     verbose: bool,
     one: bool = False,
+    update: bool = False,
+    recrops: bool = False,
 ) -> None:
-    """Upload all images; if dry_run, only print what would be done."""
+    """Upload all images; if dry_run, only print what would be done.
+
+    update: upload a new version of files that exist (else they are skipped).
+    recrops: upload the skill's re-crops (data/recrops) instead; a »replace«
+    re-crop always becomes a new version, a »new« one a new file."""
     if not dry_run:
         site = pywikibot.Site(url=wiki_url)
         site.login()
@@ -185,11 +240,14 @@ def upload_all(
     uploaded = 0
     skipped = 0
 
-    for img_path, meta, description in iter_images(band_filter):
+    source = iter_recrops(band_filter) if recrops else iter_images(band_filter)
+    for img_path, meta, description in source:
         wiki_name = meta["wiki_name"]
+        replace = update or meta.get("recrop_mode") == "replace"
 
         if dry_run:
-            print(f"  WOULD UPLOAD: {wiki_name}")
+            how = "NEW VERSION OF" if replace else "UPLOAD"
+            print(f"  WOULD {how}: {wiki_name}")
             if verbose:
                 print(f"    source : {img_path.relative_to(REPO_ROOT)}")
                 print(f"    desc   :\n{description}\n")
@@ -199,23 +257,35 @@ def upload_all(
             continue
 
         filepage = pywikibot.FilePage(site, f"File:{wiki_name}")
+        exists = filepage.exists()
 
-        if filepage.exists():
+        if exists and not replace:
             if verbose:
                 print(f"  SKIP (exists): {wiki_name}")
             skipped += 1
             continue
+        if recrops and meta.get("recrop_mode") == "new" and exists:
+            print(f"  SKIP (a »new« re-crop exists on the wiki — name clash?): {wiki_name}",
+                  file=sys.stderr)
+            skipped += 1
+            continue
 
+        comment = (f"New crop of {wiki_name} from the page scan (clean-cbd-skill)"
+                   if exists else f"Upload {wiki_name}")
         try:
             site.upload(
                 filepage,
                 source_filename=str(img_path),
-                comment=f"Upload {wiki_name}",
+                comment=comment,
                 text=description,
-                ignore_warnings=False,
+                # a new version of an existing file warns »exists«; the new
+                # crop may also resemble the old one (»duplicate«)
+                ignore_warnings=exists,
             )
-            print(f"  UPLOADED: {wiki_name}")
+            print(f"  {'UPDATED' if exists else 'UPLOADED'}: {wiki_name}")
             uploaded += 1
+            if recrops:
+                _mark_uploaded(wiki_name)
         except Exception as exc:
             print(f"  ERROR: {wiki_name} — {exc}", file=sys.stderr)
             skipped += 1
@@ -252,10 +322,22 @@ def main(argv: list[str] | None = None) -> None:
         action="store_true",
         help="Upload only the first file in queue (for testing).",
     )
+    parser.add_argument(
+        "--update",
+        action="store_true",
+        help="Upload a new version of files that already exist (default: skip them).",
+    )
+    parser.add_argument(
+        "--recrops",
+        action="store_true",
+        help="Upload the clean-cbd-skill re-crops from data/recrops/recrops.jsonl.",
+    )
     args = parser.parse_args(argv)
 
     print(f"Target wiki: {args.wiki_url}")
-    print(f"Mode: {'DRY RUN' if args.dry_run else 'UPLOAD'}")
+    print(f"Mode: {'DRY RUN' if args.dry_run else 'UPLOAD'}"
+          f"{' + update existing' if args.update else ''}"
+          f"{' (re-crops)' if args.recrops else ''}")
     if args.band:
         print(f"Band filter: {args.band}")
     print()
@@ -266,6 +348,8 @@ def main(argv: list[str] | None = None) -> None:
         band_filter=args.band,
         verbose=args.verbose,
         one=args.one,
+        update=args.update,
+        recrops=args.recrops,
     )
 
 

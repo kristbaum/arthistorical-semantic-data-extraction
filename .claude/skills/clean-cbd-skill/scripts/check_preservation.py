@@ -42,6 +42,7 @@ from articles.helpers import parse_article_file  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from move import adjustments  # noqa: E402  (text moved between neighbours)
+from recrop import new_files  # noqa: E402  (crops cut from the scan)
 
 
 _CROP_RE = re.compile(r"^(?P<chunk>.+_chunk\d+)_(?P<page>p\d+)_img\d+\.\w+$")
@@ -148,9 +149,13 @@ def compare(orig_text: str, clean_text: str, max_ratio: float,
         # a crop that exists on its Surya page was dropped by pass 1 and restored
         # (log it as RESTORED); anything else is a typo or an invented file name
         restored = Counter({f: n for f, n in added.items() if _on_surya_page(f)})
-        unknown = added - restored
+        # crops cut from the scan by recrop.py --new (MISSING fixed, log ADDED)
+        recropped = Counter({f: n for f, n in added.items() if f in new_files()})
+        unknown = added - restored - recropped
         if restored:
             report.append(f"WARN  images restored from the Surya page: {_fmt(restored)}")
+        if recropped:
+            report.append(f"WARN  images newly cut from the scan (recrop.py): {_fmt(recropped)}")
         if unknown:
             report.append(f"BLOCK images added: {_fmt(unknown)}")
             blocking = True
