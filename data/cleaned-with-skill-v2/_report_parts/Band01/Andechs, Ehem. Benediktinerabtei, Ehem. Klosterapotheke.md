@@ -8,4 +8,5 @@
 - CAPTION p007 img002: none → »C Krankenheilung«, moved after the C entry; img001 moved after the last B paragraph; p007 img003, p008 img001–003: second caption »D<sub>1–4</sub> Embleme« etc. joined with »; « (E had none).
 - ENTITY: emblem titel set to the lemma by hand (D<sub>1</sub> »Ne quid Nimis« …); G<sub>1</sub> has none (lemma destroyed). Emblems have no own crop; they are inside the D–G images.
 - ENTITY: P. Felix Funk and Abt Meinrad Moosmüller both marked Auftraggeber (both named under Auftraggeber); »Hauptraum« marked Raum.
+- SLIP: pass 1 completed the destroyed inscription »PHARM... (Rest zerstört)« to »PHARMACEUTICUM« — restored as printed (both OCRs; consensus.py)
 <!-- done: 2026-12-01T22:57:02+01:00 (migrated) -->

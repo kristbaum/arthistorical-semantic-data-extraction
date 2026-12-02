@@ -1,0 +1,172 @@
+{{Artikel
+|Band=1
+|Chunk=4
+|Chunkseite=22
+|Originalseitenvon=191
+|Originalseitenbis=198
+|Lemma=Prittriching, Pfarrkirche St. Peter und Paul
+|Meta=
+|Typ=Sakral
+|Ort=Prittriching
+|davor=Pöring, Schlosskirche St. Maria von der Versöhnung
+|danach=Reichling, Pfarrkirche St. Nikolaus
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=n1ownccu}}, Diözese Augsburg; z. Z. der Ausmalung war die Pfarrei dem Augustiner-Chorherrenstift Dießen inkorporiert
+
+'''Patrozinium:''' St. Peter und Paul
+
+'''Zum Bauwerk:''' Spätgotischer Bau, 1753 umgestaltet, wie es das Chronogramm am Chorbogen angibt: MagnI /DeI / eCCLesIa. Als Auftraggeber ist vielleicht Propst {{Entität|Herkulan Karg|rolle=Auftraggeber|id=t507ln7g}} von Dießen (1728–55) anzusehen. – Einfacher {{Entität|Saal|rolle=Raum|id=rb8xzmo9}} zu vier Jochen, {{Entität|Doppelempore|rolle=Raum|id=cybhjfey}} im Westen; eingezogener {{Entität|{{Abk|AR}}|rolle=Raum|id=c8juymj1}} zu zwei Jochen mit dreiseitigem Schluß
+
+'''Autor und Entstehungszeit:''' Fresko A ist in der nordwestlichen Ecke signiert: Joh: Anwander p. ({{Entität|Johann Baptist Anwander|rolle=Maler|id=ztuvkjao}} aus Lauingen, *1715 †1770). Zu dem Fresko gibt es eine Entwurfsskizze, Öl auf Papier auf {{Abk|Lw.}}, 548 × 372 mm, Bayerisches Nationalmuseum, München, Sammlung W. Reuschel (Reuschel, Kat. Nr. 2, S. 12 f. mit Abb.). – Die Fresken an den Emporenbrüstungen zeigen folgende Signaturen: EB<sub>1</sub> rechts unten Joh: Anwander p:, EB<sub>6</sub> auf dem Schiffsbauch die Initialen JA (ligiert). Die Fresken sind in der Zeit der barocken Umgestaltung gemalt worden, deren Beendigung durch das Chronogramm für das Jahr 1753 angegeben ist.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} gedrückte Tonne mit Stichkappen, {{Abk|AR}} Tonne mit Stichkappen, gegen O gemuldet
+
+'''Rahmen:''' A Ornamentiertes Stuckprofil, von Rocaillen unterbrochen, B Stuckprofil, von Rocailleornamenten überspielt, A<sub>1–4</sub>, B<sub>1–4</sub>, B<sub>a–b</sub> Rocaille-Kartuschen
+
+'''Technik:''' Fresko; A, B, EB<sub>1–6</sub> polychrom, A<sub>1–4</sub> Grisaillen auf Goldgrund, B<sub>1–4</sub> monochrom rosa, B<sub>a–b</sub> Grisaillen auf Goldgrund
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 9,70 m || 10,00 × 5,70
+|-
+| B || 9,65 m || 6,70 × 4,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Wie aus den Akten des B.L.f.D. und dem Bericht Steichele-Schröders hervorgeht, wurden die Deckenbilder 1853 zugetüncht und die Chorbogeninschrift verändert. 1912 deckte Kögl die Fresken und wahrscheinlich auch das ursprüngliche Chronogramm wieder auf; 1933 weitere Restaurierung der Fresken durch E. Vogt. Letzte Restaurierung 1964 (frdl. Mitt. Pfarramt Prittriching).
+
+[[File:Band01_chunk004_p021_img005.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Martyrium Petri und Pauli|bild=Band01_chunk004_p022_img001.jpg|id=elp3dthu}} '''MARTYRIUM PETRI UND PAULI''' Das Bildfeld erstreckt sich über die drei östlichen Gewölbejoche des Gemeinderaumes. Die Konstruktion der umlaufenden Szenerie ist annähernd zentralperspektivisch, jedoch – besonders bei den Hintergrundsarchitekturen – nicht konsequent durchgeführt. Alle vier Bildseiten haben inhaltlich und kompositionell etwa das gleiche Gewicht; die traditionelle Hauptansichtsseite gegen Osten ist lediglich dadurch ausgezeichnet, daß sich auf diese die himmlische Erscheinung der Divina Providentia bezieht.
+
+An den Schmalseiten des Freskos ist das Martyrium der beiden Apostel wiedergegeben, im O die Aufrichtung des Kreuzes Petri, im W die Enthauptung Pauli. Das abgeschlagene Haupt des Heiligen springt zum Entsetzen der Soldaten und Zuschauer dreimal auf und hinterläßt am Boden drei Milchquellen.
+
+Die beiden Längsseiten des Freskos zeigen in theatralischen Aufzügen Szenen, die dem Martertod der Apostel unmittelbar vorausgehen: An der N-Seite die Gerichtsszene: Der römische Kaiser thront gebieterisch auf seinem marmornen triumphalen Prunksitz, umgeben von heidnischen Priestern, Senatoren und einem jüdischen Hohenpriester. Zur Seite des Thronbaues die Statue Jupiters. Links wird der hl. Petrus – bis auf einen Lendenschurz entkleidet – an einer Geißelsäule mit Ruten geschlagen. Rechts wird der hl. Paulus, halb entblößt, an eine Geißelsäule herangeführt. – Römische Palastbauten bilden die Hintergrundskulisse der ganz symmetrisch, pomphaft gemalten Szene.
+
+An der Südseite ist der Abschied Petri und Pauli vor einem Stadttor Roms wiedergegeben. Ein großes Aufgebot an Soldaten, beritten und zu Fuß, trennt die Apostelfürsten und bringt sie zu ihren Richtstätten. Links wird das Marterinstrument Petri, das Kreuz, vorangetragen.
+
+Die beiden Apostel sind in den vier Szenen typmäßig kaum differenziert, sie sind als bärtige, weißhaarige Greise – mit fast gleicher Haartracht! – charakterisiert, nur in der Enthauptungsszene ist der Kopf Pauli mit dunklem Haar wiedergegeben. In der Abschiedsszene zeigen die Gewänder etwa die traditionellen Farben: Petrus trägt über dem blauen Gewand einen hellen rosagetönten Umhang (eigentliche Farben Blau und Gelb), Paulus ist in Grün und Rot gekleidet. (Die gleichen Gewandfarben treten im Altarraumfresko B auf, dort ist Paulus wie in der Enthauptungsszene dunkelhaarig charakterisiert.)
+
+Die Marterszenen sind trotz der kulissenartigen Versatzstücke in den Ecken des Bildfeldes untereinander verbunden; von dem Abschied der Apostel wird die Handlung zu den Hinrichtungsszenen fortgeführt. In sich geschlossen ist die Gerichtsszene. Die einander gegenüberliegenden Szenen der Längsseiten zeigen beide eine starke Betonung der Mittelachse und sind streng symmetrisch gebaut.
+
+In dem langgestreckten Himmelsfeld kommt die durchscheinend hell gemalte, kleine Gestalt der Divina Providentia wenig zur Geltung. Sie ist umgeben von Engeln mit Spruchbändern und Attributen. Allein der Engel mit dem lorbeerumwundenen Schwert Pauli ist in größerem Maßstab und in kräftigeren Farben gemalt und dadurch formal auf die irdischen Marterszenen bezogen.
+
+In der Farbigkeit fällt der Kontrast zwischen den kräftigen, warmen Braun- und Grüntönen des Vordergrunds – der szenischen Handlungen – und dem hellen, kühlen, wenig nuancierten Grau des Hintergrunds – landschaftliche Szenerie oder Architekturen – auf. Die Buntfarben sind in die warme Braun-Grün-Skala eingebunden. Der Himmel ist fahl, in weißlichen Grautönen gemalt.
+
+[[File:Band01_chunk004_p022_img001.jpg|thumb|A Martyrium Petri und Pauli]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Kardinaltugenden|id=dcmmpfcl}} '''KARDINALTUGENDEN''' Vier Kartuschen begleiten das Hauptbild im N und S an den Gewölbezwickeln. Es sind Dreiviertelfiguren vor goldornamentiertem Hintergrund.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk004_p024_img001.jpg|A<sub>1</sub> Justitia
+File:Band01_chunk004_p024_img002.jpg|A<sub>2</sub> Prudentia
+File:Band01_chunk004_p024_img003.jpg|A<sub>3</sub> Abstinentia
+File:Band01_chunk004_p024_img004.jpg|A<sub>4</sub> Fortitudo
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Fides-Ecclesia. Die Institution der Kirche|bild=Band01_chunk004_p023_img001.jpg|id=q0g2la1m}} '''FIDES-ECCLESIA. DIE INSTITUTION DER KIRCHE''' Das Altarraumfresko ist einansichtig komponiert, der Betrachterstandort liegt ungefähr unterhalb der liturgischen Deckenöffnung am westlichen Rand des Bildes. Der Bildschauplatz ist in Untersichtsperspektive konstruiert.
+
+Eine hochgezogene Draperie gibt den Blick frei in einen prachtvollen Kirchenraum. Ein Thron auf einem konvex geschwungenen Stufenpodest steht in der Mitte einer überkuppelten Vierung. Die vorderen Vierungspfeiler sind mit gewundenen Säulen geschmückt, die Bogenlaibungen und Pendentifs goldgeziert. In der lichten, tambourbegrenzten Kuppelöffnung schwebt die Geist-Taube. Das goldkassettierte Tonnengewölbe im Anschluß an den Vierungsraum, die lichte Kuppel und die säulenbesetzten Pfeiler geben der Bildarchitektur den würdevoll-feierlichen Charakter eines Thronbaldachins.
+
+Der goldene Thron wird von den plastischen Bildern der vier Evangelistensymbole flankiert, seine Lehne ist durch einen strahlenden Hostienkelch ausgezeichnet. Den Sitz des Thrones nimmt die in Violettrot und Blau gekleidete Personifikation Fides-Ecclesia ein (der Hostienkelch ist spezifisches Attribut der Fides und bezieht sich zugleich auf den Altar als die liturgische Stätte des Meßopfers). Fides-Ecclesia überreicht die Schlüssel der Kirche Christi Petrus zu ihrer Rechten und streckt die Linke zu Paulus – an der anderen Seite des Thrones – hin aus. Schwebende Putti tragen die Attribute der Apostel, Tiara und Papstkreuz, die Insignien des ersten Stellvertreters Christi für Petrus, für Paulus jedoch zwei ungewöhnliche, nicht individuelle, sondern sinnbildhafte »Attribute«, einen Pilgerstab und ein großes, goldenes Gefäß.
+
+Paulus zeigt auf eine Schriftstelle aus einem seiner Briefe MANENT / FIDES / SPES / ET / CHARITAS / [1 Cor] C. 13 / V 13. Diese drei göttlichen Tugenden sind auch figürlich dargestellt: Fides(-Ecclesia) auf dem Thron, Spes links bei Petrus mit dem Anker und einem brennenden Herz, das sie wie Caritas – rechts bei Paulus – der (Fides-)Ecclesia darbietet. Caritas ist durch ein weiteres Herz – ihrem spezifischen Attribut – auf dem Haupt bezeichnet. Unten, auf dem Stufenpodest, sind die Personifikationen der vier Erdteile um den Erdball geschart und huldigen Ecclesia, der Kirche als Institution Christi. Europa im Königsornat, begleitet von einem Pagen, dazu ein Pferd. Asia, eine männliche Figur in fürstlichem Gewand, ebenfalls mit Pagen, dazu ein Elefant. America schwarzhäutig mit Federkrone und Krokodil, schließlich Africa dunkelhäutig und perlengeschmückt.
+
+Zu den Seiten der Thronarchitektur stürzen schildbewehrte Engel die Teufel und Feinde Gottes (Häretiker) in die Tiefe.
+
+Das Altarraumfresko hat einen prächtig-feierlichen Farbcharakter. Von den Grundfarben Marmorweiß und Ocker heben sich Marmorrot und Gold in der Architektur, Violettrot, leuchtendes Blau und Grün in den Gewändern der Hauptfiguren und in der Draperie wirkungsvoll ab.
+
+[[File:Band01_chunk004_p023_img001.jpg|thumb|B Fides-Ecclesia. Die Institution der Kirche]]
+
+B<sub>1–4</sub> und B<sub>a–b</sub> Vier monochrom-rosa gemalte Embleme (B<sub>1–4</sub>) und zwei als Grisaillen auf Goldgrund gemalte Tugend-Personifikationen (B<sub>a–b</sub>) umgeben das Altarraumfresko.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk004_p024_img005.jpg|B<sub>1</sub>
+File:Band01_chunk004_p024_img006.jpg|B<sub>2</sub>
+File:Band01_chunk004_p024_img007.jpg|B<sub>3</sub>
+File:Band01_chunk004_p024_img008.jpg|B<sub>4</sub>
+File:Band01_chunk004_p025_img001.jpg|B<sub>a</sub>
+File:Band01_chunk004_p025_img002.jpg|B<sub>b</sub>
+</gallery>
+
+{{Entität|EB<sub>1–6</sub>|rolle=Deckenbild|titel=Petrus- und Paulus-Szenen|id=u2jmnm98}} '''PETRUS- UND PAULUS-SZENEN''' An der oberen Emporenbrüstung befinden sich drei Petrusszenen. Die mittlere ({{Entität|EB<sub>2</sub>|rolle=Deckenbild|titel=Berufung der Apostel Petrus und Andreas|bild=Band01_chunk004_p023_img005.jpg|id=oas9dx51}}) gibt die Berufung Petri und seines Bruders Andreas am See Genezareth ({{Abk|Mt}} 4,18–20) wieder. Jesus ruft die Fischer im Boot vom Ufer des Sees aus an. – Die linke Szene ({{Entität|EB<sub>1</sub>|rolle=Deckenbild|titel=Bekehrung des Hauptmanns Cornelius|bild=Band01_chunk004_p023_img002.jpg|id=obwt3q23}}) zeigt die Bekehrung des Hauptmannes Cornelius, des ersten Nichtjuden ({{Abk|Act}} 10). Der Hauptmann, gekennzeichnet durch Brustpanzer, Lanze und Helm, fällt auf den Stufen seines Palastes dem Apostel Petrus zu Füßen. Die Begleitfiguren, Frauen, ein Kind und Soldaten, stellen wohl die Verwandten und Freunde des Hauptmannes dar, die sich mit Cornelius taufen ließen. – Die rechte Szene ({{Entität|EB<sub>3</sub>|rolle=Deckenbild|titel=Krankenheilung des Petrus|bild=Band01_chunk004_p023_img003.jpg|id=ftt251id}}) gibt ein Wunder Petri wieder, es handelt sich wahrscheinlich um die Heilung des bettlägerigen, gichtkranken Äneas zu Lydia ({{Abk|Act}} 9,33–34). Die unteren Freskobilder sind Paulus gewidmet: Die mittlere Szene ({{Entität|EB<sub>5</sub>|rolle=Deckenbild|titel=Bekehrung des Paulus|bild=Band01_chunk004_p023_img004.jpg|id=d5tykt97}}) gibt analog zu der Berufungsszene darüber die Bekehrung des Saulus wieder. Auf dem Weg nach Damaskus, von der himmlischen Lichterscheinung Christi getroffen, stürzt er mit seinem Pferd zu Boden ({{Abk|Act}} 9,1–8). Links ({{Entität|EB<sub>4</sub>|rolle=Deckenbild|titel=Predigt des Paulus auf dem Areopag|bild=Band01_chunk004_p023_img006.jpg|id=nni8vurx}}) ist Paulus – ähnlich wie Petrus über ihm – als Apostel und Lehrer der Heiden dargestellt, und zwar ist die Predigt vor den Athenern auf dem Areopag wiedergegeben ({{Abk|Act}} 17,19–34). Darauf weist die Inschrift auf einem Sockel DEO / IGNOTO ({{Abk|Act}} 17,23). {{Entität|EB<sub>6</sub>|rolle=Deckenbild|titel=Schlangenwunder des Paulus|bild=Band01_chunk004_p023_img007.jpg|id=wa4wiesk}} rechts gibt schließlich, wie in der Szene darüber, ein Wunder wieder. Der schiffbrüchige Paulus, dem beim Reisigsammeln auf Malta eine Schlange an die Hand fährt, wirft diese vor den Augen seiner Schiffsgefährten und der Inselbewohner unbeschadet ins Feuer ({{Abk|Act}} 28,1–7). Der Oberste der Insel ist hier in orientalischer Tracht wiedergegeben.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk004_p023_img002.jpg|EB<sub>1</sub> Bekehrung des Hauptmanns Cornelius
+File:Band01_chunk004_p023_img005.jpg|EB<sub>2</sub> Berufung der Apostel Petrus und Andreas
+File:Band01_chunk004_p023_img003.jpg|EB<sub>3</sub> Krankenheilung des Petrus
+File:Band01_chunk004_p023_img006.jpg|EB<sub>4</sub> Predigt des Paulus auf dem Areopag
+File:Band01_chunk004_p023_img004.jpg|EB<sub>5</sub> Bekehrung des Paulus
+File:Band01_chunk004_p023_img007.jpg|EB<sub>6</sub> Schlangenwunder des Paulus
+</gallery>
+
+== Ergänzungen zur Ikonographie und Ikonologie ==
+
+A '''MARTYRIUM PETRI UND PAULI''' Die apokryph-legendären Martyriumsberichte enthalten in der Redaktion Ribadeneiras die in Prittriching dargestellten Motive: die Verurteilung durch den Kaiser, die Geißelung beider Apostel, den Abschied der Apostel voneinander vor der Porta Ostiense und die Hinrichtung, die Kreuzigung Petri ({{Abk|Ribadeneira-Hornig}} Bd 1, 29. Juni, Petrus, S. 899), sowie die Enthauptung des Römers Paulus mit folgenden Wundern: das Ausströmen von Milch statt Blut und das Entspringen dreier Quellen an den Stellen, wo das abgeschlagene Haupt aufgesprungen ist ({{Abk|loc. cit.}}, 30. Juni, Paulus, S. 912 f.).
+
+Im Himmelszentrum erscheint Divina Providentia, oberhalb wird ein Spruchband sichtbar QUIS SEPARABIT? Rom {{Abk|Cap.}} 8 V. 35 (vgl. {{Abk|Rom}} 8,33–36: »Quis accusabit adversus electos Dei? Deus qui iustificat, quis est qui condemnet? Christus Jesus, qui mortuus est, immo qui et resurrexit, qui est ad dexteram Dei, qui etiam interpellat pro nobis. Quis ergo nos separabit a charitate Christi? tribulatio? an angustia? an fames? an nuditas? an periculum? an persecutio? an gladius? Sicut scriptum est: Quia propter te mortificamur tota die: Aestimati sumus sicut oves occisionis.«) Die Worte des Apostels Paulus geben den Grundgehalt der Darstellung an und werden direkt auf die Passio der beiden Apostel bezogen. AN / ANGU/STIA / Rom {{Abk|Cap.}} 8 / V. 35 – steht in der Inschriftkartusche unterhalb der Abschiedsszene. AN / NUDITAS / Rom {{Abk|Cap.}} 8 / V. 35 – folgt bei der Gerichtsszene, welche die fast ganz entkleideten Apostel zeigt, und AN / GLADIUS bei der Enthauptungsszene. Die Kartusche unterhalb der Kreuzigung Petri enthält keine Inschrift (vielleicht zerstört?). Die Nichtigkeit des kaiserlichen Urteils wird durch eine kleine Himmelsszene demonstriert: Ein Engel oberhalb des Kaiserthrones zerreißt ein versiegeltes Schreiben mit den römischen Insignien SP/QR.
+
+A<sub>1–4</sub> Die Darstellung der vier durch Unterschriften benannten Kardinaltugenden weisen Zitate mit Aussagen über diese Tugenden aus den Briefen der beiden Apostel auf:
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Justitia|bild=Band01_chunk004_p024_img001.jpg|id=qwx2ly4a}} Justitia mit Schwert und Waage – den geläufigen Attributen. Auf einer Waagschale liegt ein verschnürtes Päckchen, darüber ein Schriftband OPERA BO (= BONA?) IN / IUSTITIA -... ISI / IN D... / IUSTITIA / QUAE – IUSTITIA QUAE EST EXFU (=FIDE) / Ph [il 3] V [9] (vgl. {{Abk|Phil}} 3,9: »et inveniar in illo non habens meam iustitiam quae ex lege est, sed illam, quae ex fide est Christi Jesu: quae ex Deo est iustitia in fide«. Das erste stark verstümmelte [veränderte?] Zitat könnte aus dem Brief an die Römer stammen, vgl. {{Abk|Rom}} 3,21; 9,30; 10,3–5).
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Prudentia|bild=Band01_chunk004_p024_img002.jpg|id=lsjkvmdv}} Die Personifikation Prudentia hält eine Fackel, um die sich eine Schlange (vgl. {{Abk|Mt}} 10,16) windet. Sie trägt die Sonne als Schmuck an einer Kette – die Sonne ist für Sapientia ein geläufiges Symbol. Das Lot auf dem Sockel weist bildhaft auf das rechte Maß des wägenden-auslotenden Verstandes hin (vgl. auch Ripas Erläuterungen zum »archipendolo« bei Etica, Ausgabe Rom 1603). IN / PRUDENTIA – VT / PRUDE/NTIAM / DOCEA/NT / Tit 12 / V 4 (= {{Abk|Tit}} 2,4, vgl. {{Abk|Tit}} 2,2: »Senes ut sobrii sint, pudici, prudentes, sani in fide, in dilectione, in patientia...: ut prudentiam doceant adolescentulas . . . «).
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Abstinentia|bild=Band01_chunk004_p024_img003.jpg|id=zetxx0ia}} Abstinentia hält Zaum und Zügel in Händen – die Temperantia-Attribute. IN / ABSTINENTIA / Petr Cap 1 / V.6 (= {{Abk|2 Petr}} 1,6, vgl. {{Abk|2 Petr}} 1,5–7: »Vos autem curam omnem subinferentes, ministrate in fide vestra virtutem, in virtute autem scientiam, in scientia autem abstinentiam, in abstinentia autem patientiam, in patientia autem pietatem, in pietate autem amorem fraternitatis, in amore autem fraternitatis charitatem.«) – ABSTINERE VOS / A DESIDERIIS / 1 Pet. 2 (= {{Abk|1 Petr}} 2,11: »Charissimi, obsecro vos tanquam advenas et peregrinos abstinere vos a carnalibus desideriis, quae militant adversus animam . . . «).
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Fortitudo|bild=Band01_chunk004_p024_img004.jpg|id=klwjbcrf}} Fortitudo trägt Helm und Löwenfell – die Fortitudo-Attribute. Außerdem hält sie Schwert und Kreuz in der Rechten und hat neben sich Geißelsäule, Strick, Kette und Rute – die Marterinstrumente der Apostel. IN/FORTITUD/INE. – IN PASSIO/NIBUS /Coloss/C.1V.24. (»Qui nunc gaudeo in passionibus pro vobis, et adimpleo ea quae desunt passionum Christi, in carne mea pro corpore eius quod est Ecclesia . . . «) Die Inschrift steht auf dem Marterkreuz.
+
+Alle vier Kardinaltugenden sind im Sinne des Aposteltugend- und Apostellehramt-Programmes abgewandelt worden. Die klassische Kardinaltugend Temperantia ist zwar mit deren üblichen allegorischen Attributen ausgestattet, jedoch Abstinentia benannt worden und bezeichnet so eine sinnverwandte, spezifisch religiöse Tugend. – Die Observanz der Tugenden bis zur Selbstaufgabe ist das feste Band zur Liebe Gottes – diese religiöse Wahrheit gibt dem Martyrium der Apostel seinen Sinn.
+
+B '''FIDES–ECCLESIA. DIE INSTITUTION DER KIRCHE''' Die Worte Christi, »Et ego dico tibi, quia tu es Petrus, et super hanc petram aedificabo ecclesiam meam et portae inferi non praevalebunt adversus eam. Et tibi dabo claves regni caelorum . . . « ({{Abk|Mt}} 16,18–19), theologisch als die Institution der katholischen Kirche durch Christus gedeutet, geben den Grundgehalt des Bildes im Altarraum an. Die Darstellung zeigt jedoch nicht die traditionelle Szene der Schlüsselübergabe Christi an Petrus im Kreise der übrigen Apostel – eine genaue Illustrierung des biblischen Berichtes und der biblischen Metaphern, sondern die Kirche selbst und die Apostelfürsten als Stellvertreter Christi und damit auch der Kirche Christi werden in einer eigenen allegorischen Szene dargestellt. Paulus ist dabei Petrus gleichrangig gegenübergestellt, während bei der biblischen Schlüsselübergabe Paulus fehlt. Es ist die auf der Offenbarung Gottes im Neuen Testament (die vier Evangelistensymbole am Thron) als ihrem Fundament ruhende Kirche, unter der Führung des Heiligen Geistes (Geist-Taube in der Kuppel), getragen von den drei göttlichen Tugenden, dem Glauben an den Erlöser Christus, der in der Eucharistie immer gegenwärtig ist (Hostienkelch), die Hoffnung auf Gott und die Liebe zu Gott. Es ist die konkrete, historische Kirche Roms (die Bildarchitektur nimmt deutlich auf St. Peter zu Rom Bezug) mit ihren historischen Vertretern: Petrus als das von Christus erwählte erste Haupt seiner Kirche und neben ihm Paulus als der von Christus erwählte Apostel der Völker. Die Papstinsignien weisen auf die rechtmäßige Nachfolge der Päpste dieser Kirche hin. Die Worte Christi auf den Schilden der Engel PORTAE INFERI / Matth C 16. V. 18 – NON PRAEVALEBUNT / Matth C. 16 V. 18 bestätigen die Kirche in ihrer historischen Existenz und Aufgabe. Die Kirche Roms wird in ihrer globalen Bedeutung gezeigt, die vier Erdteile huldigen ihr.
+
+Die sinnbildhaften Attribute Pauli sind vielleicht folgendermaßen zu deuten: Der Pilgerstab bezeichnet Paulus als den auf steter Wanderschaft missionierenden Apostel der Heiden. Die Wahl des Gefäßes als Bild knüpft offensichtlich bei einer Stelle in der Bekehrungsgeschichte des Paulus an. Dort wird Saulus in der Vision des Ananias vom Herrn bezeichnet als: »... vas electionis est mihi iste, ut portet nomen meum coram gentibus, et regibus, et filiis Israel.« ({{Abk|Act}} 9,15). Das goldene Gefäß im Fresko bezeichnet also die Auserwähltheit und Größe des Apostels Paulus. Beide Sinnbilder lassen sich mutatis mutandis auf die Kirche selbst beziehen – wie ja auch die klassischen Petrus-Attribute, die Papst-Insignien.
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|id=ytmc9bgj}} Die vier Kartuschendarstellungen gehen in emblematisch-exegetischer Form auf die Bedeutung der Institution der Kirche und der Apostel als ihrer Vertreter ein:
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Inclinata Resurgit|bild=Band01_chunk004_p024_img005.jpg|id=hz7navum}} '''INCLINATA RESURGIT.''' – Palmen in einer Landschaft. Deutung auf Apostel: {{Abk|Picinelli}}, s. v. palma, Liber 9, Nr. 341: »Servi Dei, quasvis calamitates collato pede, et generoso animo excipere soliti, palmae non absimiles se probant, quae pondere praegravata, epigraphen tenet; INCLINATA RESURGO.« – Sinngemäß läßt sich das Emblem, obwohl bei {{Abk|Picinelli}} nicht angeführt, auch auf die Kirche in ihrer Unüberwindbarkeit durch die Verfolgungen anwenden.
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Intacta Triumphat|bild=Band01_chunk004_p024_img006.jpg|id=i9v8hei7}} '''INTACTA TRIUMPHAT.''' – Zwischen geknickten Bäumen ein aufrechter Lorbeerbaum in einer Landschaft. Eine Deutung auf die christliche Tugend gibt z. B. Joachim Camerarius, Symbolorum et Emblematum ex Re Herbaria . . ., Nürnberg 1590, Emblem Nr. 35: »Sic illaesa malis constat pulcherrima virtus: Laurus ut est diris integra fulminibus.« Der Lorbeer wird als einziger Baum vom Blitz verschont, die Tugend widersteht den Verfolgungen. In diesem Sinn ist das Emblem auf die Kirche wie auf die Apostel zu beziehen.
+
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Fortior Aestate|bild=Band01_chunk004_p024_img007.jpg|id=hs6mjfas}} '''FORTIOR AESTATE.''' – (wohl eigentlich fortior aestu – u. a. Brandung, Flut, Wogen von Gewässern.) – Felsen im wildbewegten Meer. {{Abk|Picinelli}} schreibt (s. v. scopulus, Liber 2, Nr. 637): »Animum generosum, et ad omnes hostium assultus imperterritum, scopulus, seu rupes in mare eminens, repraesentat; cum lemmate INCONCUSSA MANET.« {{Abk|Picinelli}} führt mehrere ähnliche Embleme auf, die sich alle auf die Standhaftigkeit und den furchtlosen Geist, auch direkt auf Martyrer beziehen.
+
+Einen eindeutigen Bezug auf Ecclesia schafft das biblische Bild vom Felsen, das eine Anspielung auf Petrus, den Felsen, ist. Auch sonst ist der Bezug klar; {{Abk|Picinelli}}, s. v. mons Liber 2, Nr. 588: »NON MOVEBITUR«, oder s.v. insula Nr. 629: »IMMOBILIS IN MOBILI«, vgl. Nr. 630, und s.v. scopulus, Nr. 655: »IN AETERNUM NON COMMOVEBITUR«.
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Undique Firma|bild=Band01_chunk004_p024_img008.jpg|id=d45wb74v}} '''UNDIQUE FIRMA.''' – Pyramide auf einem Sockel in einer Landschaft. {{Abk|Picinelli}} gibt die Deutung (s. v. pyramis, Liber 16, Nr. 147): »Imperterritum ac immobilem animum e Pyramidis symbolo dignoscere licet, quae basi suae innixa, tametsi ventorum impetu tentetur, nunquam tamen prosternitur.« und Nr. 148: »Tametsi venti superbo ac concitato agmine adversus Pyramidem tumultuentur; illa tamen immota manet. Ita sapientis ac generosi hominis pectus nullo unquam adversantis fortunae impetu dimoveri se patitur.« Hier ist die Deutung Constantia; und speziell in unserem Fall bezieht sich das Emblem auf die Stärke und Standhaftigkeit der Heiligen im Martyrium.
+
+Auf Ecclesia trifft eine Deutung zu, die {{Abk|Picinelli}} unter Nr. 147 gibt: »FRUSTRA. Res publica, supra Principum suorum prudentiam ac constantiam, ceu basin, stabilita, nullam unquam aliorum injuriam aut perniciem substinebit.« Statt Res publica kann hier ohne weiteres Ecclesia unter der Leitung ihrer klugen und standhaften Päpste – der Stellvertreter Christi – stehen.
+
+Die Icones Palme, Pyramide, Fels und (Lorbeer-)Baum werden augenfällig durch die vier kulissenartigen Versatzstücke in den Ecken von Fresko A wiederholt und sollen sicher ebenfalls auf die Gleichsetzung Kirche Christi – Apostelfürsten Petrus und Paulus hinweisen. Während die Darstellungen von Palme, Pyramide und Fels eindeutige Wiederholungen sind, steht an Stelle des hochragenden Lorbeerbaumes im Emblem ein ziemlich entblätterter Baum im Martyriumsbild. Hier bietet sich vielleicht folgende Deutung auf die Martyrer-Apostel an: »CAESA TRIUMPHO« ({{Abk|Picinelli}}, s. v. laurus, liber 9, Nr. 211) »... At crebris falcibus incisa ac supputata, demum ramos, triumphantium coronis, aliisque festivis apparatibus sufficiendos progerminat. Ita ferrum in sanctos Martyres desaeviens ad felicissimos aeternae beatitatis triumphos assequendos iisdem deservit . . . «
+
+{{Entität|B<sub>a</sub>|rolle=Deckenbild|titel=In Timore|bild=Band01_chunk004_p025_img001.jpg|id=t3jq2oxk}} '''IN / TIMORE''' Die Personifikation Timor Dei ist als geflügelte Frau mit einem Kopfschleier wiedergegeben, sie erhebt ehrfurchtsvoll die Hände und hat ein weißes Häschen bei sich. Der Hase als Sinnbild der Ängstlichkeit ist als Attribut des Lasters Furchtsamkeit geläufig (vgl. Ripa, s. v. timidità, timore), hier ist er der Tugend der Furcht des Herrn, einer der sieben Gaben des Heiligen Geistes ({{Abk|Is}} 11,2), beigegeben.
+
+{{Entität|B<sub>b</sub>|rolle=Deckenbild|titel=In Amore|bild=Band01_chunk004_p025_img002.jpg|id=msgejbx6}} '''IN / AMORE''' Eine verschleierte weibliche Figur mit einem brennenden Herzen hebt den Blick zum Himmel, die Hände im Schoß gefaltet. Auf einem Podest steht ein Weihrauchgefäß. Das Herz ist das klassische Liebessymbol. Kleidung, Gebärde und Weihrauchfaß verweisen auf Adoratio (vgl. Ripa, s. v. oratione) und sinnentsprechend auch auf Pietas (Pietas ist auch eine der Geistesgaben). Diese Tugenden sind zu den drei göttlichen Tugenden Fides, Spes und Caritas in Fresko B und zu den Kardinal-(Apostel-)Tugenden Justitia, Prudentia, Abstinentia und Fortitudo in A<sub>1–4</sub> sowie zu dem Grundgehalt der Fresken A und B in Beziehung zu setzen. In Fresko A kommt die Vorstellung von der Liebe Gottes, welcher der Mensch in Ehrfurcht begegnet und die er mit Liebe beantwortet, zentrale Bedeutung zu. In Fresko B implizieren die Stiftung der Kirche und die immerwährende Gegenwart Gottes seine Liebe. Die Liebe des Menschen zu Gott ist in den Personifikationen Caritas (in B) und Amor Dei (B<sub>b</sub>) bildlich zum Ausdruck gebracht. – Die Furcht Gottes ist in Fresko B unter dem Aspekt der Furcht vor der Strafe Gottes, welche die Gottesfeinde trifft, vorgestellt – die Personifikation Timor Dei gibt die religiöse Tugend und Geistesgabe wieder.
+
+Ausgehend von den apokryphen Leidensgeschichten Petri und Pauli wird in diesem Programm ein theologisches Bild von der Bedeutung der beiden Heiligen, ihrer Tugenden und ihrer Schriften entworfen – der Hochaltar mit der Inschrift APOSTO/LORUM GLORIA / ECCE schließlich zeigt Petrus und Paulus mit Maria als Fürbitter – und zugleich wieder ein Bild der Kirche selbst. Daß letzten Endes die Kirche als Institution Christi das Grundthema des Prittrichinger Programmes ist, zeigen die Worte am Chorbogen: MagnI DeI eCCLesIa.
+
+== Quellen und Literatur ==
+
+* KDB I OB (1), S. 538.
+
+* Steichele-Schröder, Bd 2, S. 445 (Bridriching).
+
+* Schöttl, Julius, Der schwäbische Barockmaler Johann Anwander, in: Jahrbuch des historischen Vereins Dillingen 54, 1952, S. 177.
+
+* Reuschel, Wilhelm, Die Sammlung Wilhelm Reuschel. Ein Beitrag zur Geschichte der Barockmalerei, München 1963, S. 12 f.
+
+* Dehio-Gall OB (1964), S. 280.
+
+* Müller-Hahl, Bernhard (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1966, S. 575 f., 580.
+
+* Merk, Anton, Johann Anwander (1715–70), ein schwäbischer Maler des Rokoko, ungedr. Diss. München 1975.

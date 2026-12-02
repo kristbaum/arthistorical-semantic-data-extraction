@@ -14,4 +14,5 @@
 - MISSING p008: the medallions »A<sub>1</sub> Hl. Stephanus« and »A<sub>2</sub> Bekehrung des Paulus« have no proper crop (only the cross-cutting img004).
 - NOCAPTION p008 img001: floor plan, no caption; stays at the end of Befund.
 - ENTITY: »Saal« (LHs, A) and »AR« (B) marked as Raum; Johann Adam Schöpf as Person (named only as Merz' collaborator); titel for A<sub>1</sub>/A<sub>2</sub> added by hand; A<sub>a–b</sub> got no template from finalize.py (letter subscripts).
+- SLIP: »Umgebung« → printed »Umgegend« (both OCRs; consensus.py)
 <!-- done: 2026-12-01T23:34:05+01:00 (migrated) -->

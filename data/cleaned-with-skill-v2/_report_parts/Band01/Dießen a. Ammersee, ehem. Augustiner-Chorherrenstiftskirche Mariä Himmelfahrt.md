@@ -8,4 +8,5 @@
 - UNSURE p021 img001: the caption strip shows no text (caption probably beside the full-page photo); kept the article's »B Szenen aus der Geschichte der Klöster St. Maria und St. Stephan«.
 - CHECK p023 img001 »B Ausschnitt: Patrone von Dießen« moved from the middle of a sentence in the D iconography (»Grafen von Andechs, | Stifterin …«) to entry B, after the full view.
 - CHECK p022: »obedíenza« (Ripa, s. v.) — Surya »obedíenza«, Transkribus »obedßenza«; left as is, check on the scan if it matters.
+- SLIP: »ähnlichen Bündel« → »ähnlichem« (both OCRs; consensus.py)
 <!-- done: 2026-12-01T23:34:05+01:00 (migrated) -->

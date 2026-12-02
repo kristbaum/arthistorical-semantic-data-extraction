@@ -161,7 +161,9 @@ def decaps(titel: str | None, body: str) -> str | None:
     # a Latin lemma (»NICHIL AB AEQUORE SUGIT«) gets sentence case, not title case
     # (inscriptional V for U — »NVLLA«, »TVENDO«, »FOECVNDIOR« — marks Latin too;
     # the lemma is often quoted in the body, so seen words don't rule it out)
+    # umlauts and ß never occur in a Latin lemma (»KIRCHENVÄTER« is no »NV«)
     latin = (len(words) >= 2 and not _GERMAN_MARKERS & set(words)
+             and not any(re.search(r"[äöüß]", w) for w in words)
              and any(w in _LATIN_WORDS or w.endswith(_LATIN_ENDINGS)
                      or re.search(r"[bcdfghklmnpqrstx]v", w) for w in words)
              and not any(w in seen and w not in _LATIN_WORDS
@@ -294,7 +296,7 @@ def _norm(s: str) -> str:
     return re.sub(r"\W+", " ", _plain(s)).strip().casefold()
 
 
-def _title_image(body: str, title: str) -> tuple[str | None, str | None]:
+def _title_image(body: str, title: str, only: bool = True) -> tuple[str | None, str | None]:
     """(file, caption) of the image captioned with this title, else of the
     article's only image that is not a plan."""
     norm = lambda s: re.sub(r"\W+", " ", s).strip().casefold()  # noqa: E731
@@ -302,8 +304,25 @@ def _title_image(body: str, title: str) -> tuple[str | None, str | None]:
     for f, cap in files:
         if cap and norm(cap) == norm(title):
             return f, cap
+    # »Ausschnitte: Apollo als Schutzherr der Wissenschaften« under the fresco
+    # »APOLLO ALS SCHUTZHERR DER WISSENSCHAFTEN UND KÜNSTE« (Polling Saal): the
+    # image is the painting's, but the caption is no title
+    detail = re.compile(r"^(?:Ausschnitte?|Details?)\b\s*:?\s*", re.IGNORECASE)
+    for f, cap in files:
+        core = norm(detail.sub("", cap)) if cap else ""
+        if len(core) >= 8 and (norm(title).startswith(core) or core.startswith(norm(title))):
+            return f, None
     files = [(f, cap) for f, cap in files if not _PLAN_RE.search(cap)]
-    return files[0] if len(files) == 1 else (None, None)
+    if len(files) == 1:
+        return files[0]
+    if not only:
+        return None, None  # several caps titles: no guessing by elimination
+    # several images, but only one carries a caption: that one is the painting's
+    captioned = [(f, cap) for f, cap in files if cap]
+    if len(captioned) == 1:
+        f, cap = captioned[0]
+        return f, None if detail.match(cap) else cap
+    return None, None
 
 
 _VIEW_RE = re.compile(
@@ -311,13 +330,29 @@ _VIEW_RE = re.compile(
     r"|Allansichtig|Zweiansichtig", re.IGNORECASE)
 
 
+# a Bible reference after an emblem lemma: »… casta generatio! Sap 4 v 1.«,
+# »… Frumento. Psalm. 64 v 14«, »… (Eccli 24,23)«
+_REF_TAIL_RE = re.compile(
+    r"[\s(]+(?:[1-5]\s*|[IV]{1,3}\.\s?)?[A-Z][a-z]{1,7}\.?\s*\d+\s*(?:v\.?|V:?|,|:|\s)\s*\d+[\w,.–\- ]*\)?\.?$")
+
+
 def _entry_title(rest: str) -> str | None:
     """Title of an entry from the text after its identifier."""
+    t = _entry_title_raw(rest)
+    if t:
+        cut = _REF_TAIL_RE.sub("", t).strip()
+        if cut != t and len(cut) >= 3:
+            t = cut.rstrip(" .;,")
+    return t
+
+
+def _entry_title_raw(rest: str) -> str | None:
     m = _BOLD_AFTER_HEAD_RE.match(rest)
     if m:
         return m.group(1)
     rest = re.sub(r"^\s*\(keine Abbildung\)\s*", "", rest).strip()
-    plain = _plain(rest)
+    # italics are print style, not part of the title: »<i>Domus aurea</i> – Kuppelbau«
+    plain = re.sub(r"</?i>|''", "", _plain(rest))
     if _VIEW_RE.match(plain):
         return None  # »Zentrale Untersicht; …« describes the view, not the subject
     # drop citations: »Geißelung Jesu (Mt 27,27 u. Par.)« -> »Geißelung Jesu«
@@ -336,8 +371,37 @@ def _entry_title(rest: str) -> str | None:
     if len(plain) <= 60 and not sentence(plain.rstrip(".")):
         # the subject, not its description: »Auge Gottes im Dreiecksnimbus, von
         # Puttoköpfchen umgeben« -> »Auge Gottes im Dreiecksnimbus«
+        # a state note in parentheses is no part of it: »Mariensymbole (schwer
+        # beschädigt, übermalt)« -> »Mariensymbole«
+        plain = re.sub(r"\s*\([^()]*,[^()]*\)", "", plain)
         return plain.split(", ", 1)[0].rstrip(":").strip()
     return None
+
+
+def _tidy_titel(titel: str) -> str:
+    """An automatic titel without the printed line breaks of an inscription
+    (»In / prin/cipio / erat« → »In principio erat«) and without a photo note
+    (»… (photographische Aufnahme vor der Restaurierung)«)."""
+    t = re.sub(r"(?<=[^\W\d])/(?=[^\W\d])", "", titel)
+    t = re.sub(r"\s+/\s+|(?<=[^\W\d])/\s+|\s+/(?=[^\W\d])", " ", t)
+    t = re.sub(r"\s*\([^()]*(?:Aufnahme|Foto|Photo|photograph|Zustand vor)[^()]*\)", "", t,
+               flags=re.IGNORECASE)
+    return t.strip() or titel
+
+
+_LIST_MEMBER_RE = re.compile(r"[A-Z]<sub>[\w]{1,3}</sub>\s+[A-ZÄÖÜ]")
+_MEMBER_NAME_RE = re.compile(
+    r"\s+([A-ZÄÖÜ][\w’'.\-]*(?: (?:[A-ZÄÖÜ][\w’'.\-]*|von|der|de|vom|im|am))*?)"
+    r"(?=\s*(?:[,;]|\s\(|\s–|\s+und\s|\.?$))")
+
+
+def _list_member_title(line: str, end: int) -> str | None:
+    """»A<sub>1</sub> Petrus, A<sub>2</sub> Paulus, …« in a group paragraph
+    (Prem, Reichling): the name after a member identifier is its title."""
+    if len(_LIST_MEMBER_RE.findall(line)) < 3:
+        return None
+    m = _MEMBER_NAME_RE.match(line[end:])
+    return m.group(1) if m and len(m.group(1)) <= 40 else None
 
 
 def _outside_markup(text: str):
@@ -448,6 +512,10 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
             _entry_title(re.sub(r"^\s*(?:zeigen|sind|enthalten)\s+", "", re.sub(
                 rf"^(?:(?:,|\s+und)\s*(?:{_HEAD_IDENT}|\d{{1,2}}–\d{{1,2}}))+", "", lines[li][end:])))
             if prio == 0 else None, body)
+        if not titel and prio == 1:
+            titel = _list_member_title(lines[li], end)
+        if titel and not old_titel(ident):
+            titel = _tidy_titel(titel)
         if not bild and titel:
             # caption printed without identifier: »Antoniuswunder« under entry A
             bild = next((f for f, c in _captioned_files(body)
@@ -460,12 +528,14 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
     # »HULDIGUNG DER ERDTEILE« + W<sub>1–5</sub>)
     if True:
         seen = set()
+        n_titles = len({m[1] for li, line in enumerate(lines)
+                        if info[li][1] and not info[li][0] and (m := _TITLE_HEAD_RE.match(line))})
         for li, line in enumerate(lines):
             skip, paint = info[li]
             m = _TITLE_HEAD_RE.match(line) if paint and not skip else None
             if m and m[1] not in seen:
                 seen.add(m[1])
-                bild, cap = _title_image(body, m[1])
+                bild, cap = _title_image(body, m[1], n_titles == 1)
                 if (has_ident_heads and not (cap and _norm(cap) == _norm(m[1]))
                         and ("Deckenbild", m[1]) not in kept):  # an earlier run's stays
                     # an article with identifier entries: a bold caps title is a
@@ -474,7 +544,7 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
                     # (Ursulinenkloster »DER RATSCHLUSS DER ERLÖSUNG«)
                     continue
                 bild = bild or old_bild(m[1])
-                rep = "'''" + _sd(m[1], "Deckenbild", old_titel(m[1]) or cap or decaps(m[1], body), bild,
+                rep = "'''" + _sd(m[1], "Deckenbild", old_titel(m[1]) or cap or ((d := decaps(m[1], body)) and _tidy_titel(d)), bild,
                                   qid("Deckenbild", m[1]), ref("Deckenbild", m[1])) + "'''"
                 wraps.setdefault(li, []).append((0, m.end(), rep))
 
@@ -489,7 +559,8 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
         if info[li][1] or li and any(re.match(r"^==", x) for x in lines[:li]):
             break  # first paragraph is already inside a section: no lead
         # up to the first , ; or ( : »Törringkapelle (auch Jäger-, …)« -> »Törringkapelle«
-        m = re.match(r"^([^,;(]{3,160}?)(?=\s*[,;(]|\s*$)", line)
+        # (a colon too: »Kapelle: Gemeinde Ammerhöfe«, St. Leonhard)
+        m = re.match(r"^([^,;:(]{3,160}?)(?=\s*[,;:(]|\s*$)", line)
         if m:
             name = m.group(1).rstrip()
             wraps.setdefault(li, []).append(

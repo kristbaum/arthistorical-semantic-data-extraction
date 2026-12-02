@@ -1,0 +1,75 @@
+{{Artikel
+|Band=1
+|Chunk=10
+|Chunkseite=12
+|Originalseitenvon=470
+|Originalseitenbis=471
+|Lemma=Prem, Pfarrkirche St. Michael
+|Meta=
+|Typ=Sakral
+|Ort=Prem
+|davor=Polling, ehem. Augustiner-Chorherrenstift, Saal
+|danach=Raisting, Pfarrkirche St. Remigius
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=tynw6z7s}}, Diözese Augsburg; z. Z. der Ausmalung dem Prämonstratenserchorherrenstift Steingaden inkorporiert, Herrschaft Steingaden
+
+'''Patrozinium:''' St. Michael, z. Z. der Ausmalung Unsere Liebe Frau
+
+'''Zum Bauwerk:''' Die ursprünglich gotische Anlage wurde 1754–56 umgebaut und ausgestattet. – Dreiachsiger {{Entität|Saalbau|rolle=Raum|id=uahdt1k9}} und eingezogener {{Entität|{{Abk|AR}}|rolle=Raum|id=c4wsgga8}} mit 3/8-Schluß; im W Empore
+
+'''Auftraggeber:''' Abt {{Entität|Marian Mayr|rolle=Auftraggeber|id=bsdumis2}} von Steingaden (1745–72) Kloster- und Abtswappen am Chorbogen. Der amtierende Pfarrvikar war Pater {{Entität|Friedrich Kurz|rolle=Person|id=i5cjkv21}}.
+
+'''Autor und Entstehungszeit:''' Nach den Kirchenrechnungen des Pfarrarchivs erhielt 1756 {{Entität|Bernhard Ramis|rolle=Maler|id=f7jflxm1}} für »fresco Malen« der Kirche in Langhaus und Chor 308 {{Abk|fl.}} (Hofmann 1951). Bernhard Ramis, Maler in Kaufbeuren, später in Steingaden und Bernbeuren, starb 1764 in Auerbergdorf.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A Flachtonne mit Stichkappen, B Stichkappentonne nach O abgemuldet
+
+'''Rahmen:''' A und B imitierter Stuckprofilrahmen, A<sub>1–8</sub>, B<sub>1–4</sub> gemalte Rocaillekartuschen
+
+'''Technik:''' A Fresko, B Öl; A, B polychrom, A<sub>1–8</sub> Grisaillen auf Ockergrund, B<sub>1–4</sub> monochrom braun auf Karmingrund
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 7,30 m || 6,10 × 4,60
+|-
+| B || 8,10 m || 2,90 × 2,70
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' In der Kirche wurden 1819, 1840, 1898, 1921, im {{Abk|AR}} 1949 und im {{Abk|LHs}} 1955 Restaurierungen durchgeführt. Anläßlich der Renovierung von 1898 wurden die Fresken in Leimfarbe übermalt und durch Umrahmungen ergänzt. A wurde 1955 durch J. Lang von einer noch früheren Ölübermalung aus der Mitte des 19. Jh. (1840?) befreit; die originale Freskosubstanz ist einigermaßen erhalten. B trägt die völlig deckende Ölübermalung. Es ist fraglich, inwieweit die Komposition in B noch aus dem 18. Jh. stammt (keine Abbildung). A<sub>1–8</sub> und B<sub>1–4</sub> sind in ihrer originalen Substanz schwer beeinträchtigt: Die Farbgebung ist grundlegend verändert; A<sub>1–8</sub> waren ehemals monochrom grau-blau, B<sub>1–4</sub> monochrom karmin-rosa. Die Ornamentformen sowie die ikonographisch unkorrekt wiedergegebenen Figuren der Kartuschen wirken neobarock (keine Abbildungen). Beim Orgeleinbau vor 1898 wurde der westliche Teil des {{Abk|LHs}}-Gewölbes mit vier Kartuschen entfernt und durch eine Flachdecke ersetzt. Dem Apostelzyklus im {{Abk|LHs}} fehlen daher die Darstellungen von vier Aposteln.
+
+[[File:Band01_chunk010_p011_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Krönung Mariens|bild=Band01_chunk010_p011_img002.jpg|id=wdve2stg}} '''KRÖNUNG MARIENS''' Das annähernd längsovale Fresko zeigt eine reine Himmels- und Wolkenszenerie. Die streng symmetrische Komposition ist konzentrisch um die Gestalt Mariens als deren formaler und inhaltlicher Mittelpunkt angeordnet. Maria kniet in demütiger Haltung auf der von der Mondsichel umklammerten Weltkugel und wird von Engeln in einen Hermelinmantel – Zeichen ihrer Königswürde – eingehüllt. Weitere Engel und Putti auf Wolken umringen sie, Tugendsymbole, einen Kranz von Rosen und eine Lilie haltend. Ihr zu Häupten schwebt die Hl. Dreifaltigkeit, formal in ein Dreieck einbeschrieben, das durch den Dreiecknimbus, der die Geistestaube umgibt, sinnvoll unterstrichen wird. Gottvater und Christus – in Haltung und Gewanddraperie von geradezu spiegelbildlicher Symmetrie – halten die sternenumringte Krone über Maria. Maria, Krone und Geistestaube bilden das helle Zentrum des Freskos.
+
+Verkürzung und Untersichten sind sparsam gehandhabt, doch ist die Darstellung in drei räumliche Schichten gegliedert, durch welche Höhenillusion angestrebt wird: durch die am westlichen und östlichen Bildrand repoussoirhaft in die Himmelsszenerie einführende Dunkelzone in Form von zwei Wolkenkissen, auf denen ein weihrauchfaßschwingender und zwei posaunenblasende Engel (Inschrift: Ave / Regina / Caelorum) sitzen. Zwischen der östlichen Repoussoirzone und der flächig aufgegliederten Darstellung der Marienkrönung erblickt man musizierende Engel, die in ganz kleinem Maßstab und farblich mit den Wolkenformationen verschmelzend wiedergegeben und dadurch illusionistisch in eine weitere Ferne gerückt sind als der Mittelgrund.
+
+Durch die schwebenden Bewegungen der Figuren, die weitausgebreiteten Flügel der Engel, die aufgebauschten Gewänder, besonders aber durch die Gesamthelligkeit des Freskos wird eine luftige »himmlische« Atmosphäre erreicht. Auf gelblich-rosa Grundton sind zarte gelb-grüne, rosa-gelbe, hellblaue und zartrosa Farben gesetzt.
+
+[[File:Band01_chunk010_p011_img002.jpg|thumb|A Krönung Mariens]]
+
+{{Entität|B|rolle=Deckenbild|titel=St. Michael|id=aqha6wgd}} '''ST. MICHAEL''' In der Mitte des querovalen Freskos steht im Harnisch der Erzengel unter dem Dreifaltigkeitssymbol, begleitet von zwei anbetenden Engeln. Auf dem Schild die Inschrift: Quis / ut / Deus!, auf dem von Putti gehaltenen Schriftband: Michael et angelis ejus. Apoc: (= {{Abk|Apoc}} 12,7). (Keine Abbildung)
+
+{{Entität|A<sub>1–8</sub>|rolle=Deckenbild|titel=Apostel|id=mpc6slem}} '''APOSTEL''' {{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Petrus|id=q984f6h7}} Petrus, {{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Paulus|id=git4noa7}} Paulus, {{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Andreas|id=pdnzaiz4}} Andreas, {{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Jakobus Major|id=i0eselsm}} Jakobus Major, {{Entität|A<sub>5</sub>|rolle=Deckenbild|titel=Thomas|id=rouamg2b}} Thomas, {{Entität|A<sub>6</sub>|rolle=Deckenbild|titel=Johannes|id=o127d4ry}} Johannes, {{Entität|A<sub>7</sub>|rolle=Deckenbild|titel=Jakobus Minor|id=x2ita4d1}} Jakobus Minor, {{Entität|A<sub>8</sub>|rolle=Deckenbild|titel=Philippus|id=cptd3ak9}} Philippus (keine Abbildungen)
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Kirchenväter|id=s5v19dan}} '''KIRCHENVÄTER''' {{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Gregor|id=ti7m9nk5}} Gregor, {{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Ambrosius|id=wgk05s2y}} Ambrosius, {{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Hieronymus|id=ip2kyv7j}} Hieronymus, {{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Augustinus|id=wytzmmgb}} Augustinus (keine Abbildungen)
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 33.
+
+* Hofmann, Sigfrid, Kurze Beiträge zur Geschichte des Landkreises Schongau: Prem, in: Lech- und Ammerrain 2, Februar 1951, S. 3.
+
+* –, Der Landkreis Schongau, München 1959, S. 78.
+
+* Fried, Pankraz und Sebastian Hiereth, Die Landgerichte Landsberg und Schongau (Historischer Atlas von Bayern Bd 22/23), München 1971, S. 249.

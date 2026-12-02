@@ -1,0 +1,102 @@
+{{Artikel
+|Band=1
+|Chunk=10
+|Chunkseite=3
+|Originalseitenvon=451
+|Originalseitenbis=455
+|Lemma=Polling, ehem. Augustiner-Chorherrenstift, Reliquienkapelle
+|Meta=
+|Typ=Sakral
+|Ort=Polling
+|davor=Polling, ehem. Augustiner-Chorherrenstift, Stiftkirche
+|danach=Polling, ehem. Augustiner-Chorherrenstift, Prälatenkapelle
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Ehem. Reliquienkapelle der Stiftskirche|rolle=Bauwerk|id=z25irj6e}}, sog. Achbergkapelle, heutige Sakristei
+
+'''Patrozinium:''' Mariä Verkündigung
+
+'''Zum Bauwerk:''' Der Raum wurde bei der Vergrößerung der Stiftskirche (ab 1621) im O an das um vier Kapellen erweiterte südliche Seitenschiff angebaut und unter Propst {{Entität|Claudius Plank|rolle=Person|id=ok4feqol}} 1672 als Heiltumskapelle eingerichtet; Neuausstattung 1764. Rechteckiger, annähernd quadratischer Raum; vier auf einem Mittelpfeiler und Wandpfeilern ruhende Kreuzgewölbe.
+
+'''Auftraggeber:''' Propst {{Entität|Franz Töpsl|rolle=Auftraggeber|id=mlsc5w4i}} von Polling (1744–96), dessen Wappen sich über einem Reliquienschrein befindet.
+
+'''Autor und Entstehungszeit:''' Signatur in B Baader pinxit / anno: 1764. Die Rechnungen von der Neuausstattung der Reliquien- oder Achbergkapelle liegen jetzt im Pfarrarchiv Walleshausen, wohin sie {{Entität|Johann Nepomuk Daisenberger|rolle=Person|id=xlcwojip}}, der letzte Propst von Polling, später Pfarrer in Walleshausen, brachte. Unter dem Jahr 1766/67 ist zu finden: »Herrn Johann Baptist Baader für Ausmalung der Kapellen nebst verschiedener anderer Arbeit mit Einschluß des douceurs 600 fl.« (zitiert nach Hofmann). Daisenberger erwähnt die Ausschmückung der Kapelle durch {{Entität|Baader|rolle=Maler|id=pz77ly5j}} und {{Entität|Zöpf|rolle=Stuckateur|id=ova4udbm}} in seinem »Monumentum gratitudinis« (S. 16).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' verschliffene Kreuzgratgewölbe ohne Gurtbögen
+
+'''Rahmen:''' A, B, C, D Stuckprofil, durch Rocailleornamente unterbrochen; A<sub>1–2</sub>, B<sub>1–2</sub>, C<sub>1–2</sub>, D<sub>1–2</sub> Rocaillekartuschen
+
+'''Technik:''' Öl auf Putz; A, B, C, D polychrom; A<sub>1–2</sub>, C<sub>1–2</sub> monochrom blau-grün; B<sub>1–2</sub> monochrom ocker-braun; D<sub>1–2</sub> monochrom rot-ocker
+
+'''Maße:''' A, B, C, D Höhe 4,20 m; 2,30 × 3,00
+
+'''Erhaltungszustand und Restaurierungen:''' 1922 Entfeuchtung der Kapelle, 1942–44 Renovierung. In allen Deckenbildern Risse und zahlreiche Fehlstellen; die Bilder sind farblich sehr schlecht erhalten.
+
+[[File:Band01_chunk010_p001_img002.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Mariä Verkündigung|bild=Band01_chunk010_p002_img001.jpg|id=hyamqsj7}} '''MARIÄ VERKÜNDIGUNG''' ({{Abk|Lc}} 1,26 ff.) Der Betrachterstandpunkt liegt wie bei allen vier Hauptbildern unter dem oberen Bildrand. Durch ziemlich starke Untersicht und Verkürzungen sowie durch eine Himmelsglorie, in der die Hl.-Geist-Taube erscheint, wird eine gewisse Höhenillusion erzeugt. Der Bildraum selbst ist seicht, durch Wolken und diffusen Hintergrund verunklärt.
+
+Auf einem steinernen Stufenunterbau ein Betstuhl, an dem Maria kniet; vom Hl. Geist geht ein Strahl aus und fällt auf sie. Ihr gegenüber kniet der Verkündigungsengel auf einer weißen Wolke, die Lilie in Händen. Überall in den Wolken, die in den Raum eindringen, und auf den Stufen sind Putti wiedergegeben.
+
+Dichte Raumatmosphäre und intime Stimmung machen den Reiz des Bildes aus. Bei aller preziösen Rokokohaltung zeigt sich besonders in der Figur der Maria doch auch individuelles Sentiment, das aber ein Reiz an der Oberfläche bleibt. (Siehe dazu auch Simon: die rokokohafte Andachtsbildform der Pollinger Bilder.)
+
+Durch die Technik bedingt ist die ziemlich dunkle und kompakte Farbigkeit der Bilder, die nicht so sehr als Teil der Deckendekoration wie als Bilder für sich wirken; der Stuck rahmt sie. Die Bilder dominieren.
+
+[[File:Band01_chunk010_p002_img001.jpg|thumb|A Mariä Verkündigung]]
+
+{{Entität|B|rolle=Deckenbild|titel=Heimsuchung|bild=Band01_chunk010_p002_img002.jpg|id=i6d741t5}} '''HEIMSUCHUNG''' ({{Abk|Lc}} 1,39 ff.) Eine prunkvolle Architektur, die Andeutung einer Säulenhalle – mit Balustrade und Zierobelisk als oberen Abschluß, mit geschwungenen Stufen und reicher Marmorbrüstung -, steht schräg zur Bildfläche und schafft damit Tiefenräumlichkeit. Weinranken und Trauben schlingen sich um Säule und Sockel; auf der Brüstung steht eine steinerne Vase mit Blumen. Starke Untersicht besonders in der Architektur. Der Tiefenraum wird durch die von links eindringenden Wolken verunklärt; dadurch wird die Darstellung wieder in die Fläche gedrängt. Auf den Stufen links steht Maria, Elisabeth ist ihr zu Füßen gesunken und umarmt sie. Maria gleicht in Haltung und Gebärde auffällig der triumphierenden Judith von Erpfting (s. {{Abk|LKr.}} Landsberg), wie A. Simon hervorhebt.
+
+Aus der Säulenhalle heraus beobachtet Zacharias das Geschehen. Auf einer lichten Wolke schweben zwei Engel, einer spielt auf der Laute; ein Putto hält ein Notenblatt Mag-nifi-cat ({{Abk|Lc}} 1,46).
+
+Die Hintergrundsfarbigkeit ist ziemlich einheitlich und tonig: ein warmes Grau in der Architektur, Grau bis Licht Ocker in den Wolken. Davor erscheinen als starke Buntfarben Rot und Blau, zueinander in Spannung gesetzt einmal im Kleid der Maria, zum anderen rechts oben im Blau des Himmels und im Rot des schweren Vorhangs.
+
+[[File:Band01_chunk010_p002_img002.jpg|thumb|B Heimsuchung]]
+
+{{Entität|C|rolle=Deckenbild|titel=Anbetung der Hirten|bild=Band01_chunk010_p002_img003.jpg|id=ex12qjb8}} '''ANBETUNG DER HIRTEN''' ({{Abk|Lc}} 2,15 ff.) Das Deckenbild gibt Einblick in das Innere einer niedrigen, gewölbten Säulen- und Pfeilerarchitektur, die den Charakter einer Grotte hat. Sie ist in starker Untersicht gegeben. Der Fluchtpunkt der Horizontalen liegt etwa am unteren Bildrand. Nach hinten ist die Architektur durch eine Apsis abgeschlossen. Das Gewölbe darüber fehlt, der Himmel wird sichtbar, und Putto-Engel dringen in den Raum ein; sie halten ein Schriftband GLORIA IN EXCELSIS DEO ET IN TERRA PAX. ({{Abk|Lc}} 2,14). Maria, im Zentrum des Bildes, sitzt an der Krippe, sie reicht dem Kind einen Apfel und ein Kreuzchen, Symbole der Erlösung. Links Joseph, eine Kerze hochhaltend (ein Motiv, das auf die Revelationes der Birgitta von Schweden zurückgeht). Hirten, beladen mit Geschenken, umdrängen die Heilige Familie. Das dargebrachte Lamm alludiert den Erlöser. (Der Fuß eines Hirten rechts ragt – vollplastisch – über den Rahmen.) Die warme Tonigkeit der Farben, das Kerzenlicht und die schmalen Stücke des nächtlichen Himmels zu beiden Seiten der Architektur geben dem Bild eine abgeschlossene und friedliche Stimmung. Einzig Maria und das Kind haben kühle, helle Farben von starker Leuchtkraft.
+
+[[File:Band01_chunk010_p002_img003.jpg|thumb|C Anbetung der Hirten]]
+
+{{Entität|D|rolle=Deckenbild|titel=Flucht nach Ägypten|bild=Band01_chunk010_p002_img004.jpg|id=i6as15im}} '''FLUCHT NACH ÄGYPTEN''' ({{Abk|Mt}} 2,13 ff.) In wilder Landschaft mit Bäumen, Schilf, einem Wasserfall und einem Holzsteg ist die Heilige Familie dargestellt, von einem Engel und einem Putto begleitet. Doch bildet die Landschaft, in jäher Untersicht gegeben, keinen festen und erfaßbaren Bildraum und keine zusammenhängende Bodenfläche. Schräg ragt der Holzsteg nach oben; der Esel, von Joseph geführt, ist in den morschen Planken eingebrochen. Dieses ausschmückende, erzählerische Motiv vergegenwärtigt die biblische Handlung. Warme, tonige Farben beherrschen das Bild. Kühle und helle Farben sind auf die Gruppe der Maria mit dem Kind und der Engel beschränkt.
+
+[[File:Band01_chunk010_p002_img004.jpg|thumb|D Flucht nach Ägypten]]
+
+'''MARIENEMBLEME''' Die vier Deckengemälde sind jeweils von zwei Emblemen in Rocaillekartuschen begleitet. Diese sind exegetisch auf das Hauptbild bezogen.
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Nulla hic munera desunt|bild=Band01_chunk010_p003_img001.jpg|id=thxwbtj3}} '''NULLA HIC MUNERA DESUNT.''' – Aus einem Füllhorn fallen die Abzeichen weltlicher und geistlicher Würden und Ehren: Krone, Papstkreuz, Kardinalshut, Mitra, Tiara, Zepter. Das Bild bezieht sich auf die Gnadenfülle Mariä; {{Abk|Picinelli}} beschreibt es: »Rectius tamen de Maria Virgine id intellexeris, quam SS. Trinitas per Angelum salutavit gratia plenam« ({{Abk|Picinelli}}, s. v. cornu, {{Abk|Lib.}} 25, Nr. 19; ähnlich s.v. cornu-copiae, {{Abk|Lib.}} 3, Nr. 34).
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Foecunda ex alto|bild=Band01_chunk010_p003_img002.jpg|id=jwubc1y9}} '''FOECUNDA EX ALTO.''' – Perle in einer Muschel. Die Perlmuschel ist ein häufiges Emblem für die durch die Empfängnis unbefleckte Jungfrauschaft Mariens: »Concha non aliunde, nisi pretiosis humoribus, e coelo distillantibus, impraegnatur. Unde Lucarini lemma; FOECUNDA EX ALTO. Mariam Virginem, ab Angelo salutatam, hac icone adumbrabis« ({{Abk|Picinelli}}, s. v. conchylium, {{Abk|Lib.}} 6, Nr. 75). Der Bezug beider Embleme auf das Thema des Hauptbildes ist evident.
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Vitis fructificans|bild=Band01_chunk010_p003_img003.jpg|id=o6j4if0y}} '''VITIS FRUCTIFICANS.''' – Ein Weinstock. Das Lemma nennt – regelwidrig – bereits den Bildgegenstand. Der fruchtbare Weinstock kann als Bild für Maria gravida stehen und hat damit Bezug auf das Thema der Heimsuchung.
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Onustior humilior|bild=Band01_chunk010_p003_img004.jpg|id=q73g0uit}} '''ONUSTIOR HUMILIOR.''' – Ein Baum mit Früchten. {{Abk|Picinelli}} beschreibt: »D. Archangelus Conter eandem arborem symboli loco expressit, quae frugum suarum pondere onusta, ramos versus terram deprimebat; cum lemmate, ONUSTIOR, HUMILIOR. Quod apographum autographo, idipsum Mariae Virgini haec imago praestat; quippe quae gravida, ac Deo plena, ad Elisabethae domun invisit, eiusque obsequiis humillime se addixit.« ({{Abk|Picinelli}}, s. v. arbor, {{Abk|Lib.}} 9, Nr. 74.)
+
+{{Entität|C<sub>1</sub>|rolle=Deckenbild|titel=Nuntia pacis|bild=Band01_chunk010_p003_img005.jpg|id=oli0lbai}} '''NUNTIA PACIS.''' – Die Arche Noe, die auf einem Fels gelandet ist ({{Abk|Gen}} 8,4), darüber der Regenbogen, das Zeichen des göttlichen Bundes ({{Abk|Gen}} 9,12–17) und die Taube mit dem Ölzweig im Schnabel ({{Abk|Gen}} 8,11). Das Emblem zeigt drei verschiedene biblische Bildmotive, die dem Sintflutbericht entstammen. Diese Motive werden in der religiösen Emblematik vielfach – meist mariologisch – verwandt. {{Abk|Picinelli}} ({{Abk|Lib.}} 4, Nr. 262, s. v. columba) führt das Bild der Taube als Emblem für »Christus resurgens« und »Maria V. protectio« an: »Columba, olivae ramum rostro sustinens, ad illam diluvii columbam alludit; cum lemmate DIVINAE NUNTIA PACIS... Servatorem nostrum hoc columbae hieroglyphico insinuaris existimat, qui superata corporis sui morte, caenaculum ingressus, Discipulis suavissimae pacis nuntium tulit... Etiam Maria Virgo, columba purissima, miseros peccatores suis precibus in libertatem et pacem apud Deum restituit.« Den Regenbogen bringt {{Abk|Picinelli}} als Icon, ebenfalls mit ganz entsprechendem Lemma verbunden: »SERENITATIS NUNCIA«, für die »incarnatio verbi Dei« ({{Abk|Lib.}} 2, Nr. 254, s.v. iris). Die Arche Noe ist als symbolisches Bild Mariens in der Emblematik sehr verbreitet (bei {{Abk|Picinelli}} vgl. {{Abk|Lib.}} 20, Nr. 14 u. 16, s. v. arca Noe). Das Lemma des Pollinger Emblems knüpft offensichtlich an die von den Engeln verkündete Frohbotschaft (Inschrift in C nach {{Abk|Lc}} 2,14) an. Das Emblem bezieht sich auf die in C dargestellte Menschwerdung Jesu und hebt Maria als die jungfräuliche Mutter Jesu hervor – auf sie kann jedes Bildmotiv und ebenso das Lemma bezogen werden. Das Emblem spielt auf Christus, den Erlöser, und Maria, die Miterlöserin an – alle drei alttestamentlichen Motive deuten typologisch auf die göttliche Erlösung des Menschen hin. Das Emblem verbindet sich hierbei sinngemäß mit den biblisch-symbolischen Erlösungshinweisen in der Darstellung C.
+
+{{Entität|C<sub>2</sub>|rolle=Deckenbild|titel=Omnibus ortus|bild=Band01_chunk010_p003_img006.jpg|id=nfj4f52f}} '''OMNIBUS ORTUS.''' – Über dem Erdkreis aufgehende Sonne. Die aufgehende Sonne ist ein geläufiges Bild für die Geburt Christi ({{Abk|Picinelli}}, s. v. sol, {{Abk|Lib.}} 1, Nr. 84).
+
+{{Entität|D<sub>1</sub>|rolle=Deckenbild|titel=De cubilibus leonum|bild=Band01_chunk010_p003_img007.jpg|id=chl3uc5z}} '''DE CUBILIBUS LEONUM.''' – Ein Hirsch flieht, von zwei Löwen verfolgt. Das Bild ist in einem direkten Vergleich auf die Flucht nach Ägypten bezogen.
+
+{{Entität|D<sub>2</sub>|rolle=Deckenbild|titel=Recipit et tuetur|bild=Band01_chunk010_p003_img008.jpg|id=zt9v3dqy}} '''RECIPIT ET TUETUR.''' – Ein Adler kreist über einer Henne, welche die Küken unter ihre Fittiche sammelt. Das Emblem ist üblich für Maria als auxiliatrix et protectrix ({{Abk|Picinelli}}, s. v. gallina, {{Abk|Lib.}} 4, Nr. 363), hier sinngemäß für den bei seiner Mutter geborgenen Jesusknaben auf der Flucht.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk010_p003_img001.jpg|A<sub>1</sub>
+File:Band01_chunk010_p003_img002.jpg|A<sub>2</sub>
+File:Band01_chunk010_p003_img003.jpg|B<sub>1</sub>
+File:Band01_chunk010_p003_img004.jpg|B<sub>2</sub>
+File:Band01_chunk010_p003_img005.jpg|C<sub>1</sub>
+File:Band01_chunk010_p003_img006.jpg|C<sub>2</sub>
+File:Band01_chunk010_p003_img007.jpg|D<sub>1</sub>
+File:Band01_chunk010_p003_img008.jpg|D<sub>2</sub>
+</gallery>
+
+»Die Häufung exegetischer Embleme ist zumal bei marianischer Thematik verbreitet; hier bestand die Tendenz, die exegetischen Embleme auch untereinander stärker in Verbindung zu bringen, so daß man bisweilen fast von einem Emblem-Programm sprechen könnte (so etwa Polling, Reliquienkapelle)« (William S. Heckscher und Karl August Wirth, s. v. Emblem, Emblembuch, in: {{Abk|RDK}}, Bd 5, Sp. 203).
+
+Literatur siehe S. 469

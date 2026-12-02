@@ -206,6 +206,28 @@ def cmd_done(target: Path, src: Path) -> int:
     return 0
 
 
+def cmd_add(target: Path, src: Path, entries: list[str]) -> int:
+    """Append report entries to a part — before the done stamp if the article
+    is already done (a late fix, a hint from another agent), so the stamp
+    stays the last line."""
+    band, lemma = band_lemma(src)
+    part = part_path(target, band, lemma)
+    if not part.exists():
+        print(f"[ERROR] {part} does not exist — run `report.py start` first")
+        return 1
+    text = part.read_text(encoding="utf-8")
+    lines = [e if e.startswith("- ") else f"- {e}" for e in entries if e.strip()]
+    m = DONE_RE.search(text)
+    if m:
+        head = text[:m.start()].rstrip("\n")
+        text = head + "\n" + "\n".join(lines) + "\n" + text[m.start():]
+    else:
+        text = text.rstrip("\n") + "\n" + "\n".join(lines) + "\n"
+    part.write_text(text, encoding="utf-8")
+    print(f"[ADDED] {len(lines)} entr{'y' if len(lines) == 1 else 'ies'} to {band} / {lemma}")
+    return 0
+
+
 # ------------------------------------------------------------------------- status
 
 def article_status(target: Path, band: str | None = None):
@@ -467,6 +489,10 @@ def main() -> int:
         p.add_argument("src", type=Path, help="data/formatted/{Band}/{Lemma}.wiki")
         if name == "start":
             p.add_argument("--redo", action="store_true")
+    p = sub.add_parser("add", help="append entries (before the done stamp, if any)")
+    p.add_argument("target", type=Path)
+    p.add_argument("src", type=Path, help="data/formatted/{Band}/{Lemma}.wiki")
+    p.add_argument("entries", nargs="+", help="»TAG pNNN: …« — one argument per entry")
     p = sub.add_parser("status")
     p.add_argument("target", type=Path)
     p.add_argument("--band")
@@ -480,6 +506,8 @@ def main() -> int:
         return cmd_start(args.target, args.src, args.redo)
     if args.cmd == "done":
         return cmd_done(args.target, args.src)
+    if args.cmd == "add":
+        return cmd_add(args.target, args.src, args.entries)
     if args.cmd == "status":
         return cmd_status(args.target, args.band)
     if args.cmd == "build":

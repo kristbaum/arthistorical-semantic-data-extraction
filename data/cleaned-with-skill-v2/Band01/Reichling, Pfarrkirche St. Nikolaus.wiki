@@ -1,0 +1,96 @@
+{{Artikel
+|Band=1
+|Chunk=5
+|Chunkseite=1
+|Originalseitenvon=199
+|Originalseitenbis=201
+|Lemma=Reichling, Pfarrkirche St. Nikolaus
+|Meta=
+|Typ=Sakral
+|Ort=Reichling
+|davor=Prittriching, Pfarrkirche St. Peter und Paul
+|danach=Reisch, Filialkirche Mariä Himmelfahrt
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=y0p9wesk}}, Diözese Augsburg; bis 1806 Stift Bernried inkorporiert, Landgericht Rauhenlechsberg, das 1803 mit dem Landgericht Schongau vereinigt wurde
+
+'''Patrozinium:''' St. Nikolaus
+
+'''Zum Bauwerk:''' Neubau 1779/80 durch {{Entität|Franz Anton Kirchgrabner|rolle=Baumeister|id=t41eb8hj}} (Neu). – Fünfjochiger pilastergeschmückter {{Entität|Gemeinderaum|rolle=Raum|id=co6k4uc7}}, dessen 3. und 4. Joch durch Erweiterung mittels Kapellen einen querschiffartigen Charakter erhalten. Zweijochiger, eingezogener {{Entität|{{Abk|AR}}|rolle=Raum|id=t19oebl1}} mit segmentbogenförmigem Abschluß; im W Empore.
+
+'''Auftraggeber:''' {{Entität|Wilhelm Fischhaber|rolle=Auftraggeber|id=dv7tqyaq}}, Chorherr von Bernried und Pfarrvikar in Reichling (1791–1806).
+
+'''Autor und Entstehungszeit:''' Signatur in B über dem nordwestlichen Rahmen: Seb. Jaud / inv. 1803.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A Tonnengewölbe, B querelliptische Flachkuppel, C flache Pendentifkuppel
+
+'''Rahmen:''' A, B, C ornamentierte Stuckprofilrahmen, B<sub>1–4</sub>, C<sub>1–4</sub> Rocaillekartuschen
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 11,20 m || ∅ 1,60
+|-
+| B || 11,20 m || 5,90 × 9,50
+|-
+| C || 9,90 m || ∅ 5,20
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1882 Übermalung der Fresken in Öl. Freilegung 1924/25 durch J. Huwyler, der die vier Kirchenlehrer in den Kartuschen B<sub>1–4</sub> und die Emporenbilder neu malte. Erhaltungszustand sehr schlecht, Abblätterungen, Risse, starke Schimmelbildung. In C sind die Figuren erneuert und teilweise falsch wiedergegeben. C<sub>1–4</sub> übermalt.
+
+[[File:Band01_chunk004_p025_img003.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=David psallens|bild=Band01_chunk005_p001_img001.jpg|id=g3cem3cr}} '''DAVID PSALLENS''' König David sitzt Harfe spielend am Erdboden. Die großflächig, ohne Untersichten gemalte Figur füllt nahezu das ganze Bildfeld aus. Basis am W-Rand.
+
+[[File:Band01_chunk005_p001_img001.jpg|thumb|A David psallens]]
+
+{{Entität|B|rolle=Deckenbild|titel=St. Leonhard Patron von Reichling|bild=Band01_chunk005_p001_img002.jpg|id=ofs5egdv}} '''ST. LEONHARD PATRON VON REICHLING''' Das querovale Hauptfresko nimmt die volle Breite des Gemeinderaumes ein und entspricht der zentralisierenden Tendenz der architektonischen Grundform. Das Bild steht zwar noch in der Tradition der barocken Deckenmalerei, zeigt jedoch gleichzeitig die Auflösung der illusionistischen Großmalerei. Das System eines durchgehenden Landschaftspanoramas mit einer darüber sich öffnenden Himmelsglorie ist hier zu vier völlig voneinander isolierten, tafelbildmäßig aufgefaßten Szenen verändert worden.
+
+Die drei irdischen Szenen stehen im rechten Winkel zueinander, ohne aufeinander oder auf die umlaufende Rahmung Bezug zu nehmen. Die Himmelsglorie schwebt isoliert, ohne Beziehung zu den irdischen Figuren, in der Mitte des Freskos in einem ovalen Wolkenrahmen. Es fehlen jeglicher gemeinsamer Fluchtpunkt, Verkürzungen, Untersichten, sowie Verkleinerung der Figuren und Aufhellung der Farbe nach oben zu.
+
+Dargestellt ist die in der Glorie thronende Dreifaltigkeit, vor der der hl. Leonhard kniet. Er bittet für die darunter dargestellte Pfarrei von Reichling: über dem östlichen Rahmen die auf einem Hügel errichtete Ortschaft Reichling mit der Pfarrkirche. (Eine zweite Kirche, dem hl. Leonhard geweiht, war 1779 zusammen mit der alten Pfarrkirche abgerissen und durch den Neubau ersetzt worden.) Südlich steht ein Bauer inmitten seines Viehs, Lämmer, Rinder, Pferd und Hund (Anspielung auf eine Viehseuche in Reichling vor 1800).
+
+Im nördlichen Teil des Freskos erscheinen hinter einem Erdwall Männer und Frauen in zeitgenössischer ländlicher Tracht, der Pfarrer in ihrer Mitte. In ihrer systematischen Aufreihung und der steifen Gebetshaltung wirken sie wie Stifterbildnisse in Halbfigur; nur der auf dem Erdwall kniende Pfarrer ist in voller Statur porträtiert und dadurch als Anführer hervorgehoben. Es handelt sich um den Bernrieder Chorherrn Wilhelm Fischhaber, der auch nach der Säkularisation in Reichling blieb, wo er 1814 starb. Mit ihm und den daneben dargestellten Porträtfiguren sind die Stifter und Wohltäter der Innenausstattung von 1803 abgebildet. Ihrer Initiative war es auch zu verdanken, daß Fischhaber der Pfarrei, die 1800 säkularisiert werden sollte, bis zum Jahre 1806 vorstand, was die gemeinsame Porträtierung mitveranlaßt haben dürfte.
+
+[[File:Band01_chunk005_p001_img002.jpg|thumb|B St. Leonhard Patron von Reichling mit B<sub>1–4</sub> Kirchenlehrer]]
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Kirchenlehrer|bild=Band01_chunk005_p001_img002.jpg|id=qccqcooy}} '''KIRCHENLEHRER''' {{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Gregor|bild=Band01_chunk005_p001_img002.jpg|id=kj569mnc}} Gregor, {{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Augustinus|bild=Band01_chunk005_p001_img002.jpg|id=q5738t3p}} Augustinus, {{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Ambrosius|bild=Band01_chunk005_p001_img002.jpg|id=x9wglsfp}} Ambrosius, {{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Hieronymus|bild=Band01_chunk005_p001_img002.jpg|id=z8c4otgt}} Hieronymus; modern
+
+{{Entität|C|rolle=Deckenbild|titel=St. Nikolaus beschenkt die drei Töchter des armen Edelmanns|bild=Band01_chunk005_p001_img003.jpg|id=b4v8etn8}} '''ST. NIKOLAUS BESCHENKT DIE DREI ARMEN TÖCHTER''' Das Altarraum-Fresko zeigt einen illusionistisch etwas überzeugenderen Innenraum, der in starker Untersicht wiedergegeben ist. Über Balustrade und Stufen blickt man von unten in einen Raum, in dem ein Greis vor drei Frauen sitzt. Rechts öffnet sich ein Torbogen zur stürmischen See, links blickt eine Figur durch ein Fenster. Nach oben zu schließt eine Draperie das Bild ab. Die Szene soll die Legende illustrieren, nach welcher der hl. Nikolaus dem armen Edelmann und seinen Töchtern Geld durch das Fenster warf, um sie vor der Schande zu bewahren. Durch Übertünchung und Übermalung des Restaurators ist die Szene verunklärt worden: der Edelmann hat einen Glorienschein erhalten und die Gestalt des Nikolaus im Fenster ist in eine weibliche umgewandelt worden. Das Schiff auf dem Wasser, das durch den Bogen sichtbar wird, weist darauf hin, daß Nikolaus Patron der Schiffer war, was auch sein Patrozinium in der über dem Lech gelegenen Pfarrkirche erklärt.
+
+Farblich ist nicht viel vom Original erhalten geblieben. Die Gesamtwirkung ist matt und stumpf: Olivgrün, Graublau, Ocker, mattes Rot.
+
+[[File:Band01_chunk005_p001_img003.jpg|thumb|C St. Nikolaus beschenkt die drei Töchter des armen Edelmanns mit C<sub>1–4</sub> Evangelisten]]
+
+{{Entität|C<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|bild=Band01_chunk005_p001_img003.jpg|id=o3zbevyg}} '''EVANGELISTEN''' sitzende Halbfiguren, begleitet von ihren Symbolen, die jeweils in ein Buch Anfangsworte aus ihrem Evangelium schreiben:
+
+{{Entität|C<sub>1</sub>|rolle=Deckenbild|titel=Johannes|bild=Band01_chunk005_p001_img003.jpg|id=mmqry7be}} In / prin/cipio / erat / verbum – Johannes
+
+{{Entität|C<sub>2</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band01_chunk005_p001_img003.jpg|id=qokhu9op}} Liber / genera/tionis / Jesu / Christi – Matthäus
+
+{{Entität|C<sub>3</sub>|rolle=Deckenbild|titel=Lukas|bild=Band01_chunk005_p001_img003.jpg|id=dh2w2buk}} Fuit / in / diebus / Hero/dis ({{Abk|Lc}} 1,5) – Lukas
+
+{{Entität|C<sub>4</sub>|rolle=Deckenbild|titel=Markus|bild=Band01_chunk005_p001_img003.jpg|id=e2homr9k}} Vox / clama [ntis] ({{Abk|Mc}} 1,2) – Markus
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 377, Bd 2, S. 269.
+* KDB I OB (1), S. 589.
+
+* Stork, Anton, Geschichte von Reichling, Donauwörth 1930.
+
+* Hofmann, Sigfrid, Der Landkreis Schongau, München 1959, S. 80.
+
+* Neu, Wilhelm, Beiträge zum Werk Münchener Hofmalermeister der 2. Hälfte des 18. Jahrhunderts im südwestlichen Oberbayern, in: Festschrift Norbert Lieb, Zeitschrift für bayerische Landesgeschichte 35, H. 1, 1972, S. 294 ff.

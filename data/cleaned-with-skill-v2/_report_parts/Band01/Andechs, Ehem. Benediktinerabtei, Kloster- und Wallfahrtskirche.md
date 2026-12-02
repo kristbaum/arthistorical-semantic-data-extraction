@@ -14,4 +14,5 @@
 - MISSING p024: photo »S<sub>4</sub> Hl. Michael; S<sub>e</sub> Putti mit Geißelsäule« has no crop.
 - GALLERY A<sub>1</sub>–A<sub>2</sub>; GALLERY S<sub>a</sub>, S<sub>f</sub>; GALLERY EU<sub>3</sub>–EU<sub>4</sub>.
 - ENTITY: Merani and Sappel marked Baumeister (only initials printed); Zimmermann marked at »Johann Baptist Zimmermann« in the Autor section; Halle and Empore marked Raum.
+- SLIP: quotation »Schultern« → printed »Schulteren« (both OCRs; consensus.py)
 <!-- done: 2026-12-01T23:34:05+01:00 (migrated) -->

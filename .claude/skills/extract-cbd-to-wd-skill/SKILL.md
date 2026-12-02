@@ -52,6 +52,8 @@ Skip articles with a non-empty `|Meta=` and front/back matter.
   building, rooms, people and paintings. Note the `id` as `ref` on the
   entity it stands for; `apply_qids.py` later writes the QID there. A
   `qid=` already present is a candidate match: verify it like any other.
+  `titel=-` means the cleaner found no usable title: take the label from
+  the description, never use »-«.
   Templates for cycles (`A<sub>1–4</sub>`) and for the only room of a
   one-room building get no entity.
 - Quote the plain text: `{{Abk|St.}}` → `St.`, `{{Entität|Pfarrkirche|…}}`

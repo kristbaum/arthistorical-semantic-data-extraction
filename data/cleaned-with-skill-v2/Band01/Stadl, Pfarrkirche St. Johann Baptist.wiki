@@ -1,0 +1,69 @@
+{{Artikel
+|Band=1
+|Chunk=5
+|Chunkseite=17
+|Originalseitenvon=231
+|Originalseitenbis=231
+|Lemma=Stadl, Pfarrkirche St. Johann Baptist
+|Meta=
+|Typ=Sakral
+|Ort=Stadl
+|davor=Schwabstadl, Kapelle St. Johannes
+|danach=Stoffen, Pfarrkirche Mariä Heimsuchung
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=c4qfyu7f}}, Gemeinde Pflugdorf-Stadl, Diözese Augsburg; z. Z. der Ausmalung war die Pfarrei Kloster Andechs inkorporiert, Pfleggericht Rauhenlechsberg
+
+'''Patrozinium:''' St. Johann Baptist
+
+'''Zum Bauwerk:''' Ursprünglich spätgotischer, vor 1750 umgestalteter einschiffiger {{Entität|Saalbau|rolle=Raum|id=e76r0wbf}}; eingezogener, halbrund geschlossener {{Entität|Altarraum|rolle=Raum|id=zf0jf1km}}
+
+'''Autor und Entstehungszeit:''' Die Deckenbilder im jetzigen Zustand tradieren vom 18. Jh. nur noch die Thematik und die figürliche Bildanlage. – Die Ornamentformen des Stucks weisen in die 30/40er Jahre des 18. Jh. Auf die drei von Johann Baptist Baader stammenden Altarblätter der Pfarrkirche hin (Rochusbild signiert und datiert 1751) sind die Fresken bei Müller-Hahl und Dehio {{Entität|Johann Baptist Baader|rolle=Maler|id=pbmde341}} aus Lechmühlen zugeschrieben. Auffällig ist die Übereinstimmung der sechs Emblemkartuschen in Stadl mit jenen in der Johanneskirche von Wessobrunn (s. {{Abk|LKr.}} Weilheim-Schongau), die 1758/59 von Baader geschaffen wurden. Ein stilistischer Vergleich ist jedoch nicht mehr möglich.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Flachtonne mit Stichkappen; {{Abk|AR}} Stichkappengewölbe
+
+'''Rahmen:''' A, B Stuckprofil; a–f Kartuschrahmen
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,50 m || 2,75 × 4,00
+|-
+| B || 8,70 m || 2,70 × 3,60
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Laut Ortsakten Stadl in Landsberg/Lech, Stadtarchiv, wurden die Fresken im 19. Jh. durch Karl Vorhölzer übermalt (frdl. Mitt. Wilhelm Neu, B.L.f.D.). Letzte Renovierung 1937 durch Vogt. Die Kartuschbilder des Langhauses, eines zeigt die Signatur des Restaurators, E. Vogt, und das Deckenbild des Altarraumes wurde dabei völlig erneuert; letzteres ist fleckig und an einigen Stellen blättert die Malerei ab (keine Abbildung). Das {{Abk|LHs}}-Deckenbild A und die Embleme im {{Abk|AR}} (a–f) sind in ruinösem Zustand: starke Farbabblätterungen und Flecke. Auch hier stammen Kontur- und Binnenzeichnung wohl weitgehend vom Restaurator. Abgebildet nur A.
+
+== Bildabfolge und Inschriften ==
+
+{{Entität|A|rolle=Deckenbild|titel=Predigt Johannes des Täufers|bild=Band01_chunk005_p016_img001.jpg|id=g96dps2o}} Predigt Johannes des Täufers ({{Abk|Mt}} 3,1–12 u. {{Abk|Par.}}). Johannes predigt in einer bergigen Flußlandschaft (Jordan) dem jüdischen Volk die Bußtaufe: Baptismus Poenitentiae. Am Kreuzstab des Johannes ECCE AGNUS DEI ECCE QUI tollit Peccata Mundi. ({{Abk|Jo}} 1,29).
+
+[[File:Band01_chunk005_p016_img001.jpg|thumb|A Predigt Johannes des Täufers]]
+
+{{Entität|A<sub>1–6</sub>|rolle=Deckenbild|titel=Szenen aus der Jugendgeschichte des Johannes|id=xcr9sqke}} Die sechs Kartuschen im Langhaus zeigen Szenen aus der Jugendgeschichte des Johannes.
+
+{{Entität|B|rolle=Deckenbild|titel=St. Johann Baptist in der Glorie|id=bvqp7vq1}} St. Johann Baptist in der Glorie. Engel tragen die spezifischen Attribute des Heiligen.
+
+{{Entität|a–f|rolle=Deckenbild|titel=Johannesembleme|id=gaig0s5v}} In den sechs Kartuschen des Chores sind emblematische Darstellungen, welche sich auf Johannes beziehen. Die Lemmata entsprechen, soweit noch erkennbar, wörtlich jenen der Johannesembleme in der Pfarrkirche von Wessobrunn (s. {{Abk|LKr.}} Weilheim-Schongau), auch stimmen die Icones vollkommen überein.
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 380.
+
+* KDB I OB (1), S. 548.
+
+* Dehio-Gall OB (1964), S. 291.
+
+* Müller-Hahl, Bernhard (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1966, S. 620.
+
+* Fried, Pankraz und Sebastian Hiereth, Die Landgerichte Landsberg und Schongau (= Historischer Atlas von Bayern, Bd 22–23), München 1971, S. 209.

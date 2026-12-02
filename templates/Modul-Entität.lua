@@ -343,6 +343,7 @@ function p.render(frame, args)
 	local text = args[1] or ''
 	local rolle = trim(args.rolle)
 	local titel = trim(args.titel)
+	if titel == '-' then titel = nil end  -- »kein Titel« (Bereinigung), nicht anzeigen
 	local bild = trim(args.bild)
 	local qid = trim(args.qid)
 	local ref = trim(args.id)

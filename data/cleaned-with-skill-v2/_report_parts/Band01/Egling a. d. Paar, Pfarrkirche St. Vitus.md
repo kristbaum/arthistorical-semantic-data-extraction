@@ -26,4 +26,5 @@
 - GALLERY C<sub>1</sub>–C<sub>4</sub> (p005 img002–005) after the C<sub>1–4</sub> entry; check_preservation FAIL »images added« is these six restored crops.
 - ENTITY: »Chor« (C) and »Gemeinderaum« (A, B) marked as Raum; Pater Leonhard Niedermayr and Pater Bedatta (Pfarrvikare) as Person; titel for A set to »David psallens« (as on the floor plan), A<sub>1</sub>/A<sub>2</sub> »Isidor«/»Notburga« (now with bild= of the restored crops), C<sub>1–4</sub> »Evangelisten« from the printed captions; W<sub>a–b</sub> got no template from finalize.py (letter subscripts).
 - CHECK: check_support.py reports »Maße class wikitable Bereich Höhe Stich Maße A« (8 words) — table markup of the 4-column Maße table, not text; [OK] when table markup is ignored.
+- SLIP: »flötender« → printed »flötenden« (both OCRs; consensus.py)
 <!-- done: 2026-12-01T23:44:03+01:00 (migrated) -->

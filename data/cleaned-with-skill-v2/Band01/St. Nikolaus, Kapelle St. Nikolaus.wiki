@@ -1,0 +1,133 @@
+{{Artikel
+|Band=1
+|Chunk=11
+|Chunkseite=8
+|Originalseitenvon=513
+|Originalseitenbis=516
+|Lemma=St. Nikolaus, Kapelle St. Nikolaus
+|Meta=
+|Typ=Sakral
+|Ort=St. Nikolaus
+|davor=St. Leonhard i. Forst, Pfarr- und Wallfahrtskirche St. Leonhard
+|danach=Schongau, Stadtpfarrkirche Mariä Himmelfahrt
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Kapelle|rolle=Bauwerk|id=ji61xkeo}}: Gemeinde Ammerhöfe, Pfarrei Huglfing, Diözese Augsburg; z. Z. der Ausmalung Pfarrei Berg, die dem Kloster Polling inkorporiert war, Gericht Murnau
+
+'''Patrozinium:''' St. Nikolaus
+
+'''Zum Bauwerk:''' Älterer Baukern, Umgestaltung und Bauerneuerung um die Mitte des 18. Jh. Einfacher {{Entität|Saal|rolle=Raum|id=hmkuq2tv}} mit eingezogenem {{Entität|{{Abk|AR}}|rolle=Raum|id=wvw88csn}} und dreiseitigem Schluß. Im W Empore.
+
+'''Autor und Entstehungszeit:''' Signatur am W-Rand von A: Johannes Joseph Zwinckh Anno 1753. Der Auftrag an {{Entität|Zwinck|rolle=Maler|id=sj155lpq}} erging wohl durch das Kloster-Ettalische Gericht Murnau.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} ovale Flachkuppel, {{Abk|AR}} Flachtonne mit Stichkappen
+
+'''Rahmen:''' A–D, 1–6 imitierte Goldrahmen mit Akanthusband; die Fresken sind durch Rocailleornamente miteinander verbunden; a–d ovale Stuckrahmen
+
+'''Technik:''' Fresko mit Seccoübermalungen; A–D, 1–6 polychrom, a–d monochrom karmin
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 6,50 m || 3,00 × 2,15
+|-
+| B || 6,50 m || 3,00 × 2,15
+|-
+| C || 6,50 m || 3,00 × 2,15
+|-
+| D || 5,30 m || 2,80 × 2,25
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1864 und 1911 fanden Restaurierungen statt. Die Deckenbilder zeigen Wasserschäden, hauptsächlich A und C, 1 und 6. a–d weitgehend zerstört (keine Abbildungen). Übermalungen sind in allen Fresken sichtbar. Die Farben wirken stark nachgedunkelt, dies ist wahrscheinlich auf Seccoübermalungen der Restaurierungen zurückzuführen.
+
+[[File:Band01_chunk011_p007_img002.jpg|thumb]]
+
+== Beschreibung ==
+
+{{Entität|A|rolle=Deckenbild|titel=Die Befreiung des Knaben|bild=Band01_chunk011_p007_img001.jpg|id=txdvizjb}} '''DIE BEFREIUNG DES KNABEN''' Das Deckengemälde hat seine Basis im W über der Orgel. Der Bildraum ist in sich ohne räumlich logischen Zusammenhang. Die Vordergrundarchitektur liegt wie eine Kulisse vor der Landschaftstiefe und hat einen eigenen Fluchtpunkt der Tiefenlinien. Der Fluchtpunkt der in Vogelperspektive wiedergegebenen Landschaft liegt im oberen Bildviertel. Die Baumreihe, die hinter der Architektur in die Tiefe führt, zeigt wieder eine andere Perspektive.
+
+Über einem Pflasterboden und geschwungenen Steinstufen erhebt sich am rechten Bildrand eine Säulenhalle. An einem gedeckten Tisch sind Edelleute beim Mahl. Den Vordergrundsschauplatz schließt nach hinten eine niedrige Balustrade ab. Dahinter öffnet sich eine weite Landschaft mit Bergen, einem Fluß und einer Stadt. Durch eine Öffnung der Säulenhalle fliegt der hl. Nikolaus mit einem Knaben in höfischer Tracht, der noch eine Kanne in Händen hält. Die beiden großen schwebenden Figuren bilden den Mittelpunkt der Szene.
+
+Die Farben der Landschaft und der Architektur sind düster und unbunt. Kalte Braun- und Grautöne herrschen vor. Die Landschaft mit dem Himmel kann man fast als Grisaille bezeichnen. Als kräftige Buntfarben erscheinen nur Rot in den Kleidern des Knaben und eines Edelmanns und Gelb im Ornat des Heiligen.
+
+[[File:Band01_chunk011_p007_img001.jpg|thumb|A Die Befreiung des Knaben]]
+
+{{Entität|B|rolle=Deckenbild|titel=Die Rettung der Fürsten|bild=Band01_chunk011_p008_img001.jpg|id=cd1j5dpd}} '''RETTUNG DER EDELLEUTE''' Der Betrachterstandpunkt für B, C und D liegt direkt unter dem jeweiligen Bild. Für A ist wegen der Orgelempore der Standpunkt unter B zu suchen.
+
+Den Bildvordergrund und Hauptschauplatz bildet ein steiniger Platz, von niedrigen Büschen umgeben. Im hellen konzentriert einfallenden Licht agieren hier die drei Hauptfiguren: ein Edelmann, der am Boden kniet und flehend seine Hände erhebt; ein Henker, der eben das Schwert zum Todesstoß aus der Scheide zieht, und der hl. Nikolaus, der mit erhobener Hand dem Henker Einhalt gebietet. Gegenüber dieser Hauptszene liegt der Hintergrund – eine hügelige Landschaft mit dem Tor und den Türmen einer Stadt in der Ferne – im Dunkeln.
+
+Außer dem Gelb im Ornat des Heiligen gibt es in diesem Bild keine helle Buntfarbe. Die Landschaft ist fast monochrom graugrün, am Himmel sind schwere violette und graue Wolken.
+
+[[File:Band01_chunk011_p008_img001.jpg|thumb|B Die Rettung der Fürsten]]
+
+{{Entität|C|rolle=Deckenbild|titel=Grab des hl. Nikolaus|bild=Band01_chunk011_p008_img002.jpg|id=zml6hava}} '''GRAB DES HL. NIKOLAUS''' C gibt Einblick in einen Kirchenraum. Man sieht im oberen Bilddrittel einen Sarkophag mit der Liegefigur des Bischofs Nikolaus. Dieser Sarkophag mit den Stufen nimmt – bildparallel – fast die ganze Breite des Bildes ein. Am Fußende des Sarkophags ergießt sich aus einem kleinen Rohr Öl in ein großes steinernes Becken im Bildvordergrund. Um dieses Brunnenbecken haben sich Bittflehende versammelt, Krüppel und Kranke, die Heilung suchen.
+
+Der gesamte Schauplatz hat eine nur wenig nuancierte, düstere braun-violette Farbigkeit, von der sich einzelne Buntfarben an den Figuren kaum abheben.
+
+[[File:Band01_chunk011_p008_img002.jpg|thumb|C Grab des hl. Nikolaus]]
+
+{{Entität|D|rolle=Deckenbild|titel=Glorie des hl. Nikolaus|bild=Band01_chunk011_p008_img003.jpg|id=fcuwgnov}} '''GLORIE DES HL. NIKOLAUS''' In einem Kranz aus schweren braunen Wolken, die die ganze Bildfläche einnehmen, thront der Heilige in hellem, weiß-gelb-hellblauem Gewand, den Blick nach oben gewandt, mit ausgebreiteten Armen. Ein Engel trägt seine Mitra, zwei Putti seine Attribute Stab und goldene Äpfel. Westlich ist zwischen braunen Wolken das Dreieck mit drei Flammenzungen, Symbol der Dreifaltigkeit, wiedergegeben.
+
+[[File:Band01_chunk011_p008_img003.jpg|thumb|D Glorie des hl. Nikolaus]]
+
+1–6 Medaillonbilder, an der Ovalkuppel des Langhauses um A, B und C angeordnet, ihnen in Farbe und Bildanlage ähnlich
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk011_p008_img004.jpg|1 Wannenwunder
+File:Band01_chunk011_p008_img005.jpg|2 Heilung der alten Frau
+File:Band01_chunk011_p008_img006.jpg|3 Die Mitgift der drei Mädchen
+File:Band01_chunk011_p009_img101.jpg|4 Verteilen des Erbes
+File:Band01_chunk011_p009_img001.jpg|5 Bischofsweihe
+File:Band01_chunk011_p009_img002.jpg|6 Rettung der Schiffer
+</gallery>
+
+== Ikonographie ==
+
+Das Deckenbildprogramm gibt einen verhältnismäßig ausführlichen Nikolauszyklus wieder, in den auch selten dargestellte Nikolausszenen aufgenommen sind. Sie werden nach der Biographie aufgeführt.
+
+{{Entität|1|rolle=Deckenbild|titel=Wannenwunder|bild=Band01_chunk011_p008_img004.jpg|id=w5otlnsy}} '''DAS WANNENWUNDER''' Ein ovaler Innenraum stellt die Geburtsstube Nikolaus' vor. Die Mutter liegt im Wochenbett, auf einem Podest in der Mitte steht die Wanne, in der sich das Kind mit gefalteten Händen erhoben hat. Zwei Mägde weichen mit Gebärden des Erstaunens zurück. – Jacobus de Voragine (Die Legenda aurea, hg. v. Richard Benz, Heidelberg [o. J.], S. 26) berichtet von diesem Wunder, das er der griechischen Vita des Nikolaus von Sion entnommen hat (Gustav Anrich, Der heilige Nikolaos in der griechischen Kirche, 2 Bde, Leipzig 1914–17, Bd 2, S. 3, 179 f., 391).
+
+{{Entität|2|rolle=Deckenbild|titel=Heilung der alten Frau|bild=Band01_chunk011_p008_img005.jpg|id=snm9u8ix}} '''HEILUNG DER ALTEN FRAU''' Auf einem von Palast- und Kuppelbau gerahmten Platz tritt dem Knaben Nikolaus eine Frau auf Krücken entgegen. – Die Legende von der Heilung der gelähmten Frau (bzw. einer Frau mit verdorrter Hand, beide Deutungen sind in Zwincks Darstellung möglich) geht ebenfalls auf die Vita des Nikolaus von Sion zurück, die auch in der griechischen Kirche vielfach mit der Vita des Nikolaus von Myra identifiziert wurde (Anrich a. a. O., Bd 2, S. 391), und ist bei Petrus de Natalibus (Catalogus Sanctorum et gestorum eorum ex diversis voluminibus collectus, Lyon 1508, Liber Primus, {{Abk|fol.}} 6–7) aufgezeichnet, ohne in den abendländischen Nikolausviten weitere Verbreitung gefunden zu haben.
+
+Die Szenen 3–6, B und C zählen zu den häufig dargestellten und folgen den verbreiteten Nikolausviten (Legenda aurea, a. a. O., S. 26–34; {{Abk|Surius}}, Bd 6, 6.12., S. 182–88; {{Abk|Ribadeneira-Hornig}}, Bd 2, 6.12., S. 937–47).
+
+{{Entität|4|rolle=Deckenbild|titel=Verteilen des Erbes|bild=Band01_chunk011_p009_img101.jpg|id=rw0eu30x}} '''VERTEILEN DES ERBES''' Im Innern eines Palastes steht Nikolaus und teilt aus einem Korb Schätze an Arme und Kranke aus. – Nikolaus trachtete nach dem Tod der Eltern den ererbten Reichtum nicht zu irdischem Gewinn, sondern zur Ehre Gottes anzulegen und verteilte ihn an Bedürftige. Ein weiteres Beispiel seiner Freigebigkeit zeigt die Szene (3).
+
+{{Entität|3|rolle=Deckenbild|titel=Die Mitgift der drei Mädchen|bild=Band01_chunk011_p008_img006.jpg|id=eu2gws5s}} '''DIE MITGIFT DER DREI MÄDCHEN''' Auf einem nächtlichen Platz wirft Nikolaus, in Chorkleidung wiedergegeben, einen gefüllten Beutel durch eines der drei Fenster eines Hauses. – Die älteste und bekannteste Nikolauslegende berichtet von dem verarmten Edelmann, der seine drei Töchter, um sie und sich zu ernähren, der Schande preisgeben wollte. Nikolaus erfuhr von ihrer Not, warf dreimal nächtlich Geld durch ihr Fenster und verhalf ihnen damit zu einer standesgemäßen Heirat.
+
+{{Entität|5|rolle=Deckenbild|titel=Bischofsweihe|bild=Band01_chunk011_p009_img001.jpg|id=ll6to66y}} '''BISCHOFSWEIHE''' In einem Kircheninnern setzt ein Bischof dem knienden Nikolaus die Mitra aufs Haupt. Der Handlung wohnen Bischöfe, Kleriker und Meßdiener bei. – Nikolaus hatte sich, einem inneren Ruf folgend, aus seinem Kloster bei Patara nach Myra begeben, wo gerade der Erzbischof gestorben war. Bischöfe und Kleriker waren zur Wahl des Nachfolgers in der Kirche versammelt und baten Gott um ein Zeichen. Sie erhielten die Weisung, den zu wählen, der am folgenden Tag als erster die Kirche betreten werde; sein Name sei Nikolaus. Die Bischöfe harrten über Nacht im Gebet aus. Bei Tagesanbruch betrat Nikolaus die Kirche und wurde gegen sein Sträuben zum Bischof geweiht.
+
+{{Entität|6|rolle=Deckenbild|titel=Rettung der Schiffer|bild=Band01_chunk011_p009_img002.jpg|id=r9y71ftl}} '''RETTUNG DER SCHIFFER''' In einem von Wellen umbrandeten Schiff, auf das Blitze niedergehen, sitzt Bischof Nikolaus. Einer der Schiffer erhebt flehend die Hände gegen ihn, ein zweiter refft die Segel. – Dieses Seewunder reicht in die Bischofszeit des hl. Nikolaus zurück. Schiffer, die vom Ruhm des Bischofs gehört hatten, riefen ihn in Seenot an. Er erschien in ihrem Schiff, griff helfend ein, beruhigte den Sturm und verschwand wieder. Nach ihrer Landung in Myra eilten die Schiffer zum Dom und erkannten in Bischof Nikolaus ihren Retter.
+
+B '''RETTUNG DER EDELLEUTE''' Drei Heerführer des römischen Kaisers, die von Nikolaus zum Mahl geladen waren, berichteten diesem, daß der bestochene Landpfleger drei unschuldige Ritter zum Tod verurteilt habe. Nikolaus eilte mit seinen Gästen zur Richtstätte, entriß dem Henker das Schwert und befreite die Unschuldigen von ihren Fesseln. – Im Bild sind die Heerführer im Hintergrund zu Pferd wiedergegeben. Von den drei Rittern ist nur einer dargestellt.
+
+C '''GRAB DES HL. NIKOLAUS''' Auf das wundertätige Grab des hl. Bischofs Nikolaus in Myra beziehen sich die Inschriften im Bild Valet ad ungendos/ occulos. Tob 6 (= {{Abk|Tob}} 6,9) und ungebant oleo multos/ AEgros. Marc. 6. (= {{Abk|Mc}} 6,13).
+
+A '''DIE BEFREIUNG DES KNABEN''' Einem reichen Mann wurde am Nikolaustag der Sohn von Sarazenen geraubt und dem Sultan gebracht. Dieser nahm ihn wegen seiner Schönheit zum Mundschenken. Am Jahrestag seufzte der Knabe vor Heimweh und wurde vom Sultan hart zurechtgewiesen. Da erschien der hl. Nikolaus, ergriff den Jüngling bei den Haaren, hob ihn samt dem Becher, den er hielt, in die Luft und setzte ihn bei seinen Eltern, die gerade zum hl. Nikolaus beteten, nieder. Die Szene schildert das Wunder wortgetreu nach der Beschreibung Ribadeneira-Hornigs (S. 447).
+
+{{Entität|a–d|rolle=Deckenbild|id=dgwkcjhe}} Die vier seitlichen Embleme werden wegen der fehlenden Lemmata und wegen des äußerst schlechten Erhaltungszustandes nicht gedeutet. Es ist anzunehmen, daß sie sich auf den hl. Nikolaus beziehen (keine Abbildungen).
+
+{{Entität|a|rolle=Deckenbild|titel=Turm im Wasser|id=qreip43n}} Turm im Wasser
+
+{{Entität|b|rolle=Deckenbild|titel=Aufgehende Sonne|id=ddh78gto}} Aufgehende Sonne
+
+{{Entität|c|rolle=Deckenbild|titel=Am Zenit stehende Sonne|id=aizsf8q7}} Am Zenit stehende Sonne
+
+{{Entität|d|rolle=Deckenbild|titel=Regen (?)|id=pqzor7by}} Regen (?)
+
+== Quellen und Literatur ==
+
+* Gailler, Franciscus Salesius, Vindeliciae Sacrae Tomi 3... Capitulum Weilheimense, Augsburg 1756, Cap. 9, 5.
+* Braun-Augsburg, Bd 1, S. 345.
+
+* KDB I OB (1), S. 722.
+
+* Mauthe, Willi, Der Pfaffenwinkel, Weilheim 1962, S. 48.

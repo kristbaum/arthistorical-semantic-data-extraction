@@ -15,7 +15,9 @@ Every `old` must occur exactly once in the current text (edits apply in
 order, so a later edit sees the result of earlier ones); otherwise the script
 stops and writes nothing. An edit whose `old` is gone but whose `new` text
 already stands exactly once is skipped as already applied (printed SKIPPED).
-The {{Artikel …}} template cannot be edited.
+The {{Artikel …}} template cannot be edited. An `old` of just `@@L97-105@@`
+stands for lines 97–105 of SRC exactly as prepare.py numbers them (use it
+only in the first edits, before earlier edits shift the text it names).
 
 Usage:
     uv run python .claude/skills/clean-cbd-skill/scripts/apply_edits.py \\
@@ -29,6 +31,35 @@ from pathlib import Path
 _BLOCK_RE = re.compile(r"^<<<\n(.*?)\n===\n(.*?)\n?>>>$", re.S | re.M)
 
 
+def _closest(template: str, body: str, old: str) -> str:
+    """Hint for an `old` that is not in the article: the article line most
+    like its longest line (the diff shows Surya's reading, the article may
+    already read »ZUFLUCHT« where the diff has »ZU - FLUCHT«)."""
+    import difflib
+    probe = max(old.split("\n"), key=len).strip()
+    if not probe:
+        return ""
+    lines = body.split("\n")
+    best, score = None, 0.0
+    for no, line in enumerate(lines):
+        if not line.strip():
+            continue
+        sm = difflib.SequenceMatcher(None, probe, line, autojunk=False)
+        if sm.real_quick_ratio() < score:
+            continue
+        blk = sm.find_longest_match(0, len(probe), 0, len(line))
+        # score the stretch of the line around the longest common block
+        lo = max(0, blk.b - blk.a)
+        cand = line[lo:lo + len(probe) + 10]
+        r = difflib.SequenceMatcher(None, probe, cand, autojunk=False).ratio()
+        if r > score:
+            best, score = (no, cand), r
+    if not best or score < 0.5:
+        return ""
+    lineno = template.count("\n") + best[0] + 1
+    return f"\n      closest, file line {lineno} ({score:.0%}): {best[1][:110]!r}"
+
+
 def main() -> None:
     if len(sys.argv) != 4:
         sys.exit(__doc__)
@@ -38,7 +69,17 @@ def main() -> None:
     tpl_end = text.index("\n}}\n") + 4
     template, body = text[:tpl_end], text[tpl_end:]
 
-    edits = _BLOCK_RE.findall(edits_text)
+    # »@@L97-105@@« as the whole old text = those lines of the source file as
+    # listed by prepare.py (exact, trailing spaces included)
+    src_lines = text.split("\n")
+
+    def expand(old: str) -> str:
+        m = re.fullmatch(r"@@L(\d+)(?:-(\d+))?@@", old.strip())
+        if not m:
+            return old
+        a, b = int(m[1]), int(m[2] or m[1])
+        return "\n".join(src_lines[a - 1:b])
+    edits = [(expand(o), n) for o, n in _BLOCK_RE.findall(edits_text)]
     if not edits:
         sys.exit("no <<< === >>> blocks found")
     errors, skipped = [], []
@@ -62,7 +103,8 @@ def main() -> None:
             skipped.append(f"edit {i}: already applied — {new[:60]!r}")
             continue
         if n != 1:
-            errors.append(f"edit {i}: old text found {n}× — {old[:70]!r}")
+            errors.append(f"edit {i}: old text found {n}× — {old[:70]!r}"
+                          + (_closest(template, body, old) if n == 0 else ""))
             continue
         body = body.replace(old, new)
     if errors:

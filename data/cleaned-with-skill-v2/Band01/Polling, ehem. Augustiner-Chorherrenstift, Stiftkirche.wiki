@@ -1,0 +1,49 @@
+{{Artikel
+|Band=1
+|Chunk=9
+|Chunkseite=25
+|Originalseitenvon=450
+|Originalseitenbis=450
+|Lemma=Polling, ehem. Augustiner-Chorherrenstift, Stiftkirche
+|Meta=
+|Typ=Sakral
+|Ort=Polling
+|davor=Pähl, Pfarrkirche St. Laurentius
+|danach=Polling, ehem. Augustiner-Chorherrenstift, Reliquienkapelle
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Ehem. Stiftskirche|rolle=Bauwerk|id=w8bg0pnd}}, jetzt Pfarrkirche
+
+'''Patrozinium:''' Kreuzauffindung
+
+'''Zum Bauwerk:''' Spätgotische, dreischiffige Hallenkirche, 1416–20 erbaut, erweitert und stuckiert 1621–26 durch {{Entität|Georg Schmuzer|rolle=Stuckateur|id=h6u34bs2}}. Neuausstattung 1761–65; ein Deckenfresko über der {{Entität|Orgelempore|rolle=Raum|id=r70apay9}}.
+
+'''Auftraggeber:''' Propst {{Entität|Franz Töpsl|rolle=Auftraggeber|id=oeh6iamj}} von Polling (1744–96), dessen Wappen sich in einer Rocaillekartusche am O-Rand des Deckenbildes befindet.
+
+'''Autor und Entstehungszeit:''' In der Literatur wird das Bild {{Entität|Johann Baptist Baader|rolle=Maler|id=cjubqxpq}} zugeschrieben; ein Vergleich mit anderen Bildern dieses Autors, der in Polling häufig beschäftigt wurde, ergibt die Richtigkeit dieser Zuschreibung. Zwischen Orgel und Freskobild ist in einer gemalten Kartusche die Jahreszahl der Entstehung angegeben MDCCL/XVI; zu den Seiten zwei Putti mit Horn und Posaune.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' verschliffenes Kreuzgewölbe
+
+'''Rahmen:''' vergoldete Stuckleiste vor goldfarbenem Ornamentfeld
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:''' Höhe (vom Boden der Empore) 9,40 m, 2,30 × 2,80
+
+'''Erhaltungszustand und Restaurierungen:''' Reinigung 1929. Der Zustand ist sehr gut, die Farbsubstanz nahezu unbeschädigt.
+
+[[File:Band01_chunk010_p001_img001.jpg|thumb|David psallens]]
+
+== Beschreibung und Ikonographie ==
+
+'''{{Entität|DAVID PSALLENS|rolle=Deckenbild|titel=David psallens|bild=Band01_chunk010_p001_img001.jpg|id=m2hgll48}}''' Über der Orgel ist, dem Ort entsprechend, das Bild des psalmodierenden Königs David; die Figur scheint in vorderster Bildebene fast auf dem Rahmen zu knien. David ist in prächtiger Königskleidung dargestellt, mit Krone und hermelingefüttertem Mantel, und hält die Harfe in Händen. Vor ihm stützen zwei Putti eine Tafel mit darübergelegter Schriftrolle <i>LAUDATE / EUM IN CHOR:/DIS ET / ORGANO / PS 150</i> (= {{Abk|Ps}} 150,4). Über David erscheint in einem Wolkenkranz, von hellen Strahlen umgeben, das Dreieck als Symbol der Dreifaltigkeit.
+
+Direkt hinter dem Bildrahmen fällt der Boden steil nach hinten ab. Die Raumtiefe ist gering, nach hinten ist der Bildraum von einer diffusen, unbestimmten Wolken- und Himmelskulisse abgeschlossen.
+
+Nach oben erscheint der Raum durch die helle Glorie geöffnet; dadurch und durch die Verkürzung und Untersicht in den Figuren entsteht eine deutliche Illusionswirkung. Der Farbdreiklang in Rot-Gold-Blau, verbunden mit reichlich gebrochenem Weiß, ergibt vor dem Goldbrokat-Hintergrund eine festliche Wirkung.

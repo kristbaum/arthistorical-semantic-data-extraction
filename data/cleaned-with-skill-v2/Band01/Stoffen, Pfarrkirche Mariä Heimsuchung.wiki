@@ -1,0 +1,77 @@
+{{Artikel
+|Band=1
+|Chunk=5
+|Chunkseite=18
+|Originalseitenvon=232
+|Originalseitenbis=233
+|Lemma=Stoffen, Pfarrkirche Mariä Heimsuchung
+|Meta=
+|Typ=Sakral
+|Ort=Stoffen
+|davor=Stadl, Pfarrkirche St. Johann Baptist
+|danach=Thaining, Pfarrkirche St. Martin
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=mjimr58z}} (z. Z. von Landsberg vikariert), Diözese Augsburg; z. Z. der Ausmalung hatte Kloster Andechs das Präsentationsrecht auf die Pfarrei, Gericht Landsberg
+
+'''Patrozinium:''' Mariä Heimsuchung
+
+'''Zum Bauwerk:''' Laut KDB Neubau 1751 aus einem Legat des Pfarrers {{Entität|Michael Pöckh|rolle=Person|id=gt3usta1}}. – {{Entität|Saalbau|rolle=Raum|id=t6g53v71}} mit eingezogenem, halbrund geschlossenem {{Entität|Altarraum|rolle=Raum|id=qh4niopo}}; im W Empore
+
+'''Autor und Entstehungszeit:''' Am O-Rand des {{Abk|LHs}}-Freskos befindet sich die Jahreszahlangabe MDCCXXXIX. Mit diesem Datum stimmen Baujahr und stilistischer Befund der Deckenbilder nicht überein, auch die Art der Datierung in so auffälliger Weise und in römischen Ziffern ist für das 18. Jh. ungewöhnlich. Mit den Deckenbildern des Malers {{Entität|Johann Caspar Schäffler|rolle=Person|id=gapt807y}}, den Wilhelm Neu als Autor für das {{Abk|LHs}}-Fresko in Betracht zieht, lassen sich keine stilistischen Übereinstimmungen feststellen. Soweit der Zustand des sehr übermalten Freskos es erlaubt, läßt sich eine stilistische Verwandtschaft zu den Deckenbildern der nahegelegenen Filialkirche in Lengenfeld feststellen. Die tafelbildartige Komposition und der Bildaufbau sind in beiden {{Abk|LHs}}-Fresken ähnlich, desgleichen stimmt der Figurentypus in mancher Beziehung überein, besonders anschaulich beim Vergleich der Apostel in Stoffen mit den Evangelisten der Kartuschen in Lengenfeld; typisch ist auch der Kopftypus mit gerecktem Hals und vorgestrecktem Kinn. Demnach könnte es sich in beiden Fällen um den gleichen – unbekannten – Maler handeln, woraus sich auch eine ungefähr gleiche Datierung der Deckenbilder, etwa ins 6. Jahrzehnt des 18. Jh. ergibt.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Flachtonne mit Stichkappen, {{Abk|AR}} Tonne mit Stichkappen
+
+'''Rahmen:''' Stuckprofil
+
+'''Technik:''' Fresko mit Seccoübermalungen; A, A<sub>1–6</sub> polychrom, B<sub>1–2</sub> monochrom ocker, W<sub>1–2</sub> monochrom blau
+
+'''Maße:''' A Höhe 6,65 m; 6,60 × 4,50
+
+'''Erhaltungszustand und Restaurierungen:''' Restaurierungen fanden 1858 und 1903 statt, bei der letzten umgreifenden Renovierung 1959/60 durch A. Dasser wurden die Kartuschbilder im {{Abk|AR}} (B<sub>1–2</sub>, W<sub>1–2</sub>) freigelegt und die des LHses, sowie das große {{Abk|LHs}}-Fresko ausgebessert bzw. eine größere Fehlstelle am rechten Bildrand ergänzt.
+
+Bei einer früheren Restaurierung (vielleicht gelegentlich der 1924 von Oswald Völkel vorgenommenen Neuausmalung des ARs) wurden die Langhausbilder tiefgreifend übermalt und in ihrer originalen Substanz schwer angegriffen. Am stärksten in Mitleidenschaft gezogen ist die Farbigkeit des Himmelfahrtbildes – die bevorzugte Kombination von Gelb und Kobaltblau und die Vorliebe für Changeantfarben verändern den barocken Charakter völlig, desgleichen das breiige Gelb der Himmelsszenerie und das schwerfällige Pathos sowohl der himmlischen als auch der irdischen Figuren. Darüber hinaus sind Veränderungen im Detail vorgenommen worden (die Alpen im Hintergrund und die Pappelspitzen zwischen den Köpfen der Apostel, der männliche Engel mit Römerkopf, der Maria eine Lilie darbringt, das beziehungslos angebrachte Ornament auf dem Säulensockel sowie die Ziervase darüber, die am Boden verstreuten Attribute neben einem Weihwasserkessel mit Pinsel, schließlich der mit dem Beschauer Beziehung aufnehmende Blick des Apostels in der Mitte), die den Charakter eines nachempfundenen Barock vorherrschen lassen.
+
+== Bildabfolge und Inschriften ==
+
+{{Entität|A|rolle=Deckenbild|titel=Himmelfahrt Mariens|bild=Band01_chunk005_p017_img001.jpg|id=ttzkdlij}} Himmelfahrt Mariens Buchinschrift (teilweise verunklärt): Magni/ficat / Anima / mea /Dominum /et Exsul/ tavit / Spiridus / Meus . . . ({{Abk|Lc}} 1,46 f.)
+
+[[File:Band01_chunk005_p017_img001.jpg|thumb|A Himmelfahrt Mariens]]
+
+{{Entität|A<sub>1–6</sub>|rolle=Deckenbild|titel=Mariensymbole|id=zx8wdkav}}, {{Entität|B<sub>1–2</sub>|rolle=Deckenbild|titel=Mariensymbole|id=x6lmb2hp}}, {{Entität|W<sub>1–2</sub>|rolle=Deckenbild|titel=Mariensymbole|id=q56fcrae}} Mariensymbole (schwer beschädigt, keine Abbildungen)
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Sedes sapientiae|id=ur0bfnxq}} Sedes sapientiae – Thron mit Baldachin
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Speculum justitiae|id=eulxoi7h}} Speculum justitiae – Spiegel
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Domus aurea|id=vxmkbmb0}} <i>Domus aurea</i> – Kuppelbau
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Rosa mystica|id=gpv3126w}} Rosa mystica – Rose in Vase
+
+{{Entität|A<sub>5</sub>|rolle=Deckenbild|titel=Vas insigne devotionis|id=wmhwgp1r}} Vas insigne devotionis – Monstranz
+
+{{Entität|A<sub>6</sub>|rolle=Deckenbild|titel=Vas spirituale|id=ftrve6mb}} Vas spirituale – Weihrauchfaß
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Tuetur omnes|id=ql5yy2x4}} Tuetur omnes – Turm
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Monstrat iter|id=sgundmun}} Monstrat iter – Schiff
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Altior ex fundo est|id=jtf7oqhh}} '''ALTIOR EX FUNDO EST''' – Sonne über Booten
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Non respecta latens nobilis exortur|id=mt0vg7wp}} '''NON RESPECTA LATENS NOBILIS EXORTUR''' – Sonne über Segelschiff zwischen Felsen.
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 380.
+
+* KDB OB, (1) S. 549.
+
+* Neu, Wilhelm, Johann Caspar Schäffler – ein vergessener Maler des Lech – Ammerseegebietes, in: Lechisarland 1962, S. 36–44.
+
+* Müller-Hahl, Bernhard (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1964, S. 624.

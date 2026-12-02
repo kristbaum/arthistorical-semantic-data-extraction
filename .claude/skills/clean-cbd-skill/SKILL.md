@@ -213,7 +213,21 @@ OCR of the article's pages. Seen so far: a whole invented description
 hunting scene), the model's own notes left in the text (Polling Bibliothek:
 »Korrekturen an OCR Fehlern … aus Transkribus«, »Entfernte Scanfragmente«),
 apologetic filler (Iffeldorf: »… aufgrund des Scanfragments nicht vollständig
-rekonstruierbar«), and text of the neighbouring article. Replace invented text
+rekonstruierbar«), and text of the neighbouring article.
+
+**Check single words both OCRs read alike** — `ocr_diff.py` compares the
+OCRs with each other and `check_support.py` needs 8 words in a row, so a
+single word pass 1 changed (»Umgebung« for printed »Umgegend«, »gemeinte«
+for »gemeinter«, »BETRÜBTEN« for »BETRUEBTEN« in an inscription) passes both:
+```bash
+uv run python .claude/skills/clean-cbd-skill/scripts/consensus.py "$SRC"   # in prepare.py too
+```
+Each `CONSENSUS … [article] → OCRs: [printed]` line is a spot where both
+OCRs agree against the article. Restore the printed word (`SLIP`), unless a
+rule explains the difference. Both OCRs can share a misreading of the print
+(`Vordergund`, `de` for `des`): fix those only when the word is plainly
+broken, and crop the spot when in doubt. Run it again on the result; what
+is left must be explained in the report. Replace invented text
 by the printed one (from the OCRs, check the spot on the scan) and log it as
 `SLIP`; a long list of hits on a page the helper did not search usually means
 the printed page range in the template is off — check `find_sources.py`.
@@ -476,6 +490,8 @@ in the template already.
   (`== Befnnd ==` → `== Befund ==`). The book's own titles (`== Beschreibung ==`
   in early bands vs `== Beschreibung und Ikonographie ==`) stay as they are.
 - Keep `<sub>`, `<sup>`, `'''…'''`, `<br>` inside quotations, `{{…}}`.
+- Don't add italics: the book's italic inscriptions and Latin stay plain
+  text (keep `<i>…</i>` or `''…''` only where the formatted text has it).
 - Remove OCR garbage (meaningless character/number runs).
 
 ### 3.8 Page-break and layout debris (new)
@@ -567,6 +583,11 @@ plus at least one of the OCR sources: `rn`↔`m`, `l`/`I`/`1`, `ii`→`ü`,
 `c`↔`e`, `fi`/`ff` ligatures, `ſ`→`s`, split words (`Stichkap pen` →
 `Stichkappen`), glued words (`imChor` → `im Chor`).
 Chronograms are deliberate mixed case (`P. FeLIXpharMaCopaeVs`) — leave them.
+A chronogram's capitals must add up to the year the book prints with it:
+`chronogram.py --file "$TARGET"` checks every one before a `(= YYYY)`, and
+`chronogram.py "DVLCe LIgnVM …" --year 1779` a single one. A mismatch points
+to a misread letter (I/l, C/G, V/U) — fix it from the other OCR or a crop; if
+the print itself does not add up, keep it and log `CHECK`.
 
 **Never touch** — even if it looks wrong:
 - the authors' 1976–2010 orthography (`läßt`, `Profeß`, `daß`, `Jh.s`),
@@ -791,7 +812,12 @@ room, person and painting in the article.
   first mention anywhere if the field has an image. `titel` comes from the
   caption (its own part, before `und B<sub>1</sub> …`), else the bold caps
   title of the entry, else the text before the first `;` (Asch: `B Huldigung
-  an die Immaculata; …`), else a short entry as a whole.
+  an die Immaculata; …`), else a short entry as a whole; a member of a
+  list inside a group paragraph (`B<sub>1</sub> Gregor, B<sub>2</sub>
+  Ambrosius, …`, Prem) gets the name after its identifier. An automatic
+  `titel` drops a trailing Bible reference (`… generatio! Sap 4 v 1` →
+  `… generatio!`), the printed line breaks of an inscription
+  (`In / prin/cipio` → `In principio`) and a photo note in parentheses.
   A caps title is re-cased for `titel` (`VERHERRLICHUNG MARIENS` →
   `Verherrlichung Mariens`): each word as the article spells it elsewhere,
   function words lower, the rest capitalised.
@@ -809,7 +835,9 @@ Check the automatic `titel` values in the dry run
 (`entities.py FILE.wiki`). A missing or wrong `titel` (a description
 fragment instead of a title) is fixed by hand after `finalize.py`; later runs
 keep an existing `titel` (and `qid`, `id`). To have a `titel` rebuilt from a changed
-caption, delete it and run `finalize.py` again.
+caption, delete it and run `finalize.py` again. A field that should have no
+`titel` at all (only a description fragment is available) gets `titel=-`;
+later runs keep it and never rebuild one.
 
 **By hand**, as part of the edit list (§4 step 3), on the untagged text:
 - **Persons** in `'''Zum Bauwerk:'''`, `'''Auftraggeber:'''` and
@@ -937,7 +965,14 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
    text from the OCRs, `LOST-ENTRIES?` a run of lower-case entry heads
    (a, b, c …) Transkribus reads on the article's pages that the article
    never names — a whole group dropped (Obermeitingen a–c); restore it if
-   it is this article's. For a page without
+   it is this article's, `PLACEHOLDER` a pass-1 stand-in like `{{ZITAT|005}}`
+   (restore the quotation from Transkribus), `INDENTED` a line with a leading
+   space (a preformatted box on the wiki — strip it), `MARKDOWN` pass-1 Markdown (`**bold**`, `- ` bullets,
+   numbered lists — check the numbers against the OCRs), `MODERN` words pass 1 wrote with `ss` where the
+   OCRs print `ß` (`lässt` for `läßt` — restore, SLIP), `BUILDING-LIST` the
+   book's list of a place's buildings at the top (§3.8), `DUPLICATE-TEXT` a
+   sentence that stands twice (pass-1 repeat at a page break — keep one,
+   SLIP; a bibliography entry printed twice stays). For a page without
    images (no overview), use `scan_crop.py PAGE --box 0,0,1,1 --out …`.
    Then read the captions
    sheet. For long articles redirect the output to a scratch file and Read it. `find_sources.py --grep` gives the full readings of one spot when
@@ -981,7 +1016,10 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
    Each `old` must occur exactly once (add context until it does) and is
    matched against the **article**, not against the diff output — copy it
    from the article text (the diff shows Surya's reading, which may differ).
-   Edits apply in order; if any fails, nothing is written. The template is
+   Edits apply in order; if any fails, nothing is written. An `old` that is only
+   `@@L97-105@@` stands for those lines of SRC as `prepare.py` numbers them
+   (exact, trailing spaces included) — use it in the first edits, before
+   others shift the text. A failed `old` prints the closest article line. The template is
    never touched. A stretch of raw, unjoined OCR inside an article (lines
    with `¬`) is replaced as one block; only an article that needs rewriting
    throughout is written out in full.
@@ -1080,7 +1118,10 @@ itself. The entries tagged `MISSING`, `BADCROP`, `LOWMATCH`, `UNSURE`,
 humans, so write them so they can be acted on without opening the article
 (page, image, what is wrong). `move.py add` writes the `MOVED` entries into
 both parts itself — don't add your own. Never edit the `## {Band} / {Lemma}` heading or
-the stamps by hand — `report.py` keys on them.
+the stamps by hand — `report.py` keys on them. To add an entry to a part
+that is already stamped done (a late fix, a hint from another agent), use
+`report.py add "$TARGET_ROOT" "$SRC" "SLIP p003: …"` — it inserts the entry
+before the stamp.
 
 Never put such notes into the article itself.
 

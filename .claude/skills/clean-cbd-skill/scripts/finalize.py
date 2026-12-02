@@ -27,7 +27,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from entities import mark_body  # noqa: E402
 
 # a line that is only a label: '''Zum Bauwerk:''' / Zur Ausstattung:
-_LABEL_LINE_RE = re.compile(r"^(?:'{3}[^']+'{3}|[A-ZÄÖÜ][\w ]+:)\s*$")
+# (also »Augustinus-Literatur und Quellen:«, Rottenbuch)
+_LABEL_LINE_RE = re.compile(r"^(?:'{3}[^']+'{3}|[A-ZÄÖÜ][^\W\d][\w ,\-–]{0,58}:)\s*$")
 
 
 # a known short title that follows a finished entry starts a new one:

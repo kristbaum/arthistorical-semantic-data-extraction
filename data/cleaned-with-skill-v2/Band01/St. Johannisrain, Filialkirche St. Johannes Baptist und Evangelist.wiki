@@ -1,0 +1,94 @@
+{{Artikel
+|Band=1
+|Chunk=11
+|Chunkseite=5
+|Originalseitenvon=506
+|Originalseitenbis=507
+|Lemma=St. Johannisrain, Filialkirche St. Johannes Baptist und Evangelist
+|Meta=
+|Typ=Sakral
+|Ort=St. Johannisrain
+|davor=Sachsenried, Pfarrkirche St. Martin
+|danach=St. Leonhard i. Forst, Pfarr- und Wallfahrtskirche St. Leonhard
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=j4miezm2}}, Gemeinde Penzberg, Pfarrei St. Georg in Sindelsdorf, Diözese Augsburg; z. Z. der Ausmalung (bis 1806) Pfarrei St. Maria in Sindelsdorf, die dem Kloster Schlehdorf inkorporiert war, Diözese Freising, als Klosterhofmark unter dem Gericht Benediktbeuern
+
+'''Patrozinium:''' St. Johannes Baptist und Evangelist
+
+'''Zum Bauwerk:''' 1715/17 wurde der {{Entität|Chor|rolle=Raum|id=v4dl5lfh}} der spätmittelalterlichen Kirche erweitert und neu dekoriert durch den Benediktbeurer Klosterpalier {{Entität|Josef Hainz|rolle=Baumeister|id=w27myeze}}, 1733/35 folgte der {{Entität|Gemeinderaum|rolle=Raum|id=erzq3mlu}}. – Einfacher Saal mit leicht eingezogenem Vorchor und Drei-Konchen-Altarraum.
+
+'''Auftraggeber:''' Abt {{Entität|Magnus Pachinger|rolle=Auftraggeber|id=e5tn2gu3}} von Benediktbeuern (1707–42) ist wahrscheinlich der Auftraggeber, denn bei der Neugestaltung der Kirche waren vorwiegend Benediktbeurer Künstler beschäftigt. Benediktbeuern war als Hofmarksherr für St. Johannisrain zuständig.
+
+'''Autor und Entstehungszeit:''' werden durch Kirchenrechnungen überliefert: 1721 Ausmalung des Chores durch {{Entität|Michael Schalck|rolle=Maler|id=h4ratmh5}}, Maler aus Benediktbeuern; 1733/35 Ausmalung des Gemeinderaumes durch {{Entität|Matthias Allezer|rolle=Maler|id=svhoqthw}}, Maler aus Riegsee (Mindera 1939 und 1965).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A abgeflachte Tonne, B Flachkuppel
+
+'''Rahmen:''' A schlichtes Rahmenprofil, A<sub>1–6</sub> Gitterwerkkartuschen, B Blattkranzprofil, B<sub>1–4</sub> Kartuschen mit Blattranken
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 5,75 m || 2,75 × 2,00
+|-
+| B || 6,60 m || Ø 2,00 m
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1948–50 (Jahreszahlinschriften im {{Abk|LHs}}) wurden die 1793 zugedeckten Fresken wieder freigelegt. Die originale Malerei ist als ruinös zu bezeichnen, die Farben sind stumpf und fahl und in ihrem Farbwert stark verändert. Die figürliche Zeichnung ist durch die Restaurierung einigermaßen lesbar gemacht. Neu gemalt ist das apokalyptische Lamm in einer Kartusche vor dem Chor.
+
+[[File:Band01_chunk011_p004_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Gastmahl des Herodes|bild=Band01_chunk011_p004_img002.jpg|id=d8lnp4ey}} '''GASTMAHL DES HERODES''' ({{Abk|Mc}} 6,17–28) Das einansichtige Deckengemälde, in der Mitte des Langhausgewölbes, hat seine Basis im W, d. h. die Blickrichtung verläuft sinnwidrig zur Orgelempore hin. Der Betrachterstandpunkt ist unterhalb der Bildmitte.
+
+Salome präsentiert dem König Herodes das abgeschlagene Haupt des Täufers auf einer Schale. Die Personen des Gastmahls, Herodes und Herodias, Salome, der Henker, Gäste und Musikanten sind als kleine Figürchen um die langgestreckte Tafel gruppiert, in bescheiden-naiven Kunstmitteln der Tafelbildmalerei gestaltet. Der Schauplatz, eine hohe Bogenhalle, die Tafel, ein fliesenbelegter Fußboden, ist in reiner Horizontalperspektive wiedergegeben.
+
+[[File:Band01_chunk011_p004_img002.jpg|thumb|A Gastmahl des Herodes mit A<sub>3</sub>, A<sub>4</sub>, A<sub>5</sub>, A<sub>6</sub> Johannes-Szenen]]
+
+{{Entität|A<sub>1–6</sub>|rolle=Deckenbild|titel=Johannesszenen|id=cpkkrjmd}} '''JOHANNESSZENEN'''
+
+{{Entität|A<sub>1–2</sub>|rolle=Deckenbild|id=zbopudts}} (keine Abbildungen) Die zwei Kartuschen über der Orgelempore zeigen Johannes als Erwachsenen. {{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Johannes tauft|id=mdpsak9r}}: Johannes tauft. Die beiden Täuflinge sind als Kinder (!) wiedergegeben. {{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Johannes im Kerker|id=dmv5tyg2}}: Johannes im Kerker. Der kastenförmige Kerker ist völlig unvermittelt in eine Wüstenlandschaft gesetzt.
+
+Eine Kartusche über der Orgelempore zeigt nur einige Schilfhalme (keine Abbildung).
+
+Vier der Kartuschbilder, A<sub>3–6</sub>, zeigen Szenen apokryph-legendärer Herkunft aus der Kindheit des Johannes in der Wüste. Je zwei zusammengehörige Bilder sind paarweise einander gegenübergestellt.
+
+{{Entität|A<sub>3–4</sub>|rolle=Deckenbild|id=sry4f343}} Der Johannesknabe im Fellgewand sitzt in der Einöde beim Schriftstudium ({{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Johannes beim Schriftstudium|bild=Band01_chunk011_p004_img002.jpg|id=cwh16yv1}}) und bei der Betrachtung eines Totenschädels und eines Stundenglases ({{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Johannes in der Wüste|bild=Band01_chunk011_p004_img002.jpg|id=vlqd6oms}}). Die Motive stammen aus der Einsiedlerikonographie. Bei Lukas (1,80) findet sich der Hinweis, daß Johannes zurückgezogen in der Wüste aufwuchs.
+
+{{Entität|A<sub>5–6</sub>|rolle=Deckenbild|titel=-|id=yt2lkji4}} Der Johannesknabe – mit dem kennzeichnenden ECCE AGNUS DEI-Band – predigt dem Jesusknaben ({{Entität|A<sub>5</sub>|rolle=Deckenbild|titel=Johannes predigt|bild=Band01_chunk011_p004_img002.jpg|id=l37vm2p6}}). Der Johannesknabe führt das Lamm, auf welchem der Jesusknabe reitet. Jesus hält ein Beil, hinter ihm ragt ein Kreuz auf ({{Entität|A<sub>6</sub>|rolle=Deckenbild|titel=Johannes führt das Jesuskind auf dem Lamm|bild=Band01_chunk011_p004_img002.jpg|id=djsdo50p}}). – Johannes, der Wegbereiter des Erlösers, hat Jesus als das Lamm Gottes erkannt ({{Abk|Jo}} 1,29–36). Lamm, Schlachtbeil und Kreuz weisen auf die Passion Jesu hin. – In der naiv-rührenden Darstellungsweise erinnern diese Kartuschen an volkstümliche Andachtsbildchen, die ebenfalls bedeutende Inhalte in eine spielerisch-kindliche Sphäre versetzen.
+
+{{Entität|B|rolle=Deckenbild|titel=Maria mit Jesus und Johannes|bild=Band01_chunk011_p004_img003.jpg|id=b2pps5vg}} '''MARIA MIT JESUS UND JOHANNES''' Bei einem dunkel aufragenden Felsen sitzt Maria, den Jesusknaben auf dem Schoß. Der junge Johannes davor deutet auf beide hin. Neben dem Felsen ist eine weite öde Landschaft mit einem Fluß in hellem Licht wiedergegeben.
+
+Die sehr schlecht erhaltenen Bildmotive erinnern an italienische Kunst. – Thematisch gehört das Bild zu den Kartuschbildern im später ausgemalten Gemeinderaum (A<sub>2–5</sub>) und leitet sich von den apokryphen Berichten über die Kindheit Jesu in Ägypten ab.
+
+[[File:Band01_chunk011_p004_img003.jpg|thumb|B Maria mit Jesus und Johannes; B<sub>1–4</sub> Alttestamentliche Personen]]
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Alttestamentliche Personen|bild=Band01_chunk011_p004_img003.jpg|id=hqbdhb84}} Die Kartuschen zeigen zwei männliche und zwei weibliche alttestamentarische Gestalten vor neutralem hellem Grund. Nur die männlichen Figuren sind deutlicher durch Attribute gekennzeichnet:
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Zacharias|bild=Band01_chunk011_p004_img003.jpg|id=sn5wyuai}} Der auf sein aufgeschlagenes Buch weisende Hohepriester ist wohl als Zacharias, der Vater des Johannes, zu deuten.
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Joachim|bild=Band01_chunk011_p004_img003.jpg|id=t3f6m5h6}} Der Bärtige mit Hirtenschippe und Schaf ist wohl Joachim, der Vater Mariens.
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Elisabeth|bild=Band01_chunk011_p004_img003.jpg|id=lnsa4x9f}} und {{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Anna|bild=Band01_chunk011_p004_img003.jpg|id=tit712fi}} Die beiden weiblichen Gestalten – jeweils mit aufgeschlagenem Buch – sind wahrscheinlich sinngemäß als Elisabeth, die Mutter des Johannes, und als Anna, die Mutter Mariens, anzusehen.
+
+== Quellen und Literatur ==
+
+* Deutinger, Martin von, Die älteren Matrikeln des Bisthums Freysing, Bd 2, München 1849, S. 599.
+
+* Gernhardt, Ludwig, Sindelsdorf, in: Weilheimer Sonntagsblatt 8, 1931, S. 15 f.
+
+* Mindera, Karl, Das Handwerk im Dienst der Kunst auf dem Boden der Grundherrschaft Benediktbeuern, München 1939, S. 55.
+
+* Mauthe, Willi, Der Pfaffenwinkel, Weilheim 1964, S. 42.
+* Mindera, Karl, Benediktbeuern – Kulturland und Kirchen (= GKF Nr. 23), München <sup>3</sup>1970, S. 44.

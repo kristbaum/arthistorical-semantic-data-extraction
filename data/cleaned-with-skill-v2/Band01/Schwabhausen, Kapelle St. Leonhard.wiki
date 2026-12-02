@@ -1,0 +1,65 @@
+{{Artikel
+|Band=1
+|Chunk=5
+|Chunkseite=16
+|Originalseitenvon=229
+|Originalseitenbis=229
+|Lemma=Schwabhausen, Kapelle St. Leonhard
+|Meta=
+|Typ=Sakral
+|Ort=Schwabhausen
+|davor=Schwabhausen, Pfarrkirche Heilig Kreuz
+|danach=Schwabstadl, Kapelle St. Johannes
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Kapelle|rolle=Bauwerk|id=pj6j2yyj}}, Gemeinde Weil, Pfarrei Schwabhausen, Diözese Augsburg; z. Z. der Ausmalung hatte Kloster Benediktbeuern das Präsentationsrecht auf die Pfarrei, Gericht Landsberg
+
+'''Patrozinium:''' St. Leonhard
+
+'''Zum Bauwerk:''' Die kleine Kapelle wurde 1478 errichtet, im 16. Jh. im W um ein Joch verlängert, 1865 nach Blitzschlag restauriert. Der dreiseitig geschlossene, spätgotische Raum mißt 5,60 m × 4,50 m.
+
+'''Autor und Entstehungszeit:''' Die einfachen Bauernmalereien sind wohl gegen 1770/80 entstanden.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Spätgotisches Sternrippengewölbe
+
+'''Rahmen:''' gemalte Rocaillekartuschen
+
+'''Technik:''' Fresko; monochrom, alternierend rot oder ocker
+
+'''Maße:''' Höhe (bis zum Gewölbescheitel): 5,50 m; mittleres Gewölbe Feld A (Achslängen): 3,40 × 3,10
+
+'''Erhaltungszustand und Restaurierungen:''' 1954 erfolgte die Freilegung der Gewölbemalereien (Müller-Hahl); diese sind farblich sehr blaß und ungleichmäßig erhalten.
+
+Keine Abbildungen
+
+== Bildabfolge und Inschriften ==
+
+Um das mittlere Gewölbefeld A, das den Namen Jesu, IHS, zeigt, gruppieren sich acht Szenen, welche das hilfreiche Wirken des Bauernpatrones St. Leonhard wiedergeben:
+
+{{Entität|1|rolle=Deckenbild|titel=Ab hostibus liberat|id=gqvewb8v}} Ab hostibus liberat – Drei Bauern vor einem Tor erheben hilfesuchend ihre Arme.
+
+{{Entität|2|rolle=Deckenbild|titel=Pecora servat|id=moq05jpw}} Pecora servat – Der hl. Leonhard wird als Beschützer des Viehs von einem Bauernpaar angerufen.
+
+{{Entität|3|rolle=Deckenbild|titel=Dissipat Grandinem|id=kx6hxkm3}} Dissipat Grandinem – Zwei Bauern bei einem Feld mit geknickten Kornähren (Hagelschaden).
+
+{{Entität|4|rolle=Deckenbild|titel=Cohibet Fulmina|id=s46kvapc}} Cohibet Fulmina – Zwei von Blitzen bedrohte Bauern auf freiem Feld.
+
+{{Entität|7|rolle=Deckenbild|titel=Mortuos vocat|id=nvecm5ju}} Mortuos vocat – Ein Sterbender wird in einem Zelt versehen; im Hintergrund der Tod als Sensenmann.
+
+{{Entität|8|rolle=Deckenbild|titel=Obsessos liberat|id=xz1w3mkm}} Obsessos liberat – Einer besessenen Bäuerin entweicht der Dämon aus dem Munde, hinter ihr der Bauer.
+
+{{Entität|9|rolle=Deckenbild|titel=Debiles sanat|id=hmvsl5gq}} Debiles sanat – Drei Bresthafte flehen um Hilfe.
+
+{{Entität|10|rolle=Deckenbild|titel=Vinctos solvit|id=xasou1ha}} Vinctos solvit – St. Leonhard erscheint einem Gefangenen, der vom Gefängnisturm herabgelassen wird.
+
+Die Kartuschen 5 und 6 – über dem Altar – zeigen das Herz Jesu mit Kreuz und Dornenkrone und das Herz Mariens mit dem Schwert der Schmerzen und einem Kranz von Rosen – diese Bilder sind auf den Namen Jesu im Mittelfeld bezogen.
+
+== Quellen und Literatur ==
+
+* Müller-Hahl, Bernhard (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1966, S. 613.

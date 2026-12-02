@@ -5,4 +5,5 @@
 - LAYOUT p002: three run-together Literatur entries split (Gailler / Braun-Augsburg / Rückert).
 - CHECK p002: finalize.py turned the printed ellipsis »Tomi 3 . . .« into »Tomi 3...«.
 - ENTITY: »Maria als Himmelskönigin« marked by hand as the Deckenbild (titel from the caption); Simon Bernhardt (only named candidate) and Augustin Bernhardt (comparison) as Person; »Langhaus« as Raum.
+- SLIP: »der gleichen« → »der gleiche« (both OCRs; consensus.py)
 <!-- done: 2026-12-01T23:27:39+01:00 (migrated) -->

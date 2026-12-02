@@ -116,14 +116,17 @@ def postprocess(text: str) -> str:
     text = subscript_identifiers(text)
     # Remove spaces before punctuation.
     # keep the book's spaced ellipsis »Tomi 3 . . .« intact
-    text = text.replace(" . . .", "\x00")
+    # (and a spaced »Rottenbuech ... so«, the OCR's reading of it)
+    text = text.replace(" . . .", "\x00").replace(" ...", "\x01")
     text = _SPACE_BEFORE_PUNCT_RE.sub(r"\1", text)
-    text = text.replace("\x00", " . . .")
+    text = text.replace("\x00", " . . .").replace("\x01", " ...")
     # dashes (pass-2 rule 2): ranges inside <sub> and between identifiers use an
     # en dash; em dashes and spaced hyphens become spaced en dashes
     text = re.sub(r"<sub>(\w+)-(\w+)</sub>", r"<sub>\1–\2</sub>", text)
     text = re.sub(r"<sub>(\w+)</sub>[–-](?:<sub>)?(\w+)(?:</sub>)?(?![\w<])",
                   r"<sub>\1–\2</sub>", text)
+    # an em dash only between two subscripts: »A<sub>1</sub>—<sub>6</sub>« (Stoffen)
+    text = re.sub(r"<sub>(\w+)</sub>—<sub>(\w+)</sub>", r"<sub>\1–\2</sub>", text)
     text = text.replace("—", "–")
     text = dash_ranges(text)
     text = re.sub(r"(?<=\S) - (?=\S)", " – ", text)

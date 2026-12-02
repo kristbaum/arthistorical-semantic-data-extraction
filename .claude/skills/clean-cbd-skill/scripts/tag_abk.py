@@ -104,6 +104,19 @@ def _context_ok(key: str, ctx: str, text: str, start: int, end: int) -> bool:
     return True
 
 
+def _sure(key: str, text: str, start: int, end: int) -> bool:
+    """A suspect key whose context leaves no doubt — not worth a SUSPECT line."""
+    if key != "AR":
+        return False
+    before, after = text[max(0, start - 40):start], text[end:end + 30]
+    # a room template: »{{Entität|AR|rolle=Raum}}«
+    if before.endswith("{{Entität|") and after.startswith("|rolle=Raum"):
+        return True
+    # next to the nave: »LHs und AR«, »AR und LHs«, »LHs; AR«
+    return bool(re.search(r"LHs(?:\}\})*\s*(?:und|,|;|/|–)\s*(?:\{\{Entität\|)?$", before)
+                or re.match(r"(?:\|rolle=Raum[^}]*\}\})?\s*(?:und|,|;|/|–)\s*(?:\{\{\w+\|)*LHs", after))
+
+
 def tag_body(body: str) -> tuple[str, list[str]]:
     """Return (tagged body, SUSPECT lines)."""
     pattern, kontext, _generic = load_keys()
@@ -120,7 +133,7 @@ def tag_body(body: str) -> tuple[str, list[str]]:
         out.append(body[pos:s])
         out.append(f"{{{{Abk|{key}}}}}")
         pos = e
-        if key in _SUSPECT:
+        if key in _SUSPECT and not _sure(key, body, s, e):
             ctx = (body[max(0, s - 35):s] + "⟦" + key + "⟧" + body[e:e + 25]).replace("\n", " ")
             suspects.append(f"SUSPECT {key}: …{ctx}…")
     out.append(body[pos:])

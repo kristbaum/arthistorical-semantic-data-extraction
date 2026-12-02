@@ -1,0 +1,98 @@
+{{Artikel
+|Band=1
+|Chunk=8
+|Chunkseite=4
+|Originalseitenvon=355
+|Originalseitenbis=357
+|Lemma=Unering, Filialkirche St. Martin
+|Meta=
+|Typ=Sakral
+|Ort=Unering
+|davor=Steinebach, Filialkirche St. Martin
+|danach=Unterbrunn, Pfarrkirche St. Laurentius
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=i8030y70}}, Pfarrei Oberalting-Seefeld, Diözese Augsburg; z. Z. der Ausmalung Herrschaft Seefeld
+
+'''Patrozinium:''' St. Martin
+
+'''Zum Bauwerk:''' Neubau ab 1730 durch Baumeister {{Entität|Johann Michael Fischer|rolle=Baumeister|id=joisp8qs}} unter Pfarrer {{Entität|Johann Georg Faber|rolle=Person|id=o48wpg4k}} von Oberalting; Weihe 1731. – Der {{Entität|Hauptraum|rolle=Raum|id=vx60repx}} mit abgeschrägten Ecken bildet annähernd ein Achteck. In den Eckabschrägungen Nischen. Der Raum ist durch Pilaster gegliedert. Der {{Entität|{{Abk|AR}}|rolle=Raum|id=gd8zfwi6}} hat die Form eines angeschnittenen Querovals.
+
+'''Auftraggeber:''' Allgemein wird als Auftraggeber für Bau und Ausstattung {{Entität|Max Cajetan Graf von Törring-Seefeld|rolle=Auftraggeber|id=gu086abw}} (*1670 †1752) angesehen, der sein Wappen und das seiner Gemahlin {{Entität|Adelhaid Felizitas Marchesa von Canossa|rolle=Person|id=z51ozmoe}} (†1737) am Chorbogen anbringen ließ. Die Fresken stiftete jedoch der gräflich Törring-Seefeldische Verwalter {{Entität|Johann Sigmund Spruner|rolle=Auftraggeber|id=s9zk7e3y}}, was aus dessen Generalabrechnung vom Uneringer Kirchenbau hervorgeht (s. Mayer-Pfannholz). Im folgenden die Stellen, die sich auf die Fresken beziehen: »Die history vom heil. Kirchenpatron Martino hat Rechnungsführer dem Gottshaus Ohnentgeltlich an das Kürchengewölb in fresco Maallen und das Herrschaftl. Wappen an den Fronpogen setzen lassen, daher in Ausgab zu füehren ist nihil.
+
+Hingegen hat Herrn Johann Georgen Sang Maallern in München, welcher Obiges (= Deckenbilder) Verförrtiget wegen mit seinem gold Vergoldeten Kürchenknopfs und Creuzs . . . bezahlt werden müssen 15 fl. – Dessgleichen dem Wührt zu Unnering welcher obigen Maaller und seine gsöllen in Zeit so verrichteter arbeuth nemtl. 4 Wochen lang in der Verpflegung gehabt vermög specifirter anlag 27 fl. 30 kr.«
+
+'''Autor und Entstehungszeit:''' Die oben zitierten Archivalien überliefern {{Entität|Johann Georg Sang|rolle=Maler|id=idr19azy}} als Autor der unsignierten Fresken; am Chorbogen findet sich bei den Wappen die Jahreszahl 1731. Johann Georg Sang ist als Sohn des fürstbischöflichen Amtmannes {{Entität|Georg Ludwig Sang|rolle=Person|id=vueltq7k}} 1675 in Burgwallbach/Ufr. geboren. In München heiratete er eine Tochter des Malers {{Entität|Kaspar Gottfried Stuber|rolle=Person|id=jr85yk49}}, dessen Geselle er vermutlich war, und erhielt 1702 das Meisterrecht. Er starb 1744 in München (frdl. Mitt. Peter von Bomhard, Erzbischöfliches Ordinariatsarchiv München und frdl. Mitt. Norbert Lieb, Universität München).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A Flachkuppel mit Hängezwickeln; B ovale, vom Chorbogen angeschnittene Kalotte
+
+'''Rahmen:''' A Stuckprofil; B gemalter Profilrahmen; A<sub>1–4</sub> von gemalten Karyatidenengeln gerahmt
+
+'''Technik:''' Fresko; A, B polychrom, A<sub>1–4</sub> monochrom ocker
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 9,20 m || 8,40 × 8,10
+|-
+| B || 8,70 m || 2,35 × 5,20
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1901 wurden die Deckengemälde durch einen Oberaltinger Malermeister übermalt. Bei der Restaurierung 1963 wurden die Fresken gereinigt und ausgebessert. Geringfügige, gekittete Risse und größere restaurierte Wasserschäden in allen Fresken. Fresko A ist relativ gut erhalten. In A<sub>1–4</sub> und B ist die Malerei weitgehend erneuert. Fresko B keine Abbildung
+
+[[File:Band01_chunk008_p003_img001.jpg|thumb]]
+
+== Beschreibung ==
+
+{{Entität|A|rolle=Deckenbild|titel=Maria und St. Martin als Patrone|bild=Band01_chunk008_p004_img001.jpg|id=t875tmqf}} '''MARIA UND ST. MARTIN ALS PATRONE''' Einansichtige Szene, tafelbildartig angelegt. Betrachterstandort unterhalb der Bildmitte. Kaum Verkürzungen und Untersichten. Die landschaftliche Szenerie im O zieht sich, dem Rahmen des vierpaßförmigen Freskos folgend, an den Seiten herum und schließt mit hohen Bäumen ab. Maria mit dem Kind, begleitet von Engeln, thront auf Wolken, unter sich die Weltkugel. Strahlen fallen auf Maria. Darunter kniet der hl. Martin auf einer Wolke, Engel tragen seine Attribute. Der Himmelsraum ist gleichmäßig gefüllt mit den Figuren der Engel, Putti und Heiligen und mit Wolken.
+
+Die Landschaft, nach den Seiten zu ansteigend, bildet in der Mitte eine talartige Mulde, in der sich Bittflehende versammelt haben: eine Mutter mit Kind, die ein geschnürtes Bündel und einen Wanderstab vor sich liegen hat, und drei Männer, die durch Kopfbinden und Krücke als Kranke gekennzeichnet sind.
+
+Warme Buntfarben, vorherrschend Rot und Braun.
+
+[[File:Band01_chunk008_p004_img001.jpg|thumb|A Maria und St. Martin als Patrone]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Szenen aus dem Leben des hl. Martin|id=za0v6y40}} '''SZENEN AUS DEM LEBEN DES HL. MARTIN''' In den vier Zwickeln schließen Bildfelder an, die Szenen aus dem Leben des hl. Martin wiedergeben.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk008_p004_img002.jpg|A<sub>1</sub> Martin im Kloster
+File:Band01_chunk008_p004_img003.jpg|A<sub>2</sub> Erweckung des Katechumenen
+File:Band01_chunk008_p004_img004.jpg|A<sub>3</sub> Martins Tod
+File:Band01_chunk008_p004_img005.jpg|A<sub>4</sub> Mantelteilung
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Himmelsglorie|id=wu4gcna2}} '''HIMMELSGLORIE''' Putti in Wolken um eine helle Himmelsöffnung mit dem Auge Gottes. Einer trägt den Lorbeerkranz, ein zweiter den Palmzweig als himmlischen Lohn für den hl. Martin, der am Hochaltar dargestellt ist (keine Abbildung).
+
+== Ikonographie ==
+
+A '''MARIA UND ST. MARTIN ALS PATRONE''' Das Volk bittet den hl. Martin, den Patron der Uneringer Kirche, um Schutz. Martin wendet sich an den Jesusknaben auf dem Schoß Mariens, indem er auf die Bittflehenden weist. Er ist im Bischofsornat dargestellt, Putti bringen Mitra und Stab. Ein Engel zu seinen Füßen hält eine Gans, das kennzeichnende Attribut Martins.
+
+Szenen aus dem Leben des hl. Martin (in chronologischer Reihenfolge nach Sulpicius Severus, Vita Sancti Martini, in: Sulpicii Severi Opera, {{Abk|CSEL}} Bd 1)
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Mantelteilung|bild=Band01_chunk008_p004_img005.jpg|id=nb4dhpnn}} St. Martin, noch Katechumene, in der Tracht eines römischen Soldaten, trifft zur Winterszeit vor dem Tor von Amiens einen frierenden Bettler, der ihn um eine Gabe anfleht. Er schneidet seinen Mantel in zwei Hälften und gibt dem Bettler die eine (Vita 3, S. 113).
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Erweckung des Katechumenen|bild=Band01_chunk008_p004_img003.jpg|id=b6m61a3g}} St. Martin erweckt, von einer Reise in sein Kloster bei Poitiers zurückkommend, einen inzwischen verstorbenen Katechumenen, der die Taufe noch nicht erhalten hatte. Die Mönche waren schon dabei, diesen zu begraben (Vita 7, S. 117 f.)
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Martin im Kloster|bild=Band01_chunk008_p004_img002.jpg|id=a2s50ohd}} St. Martin als Bischof mit seinen Mönchen im Kloster Marmoutiers bei Tours.
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Martins Tod|bild=Band01_chunk008_p004_img004.jpg|id=g5zbt6nk}} Tod des hl. Martin. Der Heilige liegt im Bett, das Sterbekreuz in Händen. Stab und Mitra liegen auf einem Tischchen zu seiten des Bettes. Nach der Vita wies Martin den Teufel, der ihm im Angesicht des Todes erschien, voll Gottvertrauen zurück. Hier wird er von einem Engel mit Flammenschwert vertrieben. Um das Sterbebett stehen klagende Mönche (Epistula 3, S. 174 f.).
+
+== Quellen und Literatur ==
+
+* KDB I OB (1), S. 908.
+
+* Graf, Matthias, Geschichte der Pfarrei Oberalting, München 1902, S. 99–108.
+
+* Mayer-Pfannholz, Anton, Wandern und Sehen, München–Berlin 1930, S. 194–214.
+
+* Reichel, Max, Vom heiligen Martin zu Mamering und seinem Roß, in: Bayerische Heimat 20, 5. Nov. 1938, S. 46.
+
+* Eismann, Josef, Unerings Kirche – ein Werk Johann Michael Fischers, in: 80 Jahre Land- und Seebote, Heimatzeitung für den Landkreis Starnberg und das Vier-Seen-Gebiet 80, Nr. 78 (Jubiläumsausgabe), Starnberg 1955.

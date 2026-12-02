@@ -66,6 +66,7 @@ def show(path: Path, target: Path | None = None) -> None:
     print("##### headings");  run("check_headings.py", path)
     print("##### ocr_diff");  run("ocr_diff.py", path, drop="ORDER")
     print("##### support (article text in neither OCR)"); run("check_support.py", path)
+    print("##### consensus (article differs where both OCRs agree)"); run("consensus.py", path)
     print("##### lint"); lint(path, text)
     if target:
         from move import pending_for
@@ -145,6 +146,7 @@ def lint(path: Path, text: str) -> None:
     """Structural problems the other checks miss."""
     _tpl, fields, body = parse_article_file(text)
     found = False
+    markdown: list[int] = []
     for i, line in enumerate(body.splitlines(), 1):
         s = line.strip()
         # an unclosed link swallows the rest of the article into its caption
@@ -154,7 +156,15 @@ def lint(path: Path, text: str) -> None:
         # body text that ended up in a caption (Hurlach p005 img002, Arnried)
         m = re.match(r"\[\[(?:File|Datei):[^|\]]*\|thumb\|(.*?)\]*$", s)
         if m and (len(m.group(1)) > 90 or re.search(r"[a-zäöüß]{3}\. [A-ZÄÖÜ]", m.group(1))):
-            print(f"  CAPTION-TEXT  body line {i}: caption looks like body text: {m.group(1)[:70]}…")
+            # the only copy of the text (Rott: a whole entry and the Literatur
+            # heading sat in a caption): then it is a restore, not a move
+            words = re.findall(r"\w{4,}", m.group(1))[2:10]
+            rest = "\n".join(body.splitlines()[:i - 1] + body.splitlines()[i:])
+            missing = len(words) >= 4 and sum(w in rest for w in words) < len(words) / 2
+            print(f"  CAPTION-TEXT  body line {i}: caption looks like body text"
+                  + (" — MISSING from the body: restore it as body text (entry, Literatur …),"
+                     " keep only the printed caption" if missing else "")
+                  + f": {m.group(1)[:70]}…")
             found = True
         # a section title that lost its == ==
         if s.rstrip(":") in _SECTION_WORDS:
@@ -170,9 +180,54 @@ def lint(path: Path, text: str) -> None:
             print(f"  ELLIPSIS  body line {i}: unspaced »…« after a word — pass-1 filler at a "
                   f"page break? check the OCRs: {s[:70]}")
             found = True
+        # the book's list of a place's buildings at the top of its first article
+        # (Andechs, Polling: »Stiftskirche, z. Z. Pfarrkirche S. 450 Reliquienkapelle … S. 451«)
+        refs = len(re.findall(r"\bS\. \d{1,3}\b(?![,.]?\s*\d)", s))
+        # (also a single entry: »Pfarrkirche Kapelle S. 229«, Schwabhausen)
+        if i <= 6 and not s.startswith(("*", "=", "[[", "{{", "'''")) and not fields.get(
+                "Meta", "").strip() and (refs >= 2 and len(s.split()) <= 15 * refs or (
+                refs == 1 and len(s.split()) <= 8 and re.search(r"\bS\. \d{1,3}$", s))):
+            print(f"  BUILDING-LIST  body line {i}: the book's list of the place's buildings "
+                  f"(§3.8) — move it to the place's overview article if one exists, else "
+                  f"delete it (LEFTOVER): {s[:70]}")
+            found = True
+        # pass 1 left Markdown: »**bold**«, numbered lists »1. …« (Schwabhausen:
+        # the list hid a renumbering of the printed cartouches 1–4, 7–10)
+        if re.search(r"\*\*[^*\s][^*]*\*\*", s) or re.match(r"^[-+] \S", s) or (
+                re.match(r"^\d{1,2}\. \S", s) and "\n" + s in body and re.search(
+                    r"^1\. .*\n(?:\n?\d{1,2}\. .*\n){2,}", body, re.M)):
+            markdown.append(i)
+        # pass-1 placeholders for a quotation it did not copy (Steingaden,
+        # St. Georgen: »{{ZITAT|005}}«, »{ZITAT|NNN}«) — the text is in the OCRs
+        if re.search(r"\{\{?[A-ZÄÖÜ]{3,}\|[^{}]*\}\}?", s):
+            print(f"  PLACEHOLDER  body line {i}: pass-1 placeholder — restore the printed text "
+                  f"from Transkribus: {s[:70]}")
+            found = True
+        # a leading space makes MediaWiki show a preformatted box
+        if re.match(r"^ +\S", line) and not s.startswith(("|", "!", "{|")):
+            print(f"  INDENTED  body line {i}: leading space (preformatted on the wiki) — strip it")
+            found = True
         # pass 1 wrote measurements as LaTeX (Leeder: »(19,50 × 14,10)«)
         if "<math" in s:
             print(f"  MATH  body line {i}: <math> markup — restore the printed form: {s[:80]}")
+            found = True
+    if markdown:
+        print(f"  MARKDOWN  body lines {', '.join(map(str, markdown[:12]))}"
+              f"{' …' if len(markdown) > 12 else ''}: Markdown from pass 1 (**bold**, »- « "
+              "bullets, numbered lists) — use wiki markup, check list numbers against the OCRs")
+        found = True
+    # a sentence pass 1 wrote twice at a page break (Raisting) — check_support
+    # misses it, the words are in the OCR
+    prose = re.sub(r"\[\[[^\]]*\]\]|\{\{[^{}]*\}\}|<[^>]+>|'{2,}", " ", body)
+    seen: dict[str, int] = {}
+    for sent in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ»])", prose):
+        key = " ".join(re.findall(r"\w+", sent.casefold()))
+        if len(key.split()) >= 10:
+            seen[key] = seen.get(key, 0) + 1
+    for key, n in seen.items():
+        if n > 1:
+            print(f"  DUPLICATE-TEXT  sentence {n}× in the article — pass-1 repeat at a page "
+                  f"break? keep the printed one: »{key[:70]}…«")
             found = True
     # the same crop embedded twice: pass 1 hid a dropped crop behind a
     # duplicate name (Ursulinenkloster: p001_img001 under the Orgelempore caption)
@@ -205,6 +260,24 @@ def lint(path: Path, text: str) -> None:
                 print(f"  UNUSED-CROP  {f} is on {cdir.name}/{stem} but in no article "
                       "of the band — probably dropped by pass 1 (§3.11)")
                 found = True
+        # pass 1 modernised the authors' spelling (Reisch: »läßt« → »lässt");
+        # ocr_diff filters it out when Surya modernised it too
+        from find_sources import source_paths
+        ocr = ""
+        for cdir, stem, _p in pages:
+            for key in ("trkb", "surya"):
+                src = source_paths(cdir, stem).get(key)
+                if src and src.exists():
+                    ocr += src.read_text(encoding="utf-8").replace("¬\n", "") + "\n"
+        ocr_words = set(re.findall(r"\w+", ocr))
+        modern = sorted({w for w in re.findall(r"\w*ss\w*", body)
+                         if w not in ocr_words
+                         and any(w[:k] + "ß" + w[k + 2:] in ocr_words
+                                 for k in range(len(w) - 1) if w[k:k + 2] == "ss")})
+        if modern:
+            print(f"  MODERN  {', '.join(modern)} — the OCRs print »ß«: pass-1 modernised "
+                  "the spelling, restore the printed form (SLIP)")
+            found = True
         # whole groups of entries can vanish without a clear ocr_diff BLOCK
         # (Obermeitingen a–c): entry heads Transkribus reads that the article lacks
         lost = _lost_entry_heads(body, pages, _neighbour_text(path, fields))

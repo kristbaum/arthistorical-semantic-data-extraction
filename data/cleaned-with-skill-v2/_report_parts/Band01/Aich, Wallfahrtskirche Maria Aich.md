@@ -13,4 +13,5 @@
 - MISSING p010: medallion »A<sub>1</sub> Matthäus« has no crop (entity has titel but no bild).
 - GALLERY A<sub>2</sub>–A<sub>4</sub> (after the A<sub>1–4</sub> group paragraph); GALLERY B<sub>1–2</sub> (after the B<sub>1–2</sub> entry).
 - ENTITY: »Saal« marked as Raum for the Langhaus (fresco A); Joseph Schmuzer marked Baumeister (also Stukkator).
+- SLIP: »gemeinte Ornamentik« → »gemeinter« (both OCRs; consensus.py)
 <!-- done: 2026-12-01T23:34:03+01:00 (migrated) -->

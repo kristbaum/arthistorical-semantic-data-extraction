@@ -16,4 +16,5 @@
 - OCR p016: »gelb grauen« → »gelbgrauen«, »Zuschauer, wiedergegeben« (Transkribus).
 - CHECK p015: inscriptions »HAEC VoX CLAMANTIS …« are chronograms printed in small caps with full capitals for the counting letters; plain caps in the article lose the distinction — left as in OCR.
 - ENTITY: »Hauptraum« (A) and »AR« (C) marked as Raum; Pfarrer Piechl and Maximilian Johann von Baar (donor of the building sum) as Person; Trischberger (Palier) as Baumeister.
+- LAYOUT: leading space before »Die Engelsgruppe an der W-Seite …« removed (it made a preformatted box).
 <!-- done: 2026-12-02T04:57:07+01:00 -->

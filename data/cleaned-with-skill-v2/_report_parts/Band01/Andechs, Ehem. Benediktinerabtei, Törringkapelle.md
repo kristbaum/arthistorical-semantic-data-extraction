@@ -4,4 +4,5 @@
 - SCAN p001: chronogram »SW: CharItate / InsIgnIs / CLeMens / De / ToerrIng« (OCR »Charltate«; sums to 1755).
 - OCR p001–p002: »zu gröster Zierde« (quotation, Transkribus; pass 1 »größer«), »in den … bekannten Bewegungen des Schreitens«, »treten«, »findet«, »Törring-Seefeld«, »hagiographische«.
 - CAPTION p001 img001: »Historische Szene« confirmed; the only fresco, moved to the end of Befund.
+- SLIP: quotation »geborene« → printed »gebohrne« (both OCRs; consensus.py)
 <!-- done: 2026-12-01T23:06:36+01:00 (migrated) -->
