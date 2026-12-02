@@ -1,0 +1,43 @@
+{{Artikel
+|Band=1
+|Chunk=7
+|Chunkseite=22
+|Originalseitenvon=341
+|Originalseitenbis=341
+|Lemma=Perchting, Kalvarienberg
+|Meta=
+|Typ=Sakral
+|Ort=Perchting
+|davor=Perchting, Pfarrkirche Mariä Heimsuchung
+|danach=Schlagenhofen, Filialkirche St. Michael
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+'''Zum Bauwerk:''' {{Entität|Halbrunde Nische|rolle=Bauwerk|id=p3af6lkg}} (5,45 × 8,90 m), von Pilastervorlagen flankiert; Kalotte; geschwungener Giebel
+
+'''Autor und Entstehungszeit:''' 1774 war {{Entität|Johann Baptist Baader|rolle=Maler|id=wyn95dup}} mit den Fresken der Kirche in Perchting beschäftigt. Dem stilistischen Befund nach zu urteilen hat Baader im gleichen Jahr auch dieses Nischenfresko geschaffen.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Nischeninnenwand und Kalotte als oberer Abschluß der Nische
+
+'''Rahmen:''' Architektonische Rahmung, Pilaster und Gurtbogen mit ornamentaler Bemalung
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:''' Höhe der Nische 8,00 m; 2,10 × 4,10
+
+'''Erhaltungszustand:''' Der Putz wurde mehrfach ausgebessert, zwei Schichten späterer Übermalungen sind sichtbar; starke Veränderungen im Detail
+
+[[File:Band01_chunk007_p021_img002.jpg|thumb|Golgotha]]
+
+== Beschreibung und Ikonographie ==
+
+'''{{Entität|GOLGOTHA|rolle=Deckenbild|titel=Golgotha|bild=Band01_chunk007_p021_img002.jpg|id=wp4lg7ef}}''' Im unteren Teil der Nische plastische Golgothagruppe mit Kruzifix, den beiden Schächern und Maria unter dem Kreuz.
+
+In der Halbkuppelwölbung ist Gottvater dargestellt, neben der Weltkugel auf Wolken thronend, von einer hellen Himmelsöffnung und einem Kranz von Engelsköpfchen wie von einer Glorie umgeben. Seine Rechte weist segnend auf Christus. Über dem Kreuz schwebt die Taube des Geistes. Rechts in den Wolken die schmale Sichel eines Himmelsgestirns bedeutet die Verfinsterung der Sonne nach Christi Tod. Inschrift am Giebelbogen in einer Kartusche: Sieh das Holz des Kreuzes, / an welchem das Heil der Welt hing (Schriftstil spätes 19. Jh.)
+
+Literatur siehe S. 340

@@ -79,7 +79,7 @@ File:Band01_chunk002_p022_img004.jpg|B<sub>2</sub> Martin-Szene
 
 [[File:Band01_chunk002_p022_img006.jpg|thumb|C Auferweckung eines Toten]]
 
-a–h In den Bogenlaibungen der Fenster sind acht auf den hl. Martin bezogene Embleme gemalt.
+{{Entität|a–h|rolle=Deckenbild|id=xeyw6enc}} In den Bogenlaibungen der Fenster sind acht auf den hl. Martin bezogene Embleme gemalt.
 
 {{Entität|D|rolle=Deckenbild|titel=St. Martin Patron der Kranken|bild=Band01_chunk002_p022_img005.jpg|id=pt1eoa7c}} '''ST. MARTIN PATRON DER KRANKEN''' In dem längsformatigen, einansichtig komponierten Freskobild des Chores sind die irdische und die himmlische Szene deutlich voneinander getrennt. Während der irdische Schauplatz durch Komposition und Untersichtperspektive auf den Betrachter bezogen ist, wirkt die Gloriengruppe perspektivisch indifferent und zugleich distanziert.
 

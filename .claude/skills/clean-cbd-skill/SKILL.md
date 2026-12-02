@@ -289,6 +289,16 @@ the caption the article currently has. It writes per page into
   text is unclear (§3.11) or for a layout question (§2.1).
 
 Reading the sheet:
+- `page_images.py` prints two hints for captions on the wrong image:
+  `UNPLACED »Ai Petrus«` — a caption line the page prints (Transkribus) whose
+  identifier no image of the article carries: the captions are shifted by one
+  or the caption is missing (Issing, Kempfenhausen, Kaufering St. Leonhard);
+  `EMPTY-ZONE imgNNN` — the image has a caption, but nothing is printed right
+  under it: a floor plan carrying an entry's caption, or a caption beside the
+  image. Both are hints; settle them on the sheet and the overview. An
+  `UNPLACED` line can also be a short entry line the article dropped
+  (Leonhardskapelle B<sub>1</sub>–B<sub>4</sub>) — grep the article for it and restore it.
+  A cleaned article should show no `UNPLACED` line.
 - The caption is the short line in small type that starts with the identifier
   (`A₂ Johannes`). A strip may also catch a line of body text or a page
   number below it — ignore those.
@@ -390,7 +400,9 @@ but keep real compound hyphens (`Hell-Dunkel-Kontrasten`, `Barock-Stuck`).
 - `finalize.py` (via `src/articles/postprocess.py`) already turns `—` and a
   spaced ` - ` into ` – `, `<sub>1-4</sub>` into `<sub>1–4</sub>` and
   `A<sub>1</sub>–4` / `A<sub>1</sub>–<sub>4</sub>` into `A<sub>1–4</sub>`, and keeps
-  a spaced ellipsis `. . .` — no need to edit those by hand.
+  a spaced ellipsis `. . .` — no need to edit those by hand. It also puts
+  the en dash into unspaced year ranges (`(1746-1759)`, `1737-70`), page
+  ranges after `S.` and verse ranges (`Mt 16,18-19`).
 - Spaces: `z. Z.`, `z. B.`, `S. 334 f.`, `Bd 1` (as printed — the book writes
   `Bd` without a period), no space before `,.;:!?`, one space after.
 
@@ -417,6 +429,14 @@ becomes a table.
 - Letter + number → subscript: `A1` → `A<sub>1</sub>`, `D1-4` →
   `D<sub>1–4</sub>`, `G1` → `G<sub>1</sub>`. Applies everywhere: Befund,
   Beschreibung, running text, captions. Do not double-format existing `<sub>`.
+  `finalize.py` does this itself (`subscript_identifiers()` in
+  `src/articles/postprocess.py`) for every letter the article already uses as
+  a field — subscripted somewhere or opening an entry (`A1 Petrus`) — outside
+  the bibliography, file names and templates. Don't spend edits on it; only
+  subscript by hand what it cannot know: a field letter that occurs nowhere
+  else, Transkribus letters (`Ai`, `Az`), `A<sup>3</sup>`. Letter ranges
+  (`Ba-c` → `B<sub>a–c</sub>`) are converted when the article already writes
+  that field with a letter subscript.
 - Plain letters (`A`, `B`, `W`) stay plain.
 - An entry that opens a description paragraph gets its ALL-CAPS title in
   bold: `D '''DER TEICH BETHESDA''' Im Mittelgrund …`,
@@ -432,7 +452,9 @@ becomes a table.
 ### 3.5 Quellen und Literatur as bullets (pass-2 rule 5, extended)
 One `* ` bullet per entry. `finalize.py` puts a bullet on every line of the
 section, so you only need to split run-together entries onto their own lines
-(and leave label lines like `Zum Bauwerk:` alone). Unprinted sources
+(and leave label lines like `Zum Bauwerk:` alone). It also splits before a
+known short title that follows a finished entry (`… Capitulum 12.
+Braun-Augsburg, …`, `KDB`, `Dehio`, `Mayer-Westermayer`, `Thieme-Becker`). Unprinted sources
 (archives) come first, as in the
 book. Entry boundaries: an author name (`Gruber, Max, …`), a known short
 title (`Mayer-Westermayer`, `KDB`, `Thieme-Becker`, `Dehio`), or an archive
@@ -477,6 +499,9 @@ in the template already.
   heading at the top (`== WIES bei Steingaden ==`), or a book-part title
   (`== EINGEMEINDETE VORORTE ==`, `== ANHANG VERLORENE DECKENMALEREIEN ==`,
   `== NICHT HÖFISCHE BAUTEN ==`). Delete the heading and log `LEFTOVER`.
+  The same for the article's own sub-title as a bare heading at the top
+  (`== Kalvarienberg ==`); a first line that names the building in running
+  text (»Sakristei der Filialkirche St. Laurentius, …«) is the lead and stays.
   `check_headings.py` lists the candidates (§3.14).
 - **Text or images from a neighbouring article** (the head of the next
   lemma, the tail of the previous one — often right after such a leftover
@@ -649,7 +674,12 @@ image to its description, so check **every** caption against the
 **Links** — don't type them. `finalize.py` (§4 step 4) builds the painting
 templates (§3.13) from the captions (`[[File:…|thumb|…]]` and gallery lines
 alike): each field gets **one** `{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Gericht|bild=Band01_chunk001_p011_img002.jpg}}`
-— on its entry head, else on its first mention. The shown identifier links to
+— on its entry head, else on its first mention (a bare field letter in a
+painting section counts too, when the field has a captioned image: »Das Bild C
+über dem Altar«). A shared caption gives its crop to every field it names:
+`B B<sub>1</sub> B<sub>2</sub> Nikolaus-Szenen` → B, B<sub>1</sub>, B<sub>2</sub>;
+`A … mit A<sub>1–4</sub> Schiffsszenen` → A<sub>1</sub> … A<sub>4</sub> as well;
+lower-case fields (`a Porträt`) are linked like the others. The shown identifier links to
 the image's file page; a field with several images points to its first full
 view, not to an `Ausschnitt`/`Detail`. Further mentions stay plain. The
 templates are rebuilt from the captions on every `finalize.py` run (a `qid=`
@@ -765,9 +795,15 @@ room, person and painting in the article.
   A caps title is re-cased for `titel` (`VERHERRLICHUNG MARIENS` →
   `Verherrlichung Mariens`): each word as the article spells it elsewhere,
   function words lower, the rest capitalised.
-- **Articles without identifier entries**: each bold caps title opening a
-  paragraph in such a section becomes
+- **Bold caps titles**: in an article without identifier entries, each bold
+  caps title opening a paragraph in such a section becomes
   `'''{{Entität|ENGELSTURZ|rolle=Deckenbild|titel=Engelsturz|bild=…}}'''`.
+  In an article *with* identifier entries only a bold caps title that an
+  image is captioned with is marked (Prälatenkapelle main fresco) — group
+  and altar titles are not (Ursulinenkloster »DER RATSCHLUSS DER
+  ERLÖSUNG«). A real painting with such a title but no captioned image is
+  marked by hand (`'''{{Entität|ANGELA MERICI|rolle=Deckenbild|titel=Angela Merici}}'''`);
+  later runs keep it.
 
 Check the automatic `titel` values in the dry run
 (`entities.py FILE.wiki`). A missing or wrong `titel` (a description
@@ -791,7 +827,10 @@ caption, delete it and run `finalize.py` again.
   about an earlier building is marked where the paintings are placed
   (`Kuppelfresko über der {{Entität|Vierung|rolle=Raum}}`).
 - Not marked: names in inscriptions and signatures (`Inschrifttafel: … unter
-  dem Baumeister Johannes Kleinhans …`).
+  dem Baumeister Johannes Kleinhans …`). If the painter (or another
+  artist) is named *only* in a signature, mark the first mention outside it
+  instead, wherever it is (Obereglfing: »Requisit {{Entität|Lederers|rolle=Maler}}«
+  in Beschreibung).
 - Not marked: researchers cited as references (`Schulten`, `Keim`,
   `Thieme-Becker`, the source of a `Frdl. Mitt.`), names inside signatures and
   »quotations«, depicted saints, persons known only by office (`der Abt`).
@@ -808,6 +847,11 @@ caption, delete it and run `finalize.py` again.
   `bild=` on an automatic template is kept like `titel`/`qid`/`id`, and an
   existing `rolle=Bauwerk` template is never rebuilt (fix it by hand if the
   automatic one is too long).
+- **No opening building sentence** (sub-articles that start with
+  `'''Zum Bauwerk:'''`, Perchting Kalvarienberg): `finalize.py` builds no
+  Bauwerk template; mark the building by hand at its first naming in
+  *Zum Bauwerk* (`rolle=Bauwerk`). When the Bauwerk is itself a room
+  (Pflugdorf »Sakristei der …«), don't mark that room again as `Raum`.
 - **No Beschreibung heading** (the book prints the entries right under
   Befund, Bernbeuren Pfarrkirche): `finalize.py` then treats entry heads in
   Befund as paintings; don't add a heading the book lacks.
@@ -841,6 +885,11 @@ changes are allowed:
 - **Leftovers from splitting** (`LEFTOVER`): delete (§3.8).
 - **Empty section at the end** (`EMPTY`): its text is usually missing from the
   OCR or sits elsewhere — find it; never delete the heading on a guess.
+- A section title the book prints bold and run-in at the start of a
+  paragraph (`'''Ikonographie''' Die Deckenbilder …`, Perchting) becomes a
+  heading `== Ikonographie ==` with the text below it, as in the rest of
+  the corpus (log `LAYOUT`); labels like `Ergänzungen zur Ikonographie:`
+  with a colon stay labels.
 - An OCR slip in a section name (`Ikonologi`) is corrected like any OCR error;
   `--sections` lists names outside the known variants.
 
@@ -878,7 +927,17 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
    titles without `== ==` (make them headings, log LAYOUT) and `UNUSED-CROP`
    crops of the article's pages that no article embeds (§2.2), `CAPTION-TEXT`
    captions that are really body text (move the text back, §3.11) and
-   `FOREIGN-CROP` crops from pages outside the article. For a page without
+   `FOREIGN-CROP` crops from pages outside the article, `DUPLICATE-EMBED`
+   the same file embedded twice (one copy usually stands for an
+   `UNUSED-CROP` — re-point it; the image-multiset FAIL that follows is
+   expected, log it), `MATH` `<math>` LaTeX pass 1 made of measurements
+   (restore the printed form), `ELLIPSIS` an unspaced `…` mid-sentence or
+   after a function word at a paragraph end — pass-1 filler at a page break
+   (Oberhausen »eine... typische Symbolik der...«): replace it by the printed
+   text from the OCRs, `LOST-ENTRIES?` a run of lower-case entry heads
+   (a, b, c …) Transkribus reads on the article's pages that the article
+   never names — a whole group dropped (Obermeitingen a–c); restore it if
+   it is this article's. For a page without
    images (no overview), use `scan_crop.py PAGE --box 0,0,1,1 --out …`.
    Then read the captions
    sheet. For long articles redirect the output to a scratch file and Read it. `find_sources.py --grep` gives the full readings of one spot when
@@ -1019,7 +1078,8 @@ template field, a source page missing) — the skill never changes the template
 itself. The entries tagged `MISSING`, `BADCROP`, `LOWMATCH`, `UNSURE`,
 `FOREIGN` and `TODO` are repeated in the global report as the to-do list for
 humans, so write them so they can be acted on without opening the article
-(page, image, what is wrong). Never edit the `## {Band} / {Lemma}` heading or
+(page, image, what is wrong). `move.py add` writes the `MOVED` entries into
+both parts itself — don't add your own. Never edit the `## {Band} / {Lemma}` heading or
 the stamps by hand — `report.py` keys on them.
 
 Never put such notes into the article itself.

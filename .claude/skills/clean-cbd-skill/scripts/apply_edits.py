@@ -13,7 +13,9 @@ exact replacements. The edits file holds blocks of
 
 Every `old` must occur exactly once in the current text (edits apply in
 order, so a later edit sees the result of earlier ones); otherwise the script
-stops and writes nothing. The {{Artikel …}} template cannot be edited.
+stops and writes nothing. An edit whose `old` is gone but whose `new` text
+already stands exactly once is skipped as already applied (printed SKIPPED).
+The {{Artikel …}} template cannot be edited.
 
 Usage:
     uv run python .claude/skills/clean-cbd-skill/scripts/apply_edits.py \\
@@ -39,7 +41,7 @@ def main() -> None:
     edits = _BLOCK_RE.findall(edits_text)
     if not edits:
         sys.exit("no <<< === >>> blocks found")
-    errors = []
+    errors, skipped = [], []
     for i, (old, new) in enumerate(edits, 1):
         n = body.count(old)
         if n == 0:
@@ -50,6 +52,15 @@ def main() -> None:
             if trim(body).count(trim(old)) == 1:
                 body, old = trim(body), trim(old)
                 n = 1
+        # only a real replacement counts: new must not be part of old (a
+        # deletion edit's remainder is found anywhere) and long enough to be
+        # unambiguous
+        if (n == 0 and len(new.strip()) >= 20 and body.count(new) == 1
+                and new not in old and old not in new):
+            # the text already reads as the edit wants it (an edit repeated
+            # after a fix, a comma already in place): skip, don't fail
+            skipped.append(f"edit {i}: already applied — {new[:60]!r}")
+            continue
         if n != 1:
             errors.append(f"edit {i}: old text found {n}× — {old[:70]!r}")
             continue
@@ -58,7 +69,9 @@ def main() -> None:
         sys.exit("nothing written:\n  " + "\n  ".join(errors))
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(template + body, encoding="utf-8")
-    print(f"  [{len(edits)} edits] {target}")
+    print(f"  [{len(edits) - len(skipped)} edits] {target}")
+    for line in skipped:
+        print(f"  SKIPPED {line}")
 
 
 if __name__ == "__main__":

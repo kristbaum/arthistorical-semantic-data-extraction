@@ -1,0 +1,71 @@
+{{Artikel
+|Band=1
+|Chunk=7
+|Chunkseite=19
+|Originalseitenvon=335
+|Originalseitenbis=336
+|Lemma=Landstetten, Filialkirche St. Jakobus d. Ä.
+|Meta=
+|Typ=Sakral
+|Ort=Landstetten
+|davor=Kempfenhausen, Schlosskapelle St. Anna
+|danach=Leutstetten, Filialkirche St. Alto
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=ng4mb352}}, Gemeinde Perchting, Pfarrei Pöcking, Diözese Augsburg; z. Z. der Ausmalung hatte Kloster Polling das Präsentationsrecht auf die Pfarrei, Grundherrschaft Kloster Polling
+
+'''Patrozinium:''' St. Jakobus d. Ä.
+
+'''Zum Bauwerk:''' Älterer Bau, unter Pfarrer {{Entität|Michael Waibl|rolle=Person|id=kf1qc7c3}} 1768 neu ausgestattet. – Annähernd quadratischer {{Entität|Hauptraum|rolle=Raum|id=qzzrrcwp}} mit abgeschrägten Ecken; leicht eingezogener {{Abk|AR}} mit halbrundem Schluß
+
+'''Auftraggeber:''' Propst {{Entität|Franz Töpsl|rolle=Auftraggeber|id=f5a7kkkx}} von Polling (1744–96), der sein Wappen zusammen mit dem des Stiftes Polling am Chorbogen angebracht hat.
+
+'''Autor und Entstehungszeit:''' Die Angabe in den KDB, vor der Restaurierung von 1887 sei das Fresko von Joseph Ott signiert gewesen, ist unzuverlässig. Die stilistischen Merkmale des Freskogemäldes sprechen gegen die Autorschaft des {{Entität|Joseph Mathias Ott|rolle=Person|id=rwi53ts9}} (vgl. dessen Fresken in Grünsink und Seefeld).
+
+Das »Monumentum debitae gratitudinis« überliefert sowohl den Freskanten als auch das Jahr der Ausmalung für die Kirchen von Aschering und Landstetten: {{Entität|Johann Baptist Baader|rolle=Maler|id=f2wepvc9}}, 1768 (Text zitiert bei Aschering). Der schlechte Zustand des Deckenbildes läßt einen Vergleich in den Details mit Baaders übrigen Werken nicht mehr zu. Doch finden wir in der Komposition der Dreifaltigkeitsgruppe viel Ähnlichkeit mit derjenigen im Fresko von Perchting, 1774, ebenso in der Gestaltung des Wolkenrings um die Himmelsöffnung.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flachkuppel mit Hängezwickeln
+
+'''Rahmen:''' Stuckprofil; an den vier Kartuschen sparsamer Stuck
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:''' A Höhe 6,05 m; 4,80 × 4,50
+
+'''Erhaltungszustand und Restaurierungen:''' Bei einer Restaurierung 1887 soll laut KDB eine Signatur Joseph Otts übermalt worden sein. Die Restaurierung von 1946 ist am Freskorand vermerkt: Rev. 1946. Das Fresko ist sehr schlecht erhalten. Die ursprüngliche Farbsubstanz ist durch Wasserschäden und grobe Übermalungen verdorben. Komposition und Bildgegenstand sind einigermaßen originalgetreu erhalten. Der Goldgrund hinter den vier Evangelisten in A<sub>1–4</sub> dürfte Zutat einer dieser Restaurierungen sein.
+
+[[File:Band01_chunk007_p018_img003.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Patron St. Jakobus Major|bild=Band01_chunk007_p019_img001.jpg|id=i95u6w28}} '''PATRON ST. JAKOBUS D. Ä.''' Einansichtige Szene, in der perspektivischen Anlage inkonsequent ausgeführt. Betrachterstandort unterhalb der Bildmitte. Im Zentrum des Bildes ist eine Himmelsöffnung, von einem Wolkenring gebildet. Von Strahlen umgeben, erscheint die Taube des Hl. Geistes vor einem lichten Dreieck; auf Wolken Christus mit dem Kreuz und Gottvater mit Zepter und wehendem Mantel neben der Weltkugel.
+
+Darunter kniet auf einer Wolkenbank der hl. Jakobus d. Ä., dargestellt in der Tracht der Compostela-Wallfahrer: langer Rock mit Kragen, Muscheln an Hut und Brust, Gurde am Gürtel; Stab und Hut tragen ihm zwei Putti. Er hat die Hände in Verehrung ausgebreitet, bittend für das Landvolk, das sich in der terrestrischen Szenerie des östlichen Kuppelrandes versammelt hat. Links knien die Männer, rechts die Frauen, alle in bäuerlicher Tracht. In der Mitte sieht man in einem Durchblick auf die Landschaft das Kirchlein von Landstetten. Der irdische Schauplatz wird links durch ein Mauerstück mit steinerner Vase, rechts durch einen Strauch begrenzt.
+
+[[File:Band01_chunk007_p019_img001.jpg|thumb|A Patron St. Jakobus Major]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|id=kuvnnjxd}} '''EVANGELISTEN''' Johannes mit Adler ({{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Johannes|bild=Band01_chunk007_p019_img002.jpg|id=xu4uu16a}}); Matthäus mit Engel ({{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band01_chunk007_p019_img003.jpg|id=psfhmvt2}}); Markus mit Löwe ({{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Markus|bild=Band01_chunk007_p019_img004.jpg|id=b53lcflo}}); Lukas mit Stier, hinter Lukas eine Staffelei mit dem angefangenen Madonnenbildnis ({{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Lukas|bild=Band01_chunk007_p019_img005.jpg|id=so5527g6}})
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk007_p019_img002.jpg|A<sub>1</sub> Johannes
+File:Band01_chunk007_p019_img003.jpg|A<sub>2</sub> Matthäus
+File:Band01_chunk007_p019_img004.jpg|A<sub>3</sub> Markus
+File:Band01_chunk007_p019_img005.jpg|A<sub>4</sub> Lukas
+</gallery>
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 360 f. (Böcking).
+
+* [Daisenberger], Johann Nepomuk, Monumentum debitae gratitudinis . . . erga Franciscum Toepsel (o. O.) 1815, S. 30.
+* KDB I OB (1), S. 885.
+
+* Emerich, Karl, Johann Baptist Baader. Von des Lechmalers Wirken und Sterben, in: Landsberger Geschichtsblätter 29, 1932, Sp. 66–68, 73–77, 84–88.
+
+* Fuchs, Adolf, Johann Baptist Baader, der Lechhansl, Kaufbeuren 1959, S. 32.

@@ -8,5 +8,5 @@
 - CAPTION p006 img001: caption »A Geschichte und Wunder der Gnadenkapelle« removed — img001 is the floor plan (moved to end of Befund); caption moved to img002 (the fresco), placed after the last A paragraph.
 - NOCAPTION p006 img001: floor plan, no caption printed.
 - CAPTION p007 img001: »B Esthers Gastmahl B1 und B2« → »B Esthers Gastmahl; B<sub>1</sub> und B<sub>2</sub>«, moved from the middle of the A<sub>1–4</sub> entries to after entry B.
-- MISSING p008: the photos »B<sub>1</sub> Abigail« / »B<sub>2</sub> Rebekka« (left page 414, top left) have no crop at all; p008 img001 in »Iffeldorf, Pfarrkirche Hll. Vitus und Margareta« is that article's floor plan (checked on the overview 2026-12-02), not these photos. Needs a new crop, caption »B<sub>1</sub> Abigail; B<sub>2</sub> Rebekka«, placed after the B<sub>1</sub>/B<sub>2</sub> entries.
+- ADDED p008 img101, img102: the photos »B<sub>1</sub> Abigail« / »B<sub>2</sub> Rebekka« (page 414, no Surya crop) cut from the scan (recrop.py, detected regions R0/R1) and put in a gallery after the B<sub>2</sub> entry; B<sub>1</sub>/B<sub>2</sub> templates now use them as bild.
 <!-- done: 2026-12-01T23:44:03+01:00 (migrated) -->

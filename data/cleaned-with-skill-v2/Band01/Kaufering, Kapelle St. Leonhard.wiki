@@ -1,0 +1,124 @@
+{{Artikel
+|Band=1
+|Chunk=3
+|Chunkseite=12
+|Originalseitenvon=120
+|Originalseitenbis=125
+|Lemma=Kaufering, Kapelle St. Leonhard
+|Meta=
+|Typ=Sakral
+|Ort=Kaufering
+|davor=Kaufering, Pfarrkirche St. Johannes Baptist
+|danach=Landsberg am Lech, Stadtpfarrkirche Mariä Himmelfahrt
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Kapelle St. Leonhard|rolle=Bauwerk|id=k784xafb}}, Gemeinde und Pfarrei Kaufering, Diözese Augsburg; z. Z. der Ausmalung hatte Kloster Dießen das Präsentationsrecht auf die Pfarrei, Hofmarksitz der Freiherren von Donnersberg
+
+'''Patrozinium:''' St. Leonhard
+
+'''Zum Bauwerk:''' Aus dem Chronogramm geht hervor, daß ein Neubau anstelle der hölzernen Kapelle offensichtlich um 1704 gelobt, 1715 ausgeführt und 1765 ausgestattet wurde, was auch mit dem Eintrag im Ordinariatsarchiv und dem Visitationsprotokoll 1714 übereinstimmt. Die Ausführung des Baus wird dem Vorarlberger Baumeister {{Entität|Michael Natter|rolle=Baumeister|id=nlle76lm}} zugeschrieben (Neu). – Einfacher {{Entität|Saal|rolle=Raum|id=yg6fdm2z}} zu vier Jochen, eingezogener {{Entität|{{Abk|AR}}|rolle=Raum|id=bcmh9i7k}} zu einem Joch, mit dreiseitigem Schluß; im {{Abk|AR}} Pilastergliederung; im {{Abk|W}} Doppelempore
+
+'''Auftraggeber:''' Aus dem Chronogramm über dem Chorbogen geht hervor, daß sowohl für den Bau der Kapelle als auch für die Ausstattung die Kauferinger Bürger allein aufkamen: SanCto / LeonarDo LIbera proMIsIt bletas. (= 1704) De Vota KaVfrIngana ConDIDIt LIberaLItas. (= 1715) MVnICa CoronaVIt proDIgaLItas. (= 1765). Die Berufung des Malers Kirzinger erfolgte wahrscheinlich über Kloster Dießen, in dessen Auftrag er auch Romenthal freskierte.
+
+'''Autor und Entstehungszeit:''' Die Zeitangabe 1765 im oben zitierten Chronogramm bezieht sich zweifellos auf die
+
+Ausmalung. Die Fresken sind nicht signiert. Wir weisen die Bilder dem {{Entität|Franz Seraph Kirzinger|rolle=Maler|id=fs39t6hf}} zu, und zwar aus folgenden Gründen:
+
+Der farbliche und kompositorische Gesamteindruck von A hat eine unverkennbare Ähnlichkeit mit dem signierten Kuppelbild in Romenthal. Z. B. entspricht der Christus in A dem des Kuppelbildes in Romenthal. Die beiden Figuren stimmen in Gesicht, Haar- und Barttracht und eigentümlicher, halb stehender, halb sitzender Stellung, wie auch in Körperbau und Gestik (die rechte Hand ist praktisch identisch) so sehr überein, daß für die beiden Bilder nur ein Autor in Frage kommt. Weiter ist anzuführen der bei beiden Bildern gleiche Aufbau der himmlischen Szenerie mit den wie Kulissen angeordneten, dicken und kompakten, in kleinteiligen Ballungen gegliederten Wolkenkissen, in kompakter Ockerfarbe vor dem hellen Himmel. Auffallend ist auch die Überfülle von Engeln, Putti und Puttoköpfchen, die Kirzingers Wolkenszenerien bevölkern (vgl. Thaining, Romenthal), wobei auch hier in Haltung der Figuren und Details (Flügel, Haartracht, Gesichtstypen) schlagende Übereinstimmungen auftreten. Aus dem Jahre 1765 stammt auch ein Seitenaltarbild Kirzingers in der Pfarrkirche Kaufering.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Flachtonne, {{Abk|AR}} Tonne mit Stichkappen
+
+'''Rahmen:''' Die Goldprofilrahmen von A und B sowie die gesamte Gewölbedekoration sind imitiert, A<sub>1–6</sub>, B<sub>1–2</sub> Rocaillekartuschen
+
+'''Technik:''' Fresko; A, B, B<sub>1–2</sub>, W<sub>1–2</sub> polychrom; A<sub>1</sub>, <sub>3</sub>, <sub>4</sub>, <sub>6</sub> monochrom karmin, A<sub>2</sub>, <sub>5</sub>, EB<sub>1</sub>, <sub>2</sub>, <sub>4</sub> monochrom blau, EB<sub>3</sub> monochrom ocker
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 7,80 m || 7,60 × 6,10
+|-
+| B || 6,70 m || 2,80 × 2,60
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Die Bilder sind in gutem Zustand. Die Übermalung des Gewölbes im {{Abk|AR}} mit kräftig blauer Farbe und Sternen dürfte aus dem späteren 19. Jh. stammen. Nach der photographischen Aufnahme Restaurierung 1974/75.
+
+[[File:Band01_chunk003_p011_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=St. Leonhard Patron der Kauferinger Bürgerschaft|bild=Band01_chunk003_p012_img006.jpg|id=vpi9fj6h}} '''ST. LEONHARD PATRON DER KAUFERINGER BÜRGERSCHAFT''' Das Fresko ist einansichtig. Über einer kleinen Landschaftszone am östlichen Bildrand mit bittflehendem Bauernvolk und seinen Tieren, das sich auf hügeligen Wiesen vor der Leonhardskapelle versammelt hat, dehnt sich eine weite Himmelsszenerie, die vier Fünftel des Bildfeldes füllt. Die himmlischen Figuren erscheinen auf gleichsam vor dem blauen Himmel schwimmenden Wolkenkissen: zuunterst der heilige Leonhard, der mit Blick und Gestik zwischen dem Kauferinger Volk, dessen Patron er ist, und der schräg über ihm knienden Maria vermittelt. Unter ihm schwebt ein Putto mit dem Schriftband: Diligit enim Gentem Nostram: Et Synagogam aedificavit nobis. Luca cap: VII.v:V. Weitere Engel tragen die Abzeichen seiner Abtswürde, Mitra und Abtsstab. Auf dem obersten Wolkenbogen thront die Dreifaltigkeit Gottvater mit bauschig auffliegendem Mantel, mit Zepter und Weltkugel, und Christus, dem Engel das Kreuz haltend. Über ihnen schwebt vor einer hellen Wolkenöffnung die Taube des Hl. Geistes in dem Dreieckssymbol.
+
+Am Aufbau dieser himmlischen Szenerie ist interessant, daß zwei glorienähnliche Wolkenöffnungen existieren: einmal die im Zentrum des Bildes, vor der der hl. Leonhard erscheint, und dann die hinter der Hl. Dreifaltigkeit. An dieser Stelle zeigt sich, daß auf dieser späten Stufe der Rokokodeckenmalerei von Illusionswirkung keine Rede mehr sein kann.
+
+[[File:Band01_chunk003_p012_img006.jpg|thumb|A St. Leonhard Patron der Kauferinger Bürgerschaft]]
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=St. Leonhard Patron der Tauben und Bresthaften|bild=Band01_chunk003_p012_img002.jpg|id=ktr6sx39}} St. Leonhard als Patron der Tauben und Bresthaften. Ein Mann, der sich an die Ohren greift, und Frau mit Pestglöckchen rufen den Heiligen um Hilfe an
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=St. Leonhard Patron der Gebärenden|bild=Band01_chunk003_p012_img001.jpg|id=p4cwuhph}} St. Leonhard als Patron für glückliche Entbindung – zwei im Bett liegende Frauen rufen den hl. Leonhard an; auf die linke fällt ein Gnadenstrahl aus der Hand des Heiligen
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=St. Leonhard Patron der Lahmen und Blinden|bild=Band01_chunk003_p012_img101.jpg|id=ddxfo0pd}} St. Leonhard als Patron der Lahmen und Blinden – ein Mann mit Krückstock und ein Mann mit Augenbinde rufen zum hl. Leonhard
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=St. Leonhard vor dem König|bild=Band01_chunk003_p012_img003.jpg|id=rlt7usla}} Leonhard schlägt die ihm vom König angebotenen Güter aus
+
+{{Entität|A<sub>5</sub>|rolle=Deckenbild|titel=Predigt des Leonhard|bild=Band01_chunk003_p012_img004.jpg|id=ivu9cknt}} Predigt des Leonhard
+
+{{Entität|A<sub>6</sub>|rolle=Deckenbild|titel=Besessenenheilung|bild=Band01_chunk003_p012_img005.jpg|id=uhzy6xea}} Leonhard heilt einen Besessenen
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk003_p012_img002.jpg|A<sub>1</sub> St. Leonhard Patron der Tauben und Bresthaften
+File:Band01_chunk003_p012_img001.jpg|A<sub>2</sub> St. Leonhard Patron der Gebärenden
+File:Band01_chunk003_p012_img101.jpg|A<sub>3</sub> St. Leonhard Patron der Lahmen und Blinden
+File:Band01_chunk003_p012_img003.jpg|A<sub>4</sub> St. Leonhard vor dem König
+File:Band01_chunk003_p012_img004.jpg|A<sub>5</sub> Predigt des Leonhard
+File:Band01_chunk003_p012_img005.jpg|A<sub>6</sub> Besessenenheilung
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Die Erdteile huldigen St. Leonhard|bild=Band01_chunk003_p013_img001.jpg|id=efx83p57}} '''DIE ERDTEILE HULDIGEN ST. LEONHARD''' Um einen kleinen, felsigen Hügel in einer seichten, nur knapp angedeuteten Landschaftsszenerie drängen sich die Personifikationen der vier Erdteile. Direkt über ihnen kniet auf einem dicken Wolkenkissen der Heilige, von einem Engel, einem Putto und Engelsköpfchen begleitet. – Die Farbigkeit wird von der reichen Verwendung von Ocker in Landschaft und Wolken bestimmt. Die Lokalfarben – hauptsächlich Karminrot und Blau – sind eher stumpf und langweilig.
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|bild=Band01_chunk003_p013_img001.jpg|id=tru8wrmr}} Serenitatem Affert. Regenbogen. Der Regenbogen als Verkünder besseren Wetters wird unter anderem als Bild für den guten Herrscher gebraucht, der seinem Volk glückliche Zeiten beschert ({{Abk|Picinelli}} s. v. iris, {{Abk|Lib.}} 2, Nr. 255, mit gleichlautendem Lemma); es steht hier für den Patron und Beschützer der Kauferinger Bürgerschaft.
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|bild=Band01_chunk003_p013_img001.jpg|id=ury4iphf}} Se Exhaurit egenti. Regen fällt aus einer Wolke auf das Land. Der Regen, der auf das dürstende Land fällt, wird in der Emblematik oft mit der Gnade Gottes verglichen ({{Abk|Picinelli}} s. v. pluvia, {{Abk|Lib.}} 2, Nr. 182, 186) und kann – zusammen mit dem Lemma (die Regenwolke erschöpft sich dem Darbenden zuliebe) – auch wieder auf Leonhard in seiner Eigenschaft als Fürbitter bezogen werden.
+
+[[File:Band01_chunk003_p013_img001.jpg|thumb|B Die Erdteile huldigen St. Leonhard; B<sub>1–2</sub> Leonhard-Embleme]]
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=St. Leonhard Patron des Viehs|bild=Band01_chunk003_p013_img002.jpg|id=of2tm73z}} St. Leonhard als Patron des Viehs
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Entbindung der Königin Chlothilde|bild=Band01_chunk003_p013_img003.jpg|id=yhfca73q}} St. Leonhard verhilft der Königin zu einer glücklichen Entbindung.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk003_p013_img002.jpg|W<sub>1</sub> St. Leonhard Patron des Viehs
+File:Band01_chunk003_p013_img003.jpg|W<sub>2</sub> Entbindung der Königin Chlothilde
+</gallery>
+
+{{Entität|EB<sub>1</sub>|rolle=Deckenbild|titel=Gleichnis vom Verlorenen Sohn|bild=Band01_chunk003_p013_img007.jpg|id=b0v4bbuz}} Gleichnis vom Verlorenen Sohn ({{Abk|Lc}} 15,11–32) – biblische Darstellung an der oberen Emporenbrüstung
+
+{{Entität|EB<sub>2</sub>|rolle=Deckenbild|titel=Klostergründung|bild=Band01_chunk003_p013_img004.jpg|id=lrx8wkzt}} Wunderbare Bestimmung des Gründungsplatzes für die Zelle des hl. Leonhard.
+
+{{Entität|EB<sub>3</sub>|rolle=Deckenbild|titel=Gefangenenbefreiung|bild=Band01_chunk003_p013_img005.jpg|id=ci6ipjgr}} St. Leonhard als Befreier der Gefangenen.
+
+{{Entität|EB<sub>4</sub>|rolle=Deckenbild|titel=Tod Leonhards|bild=Band01_chunk003_p013_img006.jpg|id=e5r2k90q}} Tod des hl. Leonhard. Inschrift: a d 559./den 8. Nov.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk003_p013_img007.jpg|EB<sub>1</sub> Gleichnis vom Verlorenen Sohn
+File:Band01_chunk003_p013_img004.jpg|EB<sub>2</sub> Klostergründung
+File:Band01_chunk003_p013_img005.jpg|EB<sub>3</sub> Gefangenenbefreiung
+File:Band01_chunk003_p013_img006.jpg|EB<sub>4</sub> Tod Leonhards
+</gallery>
+
+'''Ergänzungen zur Ikonographie:''' Dem Kapellenpatrozinium entsprechend bezieht sich das Bildprogramm auf den hl. Leonhard. In A ist er als der bäuerliche Schutzpatron des Viehs dargestellt und als Fürbitter für Kaufering. Er trägt Benediktinerkleidung. Stab und Mitra zeichnen ihn als Abt des von ihm gegründeten Klosters Noblac aus. Die monochromen Kartuschfelder, die {{Abk|LHs}}- und {{Abk|AR}}-Fresko begleiten, die beiden Wandbilder an der westlichen {{Abk|LHs}}-Wand vor den Emporen sowie die Bildfelder an der unteren Emporenbrüstung beziehen sich auf den hl. Leonhard. Die südliche {{Abk|LHs}}-Seite (A<sub>4–6</sub>, W<sub>2</sub>) und EB<sub>2–4</sub> zeigen Szenen aus seiner Vita (vgl. {{Abk|Ribadeneira-Hornig}}, Band 2, 6. November, S. 698–700), die nördliche {{Abk|LHs}}-Seite (A<sub>1–3</sub>, W<sub>1</sub>) stellt den hl. Leonhard als Patron in verschiedenen Anliegen vor. Er ist jeweils in Wolken dargestellt, mit einer Kutte bekleidet, mit Abtstab, jedoch barhäuptig. B zeigt die Verehrung des Heiligen durch die vier Erdteile. Die Embleme B<sub>1</sub> und B<sub>2</sub> deuten symbolisch die wunderbare Hilfe an, die der hl. Patron seinen Schutzbefohlenen gewährt.
+
+Der hl. Leonhard entstammt der Legende nach einer adeligen Familie, die am Hof des Frankenkönigs Chlodwig Einfluß hatte. Ohne Rücksicht darauf begab sich Leonhard unter die Zucht des Bischofs Remigius, durchzog als Prediger die Gascogne (A<sub>5</sub>) und wirkte dabei Wunderheilungen an Besessenen, Tauben, Blinden, Lahmen und Bresthaften, deren Patron er wurde (A<sub>1</sub>, A<sub>3</sub>). Während einer Reise stieß er auf den König und dessen Gemahlin, die bei der Jagd im Wald von Wehen überrascht worden war, und verhalf ihr zur Geburt eines Prinzen. W<sub>2</sub> zeigt die Geburtsszene in einem Innenraum, wie es in der süddeutschen Barockmalerei üblich ist. A<sub>2</sub> zeigt dazu die Patronatsszene. Der König wollte ihn daraufhin mit Geschenken überhäufen, die Leonhard ausschlug (A<sub>4</sub>) bis auf ein Stück Land, auf dem er für sich und zwei Mitbrüder eine Zelle (Kloster) errichtete (EB<sub>2</sub>.) Auf das Gebet des Mönches entsprang an dieser Stelle die hart entbehrte Wasserquelle. Bald erlangte Leonhard im ganzen Frankenreich den Ruf als Befreier der Gefangenen: auf wunderbare Weise wurden sie durch Leonhard von Eisen und Banden befreit (EB<sub>3</sub>), auch noch nach seinem Tode, der in das Jahr 559 fiel (EB<sub>4</sub>). Sein volkstümlichstes Patronat, das des Viehs, ist in W<sub>1</sub> wiedergegeben.
+
+== Quellen und Literatur ==
+
+* Dellinger, Joachim, Die Hofmark Kaufring, in: OAVG 9, 1848, S. 254–352.
+* Neu, Wilhelm, Michael Natter, Ein Vorarlberger Baumeister im Dienste des Klosters Dießen und der Stadt Landsberg, in: Lechisarland 1964, S. 80 f.
+* Müller-Hahl, Bernhard (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1966, S. 518.

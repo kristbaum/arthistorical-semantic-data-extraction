@@ -1,0 +1,144 @@
+{{Artikel
+|Band=1
+|Chunk=3
+|Chunkseite=15
+|Originalseitenvon=126
+|Originalseitenbis=132
+|Lemma=Landsberg am Lech, Stadtpfarrkirche Mariä Himmelfahrt
+|Meta=
+|Typ=Sakral
+|Ort=Landsberg am Lech
+|davor=Kaufering, Kapelle St. Leonhard
+|danach=Landsberg am Lech, Heilig-Kreuz-Kirche
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Stadtpfarrkirche Mariä Himmelfahrt|rolle=Bauwerk|id=s9umo7zp}}, Diözese Augsburg; z. Z. der Ausmalung hatte Kloster Wessobrunn das Präsentationsrecht, das Ernennungsrecht hatte der Magistrat der Stadt.
+
+'''Patrozinium:''' Mariä Himmelfahrt (Hauptpatrozinium) und St. Veit (Nebenpatrozinium)
+
+'''Zum Bauwerk:''' Der 1458 begonnene und 1488 vollendete Kirchenbau wurde in der Zeit 1680/1708 barock umgestaltet. Die Gewölbe wurden durch Lattenkonstruktionen erneuert (1702) und erhielten ihre Stuck- und Gemäldedekoration unter Pfarrer {{Entität|Johann Joachim Hagenreiner|rolle=Auftraggeber|id=naq7h7so}} (1692–1709). An der barocken Ausstattung waren die Bürger Landsbergs, der Magistrat, die Bruderschaften und Zünfte, beteiligt. Das Landsberger Stadtwappen in den Gewölbefresken A und C sowie die Abkürzung M.S. . . . in EU legen den Schluß nahe, daß neben Pfarrer Hagenreiner die Stadt Landsberg, vertreten durch ihren Magistrat, wesentlich am Auftrag zur Ausmalung beteiligt war.
+
+Dreischiffige Pfeilerbasilika mit doppelstöckiger {{Entität|Empore|rolle=Raum|id=a1bruwrd}} im Westen, langgestreckter {{Entität|Chor|rolle=Raum|id=yf1whspk}} mit dreiseitigem Abschluß.
+
+'''Autor und Entstehungszeit:''' Der Autor der Gewölbefresken ist unbekannt. Stilistisch gehören sie in das erste Jahrzehnt des 18. Jahrhunderts.
+
+Für die Ölbilder an der Unterseite der Empore sind folgende Anhaltspunkte gegeben: die Datierung 1.7.0.7. am westlichen Bildrand von EU und die Buchstabenfolge M.S. I.P.F. in EU<sub>1</sub>; letztere ist auf Vorschlag von Peter von Bomhard wahrscheinlich folgendermaßen aufzulösen: Magistratus – Ignaz Pidermann Fecit.
+
+{{Entität|Ignaz Bidermann|rolle=Maler|id=fr25oebf}} (Pidermann) war Bürger und Maler in Landsberg am Lech; durch seine Ehe mit {{Entität|Maria Theresia Stuber|rolle=Person|id=s67sd9dx}} (Heirat 1697 in München) ist er mit den Malern {{Entität|Stuber|rolle=Person|id=l2utj4b0}} und {{Entität|Prugger|rolle=Person|id=nqo1ebc5}} versippt. Das Werk des Malers ist bislang unbekannt. Der Inschrift zufolge sind die Ölbilder im Auftrag des Magistrats der Stadt Landsberg gemalt worden (frdl. Mitt. Peter von Bomhard, Erzbischöfliches Ordinariatsarchiv München).
+
+Ein Vergleich dieser Ölbilder mit den Fresken am {{Entität|{{Abk|LHs}}|rolle=Raum|id=xahlkmw3}}-Gewölbe zeigt deutlich, daß Bidermann nicht ebenfalls als Autor der Fresken in Frage kommt: Der Figurentypus des St.-Veit-Bildes (EU) zeichnet sich durch gelängte Proportionen – die Engel mit auffallend schmalen Flügeln –, durch gewählt elegante Stellungen, durch scharf geschnittene geradnasige Gesichter aus; fließende Faltenwürfe – auch hier schmale Formen – bei den Gewändern. Licht und Schatten sowie das kühle Inkarnat lassen die Körper elfenbeinern erscheinen.
+
+Die Bilder sind wie Wandbilder konzipiert, das Hauptbild (EU) zeigt geringfügige Konzessionen an die Forderungen der Deckenmalerei (s. Beschreibung). Die drei {{Abk|LHs}}-Fresken dagegen zeigen Figuren mit gelängten, jedoch verzerrten Proportionen, derben Gliedmaßen, unbeholfen und grobschlächtig in Bewegung und Stellung. Hier sind mehr Untersichten gewagt, jedoch nicht gemeistert. Die Gewänder bauschen sich eigenwillig um die Figuren. Es gibt keine Licht- und Schattenkontraste, die Körper sind in gleichwertigen Farben unstofflich gemalt. Die Bilder entsprechen etwas mehr der Deckenmalerei – vor allem durch die sotto-in-su-Perspektive, die in ihrem Stadium des inkonsequenten Probierens charakteristisch für die Entstehungszeit im ersten Jahrzehnt des 18. Jh. ist.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A, B, C Flachtonne mit Stichkappen
+
+'''Rahmen:''' A, C Stuckprofil und Kymation; B, a–d, EU, EU<sub>1–4</sub> Eierstab, Blatt- und Fruchtgirlande
+
+'''Technik:''' A, B, C, a–d Fresko, EU, EU<sub>1–4</sub> Öl auf Leinwand; A, B, C, EU, EU<sub>1–4</sub> polychrom, a–d zweifarbig: a grünocker, b blau-gelb, c ocker-blau, d ocker-gelb
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 22,90 m || 5,10 × 4,10
+|-
+| B || 22,90 m || 6,50 × 5,70
+|-
+| C || 22,90 m || 5,10 × 4,10
+|-
+| EU || 7,80 m || 3,00 × 3,90
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1901/02 umfassende Innenrestaurierung, bei welcher die Deckenbilder im Chor so gut wie vollständig durch W. Kolmsperger erneuert wurden und daher nur kurz in ikonographischer Hinsicht behandelt werden (keine Abbildungen). Die Fresken im {{Abk|LHs}} (A–C) sind nur in einigen Partien geringfügig übergangen, sie sind inzwischen verschmutzt und weisen Risse auf. In B sind auch Feuchtigkeitsschäden. Die Medaillonbilder a–d sind recht gut erhalten, ebenso die Ölbilder unterhalb der Empore, EU und EU<sub>1–4</sub> sind nur leicht verschmutzt.
+
+== Beschreibung ==
+
+{{Entität|A|rolle=Deckenbild|titel=St. Veit Patron der Pfarrei|bild=Band01_chunk003_p014_img001.jpg|id=r17oytek}} '''ST. VEIT ALS PATRON DER PFARREI''' Einansichtige Bildanlage, Basis im Westen. – Die Himmelszenerie nimmt drei Viertel des Bildfeldes ein, sie ist dicht gefüllt mit Wolkenpolstern. In das untere Bildviertel ist ausschnittartig die Stadtansicht von Landsberg in Vogelperspektive wiedergegeben. Die Vogelperspektive widerspricht der illusionistisch-perspektivisch gemalten Rahmenleiste ebenso wie der unperspektivischen achsialen Himmelsdarstellung.
+
+Die Hauptfiguren des Bildes, Maria mit dem Jesusknaben und der hl. Veit, sind auf horizontalen Wolkenbänken untereinander wiedergegeben – im Sinne einer mittelalterlich-hierarchisch anmutenden Bildordnung, ganz ohne illusionistisch-perspektivische Darstellungsmittel. Der Jesusknabe auf dem Schoß Mariens ist im Begriff, einen Pfeil zur Erde hinabzuschießen. St. Veit breitet schützend seinen Mantel über die Stadt aus. Der Heilige, in römischer Tracht, ist durch den bauchigen Kessel zu seiner Seite bezeichnet. Putti rechts und links des Heiligen halten den bayerischen Kurhut und den Wappenschild der Stadt Landsberg (Kreuz auf einem Hügel).
+
+[[File:Band01_chunk003_p014_img001.jpg|thumb|A St. Veit Patron der Pfarrei]]
+
+{{Entität|B|rolle=Deckenbild|titel=Heilig-Geist-Glorie|bild=Band01_chunk003_p015_img001.jpg|id=boq68ss4}} '''HEILIG-GEIST-GLORIE''' Das längsovale Bildfeld hat in der Mitte eine runde Öffnung, auf deren Deckel – der liturgischen Bestimmung gemäß – die Taube des Hl. Geistes gemalt ist (z. Z. der Aufnahme falsch eingesetzt). Wolkenringe mit Putti und musizierenden Engeln sind in das Bildoval darum geordnet. Trotz des barocken Ringschemas ist die Darstellung einansichtig. Betrachterstandpunkt unterhalb des westlichen Bildviertels. In diesem Bild wird entschieden eine Untersichtsperspektive angestrebt – am konsequentesten bei der Geisttaube, recht überzeugend auch bei den Blumen streuenden Putti am westlichen Bildrand.
+
+[[File:Band01_chunk003_p015_img001.jpg|thumb|B Heilig-Geist-Glorie]]
+
+{{Entität|C|rolle=Deckenbild|titel=St. Sebastian Patron der Stadt|bild=Band01_chunk003_p015_img002.jpg|id=oc78jq8y}} '''ST. SEBASTIAN ALS PATRON DER STADT''' Die einansichtige Bildanlage und die Gliederung des Bildfeldes in horizontale Streifen entspricht der Darstellung in Fresko A. Bei den Figuren dieses Bildes ist jedoch – wie schon bei Fresko B – das illusionistische sotto-in-su-Darstellungsprinzip bestimmend, das hier auch die Verringerung des Größenmaßstabes der Figuren nach »oben« hin bewirkt.
+
+Hoch in den Wolken erscheint Christus im Purpurmantel, die Linke im Hoheitsgestus erhoben, die Rechte feurige Blitze schleudernd. Der hl. Sebastian darunter hält einen runden Schild abschirmend den Blitzen entgegen. Er präsentiert kniend die Pfeile seines Martyriums. Putti zu den Seiten tragen Helm, Pfeile und Bogen, Palmzweig und Kränze – die Attribute des römischen Präfekten und Martyrers – und wiederum den Wappenschild der Stadt Landsberg.
+
+Unmittelbar unterhalb des Himmelsschauplatzes stehen Bürger der Stadt hinter einer profilgeschmückten Brüstung – sie wenden sich Hilfe erflehend zu dem Heiligen empor. Bei letzteren Figuren werden krasse Verzerrungen der Untersicht nicht gescheut. Sie stehen dicht gedrängt, der Himmel mit seinen Gestalten lastet unmittelbar schwer über ihnen, während die Himmelsgestalten freier in Szene gesetzt sind.
+
+[[File:Band01_chunk003_p015_img002.jpg|thumb|C St. Sebastian Patron der Stadt]]
+
+Die Farben dieser drei Fresken sind ziemlich hell und gebrochen im Tonwert. Der Farbklang Ockergelb oder gebrochenes Rot zu Schiefergrau und Blau ist bestimmend. Die Farben sind gleichwertig ohne lichte Transparenz; himmlisches Licht wird durch weiße Strahlen gegenständlich wiedergegeben.
+
+{{Entität|a–d|rolle=Deckenbild|id=zric9fty}} Vier Emblemkartuschen sind paarweise in den Jochen zwischen den Großfresken angeordnet.
+
+{{Entität|EU|rolle=Deckenbild|titel=St. Veit in der Glorie|bild=Band01_chunk003_p016_img001.jpg|id=tt6h7exr}} '''ST. VEIT IN DER GLORIE''' Das breitgelagerte vierpaßähnliche Bildfeld ist einansichtig komponiert. Der römische Heilige thront in der Mitte des Bildes auf einem Wolkenpolster (Kugel?), in der Rechten die Martyrerpalme. Engel tragen seinen roten Mantel und zahlreiche Blumengebinde. Ein Engel hält den Kurfürstenhut. Ganz links im Bild der bauchige Kessel, das Marterinstrument des Heiligen.
+
+Bei der perspektivischen Anlage des Bildes gibt der Maler zaghaft Untersichten bei einigen Engeln um den hl. Veit. Wirklich von unten gezeigt ist nur der bauchige Ölkessel. Eine perspektivisch gemalte Leiste »oberhalb« der westlichen Rahmenhälfte soll den schrägen Einblick in den Bildhimmel vermitteln. Diese perspektivische Leiste findet sich ganz entsprechend jenen der {{Abk|LHs}}-Fresken A und C. Die Gloriole um das Haupt des Heiligen ist lichte Mitte des Bildes, aber noch nicht Öffnung im illusionistischen Sinn.
+
+[[File:Band01_chunk003_p016_img001.jpg|thumb|EU St. Veit in der Glorie]]
+
+{{Entität|EU<sub>1–4</sub>|rolle=Deckenbild|titel=Embleme an der Unterseite der Orgelempore|id=rmrj5x2q}} Das Heiligenbild wird von vier ovalen Emblem-Bildern begleitet.
+
+== Ikonographie ==
+
+Dem ursprünglichen Patron der Landsberger Stadtpfarrkirche St. Veit ist im W der Kirche, unterhalb der Orgelempore, ein Altar geweiht, der mit einer plastischen Darstellung des Heiligen (L. Luidl, 1696) geschmückt ist. Auf diesen Altar bezogen sind die Ölbilder an der Emporenunterseite (EU, EU<sub>1–4</sub>) und ebenfalls das zur Orgel hin orientierte Gewölbefresko A. Hinzu kommen noch fünf szenische Darstellungen aus der Vita des Heiligen an der Westwand und an der Emporenbrüstung.
+
+Während in EU – direkt über dem Altar – St. Veit sinngemäß in einer Gloriendarstellung wiedergegeben ist, zeigt das Gewölbefresko A den Heiligen als Patron, der die Strafe Christi von der Pfarrgemeinde abwendet. Dieser Darstellung entspricht inhaltlich weitgehend Fresko C, anstelle des hl. Veit ist hier der hl. Sebastian, der Patron der Sebastiansbruderschaft von Landsberg, dem auch ein Altar in der Kirche geweiht ist, wiedergegeben. Beide Bilder gehören zu den sog. Pestbildern (s. {{Abk|LCI}}, Bd 3, s. v. Pest, Pestbilder, Sp. 407–09) Heilige – Pestheilige – besänftigen durch ihre Fürbitte den der Menschheit zürnenden, strafedrohenden Gott. Sebastian ist seit dem 7. Jh. der Pestheilige, seine Pfeile weisen nicht nur auf sein Martyrium hin, sondern sind zugleich Symbol der Pest, so wie auch der Pfeil Gottes auf das Übel der Pest hinweisen kann. Veit, Patron der Epileptiker und anderer Geisteskranker, ist seit dem 15. Jh. einer der Vierzehn Nothelfer. Beide Heilige haben wärend des Barocks große Bedeutung im Kult und daher auch in den bildlichen Darstellungen der Pestbilder. Der zürnende Gott ist hier durch Christus in zwei verschiedenen Bildmotiven dargestellt. Während der blitzeschleudernde Christus – der auferstandene Salvator (Purpurmantel, Seitenwunde) – als Bildform üblich ist (vgl. {{Abk|LCI}}, Bd 1, s. v. Christus, Christusbild, Sp. 442), ist der pfeileschleudernde Jesusknabe auf dem Schoß seiner Mutter ein ungewöhnliches Motiv. Maria wird sonst als Fürbitterin der Menschheit gezeigt und das Kind Jesus nicht als Rächer.
+
+{{Entität|a–d|rolle=Deckenbild|titel=Embleme im Langhaus|id=umiizwqw}} '''EMBLEME IM LANGHAUS:'''
+
+{{Entität|a|rolle=Deckenbild|titel=Vestigia solis adorant|bild=Band01_chunk003_p016_img002.jpg|id=ok6ovmqv}} '''VESTIGIA SOLIS ADORANT''' – Sonnenblumen im Beet eines Schloßparkes richten ihre Blütenköpfe nach der Sonne. Es handelt sich hier um ein sehr beliebtes Emblem, das allgemein für die auf Gott gerichtete, beständige Liebe steht. {{Abk|Picinelli}}, Liber 11, s. v. heliotropium, bringt die Sonnenblumen-Icon häufig, bei Nr. 58 mit dem sinngemäß ähnlichen Lemma »USQUE AD OCCASUM SEQUOR«.
+
+{{Entität|b|rolle=Deckenbild|titel=Ardet et aspicit vnvm|bild=Band01_chunk003_p016_img003.jpg|id=q9wa8vzd}} '''ARDET ET ASPICIT VNVM''' – In bergiger Landschaft schwingt sich ein Adler auf, der Sonne entgegen. {{Abk|Picinelli}}, Liber 4, s. v. aquila, hat unter Nr. 204 ein ganz entsprechendes Emblem: »Aquila, in solem defixa, illius venustate magis semper magisque inardescit. TUENDO, id est, intuendo; INARDESCIT«; es bedeutet die Liebe Gottes, die den frommen Menschen, den Heiligen – bei {{Abk|Picinelli}} wird der hl. Paulus genannt – entflammt.
+
+{{Entität|c|rolle=Deckenbild|titel=Caelestes concipit ignes|bild=Band01_chunk003_p016_img004.jpg|id=hx4rdnsy}} '''CAELESTES CONCIPIT IGNES''' – In baumbestandener Landschaft steht unter einem Blumenstrauß ein menschliches Herz, darin entfachen die Sonnenstrahlen Flammen mit Hilfe eines Hohlspiegels. {{Abk|Picinelli}}, Liber 15, s. v. speculum, Nr. 208 und folgende, gibt das Bild des die Sonnenstrahlen sammelnden Hohlspiegels – also ohne das Herz –: »Speculum concavum, recepto solarium radiorum splendore, flammas passim clarissimas spargit. Unde lemma ALTERIUS LUMINE GAUDET. Praeclara haec Beatorum imago est, qui Solis Divini radio cumulate illustrati, immensam gloriae lucem in orbis conspectu spargunt.« Ähnlich Nr. 209 »radii solarii, qui in speculum concavum illapsi, et inde in materiam solidam reverberati eam extenuant ac incendunt – ET DURISSIMA CEDENT –« für die Liebe. – Das Herz in unserem Emblem verdeutlicht nur noch den Liebesgedanken: Göttliche Liebe wird im Menschen(herzen) entzündet, vermittelt durch die Heiligen Gottes.
+
+{{Entität|d|rolle=Deckenbild|titel=Tvendo inardescit|bild=Band01_chunk003_p016_img005.jpg|id=krlchrbb}} '''TVENDO INARDESCIT''' – In baumbestandener Landschaft springt ein Löwe, zur Sonne aufblickend. {{Abk|Picinelli}}, Liber 5, s. v. leo, Nr. 447: »Gratum hominis animum et ad beneficia rependenda pronum, leo exhibet; qui solaribus radiis attactus, claritatem aliquam reflectere dicitur – LUCENTI RENIDET.« Lemma und Sinngehalt der Icon entsprechen weitgehend unserem Emblem b, hier ist es ein Löwe, dort ein Adler, die die Sonne betrachten. {{Abk|Picinelli}} hat bei dem zitierten Adleremblem genau das Lemma unseres Löwenemblems.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk003_p016_img002.jpg|a
+File:Band01_chunk003_p016_img003.jpg|b
+File:Band01_chunk003_p016_img004.jpg|c
+File:Band01_chunk003_p016_img005.jpg|d
+</gallery>
+
+Die vier Langhausembleme haben die Sonne gemeinsam als Bildgegenstand. Die Sonne steht für Gott und Gottes Liebe, die vier verschiedenen, auf die Sonne bezogenen Gegenstände deuten emblematisch das Verhältnis des frommen Menschen zu Gott. Die Embleme beziehen sich hier speziell auf die durch die Deckenbilder verherrlichten Heiligen und Schutzpatrone St. Veit und St. Sebastian.
+
+EU<sub>1–4</sub> '''EMBLEME AN DER UNTERSEITE DER ORGELEMPORE'''
+
+{{Entität|EU<sub>1</sub>|rolle=Deckenbild|titel=Percvssa trivmphant|bild=Band01_chunk003_p017_img001.jpg|id=enah2q3a}} '''PERCVSSA TRIVMPHANT''' – Zwei Hände schlagen vom Himmel her auf zwei Kesselpauken in einer Landschaft. {{Abk|Picinelli}}, Liber 22, s. v. tympanum, bringt unter Nr. 194 folgendes Emblem: »Tympanum, bacillis suis ligneis junctum, epigraphen tenet; percussum resonat«. Es steht für Calamitas: »Illum ipsum tympani morem congenitum habet homo, qui calamitatibus . . . voces et suspiria in coelum spargit.« Das Lemma PERCUSSA TRIUMPHANT gibt dem Paukenbild eine speziell auf den Martyrer – hier St. Veit – bezogene Bedeutung; die durch Schläge erzeugten Paukentöne werden dem durch das Martyrium errungenen Triumph des Martyrers verglichen. Die Schläge bedeuten eine »Calamitas utilis« (vgl. Emblem EU<sub>4</sub>).
+
+{{Entität|EU<sub>2</sub>|rolle=Deckenbild|titel=Vis nvlla tenebit|bild=Band01_chunk003_p017_img001.jpg|id=yn2yy7zp}} '''VIS NVLLA TENEBIT''' – Eine Hand vom Himmel zündet mit einem Luntenstock eine Kanone. Die Kanonenkugel fliegt weit über einen festen Turm hinaus ins Leere. {{Abk|Picinelli}}, Liber 22, s. v. tormentum militare, gibt unter Nr. 172 ein entsprechendes Bild: »Nobile quoddam ingenium glandem a bombarda sparsam figuravit, quae diruta quadam turri, necdum acquiescebat, sed impetuoso cursu ulterius grassabatur. Epigraphen addidit SUPEREST CURSUS.« Das Emblem steht für den »profectus« der »magnanimita militaris«. Unser Emblem bezieht sich sicher wie die übrigen drei Embleme auf den Martyrer St. Veit. Das Bild einer Kanone, bzw. einer abgefeuerten Kanonenkugel kann emblematisch auf den Martyrer gedeutet werden. {{Abk|Picinelli}} gibt dafür zwei Beispiele, deren Icones jedoch nicht den Turm miteinbeziehen und deren Lemmata in der Sinngebung stark abweichen (Liber 22, s. v. tormentum bellicum, Nr. 163 mit dem Lemma »NON VIRIBUS SUIS« und Nr. 151 »IMPELLOR FLAMMIS«). Die in unserem Emblem gegebene Kombination von Lemma und Icon weicht von den Beispielen bei {{Abk|Picinelli}} und auch bei {{Abk|Boschius}} (vgl. Register, s. v. bombarda und tormentum bellicum) stark ab.
+
+{{Entität|EU<sub>3</sub>|rolle=Deckenbild|titel=Semen christiadvm|bild=Band01_chunk003_p017_img001.jpg|id=zszx58ow}} '''SEMEN CHRISTIADVM''' (=christianum) – Lilien, Rosen und Tulpen in kunstvoll angelegten Beeten werden von einer Hand aus dem Himmel mit Blut begossen. Dieses emblematisch aufgemachte Bildchen zeigt einzelne christliche Symbole, die durch eine emblematische Handlung verbunden werden. Das Blut Christi oder das Blut der Martyrer entströmt der Gießkanne und wird fruchtbar: Blumen, das sind menschliche Tugenden, entwachsen der Erde. Das Lemma deutet das Bild nicht, sondern hat nur die Funktion eines Titels.
+
+{{Entität|EU<sub>4</sub>|rolle=Deckenbild|titel=Eo foecvndior|bild=Band01_chunk003_p017_img001.jpg|id=f33y47g4}} '''EO FOECVNDIOR''' (= fecundior) – Eine Hand aus dem Himmel beschneidet mit einer Hippe die Triebe dreier Weinstöcke. {{Abk|Picinelli}}, Liber 9, s. v. vitis, gibt einige sinngemäße Embleme; Nr. 517: Für die »Calamitas utilis« steht der beschnittene Weinstock mit dem Lemma »RECISA FOECUNDIOR«. Durch das Leiden wird der Heilige groß. Diese vier Embleme haben das Motiv der aus dem Himmel handelnden Hand gemeinsam, und zwar als typisch emblematisches Handlungsmotiv, nicht wie die Sonne in den vier Langhausemblemen als sinntragender Bezugspunkt. Die Embleme verdeutlichen den Sinn des christlichen Martyriums, hier speziell bezogen auf St. Veit.
+
+[[File:Band01_chunk003_p017_img001.jpg|thumb|EU<sub>1</sub>; EU<sub>2</sub>; EU<sub>3</sub>; EU<sub>4</sub>]]
+
+Maria ist seit dem 15. Jh. die Hauptpatronin der Stadtpfarrkirche. Der Hochaltar zeigt die Huldigung der Erdteile an Maria – ein Gemälde Antonio Trivas von 1680. Maria sind auch die 1902/03 erneuerten Fresken gewidmet: Das mittlere Hauptbild zeigt die zum Himmel aufgefahrene Maria, die zwei kleinen Bilder in der Längsachse geben Motive aus der Himmelfahrt – den leeren Sarkophag – und aus der Krönung – Gottvater und zwei Putti mit der Krone – wieder. Die vier seitlichen Rundbilder zeigen die vier lateinischen Kirchenväter. Die Neuausmalung überliefert nicht unbedingt die ursprünglichen Bildthemen. Sicher war das Marienthema bestimmend – die Himmelfahrt Mariens ist ein sehr geläufiges Thema, doch die heutige Aufgliederung in die drei Teilbilder mutet in der gegebenen Form fremdartig an. Statt der Kirchenväter sind auch Embleme oder Mariensymbole denkbar.
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 374.
+
+* KDB I, OB (1), S. 495 ff.
+
+* Schober, Josef Johann, Die Restauration der Stadtpfarrkirche in Landsberg; in: Landsberger Geschichtsblätter 2, 1914, Nr. 1 S. 5 f.
+
+* Schmidt, Hermann, Landsberg am Lech (= Deutsche Kunstführer, Bd 41), Augsburg 1929, S. 9 ff.
+
+* Hofmann, Sigfrid, Beiträge zur Kunstgeschichte der Stadtpfarrkirche zu Unserer Lieben Frau in Landsberg am Lech (Wissenschaftliche Veröffentlichungen des Heimatpflegers von Oberbayern, Heft 6), Schongau 1955.
+
+* Schmidt, Hermann und Hugo Schnell, Stadtpfarrkirche Landsberg am Lech (= KKF 88), München <sup>2</sup>1961.

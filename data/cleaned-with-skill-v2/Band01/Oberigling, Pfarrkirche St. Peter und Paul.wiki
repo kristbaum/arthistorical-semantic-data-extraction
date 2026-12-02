@@ -1,0 +1,87 @@
+{{Artikel
+|Band=1
+|Chunk=4
+|Chunkseite=11
+|Originalseitenvon=169
+|Originalseitenbis=171
+|Lemma=Oberigling, Pfarrkirche St. Peter und Paul
+|Meta=
+|Typ=Sakral
+|Ort=Oberigling
+|davor=Oberdießen, Pfarrkirche St. Rupert
+|danach=Obermeitingen, Pfarrkirche St. Mauritius
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=qcysm2pi}}, Gemeinde Igling, Diözese Augsburg; z. Z. der Ausmalung (seit 1709) hatte der Bischof von Augsburg das Präsentationsrecht auf die Pfarrei, Herrschaft Igling (Inhaber die Freiherrn von Donnersberg)
+
+'''Patrozinium:''' St. Peter und Paul
+
+'''Zum Bauwerk:''' 1724 Neubau von Chor und Turm der Kirche durch {{Entität|Michael Stiller|rolle=Baumeister|id=fuan0yyw}} aus Ettringen, der auch die Stuckdekoration im {{Entität|{{Abk|AR}}|rolle=Raum|id=zjct20r0}} schuf. Das bereits 1714 errichtete {{Abk|LHs}} wurde 1759 umgestaltet und von {{Entität|Joseph Anton Walch|rolle=Maler|id=y3h11zya}} ausgemalt. Die 1701 in Oberigling eingeführte Bruderschaft Maria vom Trost hatte wesentlichen Anteil an Bau und Ausstattung von {{Abk|AR}} und {{Abk|LHs}} (Steichele-Schröder, S. 301). Aus dem 18. Jh. ist jedoch nur der {{Abk|AR}} erhalten geblieben, denn das {{Abk|LHs}} wurde 1829 baulich fast völlig erneuert und 1853 durch {{Entität|Karl Vorhölzer|rolle=Maler|id=uufci5j3}} ausgemalt. – Der eingezogene {{Abk|AR}} hat einen fast quadratischen Grundriß und eine flache Apsis (Kreissegment) als Abschluß.
+
+'''Autor und Entstehungszeit:''' Signatur in A unter dem gestürzten Pferd JAB. Eine Quittung des Malers von 1735 überliefert dessen vollen Namen: »Johan Andre bergMihler, histori Mahler a tirkheib« (Heimatmuseum Türkheim; Lesart frdl. Mitt. Peter von Bomhard, Erzbischöfliches Ordinariatsarchiv München; vgl. Steichele-Schröder, S. 302).
+
+Der zwischen 1715–38 durch Archivalien bezeugte Historienmaler {{Entität|Johann Andreas Bergmüller|rolle=Maler|id=sv2oqx2g}} ist vielleicht ein Bruder des bekannten Kunstschreiners {{Entität|Dominikus Bergmüller|rolle=Kistler|id=maylyv47}} (Johann Andreas schuf Entwürfe für Altäre und Kanzeln) und damit ein Vetter des Augsburger Akademiedirektors {{Entität|Johann Georg Bergmüller|rolle=Person|id=ipjye7et}}. Doch konnte er bisher in den nicht vollzählig erhaltenen Taufmatrikeln von Türkheim ({{Abk|Schw}}., {{Abk|LKr.}} Unterallgäu) nicht nachgewiesen werden (frdl. Mitt. Hans Ruf, Türkheim und München, vgl. auch Läuterer, S. 12, der Johann Andreas nur als »Namensvetter« des Johann Georg Bergmüller bezeichnet). Für Johann Andreas sind außer den obengenannten Entwürfen noch Faßarbeiten und wenige Deckengemälde, z. B. in der Türkheimer Pfarrkirche (1732), überliefert.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flachkuppel mit Rundspiegel über Pendentifs
+
+'''Rahmen:''' A Stuckprofil, A<sub>1–4</sub>, A<sub>a–d</sub> Bandlstuck-Kartuschen
+
+'''Technik:''' A Öl auf Leinwand, A<sub>1–4</sub>, A<sub>a–d</sub> Fresko; polychrom
+
+'''Maße:''' A Höhe 11,30 m; ∅ 3,90
+
+'''Erhaltungszustand und Restaurierungen:''' 1958/59 Reinigung der Deckenbilder des Chores durch A. Dasser. Das Leinwandbild A ist gut erhalten. Die freskierten Kartuschenbilder in der Kuppelschale (A<sub>1–4</sub>) und in den Pendentifs (A<sub>a–d</sub>) sind stark überarbeitet, Komposition und figürliche Darstellung stammen anscheinend noch aus dem 18. Jh. (Jos. Ant. Walch, 1759?), die originale Farbsubstanz und Zeichnung sind vernichtet. Die Übermalungen rühren von einer früheren Restaurierung her (1853?), Dasser hat die Freskokartuschen nur gereinigt und eingestimmt (B. L. f. D., Akten Oberigling).
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Maria vom Trost – Beschützerin in einer Türkenschlacht|bild=Band01_chunk004_p011_img001.jpg|id=wtocbrhj}} '''MARIA VOM TROST BESCHÜTZERIN IN EINER TÜRKENSCHLACHT''' Weder die perspektivische Anlage noch die farbliche Gestaltung des Rundbildes entsprechen dem Darstellungsort der Flachkuppel. Das für den Spiegel in der Flachkuppel gemalte Ölbild entspricht vielmehr einem quadro riportato. Die Hauptfiguren sind parallel zur Bildleinwand fast ohne Untersichten wiedergegeben, die szenisch bewegte Darstellung ist in die Bildtiefe mit einem hellen Horizont verlegt.
+
+Das Bildfeld ist ziemlich gleichmäßig in einen himmlischen und einen irdischen Schauplatz geteilt. Es fällt auf, daß diese beide dunkelfarbig gehalten sind, in einer Farbskala von Rotbraun bis Ocker. Ein relativ lichter blaugrauer und darunter ockerfarbener Horizontstreifen trennt die beiden Sphären. Engel, die einen dunklen Samtvorhang zur Seite ziehen, akzentuieren den Wolkenhimmel als Schauplatz, in dem die Jungfrau Maria, weiß-blau gewandet, erscheint. Sie reicht in gnädighilfreicher Gebärde einen schwarzen Ledergürtel zur Erde hinab. Dort tobt der Kampf einer Reiterschlacht. Eiserne Rüstungen und Lanzen der einen, befederte Turbane und Bogen der anderen Krieger kennzeichnen die Türkenschlacht. Unmittelbar vor dem Schlachtgetümmel kniet ein Edler, gestützt auf seinem Schild vor seinem Reitknecht, zu seinen Füßen ein besiegter Türke. Er wendet sich hilfeflehend zu Maria empor, den Blick auf den schwarzen Gürtel gerichtet.
+
+In dieser stark hervorgehobenen Gestalt wird traditionell die Darstellung des Eusebius Augustin von Donnersberg gesehen, der 1685 unter Max Emanuel an der Schlacht bei Raab teilnahm und fiel (Steichele-Schröder S. 302). Die Figur ist jedoch nicht näher gekennzeichnet, Hinweise wie z. B. die bayerischen Farben oder das Wappen der Donnersberger fehlen. Zudem entsprechen die altertümlichen Kriegsutensilien nicht der Darstellung einer Schlacht, die damals erst rund fünfzig Jahre zurück lag. Hauptmotiv der sehr allgemein gehaltenen Kampfdarstellung ist der Gegensatz von Christen und Heiden. – Die Freiherren von Donnersberg hatten sich als Hofmarksherren von Igling sehr für den Neubau der Kirche und für die Einführung der Gürtelbruderschaft (1701) eingesetzt, von daher wird die Benennung der Figur begründet.
+
+Maria mit dem Heilszeichen des schwarzledernen Gürtels, der der Verehrung der Bruderschaft gilt, ist als Patronin der Christen im Kampf gegen die feindlichen Heiden wiedergegeben.
+
+[[File:Band01_chunk004_p011_img001.jpg|thumb|A Maria vom Trost – Beschützerin in einer Türkenschlacht mit A<sub>1–4</sub> Die vier Erdteile; A<sub>a–d</sub> Die Wirksamkeit des Heilszeichens der Gürtelbruderschaft]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Die vier Erdteile|bild=Band01_chunk004_p011_img001.jpg|id=yfq2uqye}} '''DIE VIER ERDTEILE'''
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Europa|bild=Band01_chunk004_p011_img001.jpg|id=cak97tae}} Europa ausgezeichnet durch die Würdesymbole von Kaiser- und Papsttum, zur Seite der österreichische Bindenschild.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Asien|bild=Band01_chunk004_p011_img001.jpg|id=jsbb6trc}} Asien bezeichnet durch ein Kamel, eine Opferschale und die Türkentracht eines Pagen.
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Amerika|bild=Band01_chunk004_p011_img001.jpg|id=d813i19i}} Amerika mit Federputz, Bogen und Pfeilen und Papagei.
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Afrika|bild=Band01_chunk004_p011_img001.jpg|id=nou6p63k}} Afrika schwarzhäutig mit Turban und Perlengeschmeiden, dazu Sonnenschirm, Palme und Krokodil.
+
+Die vier Erdteile sind auf Maria als Herrin der ganzen Welt bezogen.
+
+{{Entität|A<sub>a–d</sub>|rolle=Deckenbild|titel=Die Wirksamkeit des Heilszeichens der Gürtelbruderschaft|bild=Band01_chunk004_p011_img001.jpg|id=b32x8hrm}} '''DIE WIRKSAMKEIT DES HEILSZEICHENS DER GÜRTELBRUDERSCHAFT'''
+
+{{Entität|A<sub>a</sub>|rolle=Deckenbild|titel=Globo resistit|bild=Band01_chunk004_p011_img001.jpg|id=fh7wpyi9}} '''GLOBO RESISTIT''' – Ein gegürteter Mann hält sich an dem schwarzen Gürtel fest, der um einen Pfahl geschlungen ist. Wenn der schlechte Erhaltungszustand des Bildes nicht täuscht, ist ein Boot auf dem Meer – an dessen Mast sich der Mann festhält – dargestellt. Eine sinngemäße Deutung dazu wäre: Der Mensch hält sich mit Hilfe des Heilszeichens im Schiff der Kirche und widersteht dem Meer der Welt.
+
+{{Entität|A<sub>b</sub>|rolle=Deckenbild|bild=Band01_chunk004_p011_img001.jpg|id=rl6ilmbf}} Inschrift fehlt. Ein Pilger (Abzeichen Stab und Muschel sowie der schwarze Gürtel) wird von einem Räuber mit einer Pistole bedroht.
+
+{{Entität|A<sub>c</sub>|rolle=Deckenbild|titel=Destruit insidias|bild=Band01_chunk004_p011_img001.jpg|id=ymx40axc}} '''DESTRUIT INSIDIAS''' – Ein Türke bedrängt mit seinem Schwert eine junge Frau, doch das Schwert verbiegt sich an dem schwarzen Gürtel. Hier ist, wie offensichtlich auch in A<sub>b</sub>, der Schutz vor körperlicher Bedrohung gemeint, deutlich ausgesprochen durch die Inschrift.
+
+{{Entität|A<sub>d</sub>|rolle=Deckenbild|titel=Cvnctis amoena|bild=Band01_chunk004_p011_img001.jpg|id=trsu13tm}} '''CVNCTIS AMOENA''' – Eine junge Frau zähmt mit dem Gürtel einen gehörnten Drachenhund – den Teufel; das Bild entspricht sinngemäß der Darstellung in A<sub>a</sub>.
+
+In den vier durch die lemmaartigen Inschriften emblematisch aufgemachten Szenen ist jeweils ein Mann oder eine Frau in geistiger oder körperlicher Bedrohung wiedergegeben. Das Heilszeichen der Bruderschaft Maria vom Trost gewährt ihnen Schutz und Hilfe.
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 173.
+
+* Dellinger, Joachim, Igling, Schloß und Hofmark im königlichen Landgerichte Landsberg..., in: OAVG 12, 1851/52, S. 28 f.
+
+* Steichele-Schröder, Bd 8 (1932), S. 302.
+
+* Läuterer, Oswald, Die Künstler Türkheims, 1. Teil, Johann Georg Bergmüller, Landsberg am Lech (1953), S. 3 f., S. 12.
+
+* Müller-Hahl, Bernhard (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1966, S. 540.

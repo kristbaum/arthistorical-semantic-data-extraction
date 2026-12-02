@@ -249,6 +249,93 @@ def overlaps(boxes: dict[str, tuple]) -> list[str]:
     return out
 
 
+# ── caption checks (shifted / misplaced captions, SKILL §3.11) ─────────────────
+
+# Transkribus' letters for subscript digits: Ai/Al = A1, Az = A2, As = A3 or A5
+_TRKB_DIGIT = {"i": "1", "l": "1", "I": "1", "z": "2", "s": "[35]"}
+_TRKB_CAPTION_RE = re.compile(
+    r"^(?P<id>[A-Z]{1,2}(?:[0-9ilIzs]{1,2}(?:[-–][0-9]{1,2})?)?|[a-h])\s+"
+    r"(?P<text>[A-ZÄÖÜ][^,:;]{1,45})$")
+
+
+def _ident_key(ident: str) -> str:
+    """»A<sub>1–4</sub>« / »A1-4« -> »A1-4« for comparing identifiers."""
+    return re.sub(r"</?sub>", "", ident).replace("–", "-")
+
+
+def printed_captions(trkb: Path | None) -> list[tuple[str, str]]:
+    """(identifier pattern, line) for the caption-like lines of a Transkribus page:
+    a short line opening with an identifier (»Ai Petrus«, »B3 Markus«)."""
+    if not trkb or not trkb.exists():
+        return []
+    out = []
+    for line in trkb.read_text(encoding="utf-8").splitlines()[1:]:
+        line = line.strip()
+        m = _TRKB_CAPTION_RE.match(line)
+        if (not m or len(line.split()) > 7 or line.endswith(("-", "¬"))
+                or re.search(r"[A-ZÄÖÜ]{3,}\.?\s+[A-ZÄÖÜ]{2,}", m["text"])  # caps entry title
+                or re.search(r"\w{3}\.\s", m["text"])):  # a sentence: body text
+            continue
+        ident = m["id"]
+        pat = ident[:2] if ident[:2].isupper() and len(ident) > 1 and ident[1].isupper() else ident[:1]
+        pat = re.escape(pat) + "".join(_TRKB_DIGIT.get(c, re.escape(c)) for c in ident[len(pat):])
+        out.append((pat.replace("–", "-"), line))
+    return out
+
+
+def caption_hints(scan: Image.Image, boxes: dict[str, tuple], caps: dict[str, str],
+                  printed: list[tuple[str, str]], body: str, all_caps: list[str],
+                  recut: frozenset = frozenset()) -> list[str]:
+    """Hints for captions on the wrong image:
+    - a caption line the page prints (Transkribus) whose identifier no image of
+      the article carries, though the article talks about it — the article's
+      captions are probably shifted by one, or the caption is missing;
+    - an image with a caption although nothing is printed under it (a floor
+      plan or a neighbour's caption)."""
+    out = []
+    # every identifier a caption of the article names (»B …; B<sub>1–2</sub> …« too)
+    have = [_ident_key(i) for c in all_caps for i in re.findall(
+        r"(?:^|;\s*|\s(?:und|mit)\s+)([A-Z]{1,2}(?:<sub>[^<]*</sub>)?|[a-h])(?=\s|$)", c)]
+    text = re.sub(r"\[\[[^\]]*\]\]", " ", body)
+    words = {w.casefold() for w in re.findall(r"\w{4,}", text)}
+    for pat, line in printed:
+        if any(re.fullmatch(pat, h) for h in have):
+            continue
+        r = re.fullmatch(r"(.+?)(\d+)-(\d+)", pat.replace("\\", ""))
+        if r and all(any(re.fullmatch(re.escape(r[1]) + str(i), h) for h in have)
+                     for i in range(int(r[2]), int(r[3]) + 1)):
+            continue  # »B1-2 AT-SYMBOLE …«: every member field has its image
+        text_words = [w for w in re.findall(r"\w{4,}", line.split(None, 1)[1])]
+        if text_words and any(w.casefold() in words for w in text_words):
+            out.append(f"  UNPLACED »{line}« (Transkribus) is on no image of the article — "
+                       "captions shifted, or caption missing?")
+    strip_h = round(scan.height * CAPTION_FRAC)
+    gray = np.asarray(scan.convert("L"))
+    for label, (x1, y1, x2, y2) in boxes.items():
+        if not caps.get(label) or label in recut:
+            continue  # a recrop.py crop usually takes its caption line with it
+        zone = gray[min(gray.shape[0] - 1, y2 + 4):min(gray.shape[0], y2 + strip_h), x1:x2]
+        if zone.size == 0:
+            continue
+        # a row is inked from a few dark pixels on: a single small printed
+        # letter (»b«, »c«) counts as printed text
+        inked = int(((zone < 110).sum(axis=1) >= 4).sum())
+        if inked < 4:
+            out.append(f"  EMPTY-ZONE {label}: carries »{caps[label]}«, nothing printed right "
+                       "under it — caption beside it, or a neighbour's? (check the overview)")
+    return out
+
+
+def _recut_labels(chunk: str, stem: str) -> frozenset:
+    """img labels of the page that recrop.py cut or replaced."""
+    try:
+        from recrop import load
+        return frozenset(e["file"].rsplit("_", 1)[-1].split(".")[0] for e in load()
+                         if e["chunk"] == chunk and e["page"] == stem)
+    except Exception:  # noqa: BLE001 - a hint only
+        return frozenset()
+
+
 def _page_crops(chunk: str, stem: str, have: set[str]) -> list[str]:
     """Crops of the page that this article does not list (embedded elsewhere)
     — they count as covering their picture for the MISSING hints."""
@@ -342,6 +429,13 @@ def main() -> None:
             out.append(f"  {label}  page {side}  box {box}  score {score:.2f}{flag}\n"
                        f"          article caption: {cap}")
         out += overlaps(boxes)
+        page_caps = {n.rsplit("_", 1)[-1].split(".")[0]: captions[n] for n in names
+                     if not captions[n].startswith("UNUSED-CROP")}
+        out += caption_hints(scan, boxes, page_caps,
+                             printed_captions(source_paths(REPO_ROOT / "data" / "extracted"
+                                                           / chunk_name, stem)["trkb"]), body,
+                             [c for c in captions.values() if not c.startswith("UNUSED-CROP")],
+                             _recut_labels(chunk_name, stem))
         # photos without a crop, crops that miss their photo (hints, §2.2);
         # crops of the page embedded in other articles count as covering
         regions = find_regions(scan)

@@ -78,7 +78,7 @@ In der Farbigkeit fällt der Kontrast zwischen den Erdfarben der Landschaft und 
 
 [[File:Band01_chunk001_p017_img002.jpg|thumb|C Zug der Israeliten durch die Wüste und C<sub>1–4</sub> Kirchenväter]]
 
-{{Entität|C<sub>1–4</sub>|rolle=Deckenbild|titel=Kirchenväter|bild=Band01_chunk001_p017_img002.jpg|id=q3jxghd5}} Die vier Kirchenväter in Halbfiguren, Gregor ({{Entität|C<sub>1</sub>|rolle=Deckenbild|id=l68o06r0}}), Augustinus ({{Entität|C<sub>2</sub>|rolle=Deckenbild|id=o7tfifou}}), Ambrosius ({{Entität|C<sub>3</sub>|rolle=Deckenbild|id=mqch4b9t}}) und Hieronymus ({{Entität|C<sub>4</sub>|rolle=Deckenbild|id=a38tij3i}}).
+{{Entität|C<sub>1–4</sub>|rolle=Deckenbild|titel=Kirchenväter|bild=Band01_chunk001_p017_img002.jpg|id=q3jxghd5}} Die vier Kirchenväter in Halbfiguren, Gregor ({{Entität|C<sub>1</sub>|rolle=Deckenbild|bild=Band01_chunk001_p017_img002.jpg|id=l68o06r0}}), Augustinus ({{Entität|C<sub>2</sub>|rolle=Deckenbild|bild=Band01_chunk001_p017_img002.jpg|id=o7tfifou}}), Ambrosius ({{Entität|C<sub>3</sub>|rolle=Deckenbild|bild=Band01_chunk001_p017_img002.jpg|id=mqch4b9t}}) und Hieronymus ({{Entität|C<sub>4</sub>|rolle=Deckenbild|bild=Band01_chunk001_p017_img002.jpg|id=a38tij3i}}).
 
 1–10 In den Gewölbezwickeln im Langhaus sind die 12 Apostel dargestellt, und zwar in den beiden dem Chorbogen nächstliegenden jeweils zwei. Es sind sitzende Ganzfiguren auf Wolken vor diffusem grauem Hintergrund, modelliert in den Tönen Hellgrau – in den Auflichtungen –, Grüngrau und Karmin in den Schatten. Die Zählung der Fresken folgt der ikonographischen Anordnung:
 

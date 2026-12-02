@@ -83,7 +83,7 @@ Die Szene ist farbig in subtil aufeinander abgestimmten Braunrot- und Ockergold-
 
 [[File:Band01_chunk002_p025_img012.jpg|thumb|B Andreas vor Aegeas]]
 
-{{Entität|A<sub>1–6</sub>|rolle=Deckenbild|titel=Brustbilder von Heiligen|id=uazx6feu}}, B<sub>1–4</sub> und EB<sub>1–5</sub> zeigen Brustbilder von Heiligen.
+{{Entität|A<sub>1–6</sub>|rolle=Deckenbild|titel=Brustbilder von Heiligen|id=uazx6feu}}, {{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Brustbilder von Heiligen|id=swmmtp84}} und {{Entität|EB<sub>1–5</sub>|rolle=Deckenbild|titel=Brustbilder von Heiligen|id=hf5h5mk6}} zeigen Brustbilder von Heiligen.
 
 == Ikonographie ==
 

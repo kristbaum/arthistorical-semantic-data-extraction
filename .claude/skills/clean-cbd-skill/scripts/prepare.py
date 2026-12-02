@@ -83,6 +83,64 @@ _SECTION_WORDS = ("Beschreibung", "Ikonographie", "Befund", "Literatur",
 _FILE_RE = re.compile(r"(?:\[\[|^)(?:File|Datei):([^|\]\n]+)", re.M)
 
 
+_TRKB_HEAD_RE = re.compile(r"^(?:([A-Z]{1,2})([0-9ilzs]{1,2})|([a-h]))\s+['A-ZÄÖÜ]")
+
+
+def _neighbour_text(path: Path, fields: dict) -> str:
+    """Bodies of the template's davor/danach articles (cleaned or formatted)."""
+    out = []
+    for key in ("davor", "danach"):
+        name = (fields.get(key) or "").strip()
+        for root in (path.parent, ROOT / "data" / "formatted" / path.parent.name):
+            nb = root / f"{name}.wiki"
+            if name and nb.exists():
+                out.append(nb.read_text(encoding="utf-8"))
+                break
+    return re.sub(r"\W+", " ", re.sub(r"</?sub>|'{3}", "", " ".join(out))).casefold()
+
+
+def _lost_entry_heads(body: str, pages, neighbours: str = "") -> list[str]:
+    """Entry identifiers Transkribus reads at a line start on the article's
+    pages (»a Die Hungrigen …«, »Az Johannes«) that the article never names."""
+    from find_sources import source_paths
+    plain = re.sub(r"</?sub>", "", body)
+    lost: list[str] = []
+    for cdir, stem, _p in pages:
+        trkb = source_paths(cdir, stem)["trkb"]
+        if not trkb or not trkb.exists():
+            continue
+        for line in trkb.read_text(encoding="utf-8").splitlines()[1:]:
+            m = _TRKB_HEAD_RE.match(line.strip())
+            if not m:
+                continue
+            if not m[3]:
+                continue  # capital fields: neighbour articles share the pages — too noisy
+            rest = re.sub(r"\W+", " ", line.strip()[2:]).strip().casefold()[:30]
+            if len(rest) >= 12 and rest in neighbours:
+                continue  # the neighbour's entry on a shared spread
+            if m[3]:  # lower-case field: a paragraph, caption or template opening with it
+                ident = m[3]
+                if re.search(rf"(?:^|\||\{{\{{Entität\|){ident}(?:[\s|}}]|–)", plain, re.M) or \
+                        re.search(rf"\b[a-h]–[a-h]\b", plain) and re.search(
+                            rf"(?:^|\s){ident}[\s)]", plain):
+                    continue
+            else:
+                digits = m[2].translate(str.maketrans({"i": "1", "l": "1", "z": "2", "s": "3"}))
+                ident = m[1] + digits
+                alt = {ident, m[1] + digits.replace("3", "5")}
+                if any(re.search(rf"(?<![A-Za-z]){a}(?!\d)", plain) for a in alt):
+                    continue
+                if re.search(rf"(?<![A-Za-z]){m[1]}(\d+)[-–](\d+)", plain) and any(
+                        int(a) <= int(digits[:2] if digits.isdigit() else 0) <= int(b)
+                        for a, b in re.findall(rf"(?<![A-Za-z]){m[1]}(\d+)[-–](\d+)", plain)):
+                    continue
+            if ident not in lost:
+                lost.append(ident)
+    # a run of at least three letters (a, b, c …) — single letters are noise
+    run = sorted(x for x in lost if len(x) == 1)
+    return run if len(run) >= 3 else []
+
+
 def lint(path: Path, text: str) -> None:
     """Structural problems the other checks miss."""
     _tpl, fields, body = parse_article_file(text)
@@ -102,6 +160,27 @@ def lint(path: Path, text: str) -> None:
         if s.rstrip(":") in _SECTION_WORDS:
             print(f"  BARE-HEADING  body line {i}: »{s}« — make it `== {s.rstrip(':')} ==`")
             found = True
+        # pass 1 filler at a page break: »eine... typische Symbolik der...«
+        # (the book's own ellipsis is spaced ». . .« or stands in a quotation)
+        outside = re.sub(r"»[^«]*«|›[^‹]*‹", " ", s)
+        if not s.startswith("*") and re.search(
+                r"[a-zäöüß](?:\.\.\.|…)\s+[a-zäöüß]"
+                r"|\b(?:der|die|das|des|dem|den|ein|eine|einer|und|mit|von|zu|als)(?:\.\.\.|…)\s*$",
+                outside):
+            print(f"  ELLIPSIS  body line {i}: unspaced »…« after a word — pass-1 filler at a "
+                  f"page break? check the OCRs: {s[:70]}")
+            found = True
+        # pass 1 wrote measurements as LaTeX (Leeder: »(19,50 × 14,10)«)
+        if "<math" in s:
+            print(f"  MATH  body line {i}: <math> markup — restore the printed form: {s[:80]}")
+            found = True
+    # the same crop embedded twice: pass 1 hid a dropped crop behind a
+    # duplicate name (Ursulinenkloster: p001_img001 under the Orgelempore caption)
+    names = re.findall(r"(?:\[\[|^)(?:File|Datei):([^|\]\n]+)", body, flags=re.M)
+    for name in sorted({n.strip() for n in names if names.count(n) > 1}):
+        print(f"  DUPLICATE-EMBED  {name} embedded {names.count(name)}× — "
+              "one copy probably belongs to an UNUSED-CROP of the page")
+        found = True
     # crops Surya made on the article's pages that no article embeds
     try:
         from find_sources import find_pages
@@ -126,6 +205,13 @@ def lint(path: Path, text: str) -> None:
                 print(f"  UNUSED-CROP  {f} is on {cdir.name}/{stem} but in no article "
                       "of the band — probably dropped by pass 1 (§3.11)")
                 found = True
+        # whole groups of entries can vanish without a clear ocr_diff BLOCK
+        # (Obermeitingen a–c): entry heads Transkribus reads that the article lacks
+        lost = _lost_entry_heads(body, pages, _neighbour_text(path, fields))
+        if lost:
+            print(f"  LOST-ENTRIES?  Transkribus has entry heads the article never names: "
+                  f"{', '.join(lost)} — grep Transkribus, restore them if they are this article's")
+            found = True
     except (KeyError, ValueError, OSError) as exc:
         print(f"  (crop check skipped: {exc})")
     if not found:

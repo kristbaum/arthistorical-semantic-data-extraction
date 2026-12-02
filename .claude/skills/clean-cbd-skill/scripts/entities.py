@@ -76,7 +76,7 @@ _HEAD_IDENT = rf"(?:[A-Z]{{1,2}}(?:<sub>{_SUBS}</sub>)?|\d{{1,2}})"
 # a subscripted identifier may also open a lower-case Latin motto
 # (Iffeldorf: »A<sub>1</sub> mereor candore coronam. – Lilie. …«)
 _HEAD_RE = re.compile(
-    rf"^({_HEAD_IDENT}|[a-h])(?=\s+(?:'''|\(|[A-ZÄÖÜ])|,\s+{_HEAD_IDENT}[\s,])"
+    rf"^({_HEAD_IDENT}|[a-h]–[a-h]|[a-h])(?=\s+(?:'''|\(|[A-ZÄÖÜ])|,\s+{_HEAD_IDENT}[\s,])"
     rf"|^([A-Z]{{1,2}}<sub>{_SUBS}</sub>)(?=\s+[a-zäöü][^.;–]{{2,60}}\.?\s+–\s)")
 _SUB_RE = re.compile(r"(?<![\w:|=])([A-Z]{1,2}<sub>(?:\d+|[a-f])</sub>)(?![\w–-])")
 _LINK_OR_TPL_RE = re.compile(r"\[\[[^\]]*\]\]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}")
@@ -102,6 +102,7 @@ _LOWER_WORDS = {
     "von", "vom", "zu", "zur", "zum", "über", "auf", "aus", "als", "am", "an",
     "bei", "ein", "eine", "einer", "eines", "einem", "nach", "vor", "für",
     "unter", "durch", "ohne", "gegen",
+    "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "elf", "zwölf",
 }
 # short words that are abbreviations or ordinary words, not monograms
 _KEEP_LOWER_SHORT = {"st", "hl", "hll", "jh", "nr", "abb", "ab", "ad", "de", "ex", "et",
@@ -110,8 +111,13 @@ _KEEP_LOWER_SHORT = {"st", "hl", "hll", "jh", "nr", "abb", "ab", "ad", "de", "ex
 _SEP_RE = re.compile(r"(\s+|[–/,;:()»«›‹-]+)")
 # German-only words: their presence marks a German title (else: Latin sentence case)
 _LATIN_WORDS = {"et", "in", "ab", "ad", "non", "sed", "sic", "de", "ex", "cum", "per",
-                "est", "ut", "nec", "me", "te", "sub", "pro", "omnia", "omne", "nisi"}
-_LATIN_ENDINGS = ("que", "unt", "atur", "itur", "etur", "bus", "orum", "arum", "ibus")
+                "est", "ut", "nec", "me", "te", "sub", "pro", "omnia", "omne", "nisi",
+                "inter", "sine", "super", "supra", "vel", "qui", "quae", "quod", "quo",
+                "tibi", "mihi", "sibi", "ego", "tu", "semper", "deus", "dei", "deo",
+                "vas", "lux", "pax", "rex", "sol", "sola", "solus", "ubi", "hic", "haec",
+                "ne", "nil", "nihil", "dum", "post", "ante", "contra", "tamen", "etiam"}
+_LATIN_ENDINGS = ("que", "unt", "atur", "itur", "etur", "bus", "orum", "arum", "ibus",
+                  "ionis", "tatis", "itas", "untur", "antur", "abit", "ebit", "ibit")
 _GERMAN_MARKERS = {"der", "die", "das", "des", "dem", "den", "und", "mit", "zum", "zur",
                    "vom", "über", "für", "eine", "einer", "eines"}
 
@@ -141,10 +147,10 @@ def decaps(titel: str | None, body: str) -> str | None:
         if (len(core) <= 3 and key not in seen and key not in _LOWER_WORDS
                 and key not in _KEEP_LOWER_SHORT and not latin and w == core):
             return core
-        if key in seen:
+        if latin or key in _LOWER_WORDS:
+            new = key  # sentence case: »Vis nvlla tenebit«; »der«, not »Der«
+        elif key in seen:
             new = seen[key].most_common(1)[0][0]
-        elif key in _LOWER_WORDS or latin:
-            new = key
         else:
             new = core[:1] + core[1:].lower()
         new += w[len(core):]
@@ -153,9 +159,14 @@ def decaps(titel: str | None, body: str) -> str | None:
     words = [w.rstrip(".").casefold() for w in _SEP_RE.split(titel)
              if w and not _SEP_RE.fullmatch(w)]
     # a Latin lemma (»NICHIL AB AEQUORE SUGIT«) gets sentence case, not title case
+    # (inscriptional V for U — »NVLLA«, »TVENDO«, »FOECVNDIOR« — marks Latin too;
+    # the lemma is often quoted in the body, so seen words don't rule it out)
     latin = (len(words) >= 2 and not _GERMAN_MARKERS & set(words)
-             and not any(w in seen for w in words)
-             and any(w in _LATIN_WORDS or w.endswith(_LATIN_ENDINGS) for w in words))
+             and any(w in _LATIN_WORDS or w.endswith(_LATIN_ENDINGS)
+                     or re.search(r"[bcdfghklmnpqrstx]v", w) for w in words)
+             and not any(w in seen and w not in _LATIN_WORDS
+                         and not re.search(r"[bcdfghklmnpqrstx]v", w)
+                         and not w.endswith(_LATIN_ENDINGS) for w in words[1:]))
 
     out, i = [], 0
     for part in _SEP_RE.split(titel):
@@ -195,31 +206,52 @@ def image_map(body: str) -> dict[str, tuple[str, str]]:
     # with other fields (»B Esthers Gastmahl; B<sub>1</sub> und B<sub>2</sub>«),
     # which beats a detail
     out: dict[str, tuple[str, str, tuple[bool, bool]]] = {}
+
+    def put(ident: str, fname: str, own: str, rank: tuple[bool, bool]) -> None:
+        if ident not in out or rank < out[ident][2]:
+            out[ident] = (fname, own, rank)
+        # a range »A<sub>1–4</sub>« also stands for its members A<sub>1</sub> … A<sub>4</sub>
+        # (shared crop, no title of their own)
+        r = re.fullmatch(r"([A-Z]{1,2})<sub>(\d+|[a-f])–(\d+|[a-f])</sub>", ident)
+        if r and r[2].isdigit() == r[3].isdigit():
+            lo, hi = (int(r[2]), int(r[3])) if r[2].isdigit() else (ord(r[2]), ord(r[3]))
+            for i in range(lo, hi + 1) if hi - lo < 30 else ():
+                member = f"{r[1]}<sub>{i if r[2].isdigit() else chr(i)}</sub>"
+                if member not in out or (rank[0], True) < out[member][2]:
+                    out[member] = (fname, "", (rank[0], True))
+
     for fname, full in _captioned_files(body):
         # one crop, two printed captions: »EU<sub>1</sub> Caritas; EU<sub>2</sub> Spes«
         # also »C Marienkrönung mit C<sub>1</sub> Mariä Tod«, »… und B<sub>1</sub> …«
         parts = re.split(rf"(?:;|\s+und|\s+mit)\s+(?={_HEAD_IDENT}(?:\s|;|$))", full)
         for caption in parts:
-            m = re.match(rf"({_HEAD_IDENT})(?:\s+|$)", caption)
+            # lower-case fields too: »a Porträt«
+            m = re.match(rf"((?:{_HEAD_IDENT}|[a-h])(?:[\s,]+{_HEAD_IDENT}(?=[\s,;]|$))*)(?:\s+|$)", caption)
             if not m:
                 continue
-            detail = (bool(_DETAIL_RE.search(caption)), len(parts) > 1)
-            if m.group(1) not in out or detail < out[m.group(1)][2]:
-                # "Kreuzabnahme und A<sub>1–4</sub> Szenen …" -> "Kreuzabnahme"
-                own = _NEXT_FIELD_RE.split(caption[m.end():], 1)[0].strip()
-                if re.fullmatch(rf"(?:[\s,;]*{_HEAD_IDENT})*[\s,;]*", own):
-                    # »B<sub>2</sub> B<sub>4</sub>«: identifiers only, no title
-                    for extra in re.findall(_HEAD_IDENT, own):
-                        out.setdefault(extra, (fname, "", (detail[0], True)))
-                    own = ""
-                out[m.group(1)] = (fname, own, detail)
+            # »B B<sub>1</sub> B<sub>2</sub> Nikolaus-Szenen«: several fields, one title
+            idents = re.findall(rf"{_HEAD_IDENT}|[a-h]", m.group(1))
+            shared = len(parts) > 1 or len(idents) > 1
+            detail = (bool(_DETAIL_RE.search(caption)), shared)
+            # "Kreuzabnahme und A<sub>1–4</sub> Szenen …" -> "Kreuzabnahme"
+            own = _NEXT_FIELD_RE.split(caption[m.end():], 1)[0].strip()
+            if re.fullmatch(rf"(?:[\s,;]*{_HEAD_IDENT})*[\s,;]*", own):
+                # »B<sub>2</sub> B<sub>4</sub>«: identifiers only, no title
+                idents += re.findall(_HEAD_IDENT, own)
+                own = ""
+            for ident in idents:
+                put(ident, fname, own, detail)
     return {k: (v[0], v[1]) for k, v in out.items()}
 
 
 def _sd(text: str, rolle: str, titel: str | None = None, bild: str | None = None,
         qid: str | None = None, ref: str | None = None) -> str:
     first = f"1={text}" if "=" in _plain(text) else text
-    titel = _plain(titel).strip().rstrip(".").strip() if titel else None
+    titel = _plain(titel).strip().rstrip(":").strip() if titel else None
+    # drop a sentence period, not an abbreviation's (»Johannes Ev.«, »hl.«)
+    if titel and titel.endswith(".") and not re.search(
+            r"(?:^|\s)(?:Ev|hl|hll|St|Ä|J|Jh|sen|jun|Bd|Nr|Abb|[A-ZÄÖÜ])\.$", titel):
+        titel = titel.rstrip(".").strip()
     if titel and titel[0].islower():
         titel = titel[0].upper() + titel[1:]
     return ("{{" + TPL + f"|{first}|rolle={rolle}"
@@ -291,15 +323,20 @@ def _entry_title(rest: str) -> str | None:
     # drop citations: »Geißelung Jesu (Mt 27,27 u. Par.)« -> »Geißelung Jesu«
     plain = re.sub(r"\s*\([^()]*\d[^()]*\)", "", plain).strip()
     # position notes »(östlich)« at the start, »(modern)« at the end
-    plain = re.sub(r"^\([^()]*\)\s*|\s*\((?:modern|neu|erneuert|übermalt)\)$", "", plain).strip()
+    plain = re.sub(r"^\([^()]*\)\s*|\s*\((?:modern|neu|erneuert|übermalt|keine Abbildung)\)\.?$",
+                   "", plain).strip()
     # Bildabfolge lists: »3 Verkündigung – Ave gratia plena …«
     if " – " in plain and len(plain.split(" – ", 1)[0]) <= 60:
         return plain.split(" – ", 1)[0]
+    # a sentence break, not an abbreviation's period (»St. Leonhard«, »hl. Veit«)
+    sentence = lambda t: re.search(r"\w{4,}\.\s", t)  # noqa: E731
     head = plain.split(";", 1)[0]
-    if ";" in plain and len(head) <= 80 and ". " not in head:
+    if ";" in plain and len(head) <= 80 and not sentence(head):
         return head
-    if len(plain) <= 60 and ". " not in plain.rstrip("."):
-        return plain
+    if len(plain) <= 60 and not sentence(plain.rstrip(".")):
+        # the subject, not its description: »Auge Gottes im Dreiecksnimbus, von
+        # Puttoköpfchen umgeben« -> »Auge Gottes im Dreiecksnimbus«
+        return plain.split(", ", 1)[0].rstrip(":").strip()
     return None
 
 
@@ -352,6 +389,8 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
         if key not in cand or c < cand[key]:
             cand[key] = c
 
+    bare = sorted((k for k in images if re.fullmatch(r"[A-Z]{1,2}", k)), key=len, reverse=True)
+    bare_re = re.compile(rf"(?<![\w<>/'’.\-–])({'|'.join(bare)})(?![\w<'’\-])") if bare else None
     has_ident_heads = False
     for li, line in enumerate(lines):
         skip, paint = info[li]
@@ -363,6 +402,14 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
                 has_ident_heads = True
                 g = 1 if m[1] else 2
                 offer(m[g], 0, li, m.start(g), m.end(g))
+                # »B<sub>1–2</sub>, A<sub>1–4</sub> ZWÖLF APOSTEL«, »1–4, W<sub>1–2</sub> …«
+                pos = m.end(g)
+                while True:
+                    nxt = re.match(rf"(?:,|\s+und)\s*({_HEAD_IDENT}|\d{{1,2}}–\d{{1,2}})(?=[\s,])", line[pos:])
+                    if not nxt:
+                        break
+                    offer(nxt[1], 0, li, pos + nxt.start(1), pos + nxt.end(1))
+                    pos += nxt.end()
         for off, chunk in _outside_markup(line):
             for m in _SUB_RE.finditer(chunk):
                 if paint:
@@ -371,6 +418,17 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
                         r"Befund|Quellen|Literatur", sections[li]):
                     # not in the lead labels, Befund or the bibliography
                     offer(m[1], 2, li, off + m.start(1), off + m.end(1))
+            if paint and bare_re:
+                # a bare field letter in running text (Kaufering: »Das Bild C über
+                # dem Altar«) — only fields that have a captioned image
+                for m in bare_re.finditer(chunk):
+                    before = chunk[:m.start()]
+                    if (before.count("'''") % 2 or before.count("»") > before.count("«")
+                            or before.count("›") > before.count("‹")
+                            or (chunk[m.end():m.end() + 1] == "."
+                                and re.search(r"\b[A-Z]\.\s*$", before))):
+                        continue  # bold title, quotation, initials »J. B. Zimmermann«
+                    offer(m[1], 3, li, off + m.start(1), off + m.end(1))
 
     # an identifier template the automatic pass would not re-create was made by
     # hand (Bauerbach: »in D wiedergegebene Szene«) — keep it as it is
@@ -387,7 +445,8 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
         bild = bild or old_bild(ident)
         titel = old_titel(ident) or cap or decaps(
             # »A<sub>1–2</sub>, B<sub>1–4</sub> runde Medaillons«: skip the list tail
-            _entry_title(re.sub(rf"^(?:,\s*{_HEAD_IDENT})+", "", lines[li][end:]))
+            _entry_title(re.sub(r"^\s*(?:zeigen|sind|enthalten)\s+", "", re.sub(
+                rf"^(?:(?:,|\s+und)\s*(?:{_HEAD_IDENT}|\d{{1,2}}–\d{{1,2}}))+", "", lines[li][end:])))
             if prio == 0 else None, body)
         if not bild and titel:
             # caption printed without identifier: »Antoniuswunder« under entry A
@@ -407,6 +466,13 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
             if m and m[1] not in seen:
                 seen.add(m[1])
                 bild, cap = _title_image(body, m[1])
+                if (has_ident_heads and not (cap and _norm(cap) == _norm(m[1]))
+                        and ("Deckenbild", m[1]) not in kept):  # an earlier run's stays
+                    # an article with identifier entries: a bold caps title is a
+                    # painting only when an image is captioned with it
+                    # (Prälatenkapelle main fresco), not a group or altar title
+                    # (Ursulinenkloster »DER RATSCHLUSS DER ERLÖSUNG«)
+                    continue
                 bild = bild or old_bild(m[1])
                 rep = "'''" + _sd(m[1], "Deckenbild", old_titel(m[1]) or cap or decaps(m[1], body), bild,
                                   qid("Deckenbild", m[1]), ref("Deckenbild", m[1])) + "'''"

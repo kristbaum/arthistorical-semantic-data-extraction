@@ -30,6 +30,14 @@ from entities import mark_body  # noqa: E402
 _LABEL_LINE_RE = re.compile(r"^(?:'{3}[^']+'{3}|[A-ZÄÖÜ][\w ]+:)\s*$")
 
 
+# a known short title that follows a finished entry starts a new one:
+# »… Tomi 3 . . . Capitulum 12. Braun-Augsburg, Bd 1, …« (rule 3.5)
+_SPLIT_BEFORE_RE = re.compile(
+    r"(?:(?<=\d\.)|(?<=[a-zäöüß]{4}\.)|(?<=\)\.)|(?<=[A-Z]{2}\.)|(?<=\d f\.)|(?<=\d ff\.))\s+"
+    r"(?=(?:Braun-Augsburg|Dehio(?:-Gall)?|KDB|"
+    r"Mayer-Westermayer|Steichele-Schröder|Thieme-Becker|Gailler)\b)")
+
+
 def bullet_bibliography(body: str) -> str:
     """One `* ` bullet per line under == Quellen … / Literatur == (rule 3.5).
     Label lines, sub-headings, tables and existing bullets stay as they are.
@@ -39,9 +47,11 @@ def bullet_bibliography(body: str) -> str:
         s = line.strip()
         if s.startswith("=="):
             in_lit = s.strip("= ").startswith(("Quellen", "Literatur"))
-        elif (in_lit and s and not s.startswith(("*", "{", "|", "[[", "<!--"))
+        elif (in_lit and s and not s.startswith(("{", "|", "[[", "<!--"))
               and not _LABEL_LINE_RE.match(s)):
-            line = "* " + s
+            for part in _SPLIT_BEFORE_RE.split(s.lstrip("* ")):
+                out.append("* " + part)
+            continue
         out.append(line)
     return "\n".join(out)
 

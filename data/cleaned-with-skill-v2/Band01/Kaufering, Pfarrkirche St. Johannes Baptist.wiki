@@ -1,0 +1,73 @@
+{{Artikel
+|Band=1
+|Chunk=3
+|Chunkseite=11
+|Originalseitenvon=118
+|Originalseitenbis=120
+|Lemma=Kaufering, Pfarrkirche St. Johannes Baptist
+|Meta=
+|Typ=Sakral
+|Ort=Kaufering
+|davor=Jedelstetten, Kapelle St. Nikolaus
+|danach=Kaufering, Kapelle St. Leonhard
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=m26xmv7z}}, Diözese Augsburg; z. Z. der barocken Erneuerung hatte Kloster Dießen das Präsentationsrecht auf die Pfarrei, Hofmark Kaufering (Inhaber die Freiherren von Donnersberg)
+
+'''Patrozinium:''' St. Johannes Baptist
+
+'''Zum Bauwerk:''' Der Kirchenbau wurde 1699 ({{Entität|Chor|rolle=Raum|id=klu45olh}})–1704 ({{Abk|LHs}}) unter Pfarrer {{Entität|Vitus Aumann|rolle=Person|id=am1pfmgr}} (1697–1704) durch den Dießener Klosterbaumeister {{Entität|Michael Natter|rolle=Baumeister|id=khcsms8h}} errichtet, wobei der spätgotische Chor der alten Kirche einbezogen wurde. Der Stuck im Chor stammt von {{Entität|Johann Schmuzer|rolle=Stuckateur|id=wd39iv1x}}, der des Langhauses von {{Entität|Joseph Schmuzer|rolle=Stuckateur|id=ul0v6imr}} (frdl. Mitt. Wilhelm Neu, B.L.f.D.). – Wandpfeilerkirche mit stark eingezogenem dreiseitig geschlossenem Chor
+
+'''Autor und Entstehungszeit:''' Das Chorgewölbe zeigt Wessobrunner Stuck aus der Erbauungszeit. In zwei Ovalfelder und ein Rundfeld sind Ölgemälde eingelassen, deren Autor und Entstehungszeit unbekannt sind. Alle drei Ölbilder sind nicht als Deckenbilder konzipiert, sondern zeigen in Komposition, konstruktiver Perspektive und Farb-
+
+perspektive die Charakteristika der Tafelbildmalerei. Stilistisch sind die Bilder italienisch beeinflußt und dem späten 17. Jh. angehörig. Sie sind anscheinend nicht für das Kauferinger Chorgewölbe gemalt, sondern für dieses adaptiert. Die Bilder werden deshalb hier nur kurz behandelt.
+
+Die Fresken des Langhauses (Johanneszyklus) halten wir für nachbarock. Die undifferenzierte kalte Farbigkeit in Ocker, Rostrot und grellem Blau paßt stilistisch ebensowenig in die Erbauungszeit wie der flüchtige Malstil.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' angespitzte Tonne mit Stichkappen
+
+'''Rahmen:''' A, B, C vollplastische Fruchtkränze und Profile in Stuck
+
+'''Technik:''' Öl auf Leinwand; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 11,00 m || 1,60 × 2,00
+|-
+| B || 11,00 m || Ø 2,00
+|-
+| C || 11,00 m || 1,60 × 2,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Laut Inschrift am Hochaltar fanden 1774, 1867 und 1909 Innenrestaurierungen statt. Alle drei Bilder sind stark verschmutzt. A zeigt einige kleine schadhafte Stellen; in B ist die figürliche Zeichnung teilweise schwer zu erkennen; C weist entlang einem rahmenförmigen Bogen stärkeres Krakelée auf. 1973, nach der fotografischen Aufnahme, Restaurierung durch N. Fischer.
+
+== Bildabfolge ==
+
+Der Bilderschmuck des Presbyteriums ist dem Patron Johannes dem Täufer gewidmet. Das Bild {{Entität|C|rolle=Deckenbild|titel=Maria mit Jesus und Johannes|bild=Band01_chunk003_p010_img002.jpg|id=sfksqc4p}} über dem Altar mit einer Darstellung Bergmüllers der Taufe Jesu durch Johannes zeigt Maria mit dem Jesus- und dem Johannesknaben vor einer kulissenartig in Szene gesetzten antiken Ruine. Zur Seite erstreckt sich eine weite Landschaft in die Tiefe zu einem lichten Horizont (tafelbildmäßig!). Im mittleren Rundbild {{Entität|B|rolle=Deckenbild|titel=Johannes in der Wüste|bild=Band01_chunk003_p010_img003.jpg|id=tjqhc2rv}} sitzt der junge Johannes vor einer Felsenhöhle; im Hintergrund sieht man den predigenden Täufer. In beiden Bildern wird Johannes durch das ECCE AGNUS DEI-Schriftband und das Lamm Gottes bezeichnet. (Zur Ikonographie des jungen Johannes in der Wüste vgl. St. Johannisrain, {{Abk|LKr.}} Weilheim-Schongau.) Bild {{Entität|A|rolle=Deckenbild|titel=Enthauptung des Johannes|bild=Band01_chunk003_p010_img001.jpg|id=xxznedwi}} im ersten Chorjoch enthält die Darstellung der Enthauptung des Täufers ({{Abk|Mc}} 6, 27–28) – Salome, in festlichem Putz, erwartet mit ihrer Magd das Haupt des Täufers.
+
+[[File:Band01_chunk003_p010_img001.jpg|thumb|A Enthauptung des Johannes]]
+
+[[File:Band01_chunk003_p010_img002.jpg|thumb|C Maria mit Jesus und Johannes]]
+
+[[File:Band01_chunk003_p010_img003.jpg|thumb|B Johannes in der Wüste]]
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 388.
+
+* Dellinger, Joachim, Die Hofmark Kaufring, in: OAVG 9, 1848, S. 254, 319 ff., 342.
+
+* KDB I OB (1), S. 532 f.
+
+* Neu, Wilhelm, Michael Natter, Ein Vorarlberger Baumeister im Dienste des Klosters Dießen und der Stadt Landsberg, in: Lechisarland 1964, S. 76 f.
+
+* Müller-Hahl, Bernhard (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1966, S. 518.

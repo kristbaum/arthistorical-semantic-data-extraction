@@ -129,7 +129,7 @@ File:Band01_chunk006_p025_img001.jpg|S<sub>a</sub>
 File:Band01_chunk006_p025_img002.jpg|S<sub>f</sub>
 </gallery>
 
-{{Entität|EU|rolle=Deckenbild|titel=Fides|bild=Band01_chunk006_p024_img003.jpg|id=wmizf5lc}}, EU<sub>1–4</sub> '''CHRISTLICHE TUGENDEN'''
+{{Entität|EU|rolle=Deckenbild|titel=Fides|bild=Band01_chunk006_p024_img003.jpg|id=wmizf5lc}}, {{Entität|EU<sub>1–4</sub>|rolle=Deckenbild|titel=Christliche Tugenden|id=ucwdg113}} '''CHRISTLICHE TUGENDEN'''
 
 EU: Auf Wolken thront Fides, mit Kreuz und hocherhobenem Kelch, mit bedecktem Haupt und weiten, wallenden Gewändern. Unter ihr schwebt die Weltkugel, über die hingestreckt der Teufel und Amor mit gebrochenem Pfeil liegen. Nach rechts flieht eine reich geschmückte weibliche Gestalt mit schwarzer Maske.
 
@@ -152,7 +152,7 @@ File:Band01_chunk006_p024_img006.jpg|EU<sub>4</sub> Fortitudo und Temperantia
 
 == Ikonographie ==
 
-A, A<sub>1–2</sub> Mit dem Engelskonzert, der hl. Cäcilia und David psallens erscheinen die über der Orgelempore üblichen Themen. Rechts in A, in der Gruppe der Erzengel, Michael mit Harnisch und Feldherrnstab, Raphael mit dem Wanderstab und Gabriel mit der Lilie.
+A, {{Entität|A<sub>1–2</sub>|rolle=Deckenbild|id=pwc84qaq}} Mit dem Engelskonzert, der hl. Cäcilia und David psallens erscheinen die über der Orgelempore üblichen Themen. Rechts in A, in der Gruppe der Erzengel, Michael mit Harnisch und Feldherrnstab, Raphael mit dem Wanderstab und Gabriel mit der Lilie.
 
 B '''DER TEICH BETHESDA''' Dargestellt ist der Teich Bethesda, in dem ein Engel das Wasser in Wallung bringt: Der Erste, der daraufhin in das Wasser steigt, wird gesund (Jo 5,1–4). Durch das Andechser Gnadenbild, das auf Wolken über dem Teich thront, wird aber deutlich, was gemeint ist: Andechs ist der neue Teich Bethesda, eine Gnadenstätte, wo Kranke Heilung erhalten. (In den Chroniken aus dem 18. Jh. sind die Andechser Wunderheilungen genau verzeichnet.)
 

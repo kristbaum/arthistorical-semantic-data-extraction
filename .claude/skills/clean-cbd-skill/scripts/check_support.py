@@ -7,7 +7,10 @@ darstellen …« for a hunting scene), an inserted connector word, or text pulle
 from a neighbouring page. `ocr_diff.py` compares the two OCRs with each other
 and can miss this. This script checks the *article* against the *union* of
 both OCRs on the article's pages: every stretch of at least `--min` words in
-which no word trigram occurs in either OCR is printed.
+which no word 4-gram occurs in either OCR is printed. (Trigrams were too
+lenient: an invented clause built from common phrases — »… als Patronin der
+Stadt und der hl. Veit …«, Landsberg Stadtpfarrkirche — found its trigrams
+scattered over the pages.)
 
     uv run python .claude/skills/clean-cbd-skill/scripts/check_support.py \
         "data/formatted/Band01/{Lemma}.wiki"            # before cleaning
@@ -60,13 +63,17 @@ def strip_markup(body: str) -> str:
     return body
 
 
+N = 4  # n-gram length for the support check
+
+
 def unsupported(art: list[str], grams: set[tuple[str, ...]], minimum: int):
     """Yield (start, end) word spans of length >= minimum not covered by any
-    trigram of the sources."""
+    N-gram of the sources."""
     covered = [False] * len(art)
-    for i in range(len(art) - 2):
-        if tuple(art[i:i + 3]) in grams:
-            covered[i] = covered[i + 1] = covered[i + 2] = True
+    for i in range(len(art) - N + 1):
+        if tuple(art[i:i + N]) in grams:
+            for k in range(N):
+                covered[i + k] = True
     i = 0
     while i < len(art):
         if covered[i]:
@@ -75,7 +82,10 @@ def unsupported(art: list[str], grams: set[tuple[str, ...]], minimum: int):
         j = i
         while j < len(art) and not covered[j]:
             j += 1
-        if j - i >= minimum:
+        # a stretch of measurements (a Maße table reorders the OCR's numbers)
+        # is no invented text
+        wordy = sum(w.isalpha() and len(w) >= 3 for w in art[i:j])
+        if j - i >= minimum and wordy >= (j - i) / 2:
             yield i, j
         i = j
 
@@ -187,7 +197,7 @@ def main() -> None:
                 p = source_paths(cdir, stem)[key]
                 if p and p.exists():
                     w = words(p.read_text(encoding="utf-8"))
-                    grams |= {tuple(w[k:k + 3]) for k in range(len(w) - 2)}
+                    grams |= {tuple(w[k:k + N]) for k in range(len(w) - N + 1)}
         if not grams:
             print(f"[SKIP] {path}: no OCR pages found")
             continue

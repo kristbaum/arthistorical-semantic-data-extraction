@@ -94,9 +94,14 @@ Das Fresko im {{Abk|AR}} ist farblich besser erhalten. Zwei spannungsvoll aufein
 
 [[File:Band01_chunk009_p007_img001.jpg|thumb|B Esthers Gastmahl; B<sub>1</sub> und B<sub>2</sub>]]
 
-{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Abigail vor David|bild=Band01_chunk009_p007_img001.jpg|id=vpvxbgjd}} '''ABIGAIL VOR DAVID''' (1. Sam 25,23 ff.) Abigail, gefolgt von einem Lasttier und einem Knecht, fleht David um Milde gegenüber ihren Leuten an.
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Abigail vor David|bild=Band01_chunk009_p008_img101.jpg|id=vpvxbgjd}} '''ABIGAIL VOR DAVID''' (1. Sam 25,23 ff.) Abigail, gefolgt von einem Lasttier und einem Knecht, fleht David um Milde gegenüber ihren Leuten an.
 
-{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Rebekka am Brunnen|bild=Band01_chunk009_p007_img001.jpg|id=bytb06cb}} '''REBEKKA AM BRUNNEN''' ({{Abk|Gen}} 24,22 ff.) empfängt aus den Händen des vor ihr knienden Knechtes Abrahams Geschmeide.
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Rebekka am Brunnen|bild=Band01_chunk009_p008_img102.jpg|id=bytb06cb}} '''REBEKKA AM BRUNNEN''' ({{Abk|Gen}} 24,22 ff.) empfängt aus den Händen des vor ihr knienden Knechtes Abrahams Geschmeide.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk009_p008_img101.jpg|B<sub>1</sub> Abigail
+File:Band01_chunk009_p008_img102.jpg|B<sub>2</sub> Rebekka
+</gallery>
 
 Die Altarraumfresken B, B<sub>1–2</sub> beziehen sich typologisch auf die im Gnadenbild verehrte Maria. In den drei alttestamentarischen Szenen werden hilfsbereite und vermittelnde Vorbilder Mariens vorgeführt: die Königin Esther, die für die von Aman verfolgten Juden eintritt, die Fürbitterin Abigail bei David, der Laban und seine Leute wegen ihrer Bosheit erschlagen wollte, und Rebekka, die dem Knecht und den Tieren Abrahams am Brunnen Wasser reichte und zur Braut Isaaks erwählt wurde. Wie diese soll Maria beim Herrn für die Unterdrückten und Verfolgten Hilfe erflehen und mildtätig Gnade gewähren.
 

@@ -1,0 +1,149 @@
+{{Artikel
+|Band=1
+|Chunk=4
+|Chunkseite=13
+|Originalseitenvon=172
+|Originalseitenbis=177
+|Lemma=Obermeitingen, Pfarrkirche St. Mauritius
+|Meta=
+|Typ=Sakral
+|Ort=Obermeitingen
+|davor=Oberigling, Pfarrkirche St. Peter und Paul
+|danach=Obermühlhausen, Filialkirche St. Peter und Paul
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=npbsoeaa}} (von Klosterlechfeld vikariert), Diözese Augsburg; z. Z. der Ausmalung hatte Kloster Rottenbuch das Präsentationsrecht, Kloster Wessobrunn den Kirchensatz, Herrschaft Rottenbuch
+
+'''Patrozinium:''' St. Mauritius
+
+'''Zum Bauwerk:''' Der spätgotische Kirchenbau (Ende 15. Jh.) erfuhr im 18. Jh. eine durchgreifende Umgestaltung. Einfacher längsrechteckiger {{Entität|Gemeinderaum|rolle=Raum|id=wsd549s2}} zu drei Jochen; eingezogener dreiseitig geschlossener {{Entität|{{Abk|AR}}|rolle=Raum|id=r2q39t68}}.
+
+'''Auftraggeber:''' Propst {{Entität|Clemens Prasser|rolle=Auftraggeber|id=ehqcyhuy}} von Rottenbuch (1740–70) und Pfarrer {{Entität|Alexander Baumer|rolle=Auftraggeber|id=qwxtnh1h}} (1764–68). Das Wappen am Chorbogen (vgl. Steichele-Schröder, S. 409), 1920 zugemalt, 1957/58 aufgedeckt und restauriert, zeigt die Buche des Klosterwappens kombiniert mit dem Lamm (seitenverkehrt) des Propstwappens. Das Wappenlamm wird durch das Schriftband: Ego sum via, veritas et vita. Joh. 14 V. 6, als Lamm Gottes gedeutet.
+
+'''Autor und Entstehungszeit:''' Signatur in A (NO-Ecke): Antonius Josephus / Walch pinx. – und in B (O-Rand): A.J.Walch Pinx: ({{Entität|Anton Joseph Walch|rolle=Maler|id=ibiq34e5}}, †1773 Kaufbeuren). Die Innenausstattung unter Propst Clemens Prasser erfolgte im wesentlichen in den 60er Jahren (Altäre 1767). Die bei Müller-Hahl (1957 u. 1966) unbegründet angegebene Datierung von 1759 für die Fresken – vor der Stukkierung um 1765 – ist nicht annehmbar (vgl. die unklaren Angaben im Sinkelboten 1928/29, Nr. 1, S. 2 f.). Die Stukkierung ging der Freskierung voraus, stilistisch passen beide in das späte 7. Jahrzehnt (vgl. Steichele-Schröder).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} und {{Abk|AR}} Flachtonne mit Stichkappen
+
+'''Rahmen:''' A, B Stuckprofil; Kartuschen in {{Abk|LHs}} und {{Abk|AR}} Rocaillestuck
+
+'''Technik:''' Fresko; A, B, A<sub>1–4</sub>, A<sub>a–b</sub>, B<sub>1–2</sub> polychrom; a–f monochrom violett; 1–4, W<sub>1–2</sub> monochrom ocker
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,30 m || 9,10 × 5,60
+|-
+| B || 7,25 m || 5,10 × 2,80
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1852; 1920 Übermalung sämtlicher Kartuschen; 1957/58 Wiederaufdeckung und Restaurierung. – A gekittete Scheitelrisse; die Farben sind schlecht erhalten, sie wirken flau, viele Stellen des Freskos sind ausgebessert. B gekitteter Längsriß; farblich etwas besser erhalten, geringfügige Ausbesserungen. A<sub>1–4</sub>, B<sub>1–2</sub> (Apostelkartuschen) Konturen nachgezogen, ungleichmäßige Farbigkeit; A<sub>a–d</sub> (Evangelistenkartuschen), a–f, 1–4 (Stichkappenkartuschen), W<sub>1–2</sub> (Wandkartuschen) stärkstens erneuert, nur noch für die Ikonographie heranzuziehen.
+
+[[File:Band01_chunk004_p012_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Martyrium des hl. Mauritius und der Thebäischen Legion|bild=Band01_chunk004_p012_img002.jpg|id=cjrqg1r0}} '''MARTYRIUM DES HL. MAURITIUS UND DER THEBÄISCHEN LEGION''' Das langgestreckte Freskofeld zeigt eine rundumlaufende, perspektivisch jedoch auf die Ansicht gegen O hin konzipierte Szenerie. Der Betrachterstandpunkt ist aus der Mitte etwas nach W hin verlegt. Die Hauptszene, die Enthauptung des hl. Mauritius, ist in der O-Achse des Bildes mit wenigen groß gezeichneten Figuren vor hellem Grund stark hervorgehoben. Figurenreiche Szenen, längs der Seitenwände weit hochgezogen, hinterfangen die Mittelgruppe bogenförmig. Durch eine Zäsur getrennt, fügen sich im westlichen Bilddrittel drei einfach nebeneinandergereihte Szenen dem irdischen Panorama ein. Der Bildhimmel wird durch eine große Wolkenformation bestimmt: Ein Wolkenkreis umschließt im westlichen Bildteil ein lichtes Himmelszentrum und geht in einer lang ausgezogenen, flächigen Spirale zu dem szenisch betonten östlichen Teil über. – Dieser west-östlichen Richtungsachse – ohne räumlich-illusionistische Höhendimension – folgen Engel und Putti. Ein Engel auf einem Wolkenballen vor dem lichten Zentrum präsentiert einen Schild mit den Worten: obtulerunt / Decimas sanctorum. / 2. Paralip. 31 V. 6. Putti mit Siegespalmen und Lorbeerkränzen fliegen auf die Hinrichtungsstätte zu. Dort kniet barhäuptig – Rüstung, Waffen und Fahne sind abgelegt – der hl. Mauritius und erwartet den Tod aus der Hand des Henkers, der hinter ihm stehend zum Schwertstreich ausholt. Ein heidnischer Priester versucht, den Christen noch zum kultischen Opfer zu überreden, er weist auf die Götterstatue und die opfernden Priester links im Hintergrund. – Die Hinrichtungsgruppe befindet sich auf einem kleinen Erdhügel, distanziert vom Bildrand, den zuschauende kaiserliche Soldaten, wiedergegeben als dunkle Repoussoirfiguren, einnehmen.
+
+Zur linken Seite – schräg gegen den Bildrand gesetzt – steht der Stufenthron des römischen Kaisers, aufgebaut an einem abgestorbenen Baum im Zeltlager des Heeres. Der Kaiser streckt gebieterisch seinen Feldherrnstab gegen die Opfer- und Hinrichtungsstätte hin aus. Die ihm ergebenen Soldaten umstehen dichtgedrängt, in vollen Waffen, seinen Thron. Ein Schild bezeichnet den Kaiser: MAXI/ MIANIS/CS...
+
+Auf der rechten Seite, ein wenig hinter die Enthauptungsszene gesetzt, ist die Dezimierung der Thebäischen Legion dargestellt. Soldaten des Kaisers metzeln die christlichen Verweigerer des Götteropfers nieder und berauben sie ihrer Habe, während der Bote des Kaisers Mauritius, dem Anführer der Christen, das kaiserliche Schreiben vorweist, Mauritius hingegen zum Zeichen des unerschütterlichen Glaubens seines Heeres ein Kruzifix hoch empor hält. -
+
+Über dieser Szene erheben sich zwei Hügel, in einer gleichnishaften Gegenüberstellung bekrönt von einer intakten Festung und einer Ruine.
+
+Im westlichen Bilddrittel wird in einer übereckgestellten Szene wieder die Thebäische Legion gezeigt, sie bewegt sich auf die Festung zu, auf die der mit wehendem Mantel und Fahne heranschreitende Mauritius und einer seiner Bannerträger hinweisen. Daran schließt sich eine genrehaft geschilderte Lagerszene an. In der Mitte bereitet sich eine Gruppe von Soldaten am offenen Feuer eine Mahlzeit. Von hinten tritt ein heidnischer Priester hinzu und fordert zum Opfern auf. Über dem rechten Eckbogen des Rahmens steht schräg das behäbige rote Zelt des Kaisers, bewacht von einem Hund vor dem offenen Eingang. Die Initialen D.M.C. (= Divus Maximianus Caesar) auf dem Zeltwimpel bezeichnen dasselbe.
+
+Die Farbigkeit des Freskos ist auffallend milchig-matt, fade verschwommen, was im wesentlichen auf den Erhaltungszustand zurückzuführen ist. Ockertöne, gedämpftes Violett gegen kühles Grün und Stahlblau sind die bestimmenden Farben der irdischen Szenerie, sie kehren in helleren Abstufungen im Wolkenhimmel wieder.
+
+[[File:Band01_chunk004_p012_img002.jpg|thumb|A Martyrium des hl. Mauritius und der Thebäischen Legion]]
+
+{{Entität|B|rolle=Deckenbild|titel=Hl. Mauritius Patron von Obermeitingen|bild=Band01_chunk004_p013_img005.jpg|id=h0y4y1yk}} '''ST. MAURITIUS PATRON VON OBERMEITINGEN''' Das Chorfresko ist einansichtig konzipiert, die Figuren zeigen geringfügige Untersichtverkürzungen. Christus-Salvator und Gottvater thronen, gestützt auf die Weltkugel zwischen ihnen, auf lichten Wolken. Über ihren Häuptern die Geisttaube in einer Gloriole, umgeben von Putto-Engeln. Seitlich unterhalb der Hl. Dreifaltigkeit wendet sich der hl. Mauritius – im Schmuck seiner Rüstung – fürbittend an die göttlichen Personen: Pater sancte serva eos. / Non pro mundo rogo. Jo. 17.9. / Sed pro his / quos dedisti / mihi. Joh. 17.9. (vgl. {{Abk|Jo}}. 17,11!). – Die ockertonige Wolke, auf der St. Mauritius kniet, senkt sich in einen Kirchenraum hinein. Dieser ist durch wenige Architekturteile, Stufenpodeste, Altar, Säulen und Fensterwand, kulissenartig angedeutet. Der Pfarrer von Obermeitingen steht darin und präsentiert dem Heiligen eine Ortsansicht mit der Inschrift: ut sint unum. Jo. 17. 11. Das Chorfresko ist in der Farbigkeit etwas klarer – besser erhalten. Ockertöne in Übergängen von Goldgelb zu Karmin bestimmen das Bild.
+
+[[File:Band01_chunk004_p013_img005.jpg|thumb|B Hl. Mauritius Patron von Obermeitingen; B<sub>1</sub> Petrus und Paulus; B<sub>2</sub> Jakobus Major und Johannes Ev.]]
+
+{{Entität|B<sub>1–2</sub>|rolle=Deckenbild|titel=Zwölf Apostel|id=de513shy}}, {{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Zwölf Apostel|id=y3xowl8l}} '''ZWÖLF APOSTEL''' Den beiden Hauptfresken in Altar- und Gemeinderaum sind kartuschförmige, rocaillegerahmte Apostelbilder zugeordnet. Die Apostel werden paarweise in Grisaillemalerei in einer mehrfarbigen Szenerie wiedergegeben. Petrus und Paulus ({{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Petrus und Paulus|bild=Band01_chunk004_p013_img005.jpg|id=c5836ku0}}); Jakobus d. Ä. und Johannes ({{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Jakobus Major und Johannes Ev.|bild=Band01_chunk004_p013_img005.jpg|id=cb212lod}}); Thomas und Andreas ({{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Thomas und Andreas|bild=Band01_chunk004_p013_img001.jpg|id=f4hinwyj}}); Jakobus d. J. und Philippus ({{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Jakobus Minor und Philippus|bild=Band01_chunk004_p013_img002.jpg|id=glbretvl}}); Bartholomäus und Matthäus ({{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Bartholomäus und Matthäus|bild=Band01_chunk004_p013_img003.jpg|id=f8lhsn1v}}); Simon und Thaddäus ({{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Simon und Thaddäus|bild=Band01_chunk004_p013_img004.jpg|id=g5rw6lfh}}).
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk004_p013_img001.jpg|A<sub>1</sub> Thomas und Andreas
+File:Band01_chunk004_p013_img002.jpg|A<sub>2</sub> Jakobus Minor und Philippus
+File:Band01_chunk004_p013_img003.jpg|A<sub>3</sub> Bartholomäus und Matthäus
+File:Band01_chunk004_p013_img004.jpg|A<sub>4</sub> Simon und Thaddäus
+</gallery>
+
+{{Entität|A<sub>a–d</sub>|rolle=Deckenbild|titel=Evangelisten|id=f1nihy68}} '''EVANGELISTEN''' In den Eckfeldern des Langhauses sind die 4 Evangelisten – ebenfalls monochrom gemalte Figuren – dargestellt: Lukas, Markus, Matthäus und Johannes. Den Evangelisten entsprechen die vier lateinischen Kirchenväter, welche an der Empore dargestellt sind (keine Abbildungen).
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk004_p014_img001.jpg|A<sub>a</sub> Lukas
+File:Band01_chunk004_p014_img002.jpg|A<sub>b</sub> Markus
+File:Band01_chunk004_p014_img003.jpg|A<sub>c</sub> Matthäus
+File:Band01_chunk004_p014_img004.jpg|A<sub>d</sub> Johannes
+</gallery>
+
+{{Entität|a–f|rolle=Deckenbild|titel=Die leiblichen Werke der Barmherzigkeit|id=ys7ms9p0}} '''DIE LEIBLICHEN WERKE DER BARMHERZIGKEIT''' Die violett gemalten Stichkappenkartuschen im Langhaus stellen durch neutestamentliche Szenen – bezeichnet durch eigene Inschriftkartuschen – die sechs leiblichen Werke der Barmherzigkeit (vgl. {{Abk|Mt}} 25,35–36) dar:
+
+{{Entität|a|rolle=Deckenbild|titel=Hungrige speisen|bild=Band01_chunk004_p014_img005.jpg|id=rmooz3uk}} Wunderbare Brotvermehrung. Jesus segnet die fünf Brote und zwei Fische des von Andreas herbeigeholten Knaben ({{Abk|Jo}} 6,5–11), um das um ihn versammelte Volk in der galiläischen Wüste zu speisen. Manducaverunt / omnes et saturati sunt. / Luc. 9. V. 17. – Die Hungrigen speisen
+
+{{Entität|b|rolle=Deckenbild|titel=Durstige tränken|bild=Band01_chunk004_p014_img006.jpg|id=kdqtn97o}} Jesus spricht zu der Samariterin am Jakobsbrunnen; Dicit ei Jesus: / Da mihi bibere Joh. 4. V. 7. – Die Durstigen tränken
+
+{{Entität|c|rolle=Deckenbild|titel=Fremde beherbergen|bild=Band01_chunk004_p014_img007.jpg|id=rwr23xxh}} Gang nach Emmaus. Die Jünger fordern Jesus am Abend auf, mit ihnen einzukehren. Mane nobiscum, / quoniam advesperascit. / Luc. 24. V. 29. – Die Fremden (Obdachlosen) beherbergen
+
+{{Entität|d|rolle=Deckenbild|titel=Tote begraben|bild=Band01_chunk004_p014_img008.jpg|id=bvkd3ud3}} Grablegung Jesu. Posuit eum in / monumento, quod erat / excisum de petra / Marc. 15. V. 46. – Anstelle des biblischen Werkes, Nackte bekleiden, ist hier ein später hinzugefügtes Werk der Barmherzigkeit, die Toten begraben, wiedergegeben.
+
+{{Entität|e|rolle=Deckenbild|titel=Kranke besuchen|bild=Band01_chunk004_p014_img009.jpg|id=moerrfba}} Der Barmherzige Samariter verbindet den unter die Räuber gefallenen Juden. Samaritanus / videns eum / misericordia motus est. / Luc. 10. V. 33. – Kranke besuchen (pflegen)
+
+{{Entität|f|rolle=Deckenbild|titel=Gefangene besuchen|bild=Band01_chunk004_p014_img010.jpg|id=x7x14vcj}} Ein Engel öffnet den zwei Aposteln in Kerkerhaft die Gefängnistüren. – Angelus / Domini per noctem / aperuit ianuas carceris / Act. 5. V. 19. – Die Gefangenen besuchen (befreien)
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk004_p014_img005.jpg|a Hungrige speisen
+File:Band01_chunk004_p014_img006.jpg|b Durstige tränken
+File:Band01_chunk004_p014_img007.jpg|c Fremde beherbergen
+File:Band01_chunk004_p014_img008.jpg|d Tote begraben
+File:Band01_chunk004_p014_img009.jpg|e Kranke besuchen
+File:Band01_chunk004_p014_img010.jpg|f Gefangene besuchen
+</gallery>
+
+1–4, W<sub>1–2</sub> '''DIE GEISTLICHEN WERKE DER BARMHERZIGKEIT''' Die in Ocker gehaltenen neutestamentlichen Szenen in den vier Stichkappenkartuschen und zwei Wandkartuschen des Altarraumes sind den geistlichen Werken gewidmet:
+
+{{Entität|1|rolle=Deckenbild|titel=Unrecht ertragen|bild=Band01_chunk004_p014_img011.jpg|id=glrvozkj}} Ecce homo. Pilatus führt Jesus den Hohenpriestern und dem jüdischen Volk vor ({{Abk|Jo}} 19,4–5). – Sicut agnus coram tondente non aperiet os suum Js. 53. V. 7. – Unrecht geduldig ertragen
+
+{{Entität|2|rolle=Deckenbild|titel=Betrübte trösten|bild=Band01_chunk004_p014_img012.jpg|id=qgvaygpq}} Jesus erweckt den Jüngling zu Naim vom Tode. – Resedit, qui erat mortuus et dedit illum matri suae. Luc. 7. V. 15. – Die Betrübten trösten
+
+{{Entität|3|rolle=Deckenbild|titel=Zweifelnden raten|bild=Band01_chunk004_p014_img013.jpg|id=bfftxdmp}} Jesus im Gespräch mit Nikodemus. – Amen dico tibi, quia quod scimus loquimur. Joh. 3. V. 11. – Zweifelnden raten
+
+{{Entität|4|rolle=Deckenbild|titel=Beleidigern verzeihen|bild=Band01_chunk004_p014_img014.jpg|id=fvf25j5q}} Steinigung des Diakons Stephanus. – Domine ne statuas illis hac peccatum Act. 7. V. 60. (= V. 59). – Beleidigern verzeihen
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Unwissende belehren|bild=Band01_chunk004_p014_img015.jpg|id=o8jf1y6q}} Der Jesusknabe belehrt die Schriftgelehrten im Tempel. – Stupebant autem omnes, qui eum audiebant. Luc. 2. V. 47. – Die Unwissenden belehren
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Sünder zurechtweisen|bild=Band01_chunk004_p014_img016.jpg|id=jvcaipcd}} Johannes der Täufer predigt Umkehr und Buße. – Poenitentiam agite: prope est regnum coelorum. Matth. 3. V. 2. – Die Sünder zurechtweisen. (Zu den sehr selten bildlich dargestellten geistlichen Werken vgl. {{Abk|RDK}}, Bd 1, Sp. 1457–68.)
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk004_p014_img011.jpg|1 Unrecht ertragen
+File:Band01_chunk004_p014_img012.jpg|2 Betrübte trösten
+File:Band01_chunk004_p014_img013.jpg|3 Zweifelnden raten
+File:Band01_chunk004_p014_img014.jpg|4 Beleidigern verzeihen
+File:Band01_chunk004_p014_img015.jpg|W<sub>1</sub> Unwissende belehren
+File:Band01_chunk004_p014_img016.jpg|W<sub>2</sub> Sünder zurechtweisen
+</gallery>
+
+Ein drittes Wandbild im Altarraum, eine Mariendarstellung, gehört nicht in diesen Zusammenhang.
+
+'''Ergänzungen zur Ikonographie:''' Die zwei Hauptfresken A und B sind dem Kirchenpatron St. Mauritius (22. September) gewidmet, der sich mit seiner Legion unter der Regierung Diokletians und Maximians im Jahre 287 an einem Feldzug nach Frankreich beteiligte. Nach Überwindung der Alpen ergeht an alle Krieger der Befehl, am Altar der Götter zu schwören (A, westliche Szene). Mauritius mit seiner christlichen Legion widersetzt sich dem abgöttischen Eid, sondert sich vom römischen Heer ab und zieht nach Agaunum, dem heutigen St. Moritz (A, südwestliche Szene). Durch einen Boten fordert Maximian ihre Rückkehr. Sie bieten dem Kaiser ihre Kriegsdienste an, versagen aber weiterhin den Eid, worauf die Legion dezimiert wird (A, südöstliche Szene). Als sich auch jetzt das Heer dem kaiserlichen Befehl noch nicht beugt, läßt Maximian die Thebäische Legion bis auf den letzten Mann hinrichten ({{Abk|Ribadeneira-Hornig}}, Bd 2, S. 418 f.). Stellvertretend für alle zeigt die östliche Szene von A das Martyrium des hl. Mauritius; Rüstzeug und Waffen liegen abseits zum Zeichen der widerstandslosen Hingabe. Das Zitat aus dem AT, obtulerunt Decimas sanctorum ({{Abk|2 Par}} 31,6 – Opfer der Juden und Israeliten) ist hier im buchstäblichen Sinn auf die Dezimierung der Thebäischen Legion, im übertragenen Sinn auf den Martertod der Legion als Selbstaufopferung der Heiligen bezogen.
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 173 f.
+* KDB I OB (1), S. 535.
+* Steichele-Schröder, Bd 8, S. 403–09.
+
+* Pfarrkirche Obermeitingen (o. V.), in: Der Sinkelbote, Heimatkundliche Beilage zum Schwabmünchner Tagblatt 5/928/29, Nr. 1, S. 2–3.
+
+* Müller-Hahl, Bernhard, Ortsgeschichte von Obermeitingen (= Unsere Heimat am Lechrain, Bd 7), Landsberg am Lech 1957, S. 27–38.
+
+* – (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1966, S. 543–47.

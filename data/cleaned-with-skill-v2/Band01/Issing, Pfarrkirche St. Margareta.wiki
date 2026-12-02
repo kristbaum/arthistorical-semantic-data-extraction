@@ -1,0 +1,133 @@
+{{Artikel
+|Band=1
+|Chunk=3
+|Chunkseite=6
+|Originalseitenvon=109
+|Originalseitenbis=113
+|Lemma=Issing, Pfarrkirche St. Margareta
+|Meta=
+|Typ=Sakral
+|Ort=Issing
+|davor=Hurlach, Pfarrkirche St. Laurentius
+|danach=Jedelstetten, Kapelle St. Nikolaus
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=szk11xe8}}, Gemeinde Pflugdorf-Stadl, Diözese Augsburg; z. Z. der Ausmalung Kloster Wessobrunn inkorporiert, Gericht Landsberg
+
+'''Patrozinium:''' St. Margareta
+
+'''Zum Bauwerk:''' Kirchenneubau wohl von {{Entität|Joseph Schmuzer|rolle=Baumeister|id=yw2exala}}, 1716 im Rohbau vollendet; Weihe erst 1736. – Rechteckiger Saalbau mit eingezogenem, halbrund geschlossenem {{Entität|{{Abk|AR}}|rolle=Raum|id=pqj4i6vh}}
+
+'''Auftraggeber:''' Rokokoausstattung unter Abt {{Entität|Engelbert Goggel|rolle=Auftraggeber|id=olk9i2d9}} von Wessobrunn (1770–81; vgl. Trauerrede von 1781 auf den verstorbenen Abt, zitiert bei Hager S. 341), amtierender Pfarrvikar war Pater {{Entität|Beda Kößler|rolle=Person|id=qw5m5ech}} (1770–79), der auch eine Pfarr- und Kirchenbeschreibung verfaßte (Landsberger Geschichtsblätter 1914)
+
+'''Autor und Entstehungszeit:''' Signatur in A: Johann Baader pinxit anno 1777 ({{Entität|Johann Baptist Baader|rolle=Maler|id=t54m9ja4}} aus Lechmühl). In der kleinteiligen, vielfigurigen Darstellung ist das {{Entität|{{Abk|LHs}}|rolle=Raum|id=qx6huv2h}}-Fresko von Issing dem Pähler Hauptfresko von 1768, der Verurteilung des hl. Laurentius (s. {{Abk|LKr.}} Weilheim-Schongau), sehr ähnlich, doch sind in Issing die Figuren steifer und stärker kompositionell voneinander getrennt. Die perspektivische Konstruktion und auch die räumliche Disposition sind weit weniger geglückt. Durch diese Züge weist sich das Fresko als ein Spätwerk Baaders aus. (Zu stilistischen Vorlagen von Fresko B siehe Simon S. 213 f.)
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Flachtonne mit Stichkappen, {{Abk|AR}} Stichkappengewölbe
+
+'''Rahmen:''' A, B imitierte goldene Profilrahmen, daran gesetzt Rocaillebilder (A<sub>3–6</sub>) und blattartig aufgerollte Rocaillen (B<sub>1–4</sub>)
+
+'''Technik:''' Fresko; A, B polychrom; A<sub>1–8</sub> Grisaillen auf Goldgrund, B<sub>1–4</sub> Grisaillen auf rosa-gold-tonigem Grund
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,50 m || 8,00 × 5,40
+|-
+| B || 7,50 m || 3,30 × 3,20
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1860/70 Übertünchung der ornamentalen Gewölbemalerei; Restaurierung 1933 (vgl. {{Abk|KKF}} 11), 1957 Freilegung und Ausbesserung der Gewölbemalereien. A zeigt einen ausgebesserten Querriß sowie Haarrisse; eine Partie des Himmels ist ergänzt. In B leichte Retuschen. Kräftig nachgezeichnet sind die kleinen Bildfelder A<sub>1–8</sub> und vor allem B<sub>1–4</sub>.
+
+[[File:Band01_chunk003_p005_img004.jpg|thumb]]
+
+== Beschreibung ==
+
+{{Entität|A|rolle=Deckenbild|titel=Martyrium der Heiligen Margareta, Barbara und Katharina|bild=Band01_chunk003_p006_img001.jpg|id=ftta7w7m}} '''MARTYRIUM DER HEILIGEN MARGARETA, BARBARA UND KATHARINA''' Der Betrachterstandpunkt für das {{Abk|LHs}}-Fresko liegt unterhalb des westlichen Bilddrittels. Die Martyriumsszenen sind entlang den drei östlichen Rahmenbögen nebeneinandergereiht. Die einschwingenden Bogensegmente in der Querachse des Freskofeldes bilden den Abschluß der drei Szenen: Links wird die irdische Szenerie über den Rahmen hinaus verlängert und illusionistisch mit der Kirchenarchitektur verbunden, diese »endet« hier in einer gemauerten Ringöffnung, über welche sich ein Mann in die Kirche schauend hinabbeugt. Rechts ist ähnlich wie in Erpfting – 1762 – der Einblick in eine lichte Tambourkuppel gemalt. Die Bildfiguren sind in geringer Untersicht und in perspektivisch ungeschickter Disposition wiedergegeben. Die Enthauptung der drei weiblichen Heiligen wird vom Maler in drei verschiedenen Handlungsphasen geschildert: Mit großem szenischem Aufwand ist in der Mitte der Martertod der hl. Margareta, der Kirchenpatronin, dargestellt. Die Heilige kniet im Gebet in aufrecht-steifer Haltung, erhöht auf einer podestartigen Erderhebung. Ein feister Henker hinter ihr schwingt weit ausholend das Schwert. Um die Heilige herum drängen sich römische Soldaten; zwei reiten von der Seite auf Schimmeln heran. Priester, von der Statue Jupiters überragt, verweisen die Verurteilte auf die Götzenbilder. Ein Engel fliegt zu ihr hinab und reicht Lorbeerkranz und Palmzweig dar. Eine geschwungene Wand hinter der Jupitersäule, an der Stirnseite von Säulen besetzt, grenzt die Szene nach hinten und zur rechts folgenden Szene ab. Links gegenüber fungiert ein hoher Laubbaum als szenisches Versatzstück.
+
+In der links folgenden Szene kniet die hl. Barbara vor dem Gefängnisturm, der Henker hat den tödlichen Streich ausgeführt, das Haupt der Heiligen fällt zu Boden. Ein Putto eilt mit den himmlischen Siegeszeichen herbei. Von Ferne nimmt ein bäuerliches Paar mit einem Kind an dem Geschehen klagend Anteil. In der rechten Seitenszene verläßt der Henker gerade die Richtstätte, er hebt erschrocken den Arm gegen den Himmel und blickt zu dem unter den Blitzen des Himmels zerberstenden Folterrad zurück. Vor dem Henker, weit über den Bildrahmen hinausgelehnt, liegen niedergestürzt zwei heidnische Gelehrte, einer von ihnen schaut betroffen von seinem Buch auf das himmlische Ereignis. Über der Richtstätte schweben drei Engel und tragen Leib und Haupt der getöteten Heiligen durch die Lüfte.
+
+Über den Marterszenen thront in lichter Glorie Gottvater, der Thronstuhl zu seiner Seite ist leer: Christus-Salvator hat seinen Sitz verlassen und eilt, begleitet von einem Engel, den heiligen Martyrinnen entgegen.
+
+[[File:Band01_chunk003_p006_img001.jpg|thumb|A Martyrium der Heiligen Margareta, Barbara und Katharina]]
+
+{{Entität|B|rolle=Deckenbild|titel=St. Margareta, St. Barbara und St. Katharina|bild=Band01_chunk003_p006_img002.jpg|id=u3y3r6m0}} '''ST. MARGARETA, ST. BARBARA UND ST. KATHARINA''' Das Chorfresko zeigt die drei Heiligen in einer allegorischen Gloriendarstellung. Unterhalb des sie segnenden Weltregenten Gottvater knien sie in pyramidenförmiger Anordnung auf einem Wolkenpolster. St. Barbara in der Mitte stützt den Hostienkelch auf den kleingebildeten Turm an ihrer Seite und weist auf die heilige Hostie. Von dieser fällt ein Lichtstrahl hinab und verwandelt sich in der Hand eines schildbewehrten Puttoengels in einen Blitz. Angesichts des Namens Jesu – IHS – auf dem Schild, stürzt, tödlich vom Blitz getroffen, ein Türke nieder, sein Säbel bricht in Stücke. Neben ihm liegt zu Füßen Katharinas ein gestürzter heidnischer Priester, ein Götzenbild in Händen.
+
+[[File:Band01_chunk003_p006_img002.jpg|thumb|B St. Margareta, St. Barbara und St. Katharina mit B<sub>1–4</sub> Evangelisten]]
+
+{{Entität|A<sub>1–8</sub>|rolle=Deckenbild|titel=Apostel|id=pjjzwsgx}} '''APOSTEL''' Die acht Kartuschfelder im {{Abk|LHs}} zeigen einen Apostelzyklus als Dreiviertelfiguren, bezeichnet durch Attribute, in monochromer Malerei wiedergegeben. Die Reihe beginnt links vor dem Chorbogen:
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Petrus|bild=Band01_chunk003_p007_img001.jpg|id=biwc5n99}} Petrus, zwei Schlüssel haltend
+
+Rechts gegenüber folgt:
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Jakobus Major|bild=Band01_chunk003_p007_img101.jpg|id=msxhsxvi}} Jakobus d. Ä., zugleich als Pilger mit dem Muschelabzeichen und als Miles christianus von Compostela mit Helm und Kreuzfahne wiedergegeben. Er hält außerdem noch das Evangelienbuch, als allgemeines Apostelattribut.
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Philippus und Andreas|bild=Band01_chunk003_p007_img002.jpg|id=mwcn7edu}} Philippus mit Kreuzstab neben Andreas mit Schrägbalkenkreuz
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Johannes und Bartholomäus|bild=Band01_chunk003_p007_img003.jpg|id=ijergj8q}} Johannes Evangelist, den Giftkelch, und Bartholomäus, ein Messer und seine Haut (als Tuch mit dem Abbild seines Gesichtes wiedergegeben) in Händen
+
+{{Entität|A<sub>5</sub>|rolle=Deckenbild|titel=Jakobus Minor und Matthäus|bild=Band01_chunk003_p007_img004.jpg|id=oo7huosv}} Jakobus d. J. mit der Walkerstange und Matthäus mit Hellebarde und Evangelienbuch
+
+{{Entität|A<sub>6</sub>|rolle=Deckenbild|titel=Thomas und Simon|bild=Band01_chunk003_p007_img005.jpg|id=mmyvziuj}} Thomas, seine Hand in die Seitenwunde des Herzens Jesu legend und eine Lanze tragend, zusammen mit Simon, der eine Säge hält
+
+{{Entität|A<sub>7</sub>|rolle=Deckenbild|titel=Judas Thaddäus|bild=Band01_chunk003_p007_img006.jpg|id=lrauvs0r}} Judas Thaddäus mit Keule und Winkelmaß
+
+{{Entität|A<sub>8</sub>|rolle=Deckenbild|titel=Matthias|bild=Band01_chunk003_p007_img007.jpg|id=hbwkaren}} Matthias mit Stock (?); Gewand und Attribut der Figur sind untypisch und wohl verfälscht. Die Benennung des Apostels ergibt sich aus der Reihenfolge: Matthias ist der nach dem Tode Jesu für Judas durch Los gewählte Apostel und steht in den Apostellisten an letzter Stelle
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk003_p007_img001.jpg|A<sub>1</sub> Petrus
+File:Band01_chunk003_p007_img101.jpg|A<sub>2</sub> Jakobus Major
+File:Band01_chunk003_p007_img002.jpg|A<sub>3</sub> Philippus und Andreas
+File:Band01_chunk003_p007_img003.jpg|A<sub>4</sub> Johannes und Bartholomäus
+File:Band01_chunk003_p007_img004.jpg|A<sub>5</sub> Jakobus Minor und Matthäus
+File:Band01_chunk003_p007_img005.jpg|A<sub>6</sub> Thomas und Simon
+File:Band01_chunk003_p007_img006.jpg|A<sub>7</sub> Judas Thaddäus
+File:Band01_chunk003_p007_img007.jpg|A<sub>8</sub> Matthias
+</gallery>
+
+Die Figuren sind zwar stark restaurativ überarbeitet, überliefern jedoch noch gut die für Baader bezeichnenden Typen. Ein von Baader und Ignaz Baldauf 1779/80 geschaffener Apostelzyklus in Schlehdorf ({{Abk|OB}}, {{Abk|LKr.}} Bad Tölz-Wolfratshausen, s. Bd 2) stimmt weitgehend mit demjenigen Issings überein: die Reihenfolge ist fast völlig gleich. Petrus und Andreas zeigen den gleichen Kopftypus, Jakobus d. Ä. und Thomas haben dieselbe etwas ausgefallene Zusammenstellung der Attribute
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|bild=Band01_chunk003_p006_img002.jpg|id=oamkkvez}} '''EVANGELISTEN''' In den als große, blattartig flache Muschelschalen gebildeten Seitenbildern sind in Grisaillemalerei die vier Evangelisten mit ihren Symbolen in ganzer Figur wiedergegeben: {{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Lukas|bild=Band01_chunk003_p007_img008.jpg|id=vooipnaw}} Lukas; {{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Johannes|bild=Band01_chunk003_p007_img009.jpg|id=qrtj3all}} Johannes; {{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Markus|bild=Band01_chunk003_p007_img010.jpg|id=g1r7m9eq}} Markus; {{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band01_chunk003_p007_img011.jpg|id=fu84o70m}} Matthäus.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk003_p007_img008.jpg|B<sub>1</sub> Lukas
+File:Band01_chunk003_p007_img009.jpg|B<sub>2</sub> Johannes
+File:Band01_chunk003_p007_img010.jpg|B<sub>3</sub> Markus
+File:Band01_chunk003_p007_img011.jpg|B<sub>4</sub> Matthäus
+</gallery>
+
+'''Ergänzungen zur Ikonographie:''' Die Deckenbilder beziehen sich thematisch auf die Kirchenpatronin. Der hl. Margareta sind die hll. Barbara und Katharina hinzugefügt; es sind die volkstümlich als die »drei heiligen Madeln« verehrten Heiligen. Die {{Abk|LHs}}-Darstellung ihres Martyriums entspricht der Legendenüberlieferung (vgl. {{Abk|Ribadeneira-Hornig}} Bd 2, 20. 7., S. 72 f.). Die Schlange unter dem Knie der hl. Margareta gibt den durch sie überwundenen Teufel wieder, der sie in Gestalt eines Drachens bedrohte. Die drei Fenster im Turm der Barbaraszene deuten der Legende nach auf die Heilige Dreifaltigkeit hin. Der Hostienkelch bezeichnet die Heilige als Patronin der Sterbenden ({{Abk|Ribadeneira-Hornig}} Bd 2, 4. 12., S. 928–32). Die Engel tragen den Leichnam Katharinas zum Berg Sinai, um ihn dort zu bestatten. Die am Boden liegenden heidnischen Gelehrten deuten auf die durch Katharina im Disput besiegten Philosophen ({{Abk|Ribadeneira-Hornig}} Bd 2, 25. 11., S. 861–67).
+
+Das Chorbild verbindet thematisch die Glorie der drei Martyrinnen mit dem Sieg Christi über Heidentum und Teufel. Das Heidentum ist vertreten durch den die Christen angreifenden Türken und den heidnischen Priester. Der Götzendienst wird noch eigens durch einen antiken Opfertisch über dem Priester dargestellt. Der Teufel ist in diesem Bild in der Gestalt des durch Margareta überwundenen Drachens wiedergegeben. Die Attribute der drei Heiligen, Hostie, heidnische Feinde und Teufel, bilden auf diese Weise eine eigene allegorische Sinnschicht. Die Inschrift am Chorbogen: Diess ist der Sieg, / der die Welt überwindet / Unser Glaube / 1 Joh. 5. 4. gibt das gemeinsame Motiv der Freskodarstellungen an.
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 373.
+
+* KDB I OB (1), S. 532.
+
+* Hager, Georg, Die Bautätigkeit und Kunstpflege im Kloster Wessobrunn . . ., in: OAVG 48, 1893/4, S. 337–43.
+
+* Die Pfarreien und ihre Vorstände (o. V.), in: Landsberger Geschichtsblätter 1914, Nr. 2, S. 11 und folgende Fortsetzungen.
+
+* Veit, Adolf und Hugo Schnell, Pfarrkirche St. Margareth Issing (= KKF 11), München (1934).
+
+* Fuchs, Adolf, Johann Baptist Baader, der Lechhansl, Kaufbeuren 1959, S. 39.
+
+* Neu, Wilhelm, Unbekannte Frühwerke des Baumeisters Joseph Schmuzer, in: Lechisarland 1963, S. 28 f.
+
+* Dehio-Gall OB (1964), S. 289.
+
+* Müller-Hahl, Bernhard (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1966, S. 507–10.
+
+* Fried, Pankraz und Sebastian Hiereth, Die Landgerichte Landsberg und Schongau (= Historischer Atlas von Bayern Bd 22–23), München 1971, S. 145, 154.
+
+* Simon, Adelheid, Die Fresken des Johann Baptist Baader mit einem kritischen Katalog des Gesamtwerkes, ungedruckte Diss. München 1972, S. 211–21.

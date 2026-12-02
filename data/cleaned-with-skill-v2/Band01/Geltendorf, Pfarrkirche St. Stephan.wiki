@@ -73,9 +73,9 @@ Die leicht graugetönten, rosaweißen, gegen den Rahmen zu etwas rostfarbenen Wo
 
 [[File:Band01_chunk002_p016_img003.jpg|thumb|B Glorie des hl. Stephanus mit B<sub>1–2</sub> Putti mit Martyrerattributen]]
 
-{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Putti mit Steinen|id=b1qax7it}} Putti mit Steinen
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Putti mit Steinen|bild=Band01_chunk002_p016_img003.jpg|id=b1qax7it}} Putti mit Steinen
 
-{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Putti mit Palme und Lorbeerkranz|id=e7ul9l4r}} Putti mit Palme und Lorbeerkranz, den Martyrerattributen des Kirchenpatrons
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Putti mit Palme und Lorbeerkranz|bild=Band01_chunk002_p016_img003.jpg|id=e7ul9l4r}} Putti mit Palme und Lorbeerkranz, den Martyrerattributen des Kirchenpatrons
 
 == Quellen und Literatur ==
 

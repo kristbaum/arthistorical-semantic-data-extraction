@@ -60,7 +60,7 @@ Kühle Buntfarben herrschen vor, hart gegeneinander abgegrenzt in nicht mehr bar
 
 [[File:Band01_chunk007_p011_img002.jpg|thumb|B Hl. Margareta in der Glorie; B<sub>2</sub> B<sub>4</sub>]]
 
-{{Entität|A<sub>1–2</sub>|rolle=Deckenbild|titel=Runde Medaillons mit Doppelemblemen|id=ioupph4d}}, B<sub>1–4</sub> runde Medaillons mit Doppelemblemen.
+{{Entität|A<sub>1–2</sub>|rolle=Deckenbild|titel=Runde Medaillons mit Doppelemblemen|id=ioupph4d}}, {{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Runde Medaillons mit Doppelemblemen|id=m20vnoll}} runde Medaillons mit Doppelemblemen.
 
 == Ikonographie ==
 

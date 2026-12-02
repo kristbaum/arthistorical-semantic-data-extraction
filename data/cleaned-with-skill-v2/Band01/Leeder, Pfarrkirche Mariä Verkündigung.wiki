@@ -1,0 +1,82 @@
+{{Artikel
+|Band=1
+|Chunk=4
+|Chunkseite=8
+|Originalseitenvon=162
+|Originalseitenbis=163
+|Lemma=Leeder, Pfarrkirche Mariä Verkündigung
+|Meta=
+|Typ=Sakral
+|Ort=Leeder
+|davor=Landsberg am Lech, Filialkirche St. Johannes
+|danach=Lengenfeld, Filialkirche St. Nikolaus
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=mup285xw}}, Gemeinde Fuchstal, Diözese Augsburg; z. Z. der Ausmalung Herrschaft Leeder, die im Besitz des Hochstifts Augsburg war, von dem auch das Präsentationsrecht ausgeübt wurde
+
+'''Patrozinium:''' Mariä Verkündigung
+
+'''Zum Bauwerk:''' Neubau von {{Entität|{{Abk|LHs}}|rolle=Raum|id=ks2vejbt}} und {{Entität|{{Abk|AR}}|rolle=Raum|id=xa0zbzc5}} um 1740 von {{Entität|Stephan Socher|rolle=Baumeister|id=lgrtonz1}} aus Denklingen nach Plänen von {{Entität|Johann Georg Fischer|rolle=Baumeister|id=qjxvqu9v}}. – Breiter Saalbau zu vier Achsen (19,50 × 14,10) und eingezogener {{Abk|AR}} (9,80 × 8,30) mit halbrundem Schluß; im W Doppelempore
+
+'''Auftraggeber:''' {{Entität|Joseph Landgraf von Hessen-Darmstadt|rolle=Auftraggeber|id=imrmz22j}} und Fürstbischof von Augsburg (1740–68, Wappen am Chorbogen); der amtierende Pfarrer war {{Entität|Johann Conrad Spoettel|rolle=Person|id=sisebvys}} (1742–68)
+
+'''Autor und Entstehungszeit:''' Nach Unterlagen des Ordinariatsarchivs schuf {{Entität|Joseph Anton Mörz|rolle=Maler|id=xenlx422}} 1747 die Deckenbilder (Deutsche Gaue . . . Kaufbeuren). Der Vergleich der drei Hauptbilder mit den Fresken in Ellighofen zeigt unverkennbar ein und dieselbe Hand. Die Bilder von Leeder weisen jedoch so entstellende und grobe Übermalungen auf, die vor allem die ursprüngliche Farbgebung verfälschen, daß ihr vorherrschender Eindruck der einer Restaurationsmalerei ist. Sie werden nicht eingehend behandelt, doch erscheint es trotz des Erhaltungszustandes sinnvoll, die drei Hauptfresken abzubilden, um ein weiteres Werk des noch verhältnismäßig unbekannten Malers vorzustellen.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} und {{Abk|AR}} Flachtonne mit Stichkappen
+
+'''Rahmen:''' Geschwungene Stuckprofilrahmung, von Rocailleornamenten überlappt
+
+'''Technik:''' Fresko mit Seccoübermalungen; sämtliche Bilder polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 10,40 m || 6,20 × 5,10
+|-
+| B || 10,40 m || 5,40 × 5,10
+|-
+| C || 10,20 m || 3,70 × 3,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Ob die starken Übermalungen nur von der letzten Restaurierung durch B. Coletti, im Jahre 1900 herrühren, ist zweifelhaft. Jedenfalls wurde die Kirche auch im 19. Jh. nach dem damaligen Geschmack umgestaltet, u.a. die Decke mit blauer Farbe übertüncht. Sämtliche Deckenbilder sind dick übermalt und durch eine dem 19. Jh. gemäße Farbgebung in ihrem originalen Charakter schwer beeinträchtigt. Während man in den Hauptfresken A, B und C von der Anlage her noch Kompositionen des 18. Jh. erblicken kann, zeigen die {{Abk|LHs}}-Kartuschen 1–10, auch dem Schriftstil nach, keine originale Substanz mehr. Keine Abbildungen von 1–10, C<sub>1–4</sub> und C<sub>a–b</sub>.
+
+== Bildabfolge ==
+
+{{Entität|A|rolle=Deckenbild|titel=Der hl. Dominikus predigt|bild=Band01_chunk004_p007_img001.jpg|id=ovwzyzd1}} Der hl. Dominikus predigt in der Kirche. Überkuppelter Innenraum, in dessen Mitte der Heilige steht, umringt von Männern, Frauen und Kindern in zeitgenössisch-phantastischer Kleidung. Basis im Westen.
+
+[[File:Band01_chunk004_p007_img001.jpg|thumb|A Der hl. Dominikus predigt]]
+
+{{Entität|B|rolle=Deckenbild|titel=Rosenkranzspende|bild=Band01_chunk004_p007_img002.jpg|id=a6pclypi}} Rosenkranzspende. Reine Wolkenszenerie; Dominikus und Katharina von Siena empfangen aus den Händen von Maria und dem Jesuskind den Rosenkranz.
+
+[[File:Band01_chunk004_p007_img002.jpg|thumb|B Rosenkranzspende]]
+
+{{Entität|C|rolle=Deckenbild|titel=Anbetung der Eucharistie durch die vier Erdteile|bild=Band01_chunk004_p007_img003.jpg|id=vx92prrd}} Anbetung der Eucharistie durch die vier Erdteile. Auf einer angedeuteten Stufen- und Sockelarchitektur erscheinen die Personifikationen der Fides und der Erdteile mit ihrem Gefolge; in Wolken die Monstranz mit der Hostie
+
+[[File:Band01_chunk004_p007_img003.jpg|thumb|C Anbetung der Eucharistie durch die vier Erdteile]]
+
+{{Entität|C<sub>1–4</sub>|rolle=Deckenbild|titel=Kirchenväter|id=pqkmdtxu}} Kirchenväter: {{Entität|C<sub>1</sub>|rolle=Deckenbild|titel=Gregor|id=oqcfnfq3}} Gregor, {{Entität|C<sub>2</sub>|rolle=Deckenbild|titel=Augustinus|id=ejtwlb4p}} Augustinus, {{Entität|C<sub>3</sub>|rolle=Deckenbild|titel=Hieronymus|id=bol1n4e6}} Hieronymus, {{Entität|C<sub>4</sub>|rolle=Deckenbild|titel=Ambrosius|id=kv8ugcei}} Ambrosius
+
+{{Entität|C<sub>a–b</sub>|rolle=Deckenbild|titel=Embleme|id=m4ujhz05}} Embleme, monochrom-karmin: {{Entität|C<sub>a</sub>|rolle=Deckenbild|titel=Phönix|id=kb36z7fk}} Phönix, {{Entität|C<sub>b</sub>|rolle=Deckenbild|titel=Pelikan|id=v5mm6wb9}} Pelikan (spätere Zutat?)
+
+1–10 allegorische Mariendarstellungen, bezogen auf das Magnificat mit der versweisen Zitierung desselben in der Reihenfolge von NO nach NW und NW nach NO (zitiert bei Breuer, S. 150)
+
+Das Bildprogramm hängt mit der in Leeder bestehenden Corpus Christi- (C) und der Rosenkranz-Bruderschaft (A, B) zusammen.
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 159 f., Bd 2, S. 72 f.
+* Fürst, Conrad, Das Fuchstal, Kaufbeuren 1880, S. 76–98.
+* Hopp, Jakob, Pfründe-Statistik der Diözese Augsburg, Augsburg 1893, Bd 2, S. 204.
+
+* Leeder (o. V.), in: Deutsche Gaue, Gemeindebeschreibungen des Bezirksamts Kaufbeuren, 1923 ff.
+* Neu, Wilhelm, Unbekannte Frühwerke des Baumeisters Joseph Schmuzer, in: Lechisarland 1963, S. 20.
+
+* Breuer, Tilman, Stadt und Landkreis Kaufbeuren (= Kurzinventar der Bayerischen Kunstdenkmale), München 1960, S. 149 ff.

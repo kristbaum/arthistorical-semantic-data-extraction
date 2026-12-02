@@ -1,0 +1,100 @@
+{{Artikel
+|Band=1
+|Chunk=4
+|Chunkseite=9
+|Originalseitenvon=164
+|Originalseitenbis=166
+|Lemma=Lengenfeld, Filialkirche St. Nikolaus
+|Meta=
+|Typ=Sakral
+|Ort=Lengenfeld
+|davor=Leeder, Pfarrkirche Mariä Verkündigung
+|danach=Oberdießen, Pfarrkirche St. Rupert
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=vh79ty51}}, Gemeinde und Pfarrei Stoffen (z. Z. von Landsberg vikariert), Diözese Augsburg; z. Z. der Ausmalung mit Stoffen der Abtei Andechs inkorporiert, Gericht Landsberg
+
+'''Patrozinium:''' St. Nikolaus
+
+'''Zum Bauwerk:''' Grundlegende Erneuerung des Baus unter Verwendung älterer Mauerteile unter Abt {{Entität|Bernhard Schütz|rolle=Auftraggeber|id=dgz1pdgn}} durch {{Entität|Lorenz Sappel|rolle=Baumeister|id=nl4lm88l}} (Zuschreibung Neu). Hochaltarbild 1756 (Signatur J. B. Baader). – Saalbau mit eingezogenem halbrund geschlossenem {{Entität|Altarraum|rolle=Raum|id=f9vf9v9x}}; im W Empore
+
+'''Auftraggeber:''' Abt Bernhard Schütz von Andechs (1746–1759), Wappen am Chorbogen
+
+'''Autor und Entstehungszeit:''' Die Deckengemälde sind gleichzeitig mit der Gewölbestuckierung entstanden; der stilistische Befund weist auf das 5./6. Jahrzehnt des 18. Jh. als Entstehungszeit hin. Der Autor der Deckenbilder ist unbekannt. Bildanlage und figürlicher Stil sind dem {{Abk|LHs}}-Fresko in Stoffen verwandt, möglicherweise handelt es sich in beiden Fällen um den gleichen Maler.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} und {{Abk|AR}} Stichkappentonnen
+
+'''Rahmen:''' A, B, A<sub>1–4</sub> Stuckprofil; A<sub>a–b</sub>, B<sub>1–2</sub>, B<sub>a</sub> Rocaillekartuschen
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 7,20 m || 3,50 × 3,00
+|-
+| B || 7,25 m || 3,10 × 2,40
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Restaurierungen 1926, 1955 durch A. Dasser. Die Bilder machen einen stark restaurierten Eindruck. A scheint einigermaßen originalgetreu überarbeitet, B zeigt stärkere Übermalungen, die Figur des ährenspendenden Engels am rechten Bildrand ist erneuert (Dasser), die Gesamtfarbigkeit ist auffallend flau. B<sub>1–2</sub> sind in schlechtem Zustand.
+
+[[File:Band01_chunk004_p008_img001.jpg|thumb]]
+
+== Beschreibung ==
+
+{{Entität|A|rolle=Deckenbild|titel=Patron St. Wendelin|bild=Band01_chunk004_p008_img002.jpg|id=vskwhnyq}} '''ST. WENDELIN ALS PATRON''' Die Darstellung ist ohne höhenillusionistische Mittel rein tafelbildmäßig konzipiert, sie erinnert in ihrer Komposition eher an Kupferstiche der Rokokozeit. Die symmetrische Komposition ist horizontal in Himmels- und Landschaftsdarstellung gegliedert, während die Vertikale durch eine rahmenparallel verlaufende Säulenarchitektur auf der linken Seite bestimmt ist, der auf der rechten ein in eine vertikal aufsteigende Wolkensäule überleitender Baum entspricht. In der Mittelachse kniet auf Wolken der hl. Wendelin unter dem im Strahlenkranz erscheinenden Auge Gottes. Puttoköpfchen und Putti umschweben die Gloriole und tragen die Attribute des hl. Wendelin: Hirtenstab und Hut, Abtstab und Mitra. In einer bergigen Landschaft haben Landleute ihre Schafe, Kühe und Pferde zusammengeführt, um sie St. Wendelin, dem Patron des Viehs, zu empfehlen. Der hl. Wendelin war der Legende nach ein iroschottischer Königssohn, der die Krone ausschlug, um Einsiedler und Hirt, später Benediktinerabt von Tholey (bei St. Wendel) zu werden ({{Abk|AASS}} Oct., Tomus 9, 21. 10., S. 342–351).
+
+[[File:Band01_chunk004_p008_img002.jpg|thumb|A Patron St. Wendelin]]
+
+{{Entität|A<sub>a</sub>|rolle=Deckenbild|titel=Perto Lucror|bild=Band01_chunk004_p008_img003.jpg|id=ahndaw07}} Perto Lucror. – Junger Baum, dessen drei Sprossen von einer Hand aus Wolken mit je einer Krone geschmückt werden, während zwei Kronen achtlos am Boden liegen. Deutlicher Bezug zur Vita des hl. Wendelin.
+
+{{Entität|A<sub>b</sub>|rolle=Deckenbild|titel=Cruore Triumpho|bild=Band01_chunk004_p008_img004.jpg|id=uabtkqi9}} Cruore Triumpho. – Einem Dornengestrüpp entwächst eine prachtvolle Lilie. Das aus dem Hohen Lied ({{Abk|Cant}} 2,2) stammende Bild der Reinheit ist hier mit einem Lemma versehen, welches inhaltlich nur auf einen Martyrer paßt. Wendelin hingegen ist ein Ordensheiliger, jedoch kein Martyrer.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk004_p008_img003.jpg|A<sub>a</sub>
+File:Band01_chunk004_p008_img004.jpg|A<sub>b</sub>
+</gallery>
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Die Evangelisten|id=ayjot6yy}} Die Evangelisten Johannes ({{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Johannes|bild=Band01_chunk004_p008_img008.jpg|id=nswpv8e5}}), Matthäus ({{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band01_chunk004_p008_img009.jpg|id=dh58rb4g}}), Markus ({{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Markus|bild=Band01_chunk004_p008_img101.jpg|id=y02iwp10}}) und Lukas ({{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Lukas|bild=Band01_chunk004_p008_img010.jpg|id=e481t0mo}}).
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk004_p008_img008.jpg|A<sub>1</sub> Johannes
+File:Band01_chunk004_p008_img009.jpg|A<sub>2</sub> Matthäus
+File:Band01_chunk004_p008_img101.jpg|A<sub>3</sub> Markus
+File:Band01_chunk004_p008_img010.jpg|A<sub>4</sub> Lukas
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Patron St. Nikolaus|bild=Band01_chunk004_p008_img005.jpg|id=s3wjz6cg}} '''PATRON ST. NIKOLAUS''' Die gleichfalls ohne Untersicht wiedergegebene Darstellung zeigt in seichter, dichtgedrängter Szenerie, in der sich himmlische und terrestrische Zone überschneiden, den hl. Nikolaus vor der Dreifaltigkeit, von Kranken und Notleidenden – Kranke auf Bettstellen, Knaben mit Krückstock und Pestglöckchen, Mutter mit Kind und ein halbnackter Jüngling – bedrängt. Ein Engel spendet den Hilfesuchenden aus einem Korb Brot und Ähren. Die Darstellung zeigt nicht nur ganz allgemein den hl. Nikolaus als Patron von Lengenfeld – die Kirche von Lengenfeld ist im Hintergrund zu sehen –, sondern spielt mit dem brotspendenden Engel auf ein Ereignis aus seinem Leben an, wonach der Bischof Nikolaus einen Handelsmann bewog, seine Kornladung nicht wie geplant in Spanien, sondern in Myra abzusetzen, und so die Stadt aus einer Hungersnot errettete ({{Abk|Ribadeneira-Hornig}}, Bd 2, S. 937 ff.).
+
+[[File:Band01_chunk004_p008_img005.jpg|thumb|B Patron St. Nikolaus]]
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=St. Nikolaus Patron der Seeleute|bild=Band01_chunk004_p008_img006.jpg|id=m6xou3wh}} St. Nikolaus Patron der Seeleute
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=St. Nikolaus Patron der Toten|bild=Band01_chunk004_p008_img007.jpg|id=fobypior}} St. Nikolaus Patron der Toten
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk004_p008_img006.jpg|B<sub>1</sub> St. Nikolaus Patron der Seeleute
+File:Band01_chunk004_p008_img007.jpg|B<sub>2</sub> St. Nikolaus Patron der Toten
+</gallery>
+
+{{Entität|B<sub>a</sub>|rolle=Deckenbild|titel=Lamm auf dem Buch|id=kszi0m53}} Über dem Hochaltar das Lamm auf dem Buch, Sinnbild der Eucharistie (keine Abbildung)
+
+== Quellen und Literatur ==
+
+* Braun-Augsburg, Bd 1, S. 380 f.
+
+* KDB I OB (1), S. 533 f.
+
+* Müller-Hahl, Bernhard (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1966, S. 522.
+
+* Fried, Pankraz und Sebastian Hiereth, Die Landgerichte Landsberg und Schongau (= Historischer Atlas von Bayern Bd 22/23), München 1971, S. 154.
+
+* Neu, Wilhelm, Beiträge zum Werk Münchener Hofmaurermeister in der 2. Hälfte des 18. Jahrhunderts im südwestlichen Oberbayern, in: Festschrift Norbert Lieb, Zeitschrift für bayerische Landesgeschichte 35, H. 1, 1972, S. 302.

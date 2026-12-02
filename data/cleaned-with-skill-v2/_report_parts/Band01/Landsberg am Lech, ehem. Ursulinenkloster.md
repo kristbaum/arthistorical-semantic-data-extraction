@@ -1,0 +1,32 @@
+## Band01 / Landsberg am Lech, ehem. Ursulinenkloster
+<!-- started: 2026-12-02T06:21:26+01:00 -->
+- SLIP p023: signature »Johann Baptist Bergmüller / Pinxit / 1766« → printed »JB(ligiert)erg/müller / Pinxit / 1766« (Transkribus, overview).
+- RESTORED p023: »Der Maler ist Johann Baptist Bergmüller (*1724 †1785), der Sohn … Johann Georg Bergmüller (*1688 †1762). Johann Georg Bergmüller stiftete 1748 das Hochaltarbild für seine zwei Töch-« — dropped by Surya; the stray continuation »ter, die in das Kloster eingetreten waren …« rejoined to it.
+- RESTORED p025: B<sub>a–c</sub> paragraph rebuilt from Transkribus/overview (»… Gegenüber König David psallens (B<sub>c</sub>). Zum Altarbereich leiten zwei fliegende Engel über (B<sub>b</sub>).«; pass 1 had »B2-e.. … (B2) … Gegenüber gende Engel über (Bb)«).
+- RESTORED p002 (chunk004): »… Putti mit Gebetbuch oder Herz und dergleichen – Zeichen für Gebet und Andacht – an der westlichen Chorwand eine Sinnbeziehung herstellen: Die Stichkappenfiguren deuten vielleicht auf das Bußsakrament hin.« (article: »… oder Heilssakrament hin«).
+- RESTORED p002 (chunk004): »flammendes Herz mit dem Abbild eines Kreuzes, von einem Pfeil durchschossen« (article: »flammend durchschossen«).
+- RESTORED p002 (chunk004): »… in der Konzeption dieses Bildes. Anstelle der biblischen Erzählung … als trinitas terrestris – einer Bildidee der nachtridentinischen Zeit – gezeigt.« (two lines merged away by pass 1).
+- RESTORED p002 (chunk004): »veranschaulicht die Inkarnation des Gottessohnes durch den Heiligen Geist. Die irdischen Eltern … auf die Dreiergruppe der Heiligen Familie hin geordnet.« (article: »veranschaulicht Familie hin geordnet«).
+- SLIP p003 (chunk004): »Mitte oben EB3« → »EB<sub>5</sub>« (Surya; EB<sub>3</sub> is already »rechts« on the lower gallery).
+- SCAN p003 (chunk004): Wahlspruch printed »Ama-/te / Deum / Su-/per / Om-/nia« (italic, line breaks of the book marked) — restored (pass 1: »Ama te / Deum / Super / Omnia«).
+- SCAN p002 (chunk004): Apoc quotation »». . . et ecce … in circuitu sedis … qui sunt …« (article: »»...e ecce … circuita … qu sunt«).
+- OCR p002 (chunk004): Ikonographie fixes from Transkribus/overview: »gezeigt, Joseph … verbunden. Er hat …«, »zu diesem hin« (nin), »besorgt, stellen … dem göttlichen Schutz«, »s. LKr.«, »Heilswirken«, »Ende«, »sinngemäß«, »zugeordnet«, »KKF Nr. 861, S. 8«, »einbezogen, sinngemäß«, »christlichen Ritters … bekannten Ursulazyklen«, »erleidet. Von ihm«, »B<sub>a</sub> und B<sub>c</sub>« (Ba/Be), »Trachten«, »(Hinweis auf die Passion), nimmt«, »Personen –, sowie«, »LCI Bd 2, s.v.«, »Erlösungsthema«.
+- OCR p023–p025: »Rocaillen« (2×, Rocailen), »Scheinkuppel«, »dazugehörigen«, »Mittel der Freskomalerei« (Mitte), »Frauen, Ursulinen und Kinder«, »am Ende«, »Figurentypus«, »zusammengefaßt«, »überschnitten« (überschritten), »B<sub>3</sub> Johannes« (Iohannes), »dekorativen«, »Zu seiten« (as printed), »gestreckt, zu«, »eingenommen.«, »Kongregationen«, »seinen Confessiones«, Technik »B<sub>a–c</sub> … W<sub>2</sub>, Oratoriumsbilder … grün-grau, B<sub>1–4</sub>«.
+- LAYOUT p003 (chunk004): garbage »Tui Metherius S. 101 Ooj.« removed; »Grabinschrift / Aetherius genannt (… 21. 10., für Aetherius S. 167–69).« rejoined across the image.
+- LAYOUT: caps titles »ORATORIUM ANGELA MERICI« (plain line) and »== DER ORGELPROSPEKT ==« → »=== Oratorium Angela Merici ===«, »=== Der Orgelprospekt ===« (group titles of the description); entry titles bolded.
+- CAPTION p023 img001: floor plan carried the caption of the A fresco — caption removed (floor plan, end of Befund).
+- CAPTION p023 img002: none → »A Die Ursulinen von Landsberg in der Heilsgeschichte mit A<sub>1–4</sub> Kirchenlehrer«; placed after the A<sub>1–4</sub> entry.
+- CAPTION p024 img002: »Die Inkarnation Jesu mit B<sub>2</sub> Abrahams Opfer Bb …« → »B Die Inkarnation Jesu mit B<sub>a</sub> Abrahams Opfer; B<sub>b</sub> Engel; B<sub>c</sub> König David; B<sub>1–4</sub> Evangelisten«; placed after B<sub>4</sub> (it stood mid-entry).
+- CAPTION p001 (chunk004) img002: »EU<sub>3</sub> Martyrium eines Ritters« → »EU<sub>2</sub> Martyrium der hl. Ursula«; img003: none → »EU<sub>3</sub> Martyrium eines Ritters« (captions shifted by one).
+- CAPTION p002 (chunk004) img001/img002: none → identifiers »C<sub>1</sub>«, »C<sub>2</sub>« as printed.
+- GALLERY EU<sub>1</sub>, EU<sub>2</sub>, EU<sub>3</sub> — after the EU<sub>3</sub> entry in Beschreibung (the images stood in Ikonographie).
+- GALLERY C<sub>1</sub>, C<sub>2</sub> — after the C<sub>1–2</sub> entry in Beschreibung (stood in Ikonographie).
+- LAYOUT p024 img001 (W<sub>1</sub>): moved out of the middle of the A sentence »akzentuiert den | Himmel« to after the W<sub>1</sub> entry.
+- NOCAPTION p025 img002: Oratorium photo (Angela Merici tondo), no caption printed — moved after the Oratorium paragraphs.
+- RESTORED p025 img003: crop dropped by pass 1, added with printed caption »Illusionistische Wandmalerei im Altarraum«, after the EU<sub>1</sub> paragraph (reading order, p149 top).
+- RESTORED p003 (chunk004) img001: the Orgelempore photo (caption »Orgelempore: EU<sub>1–3</sub> Ursula-Szenen; EB<sub>1–6</sub> Augustinus-Szenen«) was embedded by pass 1 under the wrong file name (a second copy of chunk004_p001_img001); the duplicate now points to the right crop chunk004_p003_img001, placed after BRÜSTUNGS- UND WANDFRESKEN. check_preservation reports this as »BLOCK images lost: Band01_chunk004_p001_img001.jpg« — the file is still in the EU gallery once; only the mislabelled second copy is gone. Accepted FAIL.
+- CHECK p024: REGION R1 hint (photo without crop) is a false positive — it lies on body text.
+- CHECK: UNPLACED hints for »B1 Matthäus/B3/B4«, »EU1-3 …«, »EB1-6 …« are entry lines present in the article, not captions.
+- ENTITY: »Saalbau« marked as Raum for the Langhaus; Doppelempore (EU/EB paintings), AR and Oratorium as Raum. Johann Georg Bergmüller marked as Person (donor/painter of the high altar painting, not of the frescoes).
+- ENTITY: automatic template on »DER RATSCHLUSS DER ERLÖSUNG« (Ikonographie) removed — it is the high altar painting by Johann Georg Bergmüller, not a fresco. Do not re-run finalize.py without removing it again. titel set by hand for C (shared caption with W<sub>2</sub>) and C<sub>1–2</sub> (»Allegorische Figuren«).
+<!-- done: 2026-12-02T06:26:12+01:00 -->

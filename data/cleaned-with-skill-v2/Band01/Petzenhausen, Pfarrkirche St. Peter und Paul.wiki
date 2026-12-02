@@ -1,0 +1,101 @@
+{{Artikel
+|Band=1
+|Chunk=4
+|Chunkseite=17
+|Originalseitenvon=180
+|Originalseitenbis=183
+|Lemma=Petzenhausen, Pfarrkirche St. Peter und Paul
+|Meta=
+|Typ=Sakral
+|Ort=Petzenhausen
+|davor=Penzing, Pfarrkirche St. Matrin
+|danach=Pflugdorf, Filialkirche St. Laurentius
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=wqbciyxj}} (z. Z. von Geretshausen vikariert), Gemeinde Weil, Diözese Augsburg; bis zur Säkularisation hatte Kloster Wessobrunn das Präsentationsrecht auf die Pfarrei, Gericht Landsberg
+
+'''Patrozinium:''' St. Peter und Paul
+
+'''Zum Bauwerk:''' Der im Kern spätgotische Bau wurde um 1750 von {{Entität|Joseph|rolle=Baumeister|id=bho44rln}} und {{Entität|Franz Xaver Schmuzer|rolle=Baumeister|id=zp0istg9}} umgestaltet. – {{Entität|Saalbau|rolle=Raum|id=ozuv9jts}} mit eingezogenem, dreiseitig geschlossenem {{Entität|{{Abk|AR}}|rolle=Raum|id=sus1dwm4}}; im W Empore
+
+'''Autor und Entstehungszeit:''' Die Fresken im {{Abk|LHs}} und {{Abk|AR}} datieren aus verschiedenen Epochen; unter einer von {{Entität|Sebastian Jaud|rolle=Maler|id=xm1eizbv}} signierten und 1821 datierten (Auskunft Pfarramt Petzenhausen; KDB fälschlich: Laud 1802) Pfingstdarstellung befand sich das jetzige, wieder aufgedeckte {{Abk|AR}}-Fresko. Der kompositorische Aufbau des {{Abk|AR}}-Freskos, beherrscht durch den weitgespannten Korbbogen – ein beliebtes Günthermotiv, das in der künstlerischen Nachfolge Verbreitung fand – verweist auf eine Entstehungszeit um 1760, etwa gleichzeitig mit der Stukkierung. In diese Zeit gehören auch die Kartuschbilder A<sub>1–4</sub>. – Das {{Abk|LHs}}-Fresko hingegen ist ein Werk des Wessobrunner Klostermalers Sebastian Jaud (*1757 †1824), wie der Vergleich mit dessen Deckenbildern in Reichling (1803) zeigt. Der stilistische Befund – unlogisch gehandhabte unterschiedliche Größenverhältnisse – entspricht der ehem. Jahreszahlangabe von 1821.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Flachdecke mit Stichkappen, {{Abk|AR}} ovales Muldengewölbe mit Spiegel
+
+'''Rahmen:''' A Rocaillerahmen, B Stuckprofil, von Rocaillen überlappt, A<sub>1–4</sub>, B<sub>1–4</sub>, B<sub>a</sub> Rocaillekartuschen
+
+'''Technik:''' Fresko; A, B polychrom, A<sub>1–4</sub> monochrom ocker, B<sub>1–4</sub>, B<sub>a</sub> monochrom blauviolett
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 6,90 m || 7,80 × 7,40
+|-
+| B || 7,45 m || 4,40 × 3,30
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1840 Brandschaden, 1876 Restaurierung. Bei einer Restaurierung 1911 wurden die in gelber Farbe übermalten Deckenbilder freigelegt (Akt B.L.f.D.). 1932 Entfernung der »Pfingstdarstellung« und Freilegung eines darunterliegenden Deckenbildes (Mitt. Pfarramt Petzenhausen). Letzte Restaurierung 1966 durch S. Hausinger. Die Fresken im {{Abk|LHs}} sind bis auf Übermalungen in einigermaßen gutem Zustand, die des ARs sind stark übergangen und nur von ikonographischem Interesse.
+
+[[File:Band01_chunk004_p016_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Martyrium der hll. Petrus und Paulus|bild=Band01_chunk004_p016_img002.jpg|id=wf1x3q9n}} '''MARTYRIUM DER HLL. PETRUS UND PAULUS''' Das einansichtige Fresko ist durch Himmelsdarstellung und Panoramazone horizontal in zwei Bildhälften gegliedert. Entlang des östlichen Rahmens erstreckt sich ein Terrain, besetzt von ruinösem Mauerwerk, spärlichem Baum- und Graswuchs sowie von Kindern und Soldaten. In der Mitte nimmt Paulus Abschied von Petrus, der durch zwei Schergen zur Richtstätte geführt wird, während sich gleichzeitig am linken Bildrand die Enthauptung des Apostelfürsten Paulus vollzieht. Über der Szene erscheint in einer Wolkengloriole die Hl. Dreifaltigkeit, umgeben von Putti und Puttoköpfen. Zwei Putti tragen die Attribute des hl. Petrus (Kirchenmodell, Schlüssel und Tiara), zwei weitere halten Palmzweig und Lorbeerkranz über die Martyriumsszenen. (Apokryphlegendäre Martyriumsberichte s. bei {{Abk|Ribadeneira-Hornig}}, Bd 1, 29 u. 30. Juni, S. 892–99 u. S. 912 f.)
+
+Die Bildkomposition ist durch zwei sich (in dem Putto mit Kirchenmodell) überkreuzende Diagonalen geprägt, auf der linken Seite durch eine aufragende Ruine, auf der rechten durch das auf den Kopf gestellte Kreuz Petri bestimmt und in den Gestalten von Christus und Gottvater endend. Das Fresko ist kennzeichnend für Spätwerke von geringer Qualität: die Komposition ist ohne jede Dynamik, Bildteile und Figuren sind nur mehr Requisiten, die verständnis- und zusammenhanglos in eine kaum überzeugende Räumlichkeit gesetzt werden. Das einzig angewandte illusionistische Mittel – in der Absicht, räumliche Wirkung zu erzielen – ist eine unterschiedliche Größenproportionierung, die jedoch durch ungeschickten Gebrauch und sprunghaften Wechsel nur große stilistische und ikonographische Unstimmigkeiten auslöst: der Putto mit Kirchenmodell hat die gleiche Größe wie Christus und Gottvater, der Putto mit Martyrersymbolen stößt mit einem Puttokopf zusammen; die Enthauptungsszene ist unverhältnismäßig winzig neben die Kriegsknechte komponiert, die wiederum als Randgestalten vor der Ruinenkulisse zu groß geraten sind. Darüber hinaus beeinträchtigen die zahlreichen angeschnittenen Figuren die Überschaubarkeit der Szene.
+
+[[File:Band01_chunk004_p016_img002.jpg|thumb|A Martyrium der hll. Petrus und Paulus]]
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Supra hanc petram|bild=Band01_chunk004_p017_img001.jpg|id=xobnc0eg}} '''SUPRA HANC PETRAM''' – Felsen in bewegtem, von Bergen umgebenem Meer, auf dem zwei Schlüssel (= Attribute des Petrus) liegen. Emblemhafte Verbildlichung des Wortspiels Petrus – petra
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Aedificabo ecclesiam|bild=Band01_chunk004_p017_img002.jpg|id=y6a9ss8l}} '''AEDIFICABO ECCLESIAM''' – Arche auf einem von hohen Bergen umrahmten Gipfel. Auf dem Dach Buch Evan/geli/um, Schlüssel und Hostienkelch. Inschrift im Giebel IHS. Die Kirche ist dargestellt als Arche auf dem Berg Ararat, Sinnbild des Alten Bundes, auf dem der Neue Bund (IHS) mit der von Christus eingesetzten Eucharistie (Hostienkelch) und dem Papst als Oberstem Hirten (Schlüssel) basiert.
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Non praevalebunt|bild=Band01_chunk004_p017_img003.jpg|id=x2h6mwgq}} '''NON PRAEVALEBUNT.''' – Festung am Fuße eines Gebirges, auf die Kanonen gerichtet sind, deren eine in die verkehrte Richtung feuert
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Non nocebunt|bild=Band01_chunk004_p017_img004.jpg|id=xuhtsdh1}} '''NON NOCEBUNT.''' – Lorbeerbaum in einer ländlichen Gegend, den Blitze aus einer dunklen Wolke umzucken
+
+A<sub>1–3</sub> illustrieren emblemhaft die Einsetzung Petri zum Statthalter der Kirche nach {{Abk|Mt}} 16,18: Et ego dico tibi quia tu es Petrus, et super hanc petram (A<sub>1</sub>) aedificabo ecclesiam meam (A<sub>2</sub>), et portae inferi non praevalebunt (A<sub>3</sub>) adversus eam. A<sub>4</sub> ist ein echtes Emblem, das sinngemäß mit A<sub>3</sub> übereinstimmt: der Lorbeer wird als einziger Baum vom Blitz nicht getroffen: ein Bild für den in Gott sicher ruhenden Christen ({{Abk|Picinelli}}, s. v. laurus, {{Abk|Lib.}} 9, Nr. 206 ff.).
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk004_p017_img001.jpg|A<sub>1</sub>
+File:Band01_chunk004_p017_img002.jpg|A<sub>2</sub>
+File:Band01_chunk004_p017_img003.jpg|A<sub>3</sub>
+File:Band01_chunk004_p017_img004.jpg|A<sub>4</sub>
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Schlüsselübergabe|bild=Band01_chunk004_p017_img005.jpg|id=r7ynwfu2}} '''SCHLÜSSELÜBERGABE''' In einer offenen Arkadenhalle, durch welche der Himmel eindringt, überreicht Christus auf einem Stufenpodest dem vor ihm knienden Petrus die Schlüssel und weist auf Gottvater, der neben der Taube des Hl. Geistes auf Wolken thront. Kirchliche Würdenträger, ein Papst, ein Kardinal und ein Bischof drängen vor der Kulisse eines überkuppelten Kirchenbaues durch die Bogenöffnung herein. Rechts am Bildrand die angeschnittene Figur eines Puttos mit Papstkreuz und dem apokalyptischen Lamm auf dem Buch mit den sieben Siegeln. Die in {{Abk|Mt}} 16,18 symbolisch gemeinte Übertragung der Schlüsselgewalt durch Jesus an Petrus ist hier nicht wie üblich szenisch wiedergegeben in Gesellschaft der zwölf Apostel, sondern allegorisch übersetzt. Mit der Einsetzung Petri als Stellvertreter Gottes auf Erden vollzieht sich die Gründung der Kirche, die als eine Institution von hierarchischer Ordnung (Papst, Kardinal, Bischof) vorgeführt wird. Das apokalyptische Lamm steht symbolisch für das Sühneopfer Christi ({{Abk|Apoc}} 5,6–10), hier auch für seine Mittlerschaft zwischen Gott und Mensch.
+
+[[File:Band01_chunk004_p017_img005.jpg|thumb|B Schlüsselübergabe mit B<sub>1</sub> Berufung des Petrus; B<sub>2</sub> Wandel auf dem See]]
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Berufung des Petrus|bild=Band01_chunk004_p017_img005.jpg|id=pi9sueuh}} '''BERUFUNG DES PETRUS''' ({{Abk|Mt}} 4,1–20) Petrus verläßt das Fischerboot und geht Jesus entgegen, welcher auf die bei ihm weidende Schafherde weist: Anspielung auf {{Abk|Jo}} 21,15–17 (weide meine Lämmer)
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Wandel auf dem See|bild=Band01_chunk004_p017_img005.jpg|id=d9qg132j}} '''WANDEL AUF DEM SEE''' ({{Abk|Mt}} 14,28–33) Wie B<sub>1</sub> zeigt die nach dem Evangelium geschilderte Begebenheit die Vorzugsstellung Petri unter den Aposteln.
+
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Moses und die Eherne Schlange|bild=Band01_chunk004_p017_img006.jpg|id=q0awfi90}} '''MOSES UND DIE EHERNE SCHLANGE''' ({{Abk|Num}} 21,4–9), typologisches Vorbild des am Kreuz erhöhten Christus ({{Abk|Jo}} 3,14)
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Johannes der Täufer|bild=Band01_chunk004_p017_img007.jpg|id=v0ndzikt}} '''JOHANNES MIT KREUZSTAB''' ECCE AGNUS DEI, der auf das auf der Höhe eines Berges erscheinende apokalyptische Lamm deutet
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk004_p017_img006.jpg|B<sub>3</sub> Moses und die Eherne Schlange
+File:Band01_chunk004_p017_img007.jpg|B<sub>4</sub> Johannes der Täufer
+</gallery>
+
+{{Entität|B<sub>a</sub>|rolle=Deckenbild|titel=Auge Gottes im Dreiecksnimbus|id=gnl4ug7j}} Auge Gottes im Dreiecksnimbus, von Puttoköpfchen umgeben (keine Abbildung)
+
+In einer typologischen Gegenüberstellung wird zu der Ehernen Schlange das apokalyptische Lamm, neutestamentliches Sinnbild des Opfertodes Christi, und zu Moses Johannes, der direkte Vorläufer Christi ({{Abk|Jo}} 1,29–36), gezeigt.
+
+== Quellen und Literatur ==
+
+* KDB I OB (1), S. 536 f.
+
+* Müller-Hahl, Bernhard (Hg.), Heimatbuch Stadt- und Landkreis Landsberg am Lech, Aßling-München 1966, S. 566.
+
+* Fried, Pankraz und Sebastian Hiereth, Die Landgerichte Landsberg und Schongau (= Historischer Atlas von Bayern, Bd 22/23, München 1971, S. 166.
