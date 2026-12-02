@@ -71,7 +71,7 @@ def collect(args) -> list[tuple[str, str, Path]]:
         for p in sorted(TEMPLATES_DIR.glob("*.template")):
             pages.append((f"Vorlage:{p.stem}", p.read_text(encoding="utf-8"), p))
     if args.articles:
-        for p in sorted(Path(args.articles).glob("*.wiki")):
+        for p in sorted(Path(args.articles).resolve().glob("*.wiki")):
             text = p.read_text(encoding="utf-8")
             m = _LEMMA_RE.search(text)
             if not m or not m.group(1).strip():
@@ -196,7 +196,8 @@ def main(argv=None) -> None:
             state = "same"
         else:
             state = "CHANGED"
-        print(f"  [{state:7}] {title}   <- {path.relative_to(REPO_ROOT)}")
+        shown = path.relative_to(REPO_ROOT) if path.is_relative_to(REPO_ROOT) else path
+        print(f"  [{state:7}] {title}   <- {shown}")
         if state != "same":
             todo.append((title, text, old))
 
