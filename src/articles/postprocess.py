@@ -57,11 +57,35 @@ def subscript_identifiers(text: str) -> str:
     # letter subscripts »Ba-c« -> »B<sub>a–c</sub>«, for letters the article
     # already writes with a letter subscript (»B<sub>a</sub>«, »B<sub>a–c</sub>«)
     letter_fields = set(re.findall(r"(?<![\w'])([A-Z]{1,2})<sub>[a-f]", text))
+    # ... or whose letter members open entries (»Ba '''ENGEL'''«, »Bb Putto«): at
+    # least two of them, one with a consonant (»Bb«, »Bc« are no words, »Da« is)
+    heads: dict[str, set[str]] = {}
+    for f, sub_letter in re.findall(r"(?m)^([A-Z]{1,2})([a-f])\s+(?:'''|[A-ZÄÖÜ])", text):
+        heads.setdefault(f, set()).add(sub_letter)
+    letter_fields |= {f for f, subs in heads.items() if len(subs) >= 2 and subs & set("bcdf")}
     letter_re = (re.compile(rf"(?<![\w<>/])({'|'.join(sorted(letter_fields, key=len, reverse=True))})"
                             r"([a-f])[-–]([a-f])(?![\w<])") if letter_fields else None)
+    # Roman-numeral subscripts »UI-IV« -> »U<sub>I–IV</sub>«, only for letters the
+    # article already writes with one (»U<sub>I</sub>«), not inside »quotations«
+    # (caps inscriptions: »DIV«)
+    roman = r"(?=[IVX])X{0,2}(?:IX|IV|V?I{0,3})"
+    roman_fields = set(re.findall(r"(?<![\w'])([A-Z]{1,2})<sub>[IVX]+(?:[–-][IVX]+)?</sub>", text))
+    roman_re = (re.compile(rf"(?<![\w<>/])({'|'.join(sorted(roman_fields, key=len, reverse=True))})"
+                           rf"({roman})(?:[-–]({roman}))?(?![\w<])") if roman_fields else None)
+
+    def roman_sub(m: re.Match) -> str:
+        before = m.string[:m.start()]
+        if before.count("»") > before.count("«") or before.count("›") > before.count("‹"):
+            return m.group(0)
+        # inside a caps inscription without quotes (»MORIMVR SI MORAMVR«, »FACITE EI«)
+        if re.search(r"\b[A-ZÄÖÜ]{2,}[.,:;]?\s*(?:/\s*)?$", before):
+            return m.group(0)
+        return f"{m[1]}<sub>{m[2]}–{m[3]}</sub>" if m[3] else f"{m[1]}<sub>{m[2]}</sub>"
 
     def sub_line(chunk: str) -> str:
         chunk = ident_re.sub(sub, chunk)
+        if roman_re:
+            chunk = roman_re.sub(roman_sub, chunk)
         return letter_re.sub(r"\1<sub>\2–\3</sub>", chunk) if letter_re else chunk
 
     out, in_lit = [], False
@@ -117,9 +141,16 @@ def postprocess(text: str) -> str:
     # Remove spaces before punctuation.
     # keep the book's spaced ellipsis »Tomi 3 . . .« intact
     # (and a spaced »Rottenbuech ... so«, the OCR's reading of it)
-    text = text.replace(" . . .", "\x00").replace(" ...", "\x01")
+    # — also after »« or a bracket: »». . . Caeterum«, »] . . kein«
+    kept: list[str] = []
+
+    def keep(m: re.Match) -> str:
+        kept.append(m.group(0))
+        return f"\x00{len(kept) - 1}\x00"
+
+    text = re.sub(r"[ \t]?\.(?: \.)+|[ \t]\.\.\.", keep, text)
     text = _SPACE_BEFORE_PUNCT_RE.sub(r"\1", text)
-    text = text.replace("\x00", " . . .").replace("\x01", " ...")
+    text = re.sub(r"\x00(\d+)\x00", lambda m: kept[int(m.group(1))], text)
     # dashes (pass-2 rule 2): ranges inside <sub> and between identifiers use an
     # en dash; em dashes and spaced hyphens become spaced en dashes
     text = re.sub(r"<sub>(\w+)-(\w+)</sub>", r"<sub>\1–\2</sub>", text)
@@ -130,6 +161,10 @@ def postprocess(text: str) -> str:
     text = text.replace("—", "–")
     text = dash_ranges(text)
     text = re.sub(r"(?<=\S) - (?=\S)", " – ", text)
+    # a ditto dash before punctuation: »1963. -, Bayrischzell«, »entflohen -,«,
+    # also at the start of a bibliography line »* -, Der Pfaffenwinkel«
+    text = re.sub(r"(?<=\S) -(?=[,;.](?:\s|$))", " –", text, flags=re.M)
+    text = re.sub(r"^(\*\s*)?-(?=,\s)", lambda m: (m[1] or "") + "–", text, flags=re.M)
 
     lines = [ln.rstrip() for ln in text.splitlines()]
 

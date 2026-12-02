@@ -45,8 +45,8 @@ def pending(target: Path, band: str | None):
         yield path
 
 
-def run(script: str, path: Path, drop: str | None = None) -> None:
-    res = subprocess.run([sys.executable, str(HERE / script), str(path)],
+def run(script: str, path: Path, drop: str | None = None, extra: tuple = ()) -> None:
+    res = subprocess.run([sys.executable, str(HERE / script), str(path), *map(str, extra)],
                          capture_output=True, text=True, cwd=ROOT)
     for line in (res.stdout + res.stderr).splitlines():
         if not line.strip() or (drop and line.lstrip().startswith(drop)):
@@ -54,7 +54,7 @@ def run(script: str, path: Path, drop: str | None = None) -> None:
         print(line)
 
 
-def show(path: Path, target: Path | None = None) -> None:
+def show(path: Path, target: Path | None = None, out: Path | None = None) -> None:
     text = path.read_text(encoding="utf-8")
     lines = text.splitlines()
     start = next((i for i, l in enumerate(lines) if l.strip() == "}}"), -1) + 1
@@ -67,7 +67,7 @@ def show(path: Path, target: Path | None = None) -> None:
     print("##### ocr_diff");  run("ocr_diff.py", path, drop="ORDER")
     print("##### support (article text in neither OCR)"); run("check_support.py", path)
     print("##### consensus (article differs where both OCRs agree)"); run("consensus.py", path)
-    print("##### lint"); lint(path, text)
+    print("##### lint"); lint(path, text, target)
     if target:
         from move import pending_for
         moves = pending_for(target, f"{path.parent.name}/{path.stem}")
@@ -75,7 +75,8 @@ def show(path: Path, target: Path | None = None) -> None:
             print("##### moves (FOREIGN text/images to remove or insert, §3.8)")
             print("\n".join(moves))
     if "[[File:" in text:
-        print("##### page_images"); run("page_images.py", path)
+        extra = (("--target", target) if target else ()) + (("--out", out) if out else ())
+        print("##### page_images"); run("page_images.py", path, extra=extra)
 
 
 _SECTION_WORDS = ("Beschreibung", "Ikonographie", "Befund", "Literatur",
@@ -142,7 +143,7 @@ def _lost_entry_heads(body: str, pages, neighbours: str = "") -> list[str]:
     return run if len(run) >= 3 else []
 
 
-def lint(path: Path, text: str) -> None:
+def lint(path: Path, text: str, target: Path | None = None) -> None:
     """Structural problems the other checks miss."""
     _tpl, fields, body = parse_article_file(text)
     found = False
@@ -193,7 +194,11 @@ def lint(path: Path, text: str) -> None:
             found = True
         # pass 1 left Markdown: »**bold**«, numbered lists »1. …« (Schwabhausen:
         # the list hid a renumbering of the printed cartouches 1–4, 7–10)
-        if re.search(r"\*\*[^*\s][^*]*\*\*", s) or re.match(r"^[-+] \S", s) or (
+        # also single-star italics (»*Benedicta Tu in Mulieribus*«, Unterhausen);
+        # not life dates »(*1735 …)«, »*um 1715«, whose star is never closed
+        if re.search(r"\*\*[^*\s][^*]*\*\*", s) or re.search(
+                r"(?<![\w*])\*(?=[A-Za-zÄÖÜ])(?!um\b|nach\b|vor\b|ca\.)[^*\n]{2,}?[^\s*]"
+                r"\*(?![\w*])", s) or re.match(r"^[-+] \S", s) or (
                 re.match(r"^\d{1,2}\. \S", s) and "\n" + s in body and re.search(
                     r"^1\. .*\n(?:\n?\d{1,2}\. .*\n){2,}", body, re.M)):
             markdown.append(i)
@@ -211,6 +216,24 @@ def lint(path: Path, text: str) -> None:
         if "<math" in s:
             print(f"  MATH  body line {i}: <math> markup — restore the printed form: {s[:80]}")
             found = True
+    # Maße printed as several lines/fields but not yet a table (§3.3; Unterigling)
+    for m in re.finditer(r"Maße[^:\n]*:(?:''')?(.*?)(?=\n\s*\n|'''[A-ZÄÖÜ][^'\n]{2,40}:'''|^==)",
+                         body, flags=re.S | re.M):
+        seg = m.group(1)
+        dims = re.findall(r"\d+(?:,\d+)?\s*[×xX]\s*\d+(?:,\d+)?", seg)
+        if "{|" not in seg and (len(dims) >= 2 or len(re.findall(r"(?:^|\s)[A-Z](?:<sub>[^<]*</sub>)?\s+Höhe\b", seg)) >= 2):
+            print(f"  MASSE-TABLE?  {len(dims)} measurements after »Maße:« but no table — "
+                  f"build the wikitable (§3.3): {seg.strip()[:70]}")
+            found = True
+    # Literatur line that lost its ditto dash »–, Der Pfaffenwinkel« (Weilheim St. Pölten)
+    lit = re.search(r"^==\s*(?:Quellen und )?Literatur\s*==\s*$(.*?)(?=^==|\Z)",
+                    body, flags=re.M | re.S)
+    if lit:
+        for line in lit.group(1).splitlines():
+            if re.match(r"^\*?\s*,", line):
+                print(f"  DITTO-DASH  Literatur line starts with »,« — the ditto dash »–,« "
+                      f"was lost; restore it from the OCRs: {line.strip()[:60]}")
+                found = True
     if markdown:
         print(f"  MARKDOWN  body lines {', '.join(map(str, markdown[:12]))}"
               f"{' …' if len(markdown) > 12 else ''}: Markdown from pass 1 (**bold**, »- « "
@@ -243,7 +266,9 @@ def lint(path: Path, text: str) -> None:
         von = int(fields["Originalseitenvon"])
         bis = int(fields.get("Originalseitenbis") or von)
         used = set()
-        for p in path.parent.glob("*.wiki"):
+        # crops already restored in a cleaned neighbour count as used
+        roots = [path.parent] + ([target / path.parent.name] if target else [])
+        for p in (q for r in roots for q in r.glob("*.wiki")):
             used |= {f.strip() for f in _FILE_RE.findall(p.read_text(encoding="utf-8"))}
         pages = find_pages(band, chunk, von, bis)
         mine = {(cdir.name, stem) for cdir, stem, _p in pages}
@@ -298,10 +323,11 @@ def main() -> None:
     ap.add_argument("--target", type=Path, help="cleaned tree, to find the next article")
     ap.add_argument("--band")
     ap.add_argument("--list", type=int, metavar="N", help="only list the next N articles")
+    ap.add_argument("--out", type=Path, help="scratch dir for page_images.py sheets (parallel runs)")
     args = ap.parse_args()
 
     if args.article:
-        show(args.article, args.target)
+        show(args.article, args.target, args.out)
         return
     if not args.target:
         ap.error("give an article or --target")
@@ -314,7 +340,7 @@ def main() -> None:
     if nxt is None:
         print("nothing left to clean")
         return
-    show(nxt, args.target)
+    show(nxt, args.target, args.out)
 
 
 if __name__ == "__main__":

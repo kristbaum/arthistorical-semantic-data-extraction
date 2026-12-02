@@ -24,7 +24,7 @@
 
 '''Auftraggeber:''' Propst {{Entität|Franz Töpsl|rolle=Auftraggeber|id=m683eygb}} von Polling (1744–96) ist wohl wie in Landstetten – ebenfalls eine Filiale der Pfarrei Pöcking – als Auftraggeber anzusehen. Hierfür spricht auch die Wahl des Künstlers {{Entität|Baader|rolle=Maler|id=tky1p0g8}}, der in Polling mehrfach tätig war (s. {{Abk|LKr.}} Weilheim-Schongau).
 
-'''Autor und Entstehungszeit:''' Signatur in A: Bader pinxit anno 1768. Diese Signatur wurde 1929 sicherlich nachgemalt, doch besteht kein Zweifel, daß eine ursprüngliche Signatur Baaders vorlag. Das Fresko ist typisch für Baader. – Im »Monumentum debitae gratitudinis... « schreibt Johann Nepomuk Daisenberger, der letzte Propst von Polling (1796–1803): »Ecclesiae in Aschering et Anstetten (= Landstetten), ubi Collegium nostrum plenas possidet decimas, prorsus aliam induere faciem artificiali manu D. Joan Baader et Thassilonis Zoepf omni ex parte renovatae et tribus altaribus instructae.« Dort ist auch die Jahreszahl 1768 zu finden (zitiert auch bei Emerich).
+'''Autor und Entstehungszeit:''' Signatur in A: Bader pinxit anno 1768. Diese Signatur wurde 1929 sicherlich nachgemalt, doch besteht kein Zweifel, daß eine ursprüngliche Signatur Baaders vorlag. Das Fresko ist typisch für Baader. – Im »Monumentum debitae gratitudinis . . . « schreibt Johann Nepomuk Daisenberger, der letzte Propst von Polling (1796–1803): »Ecclesiae in Aschering et Anstetten (= Landstetten), ubi Collegium nostrum plenas possidet decimas, prorsus aliam induere faciem artificiali manu D. Joan Baader et Thassilonis Zoepf omni ex parte renovatae et tribus altaribus instructae.« Dort ist auch die Jahreszahl 1768 zu finden (zitiert auch bei Emerich).
 
 == Befund ==
 
@@ -76,7 +76,7 @@ Inschriftkartusche über dem Brückenbogen: Dem (?) Recht / und Heyle (Inschrift
 
 == Quellen und Literatur ==
 
-* [Daisenberger], Johann Nepomuk, Monumentum debitae gratitudinis... erga Franciscum Toepsel, (o. O.) 1815, S. 30.
+* [Daisenberger], Johann Nepomuk, Monumentum debitae gratitudinis . . . erga Franciscum Toepsel, (o. O.) 1815, S. 30.
 * Braun-Augsburg, Bd 1, S. 359 f. (Böcking).
 * KDB I OB (1), S. 852.
 

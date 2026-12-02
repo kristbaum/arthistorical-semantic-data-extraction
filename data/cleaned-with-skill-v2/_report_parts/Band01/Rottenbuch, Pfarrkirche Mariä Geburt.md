@@ -26,4 +26,5 @@
 - SLIP: »Gesprächs« → printed »Gespräches« (both OCRs; consensus.py)
 - SLIP: quotation »lacto« → printed »lactor« (both OCRs; consensus.py)
 - SLIP: »Namenpatron« → printed »Namenspatron« (both OCRs; consensus.py)
+- LAYOUT: spaced ellipsis ». . .« restored where an older finalize run had collapsed it to »...«.
 <!-- done: 2026-12-02T10:12:02+01:00 -->

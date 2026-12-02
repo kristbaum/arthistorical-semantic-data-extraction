@@ -72,6 +72,12 @@ def main() -> None:
     # Bereich Höhe Maße«, »== Quellen und Literatur ==« for printed »Literatur«
     plain = "\n".join(l for l in _plain_templates(body).split("\n")
                        if not re.match(r"\s*(?:\{\||\|\}|\|-|!|==|\[\[(?:File|Datei):|<gallery|</gallery|(?:File|Datei):)", l))
+    # image captions: printed text the article keeps under its image, not in
+    # the running text (Wessobrunn Gasthaus »E Chronos Saturn«)
+    captions = " " + " ".join(
+        " ".join(_words(tokens(c))).lower() for c in re.findall(
+            r"^\s*(?:\[\[)?(?:File|Datei):[^|\]\n]*(?:\|(?:thumb|mini))?\|([^\]\n]*)",
+            _plain_templates(body), flags=re.M)) + " "
     plain = re.sub(r"^\|\s*", "", plain, flags=re.M).replace("||", " ")
     art = _words(tokens(plain))
     if not surya or not trkb:
@@ -100,6 +106,13 @@ def main() -> None:
         if not a and any(t.lower() in {"literatur", "ikonographie", "ikonologie", "beschreibung",
                                        "befund", "quellen", "bildabfolge", "ergänzungen",
                                        "spezialliteratur", "inschriften"} for t in b):
+            continue
+        # an OCR-only stretch that is one of the article's captions
+        if not a and " " + " ".join(b).lower() + " " in captions:
+            continue
+        # Transkribus' letter for a subscript, which Surya shares: »As« for A<sub>8</sub>
+        if len(a) == len(b) == 1 and re.fullmatch(r"[A-Z]{1,2}\d{1,2}", a[0]) and re.fullmatch(
+                r"[A-Z]{1,2}[ilzsIZS]{1,2}", b[0]) and a[0].rstrip("0123456789") == b[0][:len(a[0].rstrip("0123456789"))]:
             continue
         # old hyphenation »Dek-kenbild« = Deckenbild; italic V (Vers) read as U
         if ja == jb.replace("kk", "ck") or (ja, jb) == ("v", "u"):

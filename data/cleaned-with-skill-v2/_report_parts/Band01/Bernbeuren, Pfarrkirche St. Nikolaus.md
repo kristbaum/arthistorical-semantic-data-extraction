@@ -23,4 +23,5 @@
 - BADCROP p017 img005: the box covers the text of entry 3 (top of the right column), not a picture; kept after entry 3 without caption.
 - MISSING p017: cartouche »1« (bottom of page 383, left of img004) has no crop.
 - ENTITY: rooms »Langhauses«, »Chorraum«, »AR« marked in Zum Bauwerk; »Alexander Sigmund« and »Clemens Wenzeslaus« (bishops) and »Bergmüller« (rejected attribution of the sketch) as Person.
+- LAYOUT: 8 Latin emblem lemmas at entry starts bolded (check_headings TITLE, later tooling run).
 <!-- done: 2026-12-01T23:34:04+01:00 (migrated) -->

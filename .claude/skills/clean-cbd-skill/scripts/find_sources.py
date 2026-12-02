@@ -114,10 +114,36 @@ def main() -> None:
             shown = path.relative_to(REPO_ROOT) if path and path.exists() else "—"
             print(f"  {name:6} {shown}")
             if pattern and name != "scan" and path and path.exists():
-                for i, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
-                    for m in pattern.finditer(line):
-                        start, end = max(m.start() - 60, 0), m.end() + 60
-                        print(f"         {i:4}: …{line[start:end].strip()}…")
+                text, line_of = _joined(path.read_text(encoding="utf-8"))
+                for m in pattern.finditer(text):
+                    start, end = max(m.start() - 60, 0), m.end() + 60
+                    print(f"         {line_of(m.start()):4}: …{text[start:end].strip()}…")
+
+
+def _joined(raw: str):
+    """The page as one running text, so a pattern also matches across line
+    breaks, `<br>` and hyphenation (`ver-<br>mochte`, `anzu¬` / `haben`).
+    Returns the text and a function mapping an offset to its source line."""
+    out: list[str] = []
+    lines: list[int] = []
+    for i, line in enumerate(raw.splitlines(), 1):
+        line = re.sub(r"-<br>\s*", "", line)
+        line = re.sub(r"\s*<br\s*/?>\s*", " ", line)
+        if out and out[-1].endswith("¬"):
+            out[-1] = out[-1][:-1]
+            lines.pop()
+            sep = ""
+        else:
+            sep = " " if out else ""
+        chunk = sep + line.strip()
+        out.append(chunk)
+        lines.extend([i] * len(chunk))
+    text = "".join(out)
+
+    def line_of(pos: int) -> int:
+        return lines[pos] if pos < len(lines) else (lines[-1] if lines else 0)
+
+    return text, line_of
 
 
 if __name__ == "__main__":

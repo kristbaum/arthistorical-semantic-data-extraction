@@ -69,18 +69,23 @@ ROLLEN = ("Bauwerk", "Raum", "Auftraggeber", "Maler", "Stuckateur", "Baumeister"
           "Stecher", "Kistler", "Vergolder", "Person", "Deckenbild")
 
 _IDENT = r"[A-Z]{1,2}(?:<sub>\d+</sub>)?"
-# subscripts are numbers or letters: A<sub>1–4</sub>, W<sub>a–b</sub>
-_SUBS = r"(?:\d+|[a-f])(?:–(?:\d+|[a-f]))?"
+# subscripts are numbers or letters: A<sub>1–4</sub>, W<sub>a–b</sub>, also
+# Roman numerals (Vilgertshofen ED<sub>I</sub>)
+_SUBS = r"(?:\d+|[a-f]|[IVX]{1,4})(?:–(?:\d+|[a-f]|[IVX]{1,4}))?"
 _HEAD_IDENT = rf"(?:[A-Z]{{1,2}}(?:<sub>{_SUBS}</sub>)?|\d{{1,2}})"
+# lower-case fields: cartouche grids run a … k (Winkl: a–h, i, k; »j« is skipped in print)
+_LC = r"[a-m]"
 # an entry head, or the first identifier of a list head (»EU, EU<sub>1–4</sub> …«)
 # a subscripted identifier may also open a lower-case Latin motto
 # (Iffeldorf: »A<sub>1</sub> mereor candore coronam. – Lilie. …«)
 _HEAD_RE = re.compile(
-    rf"^({_HEAD_IDENT}|[a-h]–[a-h]|[a-h])(?=\s+(?:'''|\(|[A-ZÄÖÜ])|,\s+{_HEAD_IDENT}[\s,])"
+    rf"^({_HEAD_IDENT}|{_LC}–{_LC}|{_LC})(?=\s+(?:'''|\(|[A-ZÄÖÜ])|,\s+{_HEAD_IDENT}[\s,])"
     rf"|^([A-Z]{{1,2}}<sub>{_SUBS}</sub>)(?=\s+[a-zäöü][^.;–]{{2,60}}\.?\s+–\s)")
-_SUB_RE = re.compile(r"(?<![\w:|=])([A-Z]{1,2}<sub>(?:\d+|[a-f])</sub>)(?![\w–-])")
+_SUB_RE = re.compile(r"(?<![\w:|=])([A-Z]{1,2}<sub>(?:\d+|[a-f]|[IVX]{1,4})</sub>)(?![\w–-])")
 _LINK_OR_TPL_RE = re.compile(r"\[\[[^\]]*\]\]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}")
-_DETAIL_RE = re.compile(r"\b(?:Ausschnitt|Detail|Teilansicht)\b")
+_DETAIL_RE = re.compile(r"\b(?:Ausschnitt|Detail|Teilansicht|aus gesehen)\b")
+# a caption that only names the viewpoint is no title (Wies: »ED<sub>2</sub> vom Altarraum aus gesehen«)
+_VIEWPOINT_RE = re.compile(r"^(?:vo[mn]|aus)\b.*\bgesehen\b")
 _PLAN_RE = re.compile(r"\b(?:Übersicht|Grundriss|Grundriß|Schnitt)\b")
 _GALLERY_OPEN_RE = re.compile(r"<gallery\b[^>]*>")
 _TITLE_HEAD_RE = re.compile(r"^'''([A-ZÄÖÜ0-9][^'a-zäöüß]{2,})'''(?=\s)")
@@ -204,12 +209,12 @@ def _captioned_files(body: str):
 def image_map(body: str) -> dict[str, tuple[str, str]]:
     """identifier → (file, caption without identifier): the first full view,
     an »Ausschnitt«/»Detail« only when the field has no full view."""
-    # rank (detail, shared): a full view of this field alone beats a crop shared
+    # rank (detail, shared, via range): a full view of this field alone beats a crop shared
     # with other fields (»B Esthers Gastmahl; B<sub>1</sub> und B<sub>2</sub>«),
     # which beats a detail
-    out: dict[str, tuple[str, str, tuple[bool, bool]]] = {}
+    out: dict[str, tuple[str, str, tuple[bool, bool, bool]]] = {}
 
-    def put(ident: str, fname: str, own: str, rank: tuple[bool, bool]) -> None:
+    def put(ident: str, fname: str, own: str, rank: tuple[bool, bool, bool]) -> None:
         if ident not in out or rank < out[ident][2]:
             out[ident] = (fname, own, rank)
         # a range »A<sub>1–4</sub>« also stands for its members A<sub>1</sub> … A<sub>4</sub>
@@ -219,24 +224,31 @@ def image_map(body: str) -> dict[str, tuple[str, str]]:
             lo, hi = (int(r[2]), int(r[3])) if r[2].isdigit() else (ord(r[2]), ord(r[3]))
             for i in range(lo, hi + 1) if hi - lo < 30 else ():
                 member = f"{r[1]}<sub>{i if r[2].isdigit() else chr(i)}</sub>"
-                if member not in out or (rank[0], True) < out[member][2]:
-                    out[member] = (fname, "", (rank[0], True))
+                # a crop that names the member itself (»D<sub>1</sub>; D<sub>1–6</sub> …«)
+                # beats one that only covers it through the range (Bad Heilbrunn)
+                if member not in out or (rank[0], True, True) < out[member][2]:
+                    out[member] = (fname, "", (rank[0], True, True))
 
     for fname, full in _captioned_files(body):
         # one crop, two printed captions: »EU<sub>1</sub> Caritas; EU<sub>2</sub> Spes«
         # also »C Marienkrönung mit C<sub>1</sub> Mariä Tod«, »… und B<sub>1</sub> …«
-        parts = re.split(rf"(?:;|\s+und|\s+mit)\s+(?={_HEAD_IDENT}(?:\s|;|$))", full)
+        # and lower-case fields after »;« (Unterigling: »B Predigt …; a Taufe Jesu; b …«)
+        parts = re.split(rf"(?:;|\s+und|\s+mit)\s+(?={_HEAD_IDENT}(?:\s|;|$))|;\s+(?={_LC}(?:\s|;|$))", full)
         for caption in parts:
             # lower-case fields too: »a Porträt«
-            m = re.match(rf"((?:{_HEAD_IDENT}|[a-h])(?:[\s,]+{_HEAD_IDENT}(?=[\s,;]|$))*)(?:\s+|$)", caption)
+            # (»1; 1–8 Brunnen-Zyklus«: the field 1, then the group's caption)
+            m = re.match(rf"((?:{_HEAD_IDENT}|{_LC})(?:[\s,]+{_HEAD_IDENT}(?=[\s,;]|$))*)(?:\s+|$|(?=;))", caption)
             if not m:
                 continue
             # »B B<sub>1</sub> B<sub>2</sub> Nikolaus-Szenen«: several fields, one title
-            idents = re.findall(rf"{_HEAD_IDENT}|[a-h]", m.group(1))
+            idents = re.findall(rf"{_HEAD_IDENT}|{_LC}", m.group(1))
             shared = len(parts) > 1 or len(idents) > 1
-            detail = (bool(_DETAIL_RE.search(caption)), shared)
+            detail = (bool(_DETAIL_RE.search(caption)), shared, False)
             # "Kreuzabnahme und A<sub>1–4</sub> Szenen …" -> "Kreuzabnahme"
             own = _NEXT_FIELD_RE.split(caption[m.end():], 1)[0].strip()
+            # a second printed caption without identifier on the same crop:
+            # »A Patron St. Valentin; Hofmarkswappen« -> »Patron St. Valentin«
+            own = re.split(r";\s+", own, maxsplit=1)[0].strip()
             if re.fullmatch(rf"(?:[\s,;]*{_HEAD_IDENT})*[\s,;]*", own):
                 # »B<sub>2</sub> B<sub>4</sub>«: identifiers only, no title
                 idents += re.findall(_HEAD_IDENT, own)
@@ -332,8 +344,11 @@ _VIEW_RE = re.compile(
 
 # a Bible reference after an emblem lemma: »… casta generatio! Sap 4 v 1.«,
 # »… Frumento. Psalm. 64 v 14«, »… (Eccli 24,23)«
+# also the inscription style »… Joa. 4«, »… Gen. 21. 19« (abbreviated book with
+# a period, the chapter alone or a period before the verse)
 _REF_TAIL_RE = re.compile(
-    r"[\s(]+(?:[1-5]\s*|[IV]{1,3}\.\s?)?[A-Z][a-z]{1,7}\.?\s*\d+\s*(?:v\.?|V:?|,|:|\s)\s*\d+[\w,.–\- ]*\)?\.?$")
+    r"[\s(]+(?:[1-5]\s*|[IV]{1,3}\.\s?)?[A-Z][a-z]{1,7}"
+    r"(?:\.?\s*\d+\s*(?:v\.?|V:?|,|:|\s)\s*\d+|\.\s*\d+(?:\.\s*\d+)?)[\w,.–\- ]*\)?\.?$")
 
 
 def _entry_title(rest: str) -> str | None:
@@ -392,7 +407,7 @@ def _tidy_titel(titel: str) -> str:
 _LIST_MEMBER_RE = re.compile(r"[A-Z]<sub>[\w]{1,3}</sub>\s+[A-ZÄÖÜ]")
 _MEMBER_NAME_RE = re.compile(
     r"\s+([A-ZÄÖÜ][\w’'.\-]*(?: (?:[A-ZÄÖÜ][\w’'.\-]*|von|der|de|vom|im|am))*?)"
-    r"(?=\s*(?:[,;]|\s\(|\s–|\s+und\s|\.?$))")
+    r"(?=\s*(?:[,;]|\s\(|\s–|\s+und\s|\s+mit\s|\.?$))")
 
 
 def _list_member_title(line: str, end: int) -> str | None:
@@ -507,6 +522,9 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
     for ident, (prio, li, start, end) in cand.items():
         bild, cap = images.get(ident, (None, None))
         bild = bild or old_bild(ident)
+        if cap and ((prio == 0 and _DETAIL_RE.search(cap) and _BOLD_AFTER_HEAD_RE.match(lines[li][end:]))
+                    or _VIEWPOINT_RE.match(cap)):
+            cap = None  # only »Ausschnitt …« views: the entry's caps title (Weilheim Leichenhaus A)
         titel = old_titel(ident) or cap or decaps(
             # »A<sub>1–2</sub>, B<sub>1–4</sub> runde Medaillons«: skip the list tail
             _entry_title(re.sub(r"^\s*(?:zeigen|sind|enthalten)\s+", "", re.sub(

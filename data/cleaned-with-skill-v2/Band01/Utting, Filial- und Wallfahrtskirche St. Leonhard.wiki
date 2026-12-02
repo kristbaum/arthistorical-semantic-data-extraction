@@ -1,0 +1,72 @@
+{{Artikel
+|Band=1
+|Chunk=6
+|Chunkseite=3
+|Originalseitenvon=254
+|Originalseitenbis=254
+|Lemma=Utting, Filial- und Wallfahrtskirche St. Leonhard
+|Meta=
+|Typ=Sakral
+|Ort=Utting
+|davor=Untermühlhausen, Pfarrkirche St. Benedikt
+|danach=Vilgertshofen, Wallfahrtskirche Schmerzhafte Mutter Gottes
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Filial- und Wallfahrtskirche|rolle=Bauwerk|id=opru4cc6}}, Pfarrei Utting, Diözese Augsburg; z. Z. der Ausmalung Klosterhofmark Andechs
+
+'''Patrozinium:''' St. Leonhard
+
+'''Zum Bauwerk:''' Neubau 1707–12 durch {{Entität|Michael Natter|rolle=Baumeister|id=cyljkswd}}. Datum am Chorbogen: MDCCXII. – Saalbau zu drei Jochen (14,50 × 9,80) mit eingezogenem {{Entität|{{Abk|AR}}|rolle=Raum|id=llymbh9h}} (8,00 × 6,90) zu einem Joch und dreiseitigem Schluß; im W {{Entität|Empore|rolle=Raum|id=ev4kj49x}}
+
+'''Autor und Entstehungszeit:''' Die Deckenbilder – drei im {{Entität|{{Abk|LHs}}|rolle=Raum|id=w9ub02gr}}, eines im Chor – sind etwa gleichzeitig mit dem Neubau und der Stuckierung ({{Entität|Pontian Finsterwalder|rolle=Stuckateur|id=wvry35so}} aus Wessobrunn) entstanden. Der Autor ist nicht bekannt. Die Deckenbilder sind durch Restaurierung in ihrer barocken Substanz schwer beeinträchtigt (keine Abbildungen).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Tonne mit Gurtbogen, {{Abk|AR}} Stichkappentonne, im O abgemuldet
+
+'''Rahmen:''' A, B, C, D Mit Akanthus und Laubwerk dekorierte Profilstäbe
+
+'''Technik:''' Öl auf Leinwand; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 10,50 m || 2,20 × 2,20
+|-
+| B || 10,50 m || 2,80 × 2,20
+|-
+| C || 10,50 m || 2,20 × 2,20
+|-
+| D || 10,20 m || 2,20 × 1,90
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Anläßlich einer 1902 vollendeten Renovierung sind die Deckenbilder teils im nazarenischen Stil erneuert (B, D), teils stark übermalt worden (A, C). Gut erhalten sind die Emporenbrüstungsbilder.
+
+== Bildabfolge ==
+
+{{Entität|A|rolle=Deckenbild|titel=Der hl. Leonhard befreit einen Edelmann im Kerker|id=i33qsojo}} Der hl. Leonhard befreit einen Edelmann im Kerker
+
+{{Entität|B|rolle=Deckenbild|titel=Der hl. Leonhard erscheint einem Gefangenen und befreit ihn von seinen Ketten|id=tiq68mbw}} Der hl. Leonhard erscheint einem Gefangenen und befreit ihn von seinen Ketten
+
+{{Entität|C|rolle=Deckenbild|titel=Der hl. Leonhard erwirkt durch sein Gebet der Königin von Frankreich eine glückliche Entbindung|id=jbs752du}} Der hl. Leonhard erwirkt durch sein Gebet der Königin von Frankreich eine glückliche Entbindung
+
+{{Entität|D|rolle=Deckenbild|titel=Tod des hl. Leonhard|id=m9zzpot6}} Tod des hl. Leonhard
+
+{{Entität|EB<sub>1</sub>|rolle=Deckenbild|titel=Der hl. Leonhard – Patron der Gefangenen|id=iazq8onr}} Der hl. Leonhard – Patron der Gefangenen
+
+{{Entität|EB<sub>2</sub>|rolle=Deckenbild|titel=Der hl. Leonhard – Patron der Kranken und Krüppel|id=ziffwfh0}} Der hl. Leonhard – Patron der Kranken und Krüppel
+
+{{Entität|EB<sub>3</sub>|rolle=Deckenbild|titel=Besessenenheilung durch den hl. Leonhard|id=lnoxj7v7}} Besessenenheilung durch den hl. Leonhard
+
+== Quellen und Literatur ==
+
+* KDB I OB (1), S. 553 f.
+
+* Müller-Hahl, Bernhard, Heimatbuch Stadt- und Landkreis Landsberg am Lech, München-Aßling 1966, S. 655.
+* Fried, Pankraz und Sebastian Hiereth, Die Landgerichte Landsberg und Schongau (= Historischer Atlas von Bayern Bd 22/23), München 1971, S. 109, 180.

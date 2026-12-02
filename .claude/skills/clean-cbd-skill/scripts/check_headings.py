@@ -15,6 +15,12 @@ Fixed with --apply (deterministic, safe):
   LABEL   an inline label without bold or colon at the start of a line:
             Erhaltungszustand: …        -> '''Erhaltungszustand:''' …
             '''Maße''' …                -> '''Maße:''' …
+  TITLE   an entry's caps title without bold (rule 3.4):
+            A MARIA VOM SIEGE Schauplatz …  -> A '''MARIA VOM SIEGE''' Schauplatz …
+          the run of words without lower-case letters after the entry head
+          (also after a {{Entität|A|…}} head); a trailing single letter,
+          number, dash or »(NW)« stays outside. Not for »IN …«/»O …« (Latin)
+          or two-letter heads the article never subscripts.
 
 Reported only (judgment — fix with an edit, log in the report):
   LEFTOVER  a heading left over from splitting the book into articles: the
@@ -24,13 +30,22 @@ Reported only (judgment — fix with an edit, log in the report):
             or a caps heading before the first paragraph. Remove it; text after
             it that belongs to the next article is logged as FOREIGN, not
             deleted.
+            Also a running header / book-part line »LANDKREIS TRAUNSTEIN · GRASSAU«,
+            »STADT FREISING« anywhere, with or without == ==, also glued to
+            the start of a text line.
   CAPS      a caps heading inside the article: a running header (place name,
             »STADT FREISING«, »WIES BEI STEINGADEN«) -> remove; or the title of
             a group of entries (»PAULUSFOLGE«, »GLORREICHER ROSENKRANZ«) ->
             === Paulusfolge === (title case, rule 3.4).
   EMPTY     a known section with no text at the end of the article.
+  LABELONLY a bold label alone on its line, its text below — join them by hand
+            (--apply only adds the blank line between Befund labels on
+            consecutive lines)
   NOLABEL   a label word without bold and colon (»Maße 9,10 × 6,00«) —
             probably the label, check and fix by hand.
+  RUNIN     a Befund label run into the previous text (»… Stichkappentonne
+            Rahmen: A …«, »… Öl auf Leinwand Maße: …«) that the article has
+            nowhere as a bold label — split it off as its own paragraph.
   SECTION   (only with --sections) a section name outside the known variants (see the normalisation
             table in the deckenmalerei-lab skill) — usually fine, sometimes an
             OCR slip (»Ikonologi«) to correct.
@@ -108,10 +123,28 @@ def check_body(body: str) -> tuple[str, list[str]]:
             break
         tail_start = k
     first_para = next((i for i, l in enumerate(lines) if l.strip() and not _HEADING_RE.match(l)), len(lines))
+    section = ""
+    # two-letter fields the article writes with a subscript (»ED<sub>1</sub>«):
+    # only those count as a plain two-letter entry head (»ED '''…'''«)
+    sub_letters = frozenset(re.findall(r"(?<![\w'])([A-Z]{2})<sub>", body))
     i = 0
     while i < len(lines):
         line = lines[i]
         s = line.strip()
+        # the book's running header / part line »LANDKREIS TRAUNSTEIN · GRASSAU«,
+        # »STADT FREISING« — with or without == ==, alone or glued to the text
+        bp = _BOOKPART_RE.match(s)
+        if bp:
+            rest = s[bp.end():].strip()
+            if rest:
+                report.append(f"LEFTOVER L{i + 1}: running header »{bp.group(1)}« at the start of "
+                              f"the line — remove it, join the text: {rest[:40]}")
+            else:
+                report.append(f"LEFTOVER L{i + 1}: {s[:70]} — running header / book-part line, "
+                              "remove it (and join the sentence it interrupted)")
+                out.append(line)
+                i += 1
+                continue
         m = _ENTRY_HEADING_RE.match(s)
         if m and (_CAPS_START_RE.match(m.group(3)) or m.group(1) != "=="):
             # entry heading -> paragraph; join the next text line onto it
@@ -136,6 +169,7 @@ def check_body(body: str) -> tuple[str, list[str]]:
         h = _HEADING_RE.match(s)
         if h:
             title = h.group(2)
+            section = title.strip()
             caps = bool(_CAPS_RE.match(title))
             place = any(title.upper().startswith(pn) for pn in place_names())
             if i >= tail_start and KNOWN_SECTIONS.match(title):
@@ -160,9 +194,123 @@ def check_body(body: str) -> tuple[str, list[str]]:
             report.append(f"LABEL   L{i + 1}: {line[:50]} -> {new[:50]}")
         elif _NOLABEL_RE.match(line):
             report.append(f"NOLABEL L{i + 1}: {line[:70]} — label without bold and colon?")
+        if not _BIBLIO_RE.match(section):
+            titled = bold_entry_title(new, sub_letters)
+            if titled:
+                report.append(f"TITLE   L{i + 1}: caps title bolded -> {titled[:70]}")
+                new = titled
+            for lab in _RUNIN_LABEL_RE.finditer(new) if section == "Befund" else ():
+                # only a label the article does not have yet (else »über dem
+                # östlichen Rahmen:« is the noun)
+                if (lab.start() > 0 and new[:lab.start()].count("'''") % 2 == 0
+                        and f"'''{lab.group(1)}:'''" not in body
+                        and not (lab.group(1).startswith("Erhaltungszustand")
+                                 and "'''Erhaltungszustand" in body)):
+                    report.append(f"RUNIN   L{i + 1}: label »{lab.group(1)}:« run into the line "
+                                  f"(…{new[max(0, lab.start() - 30):lab.start()]}) — split it off "
+                                  "as its own bold label paragraph (§3.9)")
         out.append(new)
         i += 1
-    return "\n".join(out), report
+    return "\n".join(_label_layout(out, report)), report
+
+
+_BIBLIO_RE = re.compile(r"(?:Quellen|Literatur|Spezialliteratur|Nachrichten)")
+# a Befund label run into the text before it: »… Stichkappentonne Rahmen: A …«
+_RUNIN_LABEL_RE = re.compile(r"(?<=[\w.)])\s+(Rahmen|Technik|Maße|Erhaltungszustand(?: und Restaurierungen)?"
+                             r"|Träger der Deckenmalerei):\s")
+# an entry head at the start of a line: »A«, »A<sub>1</sub>«, »ED<sub>I</sub>«, »12«, »a«,
+# also already marked »{{Entität|A|…}}«, and lists »B<sub>1–2</sub>, A<sub>1–4</sub>«
+_IDENT_ONE = r"(?:[A-Z]{1,2}(?:<sub>[^<]{1,9}</sub>)?|\d{1,2}|[a-m])"
+_IDENT_TPL = r"\{\{Entität\|(?:1=)?" + _IDENT_ONE + r"\|[^{}]*\}\}"
+_ENTRY_START_RE = re.compile(rf"^((?:{_IDENT_TPL}|{_IDENT_ONE})(?:,\s*(?:{_IDENT_TPL}|{_IDENT_ONE}))*)\s+(?=\S)")
+
+
+def bold_entry_title(line: str, sub_letters: frozenset = frozenset()) -> str | None:
+    """»A MARIA VOM SIEGE Schauplatz …« -> »A '''MARIA VOM SIEGE''' Schauplatz …«
+    (rule 3.4). The title is the run of words without lower-case letters right
+    after the entry head; it ends before the first word with a lower-case
+    letter. Left out at its end: single letters (»… CHRISTI A zeigt«), dashes,
+    numbers; a trailing »,;:« stays outside the bold. None if nothing to do
+    (already bold, no caps run, too short to be a title)."""
+    m = _ENTRY_START_RE.match(line)
+    if not m:
+        return None
+    head = m.group(1)
+    plain = re.sub(r"\{\{Entität\|(?:1=)?([^|{}]*)\|[^{}]*\}\}", r"\1", head)
+    # a plain two-letter head only for fields the article subscripts somewhere
+    # (»IN HOC SIGNO« is no field »IN«); »O«/»I« open Latin (»O MARIA«)
+    first = re.match(r"[A-Z]{1,2}(?![<\w])", plain)
+    if first and (len(first.group(0)) == 2 and first.group(0) not in sub_letters
+                  or first.group(0) in ("O", "I")):
+        return None
+    rest = line[m.end():]
+    if rest.startswith(("'''", "{{", "[[", "<", "(")):
+        return None
+    toks = rest.split(" ")
+    run = []
+    for t in toks:
+        if not t or re.search(r"[a-zäöüß<>{}|=]|\[\[|\]\]", t):
+            break
+        run.append(t)
+    # trim the end: no letters, single letters, dashes, a position note »(NW)«
+    while run and (not re.search(r"[A-ZÄÖÜ]", run[-1])
+                   or re.fullmatch(r"\([A-ZÄÖÜ]{1,3}\)[.,;:]?", run[-1])
+                   or len(re.sub(r"[^A-ZÄÖÜ]", "", run[-1])) == 1 and len(run) > 1
+                   and not run[-1].endswith(".")):
+        run.pop()
+    if not run:
+        return None
+    letters = re.sub(r"[^A-ZÄÖÜ]", "", "".join(run))
+    if len(letters) < 4 or not any(len(re.sub(r"[^A-ZÄÖÜ]", "", t)) >= 3 for t in run):
+        return None
+    title = " ".join(run)
+    tail = ""
+    mt = re.search(r"[,;:]+$", title)
+    if mt:
+        title, tail = title[:mt.start()], mt.group(0)
+    after = rest[len(" ".join(run)):]
+    return f"{line[:m.end()]}'''{title}'''{tail}{after}"
+
+
+_BOOKPART_RE = re.compile(
+    r"^(?:=+\s*)?((?:KREISFREIE STADT|LANDKREIS|STADT)\s+[A-ZÄÖÜ][A-ZÄÖÜ\-]+"
+    r"(?:\s*[·:–-]\s*[A-ZÄÖÜ][A-ZÄÖÜ\-.]+(?:\s+[A-ZÄÖÜ][A-ZÄÖÜ\-.]+)*)?)(?:\s*=+)?(?=\s|$)")
+_LABEL_ONLY_RE = re.compile(r"^'''[^'\n]{3,60}:'''\s*$")
+_LABEL_START_RE = re.compile(r"^'''[^'\n]{3,60}:'''")
+
+
+def _label_layout(lines: list[str], report: list[str]) -> list[str]:
+    """A label alone on its line is reported (LABELONLY: join its text onto
+    it by hand); a Befund label right
+    under the previous line gets a blank line before it (MediaWiki joins
+    single line breaks). Not in the bibliography (label lines over bullets)."""
+    out: list[str] = []
+    section = ""
+    i = 0
+    while i < len(lines):
+        s = lines[i].strip()
+        h = _HEADING_RE.match(s)
+        if h:
+            section = h.group(2).strip()
+        biblio = bool(re.match(r"(?:Quellen|Literatur|Spezialliteratur|Nachrichten)", section))
+        if not biblio and _LABEL_ONLY_RE.match(s):
+            j = i + 1
+            while j < len(lines) and not lines[j].strip():
+                j += 1
+            nxt = lines[j].strip() if j < len(lines) else ""
+            if (nxt and not _HEADING_RE.match(nxt) and not _LABEL_START_RE.match(nxt)
+                    and not nxt.startswith(("[[", "{|", "|", "!", "*", "<", "=", "{{"))):
+                # reported only: the text below can be scrambled layout that
+                # belongs to the next label (Band06 Haag »Auftraggeber:« / »Erste Ausmalung«)
+                report.append(f"LABELONLY L{i + 1}: {s[:40]} alone on its line — join its "
+                              f"text onto it if »{nxt[:30]}…« is that label's content")
+        if (section == "Befund" and _LABEL_START_RE.match(s) and out and out[-1].strip()
+                and not _HEADING_RE.match(out[-1].strip())):
+            report.append(f"LABEL   L{i + 1}: {s[:40]} — blank line before the label")
+            out.append("")
+        out.append(lines[i])
+        i += 1
+    return out
 
 
 def main() -> None:

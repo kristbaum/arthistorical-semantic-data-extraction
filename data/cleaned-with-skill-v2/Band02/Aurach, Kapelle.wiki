@@ -1,0 +1,46 @@
+{{Artikel
+|Band=2
+|Chunk=10
+|Chunkseite=2
+|Originalseitenvon=454
+|Originalseitenbis=454
+|Lemma=Aurach, Kapelle
+|Meta=
+|Typ=Sakral
+|Ort=Aurach
+|davor=Allgau bei Piesenkam, Kapelle St. Gregor der Große
+|danach=Bayrischzell, Pfarrkirche St. Margareta
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Kapelle|rolle=Bauwerk|id=f3m0pmjm}}, Gemeinde und Pfarrei Fischbachau, Erzdiözese München und Freising; z. Z. der Ausmalung Klosterhofmark Fischbachau
+
+'''Zum Bauwerk:''' Bau 18. Jh.; Raum (5,40 × 3,30 m) zu zwei Jochen mit dreiseitiger Altarnische. Nach SW gerichtet
+
+'''Autor und Entstehungszeit:''' Als Autor kommt in Frage {{Entität|Johann Baptist Pöheim|rolle=Maler|id=d8rwgfbj}} (*1752 Westerndorf †1838 Aibling), der Maler der benachbarten Kapellen in der ehem. Klosterhofmark Fischbachau, Hagnberg (S. 511 f.), Osterhofen (S. 535 f.) und Bayrischzell (S. 460–62). Das Deckenbild stimmt stilistisch mit den Deckenbildern Pöheims (um 1785) überein.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Tonne
+
+'''Rahmen:''' Die Darstellung ist ohne Rahmung zwischen zwei gemalten, ornamentierten Gurtbogen angebracht
+
+'''Technik:''' Secco; polychrom
+
+'''Maße:''' Höhe 3,60 m; 1,50 × 1,50
+
+'''Erhaltungszustand:''' Zahlreiche Risse, Feuchtigkeitsstellen, Verschmutzungen, Abblätterungen; schlechter Zustand
+
+[[File:Band02_chunk010_p003_img001.jpg|thumb|Gottvater]]
+
+== Beschreibung ==
+
+'''{{Entität|GOTTVATER|rolle=Deckenbild|titel=Gottvater|bild=Band02_chunk010_p003_img001.jpg|id=v3yxkyo2}}''' Im Zentrum des Gewölbes ist in einem Wolkenring Gottvater wiedergegeben, hinterfangen von einer Strahlengloriole. Ein Putto hält die Weltkugel. Das Gewand Gottvaters ist in Blau und Gelb gehalten, in Grün das des Puttos.
+
+== Quellen und Literatur ==
+
+* Brunhuber, Josef, Chronik des oberen Leitzachtales, Birkenstein 1928

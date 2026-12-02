@@ -12,4 +12,5 @@
 - CAPTION p011 img004: wrong »R<sub>2</sub>« replaced by the printed »A<sub>2</sub>«; img003/005/006 got the printed labels A<sub>1</sub>, B<sub>1</sub>, B<sub>3</sub> (the book prints only the identifiers).
 - GALLERY A<sub>1</sub>–A<sub>2</sub> (after A<sub>2</sub>), B<sub>1</sub>, B<sub>3</sub> (after B<sub>3</sub>); B<sub>2</sub> and B<sub>4</sub> are only on the B crop.
 - ENTITY: painter known only from the signature »P Wanner« — not marked (signature). Only »AR« marked as Raum; the Saal holding A is not named as a room in the text. titel of the group entry A<sub>1–2</sub>, B<sub>1–4</sub> and of B<sub>2</sub> (finalize took »B<sub>4</sub>« from the joined caption) fixed by hand.
+- LAYOUT: spaced ellipsis ». . .« restored where an older finalize run had collapsed it to »...«.
 <!-- done: 2026-12-01T23:30:29+01:00 (migrated) -->

@@ -61,7 +61,8 @@ subagent 2–4 *consecutive* articles (neighbours share PDF pages, and the
 per-page files in `data/cache/page_images/` — `…_crop.png`, `…_captions.png`,
 `…_overview.jpg` — are overwritten by whoever renders that page last; agents
 must Read them right after creating them or copy them to their own scratch
-directory). Each subagent:
+directory — or run `prepare.py ARTICLE --target … --out "$SCRATCH"` (or `page_images.py ARTICLE --out "$SCRATCH"`), which writes
+the captions sheets and overviews there). Each subagent:
 - reads this SKILL.md and follows §4 for its articles, including
   `report.py start` before and `report.py done` after each article;
 - writes its findings only into its own article's part (§5), never into
@@ -150,7 +151,8 @@ uv run python .claude/skills/clean-cbd-skill/scripts/find_sources.py \
 It matches the printed range (`|Originalseitenvon=`–`|Originalseitenbis=`)
 against the `<!-- citation-page-top/bottom: … pNN -->` comments, lists every
 PDF page with the paths of all four sources, and with `--grep` prints the
-matching snippet from each OCR source side by side. Facts behind it:
+matching snippet from each OCR source side by side (matched across line
+breaks, `<br>` and `¬` hyphenation, so multi-word patterns work). Facts behind it:
 - Each PDF page is a **two-page spread** (e.g. `p010` = printed S. 18/19).
 - `|Chunkseite=` is **not reliable** as the first page — in Band01 it is one
   higher than the PDF page the article starts on, elsewhere it matches.
@@ -175,7 +177,9 @@ only where they differ, restricted to the article's own text:
   `[A4]` vs `[Al]`). Known harmless differences are already filtered out:
   case, spacing, dash and `×` style, rejoined hyphens, and Transkribus' letter
   for a subscript digit when it agrees with Surya (`Ai` = A1, `Az` = A2,
-  `As` = A3/A5). Disagreements the article already resolved the way
+  `As` = A3/A5/A6, `EDi` = ED1, `EDe` = ED6). A Surya word without the umlaut
+  on its capital (`Uber`, `Asten`) is marked `Surya dropped the umlaut — take
+  Transkribus` (no scan needed). Disagreements the article already resolved the way
   Transkribus reads them are only counted in the `TOTAL` line. Each shown
   line ends with `(article = surya)` — check whether Transkribus is right — or
   `(article: other)` — the article follows neither OCR, often a pass-1 slip
@@ -312,6 +316,9 @@ Reading the sheet:
   image. Both are hints; settle them on the sheet and the overview. An
   `UNPLACED` line can also be a short entry line the article dropped
   (Leonhardskapelle B<sub>1</sub>–B<sub>4</sub>) — grep the article for it and restore it.
+  Transkribus lines that are body text (an entry line cut mid-sentence, a
+  two-letter non-field head like »AR Flachtonne«) are not reported, and a
+  list caption (`D<sub>1</sub>; D<sub>2</sub>`) counts for every field it names.
   A cleaned article should show no `UNPLACED` line.
 - The caption is the short line in small type that starts with the identifier
   (`A₂ Johannes`). A strip may also catch a line of body text or a page
@@ -346,7 +353,9 @@ Reading the sheet:
   `CROP imgNNN: cuts across Rn — BADCROP`, `CROP imgNNN: holds text`.
   They are hints: the detector misses line drawings and vignetted medallions,
   can merge two touching pictures and flags the neighbour article's photos
-  on a shared spread. Confirm each on the overview first. Then:
+  on a shared spread (a `MISSING?` on the half outside the article's
+  printed pages says `the neighbour's, not this article's to-do`). Confirm
+  each on the overview first. Then:
   ```bash
   S=.claude/skills/clean-cbd-skill/scripts
   # BADCROP: a new version of the same file — the article does not change
@@ -450,11 +459,17 @@ becomes a table.
   subscript by hand what it cannot know: a field letter that occurs nowhere
   else, Transkribus letters (`Ai`, `Az`), `A<sup>3</sup>`. Letter ranges
   (`Ba-c` → `B<sub>a–c</sub>`) are converted when the article already writes
-  that field with a letter subscript.
+  that field with a letter subscript or opens two of its entries with them
+  (`Ba …`, `Bb …`); Roman ones (`UI-IV` → `U<sub>I–IV</sub>`) when the
+  article has one `U<sub>I</sub>` already (not inside quotations or caps
+  inscriptions).
 - Plain letters (`A`, `B`, `W`) stay plain.
 - An entry that opens a description paragraph gets its ALL-CAPS title in
   bold: `D '''DER TEICH BETHESDA''' Im Mittelgrund …`,
-  `A<sub>1</sub> '''HIMMELFAHRT CHRISTI''' …`.
+  `A<sub>1</sub> '''HIMMELFAHRT CHRISTI''' …`. `check_headings.py --apply`
+  bolds the caps run after an entry head itself (`TITLE` lines; also after
+  a `{{Entität|A|…}}` head) — check the end of each bold run, and bold by
+  hand what it leaves (a title with a lower-case word inside).
 - Each such entry starts its own paragraph. If two entries were run together
   (`… Bibliothek. D<sub>3</sub> Abluor non Obruor …`), split them.
 - A standalone caps line that introduces a group (`EMBLEME.`, `STUCK`,
@@ -572,7 +587,7 @@ Some early articles print just `Erhaltungszustand:` — bold it, don't extend it
 Each Befund label starts its own paragraph (a blank line between them —
 single line breaks are joined by MediaWiki). Labels run into the previous
 line (`stuckierte Flachdecke Rahmen · Stuckprofil`, `Öl auf Leinwand Maße: …`,
-`… 1,60 × 1,00 Erhaltungszustand und Restaurierungen: Das …`) are split off.
+`… 1,60 × 1,00 Erhaltungszustand und Restaurierungen: Das …`) are split off (`check_headings.py` lists them as `RUNIN` when the article has the label nowhere in bold).
 Do not add a label the article lacks and do not reorder sections.
 Befund lines that are OCR garbage (`T-1 1 F 1 1 1 cemin. Tresno, poryentom
 Mala …`) are rebuilt from Transkribus and checked on a crop.
@@ -585,7 +600,10 @@ plus at least one of the OCR sources: `rn`↔`m`, `l`/`I`/`1`, `ii`→`ü`,
 Chronograms are deliberate mixed case (`P. FeLIXpharMaCopaeVs`) — leave them.
 A chronogram's capitals must add up to the year the book prints with it:
 `chronogram.py --file "$TARGET"` checks every one before a `(= YYYY)`, and
-`chronogram.py "DVLCe LIgnVM …" --year 1779` a single one. A mismatch points
+`chronogram.py "DVLCe LIgnVM …" --year 1779` a single one (`--file` also
+tries the whole run back to the previous `(= YYYY)`, »Chronogramm«, a colon
+or the paragraph start, without field references like `(D<sub>1</sub>)`, so
+chronograms spread over commas, dashes or captions add up). A mismatch points
 to a misread letter (I/l, C/G, V/U) — fix it from the other OCR or a crop; if
 the print itself does not add up, keep it and log `CHECK`.
 
@@ -862,6 +880,9 @@ later runs keep it and never rebuild one.
 - Not marked: researchers cited as references (`Schulten`, `Keim`,
   `Thieme-Becker`, the source of a `Frdl. Mitt.`), names inside signatures and
   »quotations«, depicted saints, persons known only by office (`der Abt`).
+- Artists named only for comparison — their works elsewhere (»wie bei
+  Matthäus Günther in …«, Luca Giordano) — are marked `Person`, not `Maler`;
+  `Maler` is for whoever painted (or designed) this article's paintings.
 - Wrap the name as printed, with forenames, particles and inflection
   (`Emanuel Maximilian Freiherrn von Perfall`, `Johann Baptist Anwanders`),
   not the office before it or the dates after it:
@@ -910,7 +931,13 @@ changes are allowed:
   running header (§3.8); the title of a group of entries
   (`== PAULUSFOLGE ==`, `== GLORREICHER ROSENKRANZ ==`) becomes
   `=== Paulusfolge ===` (§3.4). Decide by the scan or the context.
-- **Leftovers from splitting** (`LEFTOVER`): delete (§3.8).
+- **Leftovers from splitting** (`LEFTOVER`): delete (§3.8). This includes the
+  book's running header / part line `LANDKREIS TRAUNSTEIN · GRASSAU`,
+  `STADT FREISING` — with or without `== ==`, also glued to the start of a
+  text line (remove it and join the text).
+- **Label alone on its line** (`LABELONLY`): join its text onto it by hand
+  when the text below is really that label's content; `--apply` itself only
+  adds the blank line between Befund labels on consecutive lines.
 - **Empty section at the end** (`EMPTY`): its text is usually missing from the
   OCR or sits elsewhere — find it; never delete the heading on a guess.
 - A section title the book prints bold and run-in at the start of a
@@ -968,11 +995,13 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
    it is this article's, `PLACEHOLDER` a pass-1 stand-in like `{{ZITAT|005}}`
    (restore the quotation from Transkribus), `INDENTED` a line with a leading
    space (a preformatted box on the wiki — strip it), `MARKDOWN` pass-1 Markdown (`**bold**`, `- ` bullets,
-   numbered lists — check the numbers against the OCRs), `MODERN` words pass 1 wrote with `ss` where the
+   numbered lists, `*single-star italics*` — check the numbers against the OCRs), `MODERN` words pass 1 wrote with `ss` where the
    OCRs print `ß` (`lässt` for `läßt` — restore, SLIP), `BUILDING-LIST` the
    book's list of a place's buildings at the top (§3.8), `DUPLICATE-TEXT` a
    sentence that stands twice (pass-1 repeat at a page break — keep one,
-   SLIP; a bibliography entry printed twice stays). For a page without
+   SLIP; a bibliography entry printed twice stays), `MASSE-TABLE?` several
+   measurements after `Maße:` but no table (§3.3), `DITTO-DASH` a Literatur
+   line starting with »,« — the ditto dash »–,« was lost, restore it. For a page without
    images (no overview), use `scan_crop.py PAGE --box 0,0,1,1 --out …`.
    Then read the captions
    sheet. For long articles redirect the output to a scratch file and Read it. `find_sources.py --grep` gives the full readings of one spot when
@@ -1019,7 +1048,11 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
    Edits apply in order; if any fails, nothing is written. An `old` that is only
    `@@L97-105@@` stands for those lines of SRC as `prepare.py` numbers them
    (exact, trailing spaces included) — use it in the first edits, before
-   others shift the text. A failed `old` prints the closest article line. The template is
+   others shift the text. `@@L…@@` blocks and text blocks can be mixed in
+   one edits file, and an empty `new` (nothing between `===` and `>>>`)
+   deletes the block. A `WARN … range overshot?` means an `@@L…@@` replacement
+   keeps few words of a long line in its range — a paragraph dropped by a
+   wrong range; check it. A failed `old` prints the closest article line. The template is
    never touched. A stretch of raw, unjoined OCR inside an article (lines
    with `¬`) is replaced as one block; only an article that needs rewriting
    throughout is written out in full.

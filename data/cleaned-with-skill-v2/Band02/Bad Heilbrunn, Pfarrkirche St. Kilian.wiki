@@ -1,0 +1,136 @@
+{{Artikel
+|Band=2
+|Chunk=1
+|Chunkseite=12
+|Originalseitenvon=21
+|Originalseitenbis=24
+|Lemma=Bad Heilbrunn, Pfarrkirche St. Kilian
+|Meta=
+|Typ=Sakral
+|Ort=Bad Heilbrunn
+|davor=Aufhofen, Filialkirche St. Valentin
+|danach=Bad Tölz, Wallfahrtskirche Maria Hilf
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=lgxagwqo}}, Diözese Augsburg; z. Z. der Ausmalung Filialkirche der Klosterpfarrei Benediktbeuern, Klosterherrschaft Benediktbeuern
+
+'''Patrozinium:''' St. Kilian
+
+'''Zum Bauwerk:''' Neubau des {{Entität|Chors|rolle=Raum|id=kki6p5da}} durch Stiftspalier {{Entität|Joseph Hainz von Bichl|rolle=Baumeister|id=ieju579s}} ab 1725 nach Plänen des Benediktbeurer Klosterschreiners {{Entität|Michael Otschmann|rolle=Baumeister|id=zr5pm7q4}}; Stuckdekoration (Joseph Hainz) und Ausmalung 1726; ab 1727 »Erweiterung« wohl des {{Entität|{{Abk|LHs}}|rolle=Raum|id=bnuite2u}} (Meichelbeck, S. 394), Weihe 1742. Die {{Abk|LHs}}-Fresken A, B, C von {{Entität|Josef Schäfer|rolle=Maler|id=kl9ndb2s}} 1882. Ungegliederter Saalbau zu drei Fensterachsen, eingezogener {{Abk|AR}} mit längsovalem Grundriß. 1931 Anbau nach W
+
+'''Auftraggeber:''' Abt {{Entität|Magnus Pachinger|rolle=Auftraggeber|id=d1ygi1lc}} von Benediktbeuern (1707–42); dessen Wappen am Chorbogen mit dem Chronogramm: SVB HIS BIS GRATIOSIS / AVSPICIIS / MAGNI ABBATIS / BENEDICTOBVRANI. (= 1726). Auf einem Stuckband zusätzlich die Jahreszahl 17/26. Das Konventswappen befindet sich gegenüber, westlich im Gewölbe.
+
+'''Autor und Entstehungszeit:''' Für die Ausmalung des Chors ist das Jahr 1726 durch Chronogramm und Jahreszahl beim Abtswappen sowie durch ein weiteres Chronogramm in den Bildunterschriften der Chorfresken gegeben: OMnes (D<sub>1</sub>) – QVI (D<sub>2</sub>) – BIbent (D<sub>3</sub>) – DE FONTIBVS SALVATORIS (D) – Certo (D<sub>4</sub>) – saLVI (D<sub>5</sub>) – FIent (D<sub>6</sub>) (= 1726). Als Autor wird der Laienbruder {{Entität|Lucas Zais|rolle=Maler|id=vff11rno}} von Benediktbeuern (* 1674 Lambach/OO † 1739 Benediktbeuern) vermutet, der mit {{Entität|Marx|rolle=Person|id=pupx6gr5}} und Joseph Hainz, Maurer und Stukkator, etwa ab 1710 für das Kloster als Maler tätig war. Von den stark übermalten Kirchenfresken zeigen die Kartuschbilder im Chor D<sub>1–6</sub> noch am meisten barocke Substanz. Der Puttotypus dieser Bilder ist jenem in der Deckenmalerei von St. Jakob im Walchensee (S. 262–64) sehr ähnlich. Auch die Bildkomposition des Hauptfreskos D im Chor ist mit den Walchenseer Bildern A und B zu vergleichen. Historisch gesehen ist es wahrscheinlich, daß der Abt den malenden Laienbruder seines Konvents mit der Ausmalung der Filialkirchen von Benediktbeuern betraute.
+
+[[File:Band02_chunk001_p011_img006.jpg|thumb|Abtswappen]]
+
+[[File:Band02_chunk001_p011_img101.jpg|thumb|Konventswappen]]
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, B, C, 1–8) Tonne mit Stichkappen; {{Abk|AR}} (D, D<sub>1–6</sub>) angeschnittene längsovale Flachkuppel mit Stichkappen
+
+'''Rahmen:''' A-D Stuckprofil von Akanthus und Rollwerk leicht überschnitten, D<sub>1–6</sub> Stuckkartuschen
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:''' D Höhe 8,80 m; 4,10 × 3,20
+
+'''Erhaltungszustand und Restaurierungen:''' In C findet sich die Signatur Jos. Schäfer 1882. Dem stilistischen Befund nach sind die drei {{Abk|LHs}}-Bilder A-C vollständig erneuert.
+
+Im Kartuschbild 2 ist angegeben Renov. 1936. Die acht {{Abk|LHs}}-Kartuschen sind stark übermalt, von der Ikonographie her zu urteilen, überliefern sie wohl die ursprünglichen barocken Bildthemen. {{Abk|AR}}-Fresko D und die Kartuschen D<sub>1–6</sub> haben augenscheinlich noch barocke Malsubstanz; sie weisen Querrisse auf.
+
+[[File:Band02_chunk001_p011_img007.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Enthauptung des hl. Kilian|id=fxnl9rbf}} '''ENTHAUPTUNG DES HL. KILIAN'''
+
+{{Entität|B|rolle=Deckenbild|titel=Predigt des hl. Kilian|id=b26lmwo5}} '''PREDIGT DES HL. KILIAN'''
+
+{{Entität|C|rolle=Deckenbild|titel=Priesterweihe des hl. Kilian|id=l5u1vb4o}} '''PRIESTERWEIHE DES HL. KILIAN''' (keine Abbildungen)
+
+Das Kiliansthema hebt die drei {{Abk|LHs}}-Fresken von den übrigen Kirchenfresken ab; es bezieht sich auf das Patrozinium der Kirche. Der hl. Kilian wird bei Gicht und Rheuma angerufen. – Es ist fraglich, ob die Bilder des 19. Jh. das barocke Programm überliefern.
+
+{{Entität|D|rolle=Deckenbild|titel=Blut-Christi-Brunnen|bild=Band02_chunk001_p012_img001.jpg|id=i8nagycc}} '''BLUT-CHRISTI-BRUNNEN''' Annähernd rundes, einansichtiges Bildfeld mit Betrachterstandort unter dem Chorbogen. Stark untersichtige und verkürzte Darstellung des Gekreuzigten über einer plastisch modellierten Brunnenschale mit den vier Evangelistensymbolen am Fuß (als Vorbild hat wohl die Brunnendarstellung im Alten Festsaal von Benediktbeuern gedient, vgl. in A4, S. 79). An der östlichen Basis des Bildes die Armen Seelen als Halbfiguren zwischen Flammen und Felsen. Zwei Engel zu Seiten Christi fangen Blut aus den Wunden in Kelchen auf. Aus Öffnungen der Brunnenschale fließt Blut ins Fegfeuer. Blut-Christi-Brunnen- und Fegfeuer-Darstellung nehmen inhaltlich Bezug auf die liturgische Feier des Meßopfers und veranschaulichen die katholische Erlösungstheologie.
+
+[[File:Band02_chunk001_p012_img001.jpg|thumb|D Blut-Christi-Brunnen; D<sub>1–6</sub> Arma Christi]]
+
+{{Entität|D<sub>1–6</sub>|rolle=Deckenbild|titel=Arma Christi|bild=Band02_chunk001_p012_img001.jpg|id=z3on2exu}} '''ARMA CHRISTI''' In den ovalen und kartuschförmigen um D angeordneten Bildfeldern ist jeweils ein Putto am Boden sitzend oder kniend dargestellt, der Leidenswerkzeuge präsentiert.
+
+Eine lateinische Inschrift verbindet und erläutert die meditativen Passionsdarstellungen:
+
+{{Entität|D<sub>1</sub>|rolle=Deckenbild|titel=Hammer, Zange, Laterne, Panzerhandschuh|bild=Band02_chunk001_p012_img001.jpg|id=sq5xvofn}} OMnes – Hammer, Zange, Laterne, Panzerhandschuh
+
+{{Entität|D<sub>2</sub>|rolle=Deckenbild|titel=Geißelsäule und -riemen, Hahn, Geldbeutel|bild=Band02_chunk001_p012_img006.jpg|id=awp4jtgs}} QVI – Geißelsäule und -riemen, Hahn, Geldbeutel
+
+{{Entität|D<sub>3</sub>|rolle=Deckenbild|titel=Essigschwamm am Stab, drei Würfel|bild=Band02_chunk001_p012_img003.jpg|id=ex10ckap}} BIbent – Essigschwamm am Stab, drei Würfel
+
+D DE FONTIBVS SALVATORIS – Blut-Christi-Brunnen
+
+{{Entität|D<sub>4</sub>|rolle=Deckenbild|titel=Lanze, Pickel, Wasserkanne und -schale|bild=Band02_chunk001_p012_img004.jpg|id=wzz55urt}} Certo – Lanze, Pickel, Wasserkanne und -schale
+
+{{Entität|D<sub>5</sub>|rolle=Deckenbild|titel=Kette, Rutenbündel, Schilfrohr, Kelch|bild=Band02_chunk001_p012_img007.jpg|id=z8h6trmq}} saLVI – Kette, Rutenbündel, Schilfrohr, Kelch
+
+{{Entität|D<sub>6</sub>|rolle=Deckenbild|titel=Schweißtuch der Veronika|bild=Band02_chunk001_p012_img005.jpg|id=az4z22lm}} FIent – Schweißtuch der Veronika
+
+Grundlage sind die biblischen Worte Jesu am Jakobsbrunnen, {{Abk|Io}} 4, 13–14: »Omnis qui bibit . . . ex aqua quam ego dabo ei non sitiet in aeternum, sed aqua . . . fiet in eo fons aquae salientis in vitam aeternam«, und eines Dankliedes, {{Abk|Is}} 12, 3: »Haurietis aquas in gaudio de fontibus salvatoris«. Das Kernstück der Inschrift bei der Hauptdarstellung D ist zugleich Benennung des Bildgegenstandes.
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk001_p012_img002.jpg|D<sub>1</sub>; D<sub>1–6</sub> Arma Christi
+File:Band02_chunk001_p012_img006.jpg|D<sub>2</sub>
+File:Band02_chunk001_p012_img003.jpg|D<sub>3</sub>
+File:Band02_chunk001_p012_img004.jpg|D<sub>4</sub>
+File:Band02_chunk001_p012_img007.jpg|D<sub>5</sub>
+File:Band02_chunk001_p012_img005.jpg|D<sub>6</sub>
+</gallery>
+
+1–8 '''BRUNNENZYKLUS''' In den ebenfalls ovalen oder kartuschförmigen Bildfeldern an den Zwickeln der {{Abk|LHs}}-Tonne wird das Christus-Brunnen-Thema von D durch sechs biblisch-historische und zwei symbolische Szenen weiter ausgeführt. Lateinische Überschriften benennen jeweils den Brunnen, die Quelle oder den Badeteich. Die Unterschriften bezeichnen die Wirkungen des Wassers und zwar in exegetischer Weise auf Christus den Erlöser bezogen. Das Quellwasser, alttestamentarisches Symbol des Lebens, das Gott gibt, ist als typologisches Bild Christi genommen. Bad Heilbrunn mit der Jodquelle, bei der die Kranken die Gesundheit des Körpers wiederzugewinnen suchen, wird im Bildprogramm religiös gedeutet als der »Heilsbrunnen«, bei dem der Mensch Heil für Körper, Geist und Seele gewinnt.
+
+{{Entität|1|rolle=Deckenbild|titel=Fons Iacob|bild=Band02_chunk001_p013_img001.jpg|id=vpfcv3r4}} FONS / IACOB / Joa. 4. (= {{Abk|Io}} 4, 6) – ILLVMINAT. – Jesus spricht zu der Samariterin am Jakobsbrunnen.
+
+{{Entität|2|rolle=Deckenbild|titel=Fons aquae vivae|bild=Band02_chunk001_p013_img002.jpg|id=xseduclt}} FONS / AQVAE VIVAE / Cant. 4. (= {{Abk|Cant}} 4, 12: »hortus conclusus, fons signatus« und 4, 15: »fons hortorum, puteus aquarum viventium«) – VIVIFICAT. – Ein turmartiges Brunnenhaus. Die Wasserstrahlen benetzen Blumenbeete und -wiesen, Kornfeld und Zypressen.
+
+{{Entität|3|rolle=Deckenbild|titel=Fons Agar|bild=Band02_chunk001_p013_img003.jpg|id=clrujsa9}} FONS/AGAR. Gen. 21. 19 – REFOCILLAT. – Der Engel zeigt Hagar und Ismael in der Wüste den Brunnen.
+
+{{Entität|4|rolle=Deckenbild|titel=Fons Aethiopiae|bild=Band02_chunk001_p013_img004.jpg|id=h1t5b3bc}} FONS / AETHIOPIAE / ACT. 8 (= Act, 8, 38) – MVNDAT. – Philippus tauft den Eunuch aus Äthiopien an einer Quelle. Zwei Äthiopier halten das Obergewand des Täuflings. Im Hintergrund Kutsche und Pferd.
+
+{{Entität|5|rolle=Deckenbild|titel=Piscina probatica|bild=Band02_chunk001_p013_img005.jpg|id=li76k5z3}} PISCINA / PROBATICA / Joh. 5. 3 – SANAT. – Ein Engel schwebt zu dem Badeteich von Bethesda herab, um den Kranke geschart sind.
+
+{{Entität|6|rolle=Deckenbild|titel=Fons Elisaei|bild=Band02_chunk001_p013_img006.jpg|id=rbo2rx9p}} FONS / ELISAEI / II. Reg. 2. 21 (= {{Abk|4 Reg}} 2, 21: ». . . egressus ad fontem aquarum misit in illum sal, et ait: Haec dicit Dominus: Sanavi aquas has, et non erit ultra in eis mors, neque sterilitas.«) – FRVCTIFICAT – Elisäus reinigt und macht das Wasser eines Brunnens in Jericho gesund. Neben dem Propheten eine Mutter mit zwei Kindern, dahinter Haustiere.
+
+{{Entität|7|rolle=Deckenbild|titel=Fons aquae perennis|bild=Band02_chunk001_p013_img007.jpg|id=tktk0wnj}} FONS / AQUAE / PERENNIS (Die Überschrift entspricht inhaltlich {{Abk|Is}} 58, 11: »Et eris quasi hortus irriguus, et sicut fons aquarum cuius non deficient aquae.«) – PERENNAT. – In der Mitte erhebt sich ein turmartiger Tempelbau, umschlossen von einer Mauer mit Zinnen. Im Hintergrund links ein Springbrunnen, dessen Wasser den Tempelhof durchquert und sich durch eine Maueröffnung in einen Graben im Vordergrund ergießt.
+
+{{Entität|8|rolle=Deckenbild|titel=Fons iudicii|bild=Band02_chunk001_p013_img008.jpg|id=r4lclsvy}} FONS / IVDICII / Gen. 14. (= {{Abk|Gen}} 14, 7: »Reversique sunt, et venerunt ad fontem Misphat, ipsa est Cades . . .«) – RECREAT. – Vor dem Zeltlager eines Heeres zwei Könige und ein Feldherr an einem Brunnen. Die Darstellung illustriert vom Bericht des Feldzugs der »vier großen Könige« in Genesis 14 den Aufenthalt bei der »Gerichtsquelle« (Übersetzung der {{Abk|Jerusalemer Bibel}}).
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk001_p013_img001.jpg|1; 1–8 Brunnen-Zyklus
+File:Band02_chunk001_p013_img002.jpg|2
+File:Band02_chunk001_p013_img003.jpg|3
+File:Band02_chunk001_p013_img004.jpg|4
+File:Band02_chunk001_p013_img005.jpg|5
+File:Band02_chunk001_p013_img006.jpg|6
+File:Band02_chunk001_p013_img007.jpg|7
+File:Band02_chunk001_p013_img008.jpg|8
+</gallery>
+
+== Quellen und Literatur ==
+
+* Meichelbeck, Carolus, Chronicon Benedictoburanum, München 1751, S. 394.
+
+* KDB I OB (1), S. 666.
+
+* Hartig, Michael, Die Oberbayerischen Stifte, Bd 1, München 1935, S. 17.
+
+* Mindera, Karl, Benediktbeuern. Das Handwerk im Dienst der Kunst auf dem Boden der Grundherrschaft Benediktbeuern, München 1939, S. 53 f.
+
+* –, Die Kirche am Heilbrunnen, in: Bayerland 61, 1959, S. 92–101.
+
+* –, Bad Heilbrunn (= KKF, Nr. 781), München 1963.
+
+* –, Benediktbeuern (= GKF, Nr. 23), München <sup>3</sup>1970, S. 41.

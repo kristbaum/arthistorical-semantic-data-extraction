@@ -1,0 +1,104 @@
+{{Artikel
+|Band=1
+|Chunk=12
+|Chunkseite=22
+|Originalseitenvon=590
+|Originalseitenbis=594
+|Lemma=Wessobrunn, Pfarrkirche St. Johann Baptist
+|Meta=
+|Typ=Sakral
+|Ort=Wessobrunn
+|davor=Wessobrunn, ehem. Benediktinerabtei Klostergebäude, Gang
+|danach=Wessobrunn, Kreuzbergkapelle Hl. Kreuz
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=ov9c7wst}}, Diözese Augsburg; z. Z. der Ausmalung Klosterpfarrei
+
+'''Patrozinium:''' St. Johann Baptist
+
+'''Zum Bauwerk:''' Neubau 1757–59 wohl durch {{Entität|Franz Xaver Schmuzer|rolle=Baumeister|id=r6eg5hyr}} d. J. – Weiter {{Entität|Saal|rolle=Raum|id=sin6act2}} zu vier Jochen, Doppelpilastergliederung; im W Doppelempore; eingezogener {{Entität|{{Abk|AR}}|rolle=Raum|id=p1ryuo6s}} zu zwei Jochen, halbrunder Schluß
+
+'''Auftraggeber:''' Abt {{Entität|Beda Schallhammer|rolle=Auftraggeber|id=my945pm1}} von Wessobrunn (1743–60), dessen Wappen sich mit dem Klosterwappen am Chorbogen befindet
+
+'''Autor und Entstehungszeit:''' Mehrere Signaturen: Im O von Fresko A (auf dem Hundehalsband): Baa. Im NO von A (auf dem Brückengiebel): 1759. In B (auf dem Stein unter dem Fuß des hl. Johannes): J. Baader pinxit 1758. Die Deckenbilder wurden also von {{Entität|Johann Baptist Baader|rolle=Maler|id=hggxerty}} 1758–59 gemalt.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A und B Flachtonne mit Stichkappen
+
+'''Rahmen:''' A und B Stuckprofilrahmen, an manchen Stellen von Rocailleornamenten überspielt; A<sub>1–6</sub> und B<sub>1–4</sub> Rocaillekartuschen
+
+'''Technik:''' Fresko; A, B und B<sub>1–4</sub> polychrom; A<sub>1–6</sub> annähernd monochrom graugrün bis braungrau
+
+'''Maße:''' A Höhe 11,00 m; 17,20 × 9,30
+
+B Höhe 10,70 m; 7,50 × 5,40
+
+'''Erhaltungszustand und Restaurierungen:''' 1849, 1901 und 1953 Restaurierungen. Die Fresken sind leicht verschmutzt; die Farben haben etwas ihre ursprüngliche Klarheit eingebüßt.
+
+[[File:Band01_chunk012_p021_img001.jpg|thumb]]
+
+== Beschreibung ==
+
+{{Entität|A|rolle=Deckenbild|titel=Leben des hl. Johannes des Täufers|bild=Band01_chunk012_p021_img002.jpg|id=tfvgcv0e}} '''LEBEN DES HL. JOHANNES DES TÄUFERS''' Der Bildaufbau des langgestreckten Deckengemäldes ist panoramaartig, in annähernd zentraler Untersichtsperspektive konzipiert. Der Standort des Betrachters befindet sich unterhalb der Mitte des Freskofeldes, ein wenig gegen W hin versetzt. Das Panorama ist im W von einer Architekturkulisse, im O von einer Landschaftsszenerie gebildet. Die Architekturkulisse ist in der Art Pozzos durch mächtige, säulenbesetzte Pfeiler gebildet, zwischen denen sich drei nischenartige Räume öffnen. Diese Räume sind in starker Untersicht gegeben: ihr Boden ist entweder gar nicht oder als Rampe, scheinbar über den Bildrand ragend, von unten sichtbar. Den oberen Abschluß der schweren, wuchtigen Architektur bildet eine Balustrade mit Ziervasen. Darüber öffnet sich in lichten Wolken der Himmel, in dem musizierende Engel erscheinen.
+
+In den Nischenräumen spielen sich Szenen aus der Johannesgeschichte ab. Man blickt durch die westliche Bogenöffnung in einen großartigen Kuppelraum, in dem Herodes auf einem über Stufen erhöhten Thron sitzt. Vor ihm tritt der Täufer, während Soldaten und, am Thron stehend, Herodias und Salome die Szene beobachten. Die beiden anderen Nischenräume, ähnlich aufgebaut, sind in ihrem Charakter anders. Durch Rustizierung der Säulen und Vergitterung der Kuppellaterne sind sie als Gefängnisräume bezeichnet. Im NW sieht man Johannes im Kerker; durch ein seitliches, vergittertes Fenster spricht er mit zwei Jüngern und weist dabei auf seinen Kreuzstab. Im SW sieht man – ganz im Bildvordergrund wiedergegeben – den Leichnam des Heiligen. Salome nimmt das Haupt des Johannes vom Henker in Empfang.
+
+Ornamentale Architekturstücke bilden etwa in der Mitte der Freskolängsseiten den Übergang zur landschaftlichen Szenerie an der W-Seite. Diese Landschaft ist aus hohen, steil aufgetürmten Felsen, aus Fluß, Wasserfall und Bäumen gebildet und wird im N von hohen Brückenbögen, einem zinnenbewehrten Turm und einer Mauer begrenzt. Neben den handelnden Personen beleben zahlreiche Staffagefiguren diese theatralische Naturbühne.
+
+Christus kniet im Zentrum auf einer steilen Erhebung; Johannes, neben ihm unter einem Baum stehend, gießt aus einer Muschel Wasser über sein Haupt. Zwei Engel tragen den Mantel Christi.
+
+Über Christus öffnet sich – in einem lichten Wolkenwirbel – der Himmel und der Hl. Geist erscheint. Etwa im Zentrum des Bildes, vor einer zweiten Himmelsöffnung schwebt Gottvater, von Engeln und Wolken getragen; um diese Gruppe schlingt sich ein Schriftband mit den Worten: HIC EST FILIUS MEUS DILEC(TUS) IN QUO MIHI BENE COMPLACUI. ({{Abk|Mt}} 3,17)
+
+Durch die zwei Himmelsöffnungen, die fast wie die beiden Brennpunkte einer Ellipse wirken, wird das zentralperspektivische System durchbrochen und die Zwei-Ansichtigkeit betont. Dabei bezieht sich die Himmelsöffnung über der Architektur zwar formal auf diese, bildlich aber auf die Taufszene im Osten und bildet mit ihr eine inhaltliche Einheit durch den Bezug Christus – Hl. Geist – Gottvater. Farblich ist das Bild bestimmt von den schweren Farbtönen Braunrot, Rotgrau und Ocker in der architektonischen und landschaftlichen Szenerie, die etwa zwei Drittel der Bildfläche einnimmt. Der Himmel mit seinen Gestalten kontrastiert dazu in lichten Farben – Blau, Gelbocker und Hellrot.
+
+[[File:Band01_chunk012_p021_img002.jpg|thumb|A Leben des hl. Johannes des Täufers]]
+
+{{Entität|A<sub>1–6</sub>|rolle=Deckenbild|titel=Embleme|id=x7azfy3d}} '''EMBLEME''' In den an das Hauptfresko angrenzenden Gewölbezwickeln sind sechs Embleme dargestellt. Die Farbigkeit ist der Monochromie angenähert, aber in den kühlen Grün-Grau- und Brauntönen sehr fein nuanciert.
+
+<gallery mode="packed" heights="160">
+File:Band01_chunk012_p022_img002.jpg|A<sub>1</sub>
+File:Band01_chunk012_p022_img003.jpg|A<sub>2</sub>
+File:Band01_chunk012_p022_img004.jpg|A<sub>3</sub>
+File:Band01_chunk012_p022_img005.jpg|A<sub>4</sub>
+File:Band01_chunk012_p022_img006.jpg|A<sub>5</sub>
+File:Band01_chunk012_p022_img007.jpg|A<sub>6</sub>
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Die apokalyptische Vision des hl. Johannes des Evangelisten|bild=Band01_chunk012_p022_img001.jpg|id=sre72c6d}} '''DIE APOKALYPTISCHE VISION DES HL. JOHANNES''' Einansichtige Szene mit geringen Verkürzungen und Untersichten, Standort des Betrachters ungefähr unterhalb des westlichen Bildrandes. – Den irdischen Schauplatz bildet eine öde Landzunge, mit Schilfgras, verkrüppelten Bäumen und Büschen bewachsen, an die die Wellen des Meeres branden. In der Ferne wird ein Schiff sichtbar. Auf dem schmalen Landstück sitzt der Evangelist, den Adler zur Rechten, und blickt in ekstatischer Gebärde zum Himmel. Dort erscheinen in ansteigenden Wolkenbänken und Wirbeln die Gestalten seiner Vision: hoch oben das Dreifaltigkeitssymbol, zu dem ein Engel das Kind emporträgt. Darunter auf einer Mondsichel das Apokalyptische Weib; es zeigt mit der Rechten nach unten, wo Michael mit Schild und Flammenbündel den vielköpfigen Drachen in die Tiefe stößt.
+
+Die Bildkomposition wird durch eine parallel zur Bildfläche verlaufende Spirale bestimmt. Der Farbkontrast von Blau und Blauweißtönen gegen Rot, Braun und Ocker beherrscht den himmlischen Schauplatz. In der braunocker-tonig gehaltenen irdischen Szenerie sind ein düsteres Violett und ein fahles Grün – in den Gewändern des Johannes – kombiniert.
+
+[[File:Band01_chunk012_p022_img001.jpg|thumb|B Die apokalyptische Vision des hl. Johannes des Evangelisten; B<sub>1–4</sub> Kirchenväter]]
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Kirchenväter|bild=Band01_chunk012_p022_img001.jpg|id=x0tnbivb}} '''KIRCHENVÄTER''' In den östlichen vier das Bild umgebenden Gewölbezwickeln sind die lateinischen Kirchenväter dargestellt: {{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Gregor der Große|bild=Band01_chunk012_p022_img001.jpg|id=vb2cq300}} Gregor der Große mit der Taube; {{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Augustinus|bild=Band01_chunk012_p022_img001.jpg|id=eceofaap}} Augustinus mit dem brennenden Herzen, Inschrift: VERITAS; {{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Ambrosius|bild=Band01_chunk012_p022_img001.jpg|id=spkfoz2l}} Ambrosius mit Mitra, Stab und Buch und {{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Hieronymus|bild=Band01_chunk012_p022_img001.jpg|id=rl93frfv}} Hieronymus als nackter Büßer mit Totenkopf.
+
+== Ikonographie: ==
+
+Während sich die Fresken des Langhauses auf den Patron der Kirche, den hl. Johannes den Täufer, beziehen, stellt das Altarraumfresko eine Szene aus dem Leben Johannes des Evangelisten dar. Die beiden Johannes werden oft zusammen dargestellt, auch wenn nur einer von ihnen das Patronat der Kirche innehat.
+
+A '''LEBEN DES HL. JOHANNES DES TÄUFERS''' Der chronologische Ablauf geht von Osten – die Taufe Christi ({{Abk|Mt}} 3,13–17) über Süden – Einkerkerung ({{Abk|Mt}} 11,2–6 und 14,3) nach Westen – Anschuldigung der Herodias und des Herodes ({{Abk|Mt}} 14,3–4) und endlich zur Enthauptung im Nordwesten ({{Abk|Mt}} 14,10–11): eine Szenenfolge ohne ikonographische Besonderheiten.
+
+A<sub>1–6</sub> Die Embleme der Kartuschen A<sub>1–6</sub> beziehen sich exegetisch auf Johannes den Täufer, den Vorläufer, Verkünder und Täufer Jesu. Die Lemmata sind meist direkte Aussagen über Johannes aus der Bibel.
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Non surrexit major|bild=Band01_chunk012_p022_img002.jpg|id=kh8ky6q7}} Non surrexit major. – Ein Turm mit spiralförmig sich nach oben verjüngendem Aufbau ragt hoch über die Wolkendecke hinaus. Das Bild illustriert die Worte Jesu »Amen dico vobis, non surrexit inter natos mulierum maior Ioanne Baptista . . . « ({{Abk|Mt}} 11,11).
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Vox clamantis in deserto|bild=Band01_chunk012_p022_img003.jpg|id=vuqvh3nw}} Vox clamantis in deserto. – Flußlandschaft mit baumbestandenen Ufern. Im Himmel eine Trompete mit den Worten: Parate Viam / DOMINI. Dieses Bild gibt eine vordergründige Anspielung auf das Wirken des hl. Johannes als Prediger in der Wüste. Die Inschriften sind Bibelzitate ({{Abk|Mt}} 3,3 u. {{Abk|Par.}} nach {{Abk|Is}} 40,3).
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Agnoscit Praesentem|bild=Band01_chunk012_p022_img004.jpg|id=xtkm5zgu}} Agnoscit Praesentem. – In einer weiten, stimmungsvollen Ruinenlandschaft liegt ein Kompaß, dessen Zeiger auf den Nordstern weist. Ähnlich {{Abk|Picinelli}} ({{Abk|Lib.}} 1, Nr. 362 s. v. Venus, hoc est Lucifer, seu Diana): Sonne mit Morgenstern, »Dianae sidus, solem vicinum praeveniens, epigraphen tenet: PRAESENTEM NUNCIAT. Pronum est, in hoc ectypo S. Joannem Baptistam dignoscere; de quo S. Maximus: Hic enim, inquit, solus est prophetarum, qui Dominum nostrum Jesum Christum, quem alii in longa tempora futurum praescierunt, propriis oculis videre meruit.« Dieses Bild bezieht sich auf Johannes in seiner Eigenschaft als Vorläufer und Verkünder Jesu.
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Quantus erit cognoscitur|bild=Band01_chunk012_p022_img005.jpg|id=ddllvpcs}} Quantus erit cognoscitur. – Drei kleinere Pyramiden-Obeliske um einen größeren in einer Wüstenlandschaft mit Palmen.
+
+Ein ähnliches Emblem ist bei {{Abk|Boschius}} beschrieben (Classis 1, Nr. 28): drei Pyramiden mit dem gleichen Lemma und der Erklärung »Mensura Nili in Pyramidibus, e cuius altitudine fertilitatem anni metiuntur Aegyptij«. Es bezieht sich auf die Taufe Christi durch Johannes, bei der die Größe Christi sichtbar wurde.
+
+{{Entität|A<sub>5</sub>|rolle=Deckenbild|titel=Non manducans neque bibens|bild=Band01_chunk012_p022_img006.jpg|id=vtkicsf5}} Non manducans neque bibens ({{Abk|Mt}} 11,18). – Über einer öden Landschaft fliegt ein seltsam gebildeter Vogel. Es handelt sich um den Paradiesvogel, den {{Abk|Picinelli}} ({{Abk|Lib.}} 4, Nr. 483, s. v. monocodiata beschreibt: »Haec volucris... alis destituta, volat; et pedibus orba, graditur. Carnem pene nullam habet, totoque corpore oblonga cauda plumea tegitur. Natales quidem suos e terra trahit; verum eam, quasi designata, nunquam contingit. Denique, quod maxime mireris, crescit, vivit et generat, nec tamen comedit vel bibit unquam. Unde D. Aresius Monocodiatae Emblemate S. Joannem Baptistam, Eremi incolam, depinxit; subjuncto D. Matthaei lemmate. NON MANDUCANS NEQUE BIBENS.« – Das gleiche Emblem bei {{Abk|Boschius}}, Classis 1, Nr. 769, bezieht sich ebenfalls auf Johannes den Täufer in der Wüste.
+
+{{Entität|A<sub>6</sub>|rolle=Deckenbild|titel=Praecedet|bild=Band01_chunk012_p022_img007.jpg|id=oktwmd11}} Praecedet (anknüpfend an {{Abk|Lc}} 1,17). – Die Sonne geht über einer lieblichen Landschaft auf; am Himmel steht der Morgenstern. – {{Abk|Picinelli}} ({{Abk|Lib.}} 1, Nr. 50, s. v. aurora) bezieht das Bild der Morgenröte auf die Geburt Johannes des Täufers, des Vorläufers Jesu: »PRAEVIA SOLIS«. Ähnlich bei {{Abk|Boschius}} (Classis 1, Nr. 765): Morgenstern und aufgehende Sonne »PRAESENTUM NUNTIAT«.
+
+B '''DIE APOKALYPTISCHE VISION DES HL. JOHANNES''' Die Vision des Evangelisten ({{Abk|Apoc}} 12,1–18) ist der späteren Tradition gemäß auf die Insel Patmos verlegt. Dem biblischen Text folgend ist das apokalyptische Weib geflügelt, mit den Gestirnen des Himmels wiedergegeben. Der Engel trägt den Knaben zu Gott empor. Das apokalyptische Weib ist im Typus der Immaculata gezeigt, als solche zertritt es der Schlange des Paradieses den Kopf ({{Abk|Gen}} 3,15). Michael stürzt den siebenköpfigen, gekrönten Drachen Satan. Anstelle des siebenten Tierkopfes und Schlangenhalses ist hier ein menschlicher Oberkörper wiedergegeben. Von diesem gehen Schlangen und Fledermäuse aus. Es ist eine Vermischung der traditionellen Bildtypen Satans. Vielleicht soll aber der Menschenkörper mit Schlangen und Fledermäusen speziell auf die Häresie, auf die gegen die katholische Mariologie gerichteten häretischen Angriffe hinweisen.
+
+Literatur siehe S. 599

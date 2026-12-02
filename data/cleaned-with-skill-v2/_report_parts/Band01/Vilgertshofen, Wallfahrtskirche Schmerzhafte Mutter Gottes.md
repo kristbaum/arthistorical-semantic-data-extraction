@@ -1,0 +1,35 @@
+## Band01 / Vilgertshofen, Wallfahrtskirche Schmerzhafte Mutter Gottes
+<!-- started: 2026-12-02T16:31:48+01:00 -->
+- LAYOUT p003: Autor paragraph split before »von Coelestin Leutner« rejoined; floor plan p003 img001 moved from the end of Autor und Entstehungszeit to the end of Befund.
+- OCR p003/p004: »Klosterkonvent, 1693,« comma, »Maria-Himmelfahrt-Gemälde«, »Zimmermann, Aulae«, »Wessofontanus ... Haec« (Transkribus, scan); stray »« « after »picturam« inside the Rudia quotation removed.
+- SLIP p004: Technik »zum größten Teil« → »zum großen Teil« (both OCRs).
+- SCAN p004: Maße D »3,50 × 9,20« → »3,50 × 2,20« (Transkribus, scan); Maße turned into a table.
+- SCAN p004: »hodie dum« → »hodiedum«; lost »sind.« at the end of Erhaltungszustand und Restaurierungen restored (»… erneuert worden sind.«).
+- CAPTION p004 img001: »A Fürbitte Marien« → »A Fürbitte Mariens«.
+- CAPTION p004 img002–006: no caption → A<sub>1</sub> Heimsuchung … A<sub>5</sub> Krönung Mariens (printed legend beside the photos; strips show only the identifiers); stray »A<sub>4</sub>« line removed.
+- GALLERY A<sub>1–5</sub>
+- SCAN p004: Bildabfolge identifiers »B<sub>e</sub>« → B<sub>c</sub> and »B<sub>i</sub>« → B<sub>1</sub>; entries of A, B, C, D, E groups made separate paragraphs.
+- CAPTION p005 img001: no caption → »B<sub>b</sub> Eherne Schlange; B<sub>c</sub> Dornenkrönung; B<sub>d</sub> Opferung Isaaks; W<sub>1</sub> Kreuzannagelung; W<sub>2</sub> Kreuzaufrichtung« (one crop holding five pictures, legend printed beside); placed after B<sub>b</sub>.
+- CAPTION p005 img002–005: no caption → B<sub>1</sub> Flucht nach Ägypten, B<sub>2</sub> Abschied Jesu von Maria, B<sub>3</sub> Fall unter dem Kreuz, B<sub>4</sub> Darstellung im Tempel.
+- GALLERY B<sub>1–4</sub>
+- CAPTION p005 img005/img006: »C Pieta« sat on img005 (B<sub>4</sub>) — moved to img006, the Pieta, placed after the C entry.
+- LAYOUT p005: seven caption lines read into the text as Markdown bold (»**B1 Flucht nach Ägypten**« … »**W2 Kreuzaufrichtung**«) removed; »Ant... [image] litz« rejoined to »Antlitz«; »**nahen**« unbolded.
+- SLIP p005: »Der flach nach vorne abfallende Erdboden« → »Den flach nach vorne abfallenden Erdboden«; »herabhängende, durchbohrte« comma restored (Transkribus, scan).
+- CAPTION p006 img001–003, 005, 006: no caption → C<sub>1</sub> Vertreibung aus dem Paradies, C<sub>2</sub> Sintflut, C<sub>3</sub> Durchzug durch das Rote Meer, C<sub>5</sub> Sodom, C<sub>6</sub> Achan?
+- ADDED p006 img102: »C<sub>4</sub> Gefesselter König« — cut from the scan (no crop existed), in the C gallery.
+- GALLERY C<sub>1–6</sub>
+- BADCROP p006 img004: sub-crop of img003 (C<sub>3</sub>) — kept without caption after the C gallery; can be removed.
+- OCR p006: »Agypter« → »Ägypter«; »Fliehenden« final period; »Familie Achans –« + lost »hin.« restored (SCAN p006).
+- RESTORED p006: entry head »ED<sub>1</sub> MARIÄ VERKÜNDIGUNG (Lc 1,26 ff.) Maria,« dropped by Surya before »an einem Pult sitzend« — from Transkribus, checked on the scan.
+- CAPTION p006 img004/img009: »ED3 Anbetung der Könige« sat on img004 (sub-crop of C<sub>3</sub>) — moved to img009.
+- CAPTION p006 img010: »ED<sub>I</sub> Assunta« sat on img010, which is ED<sub>4</sub> — now »ED<sub>4</sub> Ruhe auf der Flucht«; img007, 008, 011, 012 captioned ED<sub>1</sub>, ED<sub>2</sub>, ED<sub>5</sub>, ED<sub>6</sub> from the sheet.
+- GALLERY ED<sub>1–6</sub>
+- ADDED p006 img101: »ED<sub>I</sub> Assunta« — cut from the scan (R6), placed after the ED<sub>I</sub> entry.
+- LAYOUT p006: OCR garbage »ED. DIHLE ALLE DED ET TAGE«, »[BREEK NEW MANAGES _«, »22 Strengesprach des m. Stephanas (1200 5,5 10)« removed; E paragraph printed twice (pass-1 repeat at page break) kept once, »Im / Trennungsbogen« rejoined.
+- OCR p006: »19./20. Th.« → »19./20. Jh.« (2×, Transkribus); »(Act 6,12 ff.« closing parenthesis, »(Act 6 8–1)« → »(Act 6,8–10)« (Transkribus, scan); »Möchel« → »Mochel« (both OCRs).
+- CAPTION p007 img001: »D<sub>3</sub> Errettungsszene« → »D Hl. Ulrich mit D<sub>1</sub> Kommunionausteilung; D<sub>2</sub> Meßwunder; D<sub>3</sub> Errettungsszene«, moved after D<sub>3</sub>.
+- CAPTION p007 img002: »E2 Streitgespräch …« → »E Hl. Stephanus mit E<sub>1</sub> Stephanus vor dem Hohen Rat; E<sub>2</sub> Streitgespräch des hl. Stephanus«, moved from the end of Ergänzungen to after E<sub>2</sub>.
+- LAYOUT p006/p007: Ergänzungen list »= B4 und ED6 [7 images] Flucht nach Ägypten …« rejoined; paragraph »Die beiden beispielhaft genannten Figuren …« moved before »Die jetzigen Bildfolgen …« (printed order, Transkribus, overview); »heils¬geschichtlicher«, »Him¬mel« joined; duplicated tail (»mel; Engel eilen …«, »Das Pietabild …«, »Das Fresko ist …«, debris »Fo Straitmonnial I 11 C. 1«) removed.
+- OCR p007: Literatur — »Prove Augeburg Rd 1 C 272« → separate entry »Braun-Augsburg, Bd 1, S. 373.«; »1740; Bay HStA«, »Wessobrunn ..., in:«, »Zimmermanns, ungedruckte«, »Neu, Wilhelm, Unbekannte«, »1966, S. 620–23.« (Transkribus, scan).
+- ENTITY: B (keine Abbildung) and ED<sub>I</sub> marked by hand (finalize.py does not mark the Roman subscript ED<sub>I</sub>); group heads A<sub>1–5</sub>, C<sub>1–6</sub>, ED<sub>1–6</sub> and B<sub>a</sub> set titel=-; Coelestin Leutner (chronicler of the Rudia fundamenta) marked as Person.
+<!-- done: 2026-12-02T16:37:24+01:00 -->

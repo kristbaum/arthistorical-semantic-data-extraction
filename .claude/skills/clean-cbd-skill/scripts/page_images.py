@@ -294,12 +294,34 @@ def caption_hints(scan: Image.Image, boxes: dict[str, tuple], caps: dict[str, st
       plan or a neighbour's caption)."""
     out = []
     # every identifier a caption of the article names (»B …; B<sub>1–2</sub> …« too)
+    # (a list caption »D<sub>1</sub>; D<sub>2</sub>« names both)
     have = [_ident_key(i) for c in all_caps for i in re.findall(
-        r"(?:^|;\s*|\s(?:und|mit)\s+)([A-Z]{1,2}(?:<sub>[^<]*</sub>)?|[a-h])(?=\s|$)", c)]
+        r"(?:^|;\s*|\s(?:und|mit)\s+)([A-Z]{1,2}(?:<sub>[^<]*</sub>)?|[a-m])(?=[\s;,]|$)", c)]
     text = re.sub(r"\[\[[^\]]*\]\]", " ", body)
     words = {w.casefold() for w in re.findall(r"\w{4,}", text)}
+    # the body as plain words, to drop Transkribus lines that are body text
+    # (an entry's first line »A DREIFALTIGKEITSGLORIE In der Mitte tragen«,
+    # a Befund line »AR Flachtonne«) rather than a printed caption
+    plain = re.sub(r"\{\{[^{}|]*\|(?:1=)?([^{}|]*)[^{}]*\}\}", r"\1", text)
+    plain = re.sub(r"\{\{[^{}|]*\|(?:1=)?([^{}|]*)[^{}]*\}\}", r"\1", plain)
+    norm = lambda s: " ".join(re.findall(r"\w+", re.sub(r"</?sub>|'''", "", s))).casefold()  # noqa: E731
+    plain_norm = norm(plain)
+    fields = {f for f in re.findall(r"(?<![\w'])([A-Z]{1,2})<sub>", body)} | set(
+        re.findall(r"(?m)^(?:\{\{Entität\|)?([A-Z]{1,2})(?:\||\s+''')", body))
     for pat, line in printed:
         if any(re.fullmatch(pat, h) for h in have):
+            continue
+        ident = line.split(None, 1)[0]
+        # exactly two capitals (»AR«, »KL«, »ET«) — not »AI-4« (A1–4) or »BBI«
+        letters = re.fullmatch(r"([A-Z]{2})\.?", ident)
+        # body text: a line that stops mid-sentence (last word lower case,
+        # »… in kleinen seitlichen«, »… befinden sich«) or names »(keine
+        # Abbildung)«; or a two-letter head that is no field of the article
+        # (»AR Flachtonne«, Latin »ET MEMOR«). A real caption ends in a noun
+        # (»B<sub>4</sub> Der hl. Leonhard befreit einen Gefangenen«) and stays.
+        last = re.sub(r"\W+$", "", line.split()[-1])
+        if ((norm(line) in plain_norm and (last[:1].islower() or "keine Abbildung" in line))
+                or (letters and letters.group(1) not in fields)):
             continue
         r = re.fullmatch(r"(.+?)(\d+)-(\d+)", pat.replace("\\", ""))
         if r and all(any(re.fullmatch(re.escape(r[1]) + str(i), h) for h in have)
@@ -347,11 +369,25 @@ def _page_crops(chunk: str, stem: str, have: set[str]) -> list[str]:
     return sorted(names - have)
 
 
+def _shown(path: Path) -> str:
+    try:
+        return str(path.relative_to(REPO_ROOT))
+    except ValueError:
+        return str(path)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("article", type=Path)
     parser.add_argument("--refresh", action="store_true", help="re-download images")
+    parser.add_argument("--target", type=Path, help="cleaned tree: crops its articles "
+                        "embed (restored by another cleaner) are not UNUSED-CROP")
+    parser.add_argument("--out", type=Path, help="write the captions sheets and overviews here "
+                        "(parallel runs: the shared cache dir is overwritten by other agents)")
     args = parser.parse_args()
+    global OUT_DIR
+    if args.out:
+        OUT_DIR = args.out.resolve()
 
     _tpl, fields, body = parse_article_file(args.article.read_text(encoding="utf-8"))
     captions = {m.group(1).strip(): m.group(2).split("|")[-1].strip()
@@ -368,7 +404,9 @@ def main() -> None:
     try:
         file_re = re.compile(r"(?:\[\[|^)(?:File|Datei):([^|\]\n]+)", re.M)
         used = set()
-        for other in args.article.parent.glob("*.wiki"):
+        roots = [args.article.parent] + (
+            [args.target / args.article.parent.name] if args.target else [])
+        for other in (q for r in roots for q in r.glob("*.wiki")):
             used |= {f.strip() for f in file_re.findall(other.read_text(encoding="utf-8"))}
         for cdir, stem, _p in find_pages(args.article.parent.name, int(fields["Chunk"]),
                                          int(fields["Originalseitenvon"]),
@@ -387,8 +425,9 @@ def main() -> None:
     chunk = int(fields["Chunk"])
     von = int(fields["Originalseitenvon"])
     bis = int(fields.get("Originalseitenbis") or von)
-    scans = {(c.name, stem): source_paths(c, stem)["scan"]
-             for c, stem, _ in find_pages(band, chunk, von, bis)}
+    pages_found = find_pages(band, chunk, von, bis)
+    scans = {(c.name, stem): source_paths(c, stem)["scan"] for c, stem, _ in pages_found}
+    printed_of = {(c.name, stem): pr for c, stem, pr in pages_found}
 
     # every page of the article, also those without an image in it: a photo
     # with no crop at all (MISSING) can sit on any of them
@@ -426,6 +465,14 @@ def main() -> None:
             side = ("L" if (box[0] + box[2]) / 2 < scan.width / 2 else "R") if spread else "-"
             flag = "" if score >= 0.6 else "  LOW MATCH — check the overview"
             cap = captions[n] or "(no caption)"
+            pr = printed_of.get((chunk_name, stem))
+            if cap.startswith("UNUSED-CROP") and spread and pr:
+                # the other half of the spread may be the neighbour article's
+                # (Vilgertshofen Wirtshaus p007, Weil p013)
+                pg = min(pr) if side == "L" else max(pr)
+                if not von <= pg <= bis:
+                    cap += (f" — on S. {pg}, outside this article's S. {von}–{bis}: "
+                            "probably the neighbour's, restore it only if its entry is here")
             out.append(f"  {label}  page {side}  box {box}  score {score:.2f}{flag}\n"
                        f"          article caption: {cap}")
         out += overlaps(boxes)
@@ -446,6 +493,18 @@ def main() -> None:
             if path:
                 page_crops[other.rsplit("_", 1)[-1].split(".")[0]] = locate(scan, Image.open(path))[1]
         hints = compare(regions, page_crops, own=set(boxes), gray=gray_of(scan))
+        pr = printed_of.get((chunk_name, stem))
+        if spread and pr:
+            # a photo on the half of the spread outside the article's pages is
+            # the neighbour's (Aufhofen p011 R6: Bad Heilbrunn's Konventswappen)
+            for k, h in enumerate(hints):
+                r = re.match(r"\s*REGION R(\d+) .*MISSING\?", h)
+                if r and int(r[1]) < len(regions):
+                    x1, _y1, x2, _y2 = regions[int(r[1])]
+                    pg = min(pr) if (x1 + x2) / 2 < scan.width / 2 else max(pr)
+                    if not von <= pg <= bis:
+                        hints[k] = h + (f" — on S. {pg}, outside this article's S. {von}–{bis}: "
+                                        "the neighbour's, not this article's to-do")
         out += hints
         if not names and not hints:
             continue  # a page without images of this article and nothing missing
@@ -454,10 +513,10 @@ def main() -> None:
         base = OUT_DIR / f"{chunk_name}_{stem}"
         write_overview(scan, boxes, base.with_name(base.name + "_overview.jpg"),
                        regions if hints else None)
-        print(f"  overview: {base.relative_to(REPO_ROOT)}_overview.jpg")
+        print(f"  overview: {_shown(base)}_overview.jpg")
         if boxes:
             write_captions(scan, boxes, base.with_name(base.name + "_captions.png"))
-            print(f"  captions: {base.relative_to(REPO_ROOT)}_captions.png")
+            print(f"  captions: {_shown(base)}_captions.png")
 
 
 if __name__ == "__main__":

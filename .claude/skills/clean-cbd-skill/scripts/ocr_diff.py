@@ -64,8 +64,10 @@ def tokens(text: str) -> list[str]:
 
 
 # Transkribus reads subscript digits as letters: Ai/Al/AI = A1, Az = A2, As = A3 or A5
-_TRKB_SUB = {"i": "1", "l": "1", "I": "1", "z": "2", "Z": "2", "s": "35", "S": "35"}
-_DASHES = str.maketrans({"–": "-", "—": "-", "×": "x", "X": "x", "¬": ""})
+_TRKB_SUB = {"i": "1", "l": "1", "I": "1", "z": "2", "Z": "2", "s": "356", "S": "356",
+             "e": "6"}
+# Surya reads × in Maße as a backslash: »4,00 \\ 3,00«
+_DASHES = str.maketrans({"–": "-", "—": "-", "×": "x", "X": "x", "\\": "x", "¬": ""})
 
 
 def _trivial(a: list[str], b: list[str]) -> bool:
@@ -84,13 +86,24 @@ def _trivial(a: list[str], b: list[str]) -> bool:
 
 
 def _same_ident(s_tok: str, t_tok: str) -> bool:
-    m = re.fullmatch(r"([A-Z])(\d+)", s_tok)
-    if not m or len(t_tok) < 2 or t_tok[0] != m[1]:
+    # one or two field letters: A1/Ai, ED1/EDi, ED6/EDe, U5/Us
+    m = re.fullmatch(r"([A-Z]{1,2})(\d+)", s_tok)
+    if not m or len(t_tok) <= len(m[1]) or not t_tok.startswith(m[1]):
         return False
-    digits = t_tok[1:]
+    digits = t_tok[len(m[1]):]
     return len(digits) == len(m[2]) and all(
         d == c or c in _TRKB_SUB.get(d, "") for d, c in zip(digits, m[2])
     )
+
+
+_UMLAUT_CAPS = {"Ä": "A", "Ö": "O", "Ü": "U"}
+
+
+def _umlaut_dropped(a: list[str], b: list[str]) -> bool:
+    """Surya »Uber«, »Asten«, »Ahnlichkeiten« where Transkribus has the
+    umlaut on the capital: a clear fix."""
+    return (len(a) == len(b) == 1 and len(a[0]) > 1 and b[0][:1] in _UMLAUT_CAPS
+            and a[0][0] == _UMLAUT_CAPS[b[0][0]] and a[0][1:] == b[0][1:])
 
 
 def _coverage(part: list[str], grams: set[tuple[str, ...]]) -> float:
@@ -148,6 +161,8 @@ def diff_page(
                 if _phrase(l2 + a + r2) in art_text
                 else "article: other"
             )
+            if _umlaut_dropped(a, b):
+                tag += "; Surya dropped the umlaut — take Transkribus, no scan needed"
             out.append(
                 f"  WORD  …{' '.join(left)} [{' '.join(a) or '∅'}] {' '.join(right)}…"
                 f"\n        trkb: [{' '.join(b) or '∅'}]   ({tag})"

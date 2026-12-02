@@ -89,6 +89,7 @@ return {
 		["SSch."] = { voll = "Seitenschiff", typ = "allg" },
 		["St."] = { voll = "Sankt", typ = "allg", generisch = true },
 		["StAM"] = { voll = "Staatsarchiv München (ehem. Kreisarchiv)", typ = "allg" },
+		["StA Mü"] = { voll = "Staatsarchiv München (ehem. Kreisarchiv)", typ = "allg" },
 		["StadtA"] = { voll = "Stadtarchiv", typ = "allg" },
 		["SW"] = { voll = "Südwesten", typ = "allg", generisch = true },
 		["Tf."] = { voll = "Tafel", typ = "allg", kontext = "vor_zahl", generisch = true },

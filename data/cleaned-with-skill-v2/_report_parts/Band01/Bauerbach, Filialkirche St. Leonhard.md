@@ -14,4 +14,5 @@
 - ENTITY: »J. B. Zimmermann« (Steinhausen, comparison only) and »Joseph Mangold« (restorer, suspected author of the D forgery) marked as Person; »Resch« (Maurermeister) as Baumeister.
 - LAYOUT: Maße as wikitable; entry titles A–C bolded; Literatur split into five entries (»Weilheim <sup>2</sup>1964« = 2nd edition).
 - LEFTOVER: last lines »----« / »BERNBEUREN« (next article's running head) — removed.
+- LAYOUT: spaced ellipsis ». . .« restored where an older finalize run had collapsed it to »...«.
 <!-- done: 2026-12-01T23:34:04+01:00 (migrated) -->

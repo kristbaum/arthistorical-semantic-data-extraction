@@ -79,10 +79,26 @@ def main() -> None:
             return old
         a, b = int(m[1]), int(m[2] or m[1])
         return "\n".join(src_lines[a - 1:b])
-    edits = [(expand(o), n) for o, n in _BLOCK_RE.findall(edits_text)]
+    raw = _BLOCK_RE.findall(edits_text)
+    edits = [(expand(o), n) for o, n in raw]
     if not edits:
         sys.exit("no <<< === >>> blocks found")
-    errors, skipped = [], []
+    errors, skipped, warnings = [], [], []
+    # an overshot @@L…@@ range silently drops a paragraph: warn when a long
+    # source line of the range keeps few of its words in the replacement
+    for i, (o, n) in enumerate(raw, 1):
+        m = re.fullmatch(r"@@L(\d+)(?:-(\d+))?@@", o.strip())
+        if not m:
+            continue
+        new_words = {w.casefold() for w in re.findall(r"\w{4,}", n)}
+        for ln in range(int(m[1]), int(m[2] or m[1]) + 1):
+            line = src_lines[ln - 1] if ln <= len(src_lines) else ""
+            words = re.findall(r"\w{4,}", line)
+            if len(line) >= 120 and len(words) >= 10:
+                kept = sum(w.casefold() in new_words for w in words) / len(words)
+                if kept < 0.3:
+                    warnings.append(f"edit {i}: @@L{m[1]}-{m[2] or m[1]}@@ keeps only {kept:.0%} of "
+                                    f"source line {ln} — range overshot? {line[:70]!r}")
     for i, (old, new) in enumerate(edits, 1):
         n = body.count(old)
         if n == 0:
@@ -114,6 +130,8 @@ def main() -> None:
     print(f"  [{len(edits) - len(skipped)} edits] {target}")
     for line in skipped:
         print(f"  SKIPPED {line}")
+    for line in warnings:
+        print(f"  WARN {line}")
 
 
 if __name__ == "__main__":
