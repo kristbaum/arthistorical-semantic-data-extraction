@@ -1,0 +1,101 @@
+{{Artikel
+|Band=1
+|Chunk=9
+|Chunkseite=11
+|Originalseitenvon=419
+|Originalseitenbis=421
+|Lemma=Iffeldorf, Heuwinklkapelle
+|Meta=
+|Typ=Sakral
+|Ort=Iffeldorf
+|davor=Iffeldorf, Pfarrkirche Hll. Vitus und Margareta
+|danach=Kirchberg, Pfarrkirche St. Jakobus Major
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+|AutorIn3=Lüdicke, Lore
+|AutorIn4=Werner-Clementschitsch, Heide
+}}
+
+{{Entität|Heuwinklkapelle|rolle=Bauwerk|id=av6l9q9t}}, Marienwallfahrt, Pfarrei Iffeldorf, Diözese Augsburg; z. Z. der Ausmalung war die Pfarrei Kloster Wessobrunn inkorporiert, Klosterhofmark Wessobrunn
+
+'''Patrozinium:''' Maria und alle Heiligen
+
+'''Zum Bauwerk:''' An Stelle einer älteren, hölzernen Kapelle ließ Abt {{Entität|Virgil Dallmayr|rolle=Auftraggeber|id=yzcgvbxg}} unter Pfarrer {{Entität|Johann Urban Schwaiger|rolle=Person|id=epl5v1m9}} (1695–1742) mit den Spenden der Gläubigen die Kapelle erbauen. Grundsteinlegung 1698, Weihe 1701. Baumeister {{Entität|Johann Schmuzer|rolle=Baumeister|id=k4nzcxv2}}. – Vier-Konchen-Zentralbau mit niedriger, längsrechteckiger Vorhalle
+
+'''Auftraggeber:''' Abt Virgil Dallmayr von Wessobrunn (1697–1706)
+
+'''Autor und Entstehungszeit:''' Die Entstehungszeit der Bilder liegt vor 1700. W. Mauthe nennt als Autor {{Entität|Nikolaus Prugger|rolle=Maler|id=li45ac0f}} (Brucker). Diese Zuschreibung ist aus stilistischen und zeitlichen Gründen wenig wahrscheinlich. Nikolaus Prugger starb 1694 und lebte die letzten Jahre ohne Aufträge im Elend. Die Bilder müßten also älteren Datums und erst nachträglich in das Dekorationssystem der {{Entität|Pyramidenkuppel|rolle=Raum|id=l48ks23a}} eingesetzt worden sein.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Pyramidenkuppel
+
+'''Rahmen:''' Stuckprofil
+
+'''Technik:''' Öl auf Leinwand; polychrom
+
+'''Maße:''' A, B, C, D Höhe (Bildunterkante) 8,70 m; 2,60 × 1,70
+
+'''Erhaltungszustand und Restaurierungen:''' Letzte Restaurierung 1951. Der Zustand ist gut.
+
+[[File:Band01_chunk009_p010_img002.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Die hochformatigen Bilder in der steilen Pyramidenkuppel sind tafelbildmäßig komponiert (Betrachterstandort unterhalb der Kuppellaterne).
+
+Der Bildraum aller vier Bilder ist sehr seicht; nur in D ist ein Durchblick auf eine Landschaft gegeben; doch steht dieser Tiefenraum nicht in logisch räumlichem und perspektivischem Zusammenhang mit dem Bildvordergrund.
+
+Bestimmend für den anschaulichen Charakter der Bilder ist vor allem die Bewegung der vielen Stoffe, Gewänder und Draperien. Besonders stark kommt das bei Bild B zum Ausdruck: Außer den Köpfen, den Händen und dem Schwert sind auf dem ganzen Bild nur Stoffe zu sehen. Diese Textilien sind meist schwer und prächtig bestickt oder gemustert; in der Oberfläche aber wenig differenziert.
+
+Die Farben wirken schwer und dunkel. Auf allen Bildern ist die Spannung Rot-Blau beherrschend. Sie ist mit dunklem Gelb oder fahlen Mischtönen kombiniert.
+
+{{Entität|A|rolle=Deckenbild|titel=Bathseba und Salomo|bild=Band01_chunk009_p010_img003.jpg|id=sg5zakj0}} '''BATHSEBA UND SALOMO''' ({{Abk|3 Reg}} 2,19–20) Bildtitulus MATER. in einer Stuckkartusche. – Auf einem Podest, zu dem bildparallel Stufen emporführen, sitzt Salomo auf einem Thronsessel, zu seiner Rechten Bathseba. Auf den Thronstufen werden rechts zwei Löwen sichtbar. Im Hintergrund Hofleute. Vor den Stufen, im Bildvordergrund links sind ein vornehmer Ritter und ein Knabe, die porträtartig in zeitgenössischer Tracht wiedergegeben sind, wie Stifterfiguren der biblischen Szene hinzugefügt.
+
+Bathseba geht zu ihrem Sohn, König Salomo, um eine Gunst für Adonias zu erbitten. Salomo ehrt seine Mutter, er heißt sie, zu seiner Rechten Platz zu nehmen.
+
+[[File:Band01_chunk009_p010_img003.jpg|thumb|A Bathseba und Salomo]]
+
+{{Entität|B|rolle=Deckenbild|titel=Judith|bild=Band01_chunk009_p011_img001.jpg|id=mibv7i0q}} '''JUDITH MIT DEM HAUPT DES HOLOFERNES''' (Judith 13,9–11) PROTECTRIX. – Judith steht vor der Lagerstätte, die wie eine Nische von schweren Draperien umrahmt ist. Auf dem Bett liegt der Leichnam des Holofernes; Judith reicht das Haupt einer Dienerin, die von links herbeieilt. Sie hält das Schwert noch in der Hand. Helm und Rüstung des Holofernes liegen im Vordergrund. Beide Frauen sind in schweren und prächtigen Gewändern dargestellt.
+
+Judith errettete durch ihre Heldentat ihre Heimatstadt Bethulia und damit ganz Israel.
+
+[[File:Band01_chunk009_p011_img001.jpg|thumb|B Judith]]
+
+{{Entität|C|rolle=Deckenbild|titel=Debora und Barak|bild=Band01_chunk009_p011_img002.jpg|id=ol6dxcl9}} '''DEBORA UND BARAK''' (Jud 4,6–9) ADUOCATA. – Hochaufgerichtet auf seinem Roß sitzt Barak, in prächtiger Feldherrnkleidung, Rüstung und Mantel, den Feldherrnstab in Händen, auf dem Haupt einen Helmbusch. Debora, in malerisch-orientalischer Tracht wiedergegeben, sitzt am Wege und spricht auf Barak ein. Rings um die Gruppe Soldaten mit Pferden und Lanzen.
+
+Die Prophetin Debora, Richterin in Israel, ruft Barak zum Kampf gegen die Kanaaniter auf und begleitet Barak zur Schlacht, deren glücklichen Ausgang sie voraussagt.
+
+[[File:Band01_chunk009_p011_img002.jpg|thumb|C Debora und Barak]]
+
+{{Entität|D|rolle=Deckenbild|titel=Esther vor Assuerus|bild=Band01_chunk009_p011_img003.jpg|id=fgmo9a35}} '''ESTHER VOR ASSUERUS''' (Esth 5–8) PATRONA. – Assuerus sitzt erhöht auf einem prachtvollen, baldachingekrönten Thronsessel. Vor ihm kniet Esther, reich geschmückt, in königlicher Kleidung; dahinter zwei Hofdamen und ein Knabe. Durch eine Bogenöffnung im Hintergrund sieht man in eine Landschaft mit einem hochaufragenden Palast und einem Galgen, an den Aman gehängt wird.
+
+Die Jüdin Esther bittet ihren Gemahl König Assuerus für ihr Volk um Gnade. Aman, der die Juden verderben wollte, wird auf Geheiß des Königs erhängt.
+
+[[File:Band01_chunk009_p011_img003.jpg|thumb|D Esther vor Assuerus]]
+
+Die vier Frauen des Alten Testaments sind traditionelle typologische Vorbilder der Mutter Christi und Miterlöserin der Welt. Die Bildtituli geben jeweils den speziellen thematischen Bezug an. Maria wird in ihren Vorbildern als Mutter, Beschützerin, Fürsprecherin und Patronin der Christen dargestellt. Debora ist in der barocken Ikonographie in diesem Zusammenhang selten zu finden, an ihrer Stelle steht eher Jael, die den Feldherrn der Kanaaniter, Sisera, getötet hat (Jud 4,17–22) und die zusammen mit Judith und Esther zu den exemplarischen Heldinnen Israels gehört (vgl. Walleshausen, s. {{Abk|LKr.}} Landsberg am Lech, freskiert 1732 von Johann Georg Wolcker).
+
+Die Marientitel als Bildüberschriften beziehen sich im typologischen Vergleich auch auf die Personen des Alten Testaments: MATER. – Bathseba, PROTECTRIX. – Judith, ADUOCATA. – Debora, PATRONA – Esther.
+
+== Quellen und Literatur ==
+
+* Leutner, Cölestin, Historia Monasterii Wessofontani, Augsburg 1753, S. 458 ff.
+
+* Gailler, Franciscus Salesius, Vindeliciae Sacrae Tomus 3... Capitulum Weilheimense, Augsburg 1756, Cap. 26, 11;44,7.
+
+* Braun-Augsburg, Bd 1, S. 346.
+
+* Hager, Georg, Die Bauthätigkeit und Kunstpflege im Kloster Wessobrunn, in: OAVG 48, 1893/94, S. 193 f.
+
+* KDB I OB (1), S. 706.
+
+* Gernhardt, Ludwig, Iffeldorf, in: Weilheimer Sonntagsblatt 7, 1930, Nr. 12.
+
+* Thieme-Becker, Bd 36, S. 435 (s. v. Zeiller).
+
+* Kiesselbach, Dorothee, Iffeldorf, in: Unbekanntes Bayern, Bd 2, München 1956, S. 133.
+
+* Mauthe, Willi, Der Pfaffenwinkel, Weilheim 21964, S. 39.
+
+* Photographische Aufnahmen von A. Scheler, Bad Oberdorf, Allgäu

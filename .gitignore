@@ -35,3 +35,4 @@ data/cache/*
 !data/cache/wiki_images/
 data/cache/wiki_images/*
 !data/cache/wiki_images/Band01_chunk001_*.jpg
+.claude/settings.local.json

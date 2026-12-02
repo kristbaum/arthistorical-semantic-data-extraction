@@ -33,7 +33,7 @@ This pipeline processes arthistorical texts to extract meaningful semantic relat
 │   ├── splitting/{Band}/  # {Band}.wiki (all pass1 pages), {Band}.csv, {Band}_split.wiki (with markers)
 │   ├── formatted/{Band}/{Lemma}.wiki  # One file per article – main working tree
 │   ├── pass2/{Band}/{Lemma}.wiki      # Pass 2 LLM output
-│   ├── cleaned-with-skill-v2/{Band}/{Lemma}.wiki  # Articles cleaned with clean-cbd-skill (+ _cleaning_report.md)
+│   ├── cleaned-with-skill-v2/{Band}/{Lemma}.wiki  # Articles cleaned with clean-cbd-skill (+ _cleaning_report.md, _report_parts/)
 │   ├── wikidata/{Band}/   # extract-cbd-to-wd-skill: claims/*.json, QS batches, games, refs.tsv, placeholders.tsv
 │   └── meta/              # Liste_Bände.csv (article list per band), Hauptseite, Struktur notes
 ├── .claude/skills/        # clean-cbd-skill, extract-cbd-to-wd-skill (instructions + scripts)

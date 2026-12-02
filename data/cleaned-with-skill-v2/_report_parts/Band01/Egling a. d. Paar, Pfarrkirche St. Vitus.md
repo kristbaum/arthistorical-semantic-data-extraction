@@ -1,0 +1,29 @@
+## Band01 / Egling a. d. Paar, Pfarrkirche St. Vitus
+- LEFTOVER p003: top heading »== Pfarrkirche Kapelle St. Ulrich S. 62 ==« (the book's list of the Egling buildings with a cross-reference) — removed; the bold `<b>Pfarrkirche,</b>` of the first line made plain so the building template can be built.
+- RESTORED p003: »An der Dekoration des Inneren ist der Stukkator Thassilo Zöpf beteiligt.« (end of Zum Bauwerk) — dropped by Surya, from Transkribus, visible on the overview.
+- RESTORED p006: Ikonographie passage »Dann wird Vitus in einen Kessel mit wallendem Öl … Die Darstellung knüpft an den im Barock sehr beliebten Bildtypus des« (whole left column of p. 60, ~280 words) — Surya dropped it; from Transkribus, checked on a crop.
+- SLIP p003: »1773 vollendet. Die Weihe wurde 1783 vollzogen« → »vollendet, die Weihe …« as printed (both OCRs).
+- SCAN p005: »Winks Fresko vor St. Leonhard« → »von St. Leonhard« (Transkribus, crop).
+- OCR p003: »Seiten neran« → »heran«; p005: »(Komunion)« → »(Kommunion)« (printed Kom-munion).
+- LAYOUT p003: Rahmen, Technik, Maße and Erhaltungszustand were run into the Träger line — split; Maße as table with a Stich column.
+- LAYOUT p004: sentence »die Gruppe des hl. Vitus mit den Löwen ist / Dem Gitterschema eingeordnet« split by the B image — rejoined.
+- LAYOUT p005: »… in gemäßigter Untersicht wiedergegeben. / Die Gestalten der Dreifaltigkeitsgruppe …« split by the C image — rejoined as printed (»wiedergege-ben, die Gestalten …«).
+- LAYOUT p006: Ikonographie sentence »(oder Epilepsie) / geheilt hatte« split by three image lines — rejoined.
+- LAYOUT p007: bibliography rebuilt from Transkribus — duplicated »KDB I OB (1), S. 525 f« removed, run-together entries split, punctuation restored (»Wandel«, »Egling, in:«, »Kirchen-«, »S. 112.«, »ungedr. Diss. Wien 1968, S. 71, 82 f.«).
+- CAPTION p003 img001: floor plan had »A<sub>2</sub> Notburga« → no caption (no printed caption), moved to the end of Befund.
+- CAPTION p005 img001: »C<sub>4</sub> L<sub>1</sub>« → »C Glorie des hl. Vitus mit C<sub>1–4</sub> Evangelisten«; moved from inside the C entry to its end.
+- CAPTION p005 img006: »C Glorie des hl. Vitus mit C1-4 Evangelisten« → »W<sub>1</sub> Christus in Emmaus« (captions shifted by one image).
+- CAPTION p005 img007: »W<sub>2</sub> Melchisedec« → »W<sub>2</sub> Melchisedech«.
+- CAPTION p006 img001/img002: none → »W<sub>a</sub> / W<sub>b</sub> Gründungsgeschichte des Klosters Ettal«.
+- GALLERY W<sub>1</sub>, W<sub>2</sub> (p005 img006–007) after the W<sub>1–2</sub> entry; GALLERY W<sub>a</sub>, W<sub>b</sub> (p006 img001–002) after the W<sub>a–b</sub> entry.
+- RESTORED p003 img002: crop dropped by pass 1, added — »A<sub>1</sub> Isidor«.
+- RESTORED p003 img003: crop dropped by pass 1, added — »A<sub>2</sub> Notburga«.
+- GALLERY A<sub>1</sub>, A<sub>2</sub> (p003 img002–003) after the A<sub>1–2</sub> entry.
+- RESTORED p005 img002: crop dropped by pass 1, added — »C<sub>1</sub> Johannes«.
+- RESTORED p005 img003: crop dropped by pass 1, added — »C<sub>2</sub> Matthäus«.
+- RESTORED p005 img004: crop dropped by pass 1, added — »C<sub>3</sub> Markus«.
+- RESTORED p005 img005: crop dropped by pass 1, added — »C<sub>4</sub> Lukas«.
+- GALLERY C<sub>1</sub>–C<sub>4</sub> (p005 img002–005) after the C<sub>1–4</sub> entry; check_preservation FAIL »images added« is these six restored crops.
+- ENTITY: »Chor« (C) and »Gemeinderaum« (A, B) marked as Raum; Pater Leonhard Niedermayr and Pater Bedatta (Pfarrvikare) as Person; titel for A set to »David psallens« (as on the floor plan), A<sub>1</sub>/A<sub>2</sub> »Isidor«/»Notburga« (now with bild= of the restored crops), C<sub>1–4</sub> »Evangelisten« from the printed captions; W<sub>a–b</sub> got no template from finalize.py (letter subscripts).
+- CHECK: check_support.py reports »Maße class wikitable Bereich Höhe Stich Maße A« (8 words) — table markup of the 4-column Maße table, not text; [OK] when table markup is ignored.
+<!-- done: 2026-12-01T23:44:03+01:00 (migrated) -->

@@ -1,0 +1,22 @@
+## Band01 / Bernbeuren, Kapelle Mariä Heimsuchung
+- RESTORED p021: entries 4, 5, 6 and the beginning of 7 (»4 In Allem waß sie hat begehrt … 7 Dein schöne Lieb am Creuzbaum hangt – von dannen sie auf alle langt. – Maria steht unter dem Kreuz Christi, an dessen Fuß der Schädel Adams, des Urhebers aller«) — whole right column of p391 dropped by Surya; rebuilt from Transkribus (»Schutzmantef« → »Schutzmantel«), checked on the overview. The orphaned fragment »Sünde, liegt. …« (p022) is joined to entry 7.
+- RESTORED p020: »über dem Kuppelkranz ist als ornamental-architektonischer »Rahmen« gestaltet. Vier pendentifähnliche Architekturteile mit vorgeblendeten Volutenprofilen und Figurennischen rahmen …« — line block dropped by Surya, from Transkribus.
+- SLIP p021: »Die monochrom gemalten Szenen, die erläutert« → »…, durch Verse in Schriftbändern erläutert« (pass 1 filled the gap with »die«).
+- SLIP p021: inscriptions modernised by pass 1, restored as both OCRs read: »wird gepflanzt« → »wirdt gepflanzt«, »Abschlagen nicht« → »Abschlagen nit«.
+- SLIP p022: »Kein Makel der Sünden« → »Kein Mackul der Sünden«, »Wenn du herzaigst« → »Wan du herzaigst« (both OCRs and the overview).
+- SCAN p020: inscription »Herz umb herz mein liebes Kindt, / Lieb mit lieb in mir anzindt« — slash as printed (overview).
+- OCR p021: »fas est u avertam« → »fas est ut avertam« (Transkribus). p019: comma after »ehem. Wallfahrtskapelle,« (Transkribus).
+- LAYOUT p020: OCR garbage »0-----…« before »Durch Größe und Bewegung« removed; stray »Die« at the end of the 1–15 paragraph removed.
+- LAYOUT p019: label »Rahmen:« run into the Träger line — split off; Maße as wikitable (Stich and Bemerkung columns for B).
+- CAPTION p020 img002: »B Ausschnitt Nordseite: Verkündigung« → »A Die Bernbeurer Gemeinde huldigt Maria«; moved after entry A.
+- CAPTION p020 img003: none → »B Ausschnitt Nordseite: Verkündigung«; moved after the last B paragraph.
+- CAPTION p021 img001: none → »B Scheinkuppel mit Marien-Szenen« (the caption sat on img005).
+- CAPTION p021 img005: »B Scheinkuppel mit Marien-Szenen« → »4; 5; 6; 7; 8; 9« (one crop holding six cartouches, numbers printed under each).
+- CAPTION p022 img001: none → »10; 11; 12; 13; 14; 15« (one crop holding six cartouches).
+- CAPTION p021 img002–004: none → »1«, »2«, »3« (only the numbers are printed).
+- GALLERY 1–15: the five cartouche crops in one gallery after entry 15.
+- NOCAPTION p020 img001: floor plan, no caption — stays at the end of Befund.
+- ENTITY: cartouches 1–15 have no caption title; titel set by hand to the inscription verse of each entry. »Saal« and »AR« marked as Raum; »Josef Fischer« (von Faulenbach) as Stuckateur.
+- CHECK: check_support.py reports 8 »unsupported« words »class wikitable Bereich Höhe Stich Maße Bemerkung A« — that is the Maße table markup, not text (false positive of the script).
+- LEFTOVER: last line »Pfarrkirche Kapelle St. Anna S. 397« (heading of Burggen, next article) — removed.
+<!-- done: 2026-12-01T23:34:04+01:00 (migrated) -->

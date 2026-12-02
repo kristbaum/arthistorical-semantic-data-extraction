@@ -44,8 +44,13 @@ no paraphrase, no modernised spelling, no expanded abbreviations.
    user explicitly names it as the target.
 3. **Skip** articles with a non-empty `|Meta=` (Register, Vorwort, Malerliste …)
    unless the user asks for them; they need different rules.
-4. **Resume** — if `{target}/{Band}/{Lemma}.wiki` already exists, skip it unless
-   the user says to redo.
+4. **Resume** — an article is finished only when its report part
+   `{target}/_report_parts/{Band}/{Lemma}.md` carries a `<!-- done: … -->`
+   stamp (§5); skip those unless the user says to redo. A `.wiki` in the
+   target **without** a done stamp is an interrupted run (agent crash, session
+   limit) — clean it again from the source; `prepare.py --target` already
+   lists it as pending. Check the state of a target with
+   `report.py status "$TARGET_ROOT"`.
 
 For more than ~5 articles, work one article at a time; offer to fan a large
 run out over subagents only if the user wants that.
@@ -57,19 +62,43 @@ per-page files in `data/cache/page_images/` — `…_crop.png`, `…_captions.pn
 `…_overview.jpg` — are overwritten by whoever renders that page last; agents
 must Read them right after creating them or copy them to their own scratch
 directory). Each subagent:
-- reads this SKILL.md and follows §4 for its articles;
-- writes its report sections to `{target}/_report_parts/{Lemma}.md`, never to
-  `_cleaning_report.md` (concurrent appends get lost);
+- reads this SKILL.md and follows §4 for its articles, including
+  `report.py start` before and `report.py done` after each article;
+- writes its findings only into its own article's part (§5), never into
+  `_cleaning_report.md`;
 - does not edit the skill or `src/`, but returns improvement suggestions.
 
-When all are done, merge the parts and refresh the statistics in one step:
+**Session limit.** A Claude plan has a 5-hour usage window; agents cut off by
+it leave half-done articles. The model gets no warning — only the status line
+sees the usage, and `usage.py statusline` (configured in
+`.claude/settings.local.json`) saves it. Before **every** batch, ask how many
+agents may start:
 ```bash
-uv run python .claude/skills/clean-cbd-skill/scripts/report_stats.py \
-    "{target}/_cleaning_report.md" --merge-parts "{target}/_report_parts" --apply
+python3 .claude/skills/clean-cbd-skill/scripts/usage.py check --max 4
 ```
-Then review a sample of the agents' output (templates, captions, galleries)
-and run `check_preservation.py --band` and `check_support.py` over the whole
-target band yourself.
+The last line is `AGENTS=N`: launch at most N agents (4 below 50 % of the
+window, 2 to 65 %, 1 to 85 %, 0 above 85 % or when the current burn rate
+reaches 85 % within ~20 min). With `AGENTS=0`, launch nothing more: wait for
+the running agents, merge and report, and tell the user when the window
+resets (printed by the check) so the run can be resumed. `NO DATA` (status
+line not set up, no Pro/Max plan, stale file) gives `AGENTS=1` — work on with
+a single agent and mention it in the summary. Launch agents in batches, not
+all at once, so each batch gets a fresh check; give a late batch fewer
+articles per agent (1–2) so it finishes in time.
+
+When all are done, check that nothing was left half-done and rebuild the
+report:
+```bash
+S=.claude/skills/clean-cbd-skill/scripts
+uv run python $S/report.py status "$TARGET_ROOT" --band {Band}   # INCOMPLETE/STARTED = redo
+uv run python $S/report.py build "$TARGET_ROOT" --apply
+```
+An agent that returns without error but leaves `INCOMPLETE` or `STARTED`
+articles crashed or ran out mid-article — give those articles to a new agent
+(or clean them yourself); `report.py start` resets their parts. Then review a
+sample of the agents' output (templates, captions, galleries) and run
+`check_preservation.py --band` and `check_support.py` over the whole target
+band yourself.
 
 ### Work quietly
 
@@ -79,7 +108,7 @@ While cleaning:
   ocr_diff…", "Let me read the captions sheet…"), don't explain decisions
   that go by the rules, don't restate what a script printed.
 - **Never echo article text, diffs, edit lists or script output** into chat.
-  Findings go into `_cleaning_report.md` (§5), nowhere else.
+  Findings go into the article's report part (§5), nowhere else.
 - **Progress**: at most one short line per finished article
   (`Aich — done, 4 report entries`), and for runs over ~5 articles one line
   per band instead.
@@ -744,6 +773,11 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
 
 ## 4. Procedure per article
 
+0. Open the article's report part (writes the heading and a start stamp;
+   discards a part left over from an interrupted run):
+   ```bash
+   uv run python .claude/skills/clean-cbd-skill/scripts/report.py start "$TARGET_ROOT" "$SRC"
+   ```
 1. Read the article and gather everything in one call:
    ```bash
    uv run python .claude/skills/clean-cbd-skill/scripts/prepare.py \
@@ -843,16 +877,27 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
    ```
    Tag last: `finalize.py` may be re-run after it, but edits after tagging
    must match the tagged text (`{{Abk|LHs}}`, not `LHs`).
+7. Append the report entries (§5) to the part, then — only when every check
+   above passed or its exception is logged — stamp the article done:
+   ```bash
+   uv run python .claude/skills/clean-cbd-skill/scripts/report.py done "$TARGET_ROOT" "$SRC"
+   ```
+   This is the last step. Without the stamp the article counts as
+   interrupted and is cleaned again on the next run.
 
 ---
 
 ## 5. Report
 
-Keep `{target}/_cleaning_report.md`, one section per article, only for things
-a human must look at:
+Every article has its own report part
+`{target}/_report_parts/{Band}/{Lemma}.md`, only for things a human must look
+at. `report.py start` writes the heading and the start stamp; append the
+entries below it (with `cat >> "$PART" <<'EOF'`), and `report.py done` adds
+the done stamp last:
 
 ```markdown
 ## Band01 / Andechs, Ehem. Benediktinerabtei, Ehem. Klosterapotheke
+<!-- started: 2026-12-02T10:04:11+01:00 -->
 - LEFTOVER: last line »== HAGNBERG ==« (next article's place) — removed.
 - CHECK p008: »F<sub>3</sub> ist kein Emblem« — the book probably means F<sub>4</sub>; left as printed.
 - UNSURE p007: »Luc: 10. U 34.« — scan not readable at this spot.
@@ -869,6 +914,8 @@ a human must look at:
 - OCR p009: »Ornamenstuckrahmung« → »Ornamentstuckrahmung« (Transkribus).
 - LAYOUT p012: page-break fragment »nen (Ripa …« rejoined to »bezeichnen (Ripa …«.
 - ENTITY: »Saal« marked as Raum for the Langhaus (fresco A).
+- TODO: the book prints »KIRNBERG«, the lemma says »Kienberg« — template left unchanged.
+<!-- done: 2026-12-02T10:17:52+01:00 -->
 ```
 
 **Pick the most specific tag** — the statistics are counted from them:
@@ -876,25 +923,31 @@ a human must look at:
 invented heading), `OCR` (misread word fixed from the other OCR), `LAYOUT`
 (running header, page-break fragment, label run into a line, entry made a
 heading, duplicated text), `SCAN` (anything settled on the scan), `CHECK`
-only for what fits nowhere else or was left as printed. Start each section
-with `## {Band} / {Lemma}` exactly — the stats script keys on it.
+only for what fits nowhere else or was left as printed, `TODO` for a fix a
+human must make outside the text (wrong lemma, `|Ort=`, `|Chunk=` or other
+template field, a source page missing) — the skill never changes the template
+itself. The entries tagged `MISSING`, `BADCROP`, `LOWMATCH`, `UNSURE`,
+`FOREIGN` and `TODO` are repeated in the global report as the to-do list for
+humans, so write them so they can be acted on without opening the article
+(page, image, what is wrong). Never edit the `## {Band} / {Lemma}` heading or
+the stamps by hand — `report.py` keys on them.
 
 Never put such notes into the article itself.
 
-**Statistics.** After the last article of a run, refresh the summary block at
-the bottom of the report — a table of error kinds and tags with shares and
-some insights (captions fixed, LLM slips, scans used, open items):
+**Global report.** `{target}/_cleaning_report.md` is generated from the
+parts — never edit it, never write findings into it. After the last article
+of a run (and after merging a parallel run):
 ```bash
-uv run python .claude/skills/clean-cbd-skill/scripts/report_stats.py \
-    "{target}/_cleaning_report.md" --apply
+uv run python .claude/skills/clean-cbd-skill/scripts/report.py build "$TARGET_ROOT" --apply
 ```
-It replaces its own earlier block (between `<!-- stats:start -->` and
-`<!-- stats:end -->`), so new article sections can simply be appended to the
-end of the file; the script moves the block below them. Never edit the block
-by hand.
+It shows the run status (articles done / interrupted), the open items for a
+human (the tags above, grouped, each linked to its part) and the statistics
+over all finished parts: error kinds and tags with shares, and some insights
+(captions fixed, LLM slips, scans used). Parts without a done stamp are left
+out of the statistics.
 
 Finish with a short summary to the user — a few lines, no per-edit detail:
-articles cleaned, skipped (meta / existing), failed checks, the number of
+articles cleaned, skipped (meta / finished), interrupted (no done stamp), failed checks, the number of
 report entries, two or three numbers from the statistics, and the path to the
 report.
 

@@ -1,0 +1,26 @@
+## Band01 / Bernbeuren, Pfarrkirche St. Nikolaus
+- SLIP p016: the Orgelempore inscription appeared twice in Zum Bauwerk; the second copy (»Anno MDCCXXI / … und Richter J. Georg Kösl.«, with a changed year and name) is not in the book and was removed.
+- SLIP p016: »und vor Bergmüller stamme« → »und von Bergmüller stamme« (Transkribus, overview).
+- SLIP p018: »dass die ortsansässige« → »daß« (pass 1 modernised the spelling).
+- SLIP p018: inscription »ESURIENTES IMPLEVI BONIS« → »IMPLEVIT« (Transkribus, overview).
+- SLIP p018: »die den todbringenden...« — the »...« was added by pass 1; the sentence continues on p387 »Apfel des Sündenfalls im Rachen hat«, rejoined.
+- RESTORED p017: end of entry A, »… getreten ist und sich zu der an den Stufen niederknienden kindlichen Maria neigt. Verkürzungen, … changierenden Farben sind hier zu finden.« — dropped by Surya, from Transkribus.
+- RESTORED p017: entry »3 FECIT MIHI MAGNA QUI POTENS EST ET / SANCTUM NOMEN EIUS. Luc. C. I. V. 49. Der einem Stern eingeschriebene Name Jesu IHS …« — missing in the article, from Transkribus, checked on a crop (SCAN).
+- RESTORED p017: entry 5 (»5 FECIT POTENTIAM IN BRACHIO SUO DISPERSIT / SUPERBOS MENTE CORDIS SUI. Luc. C. I. V. 51. Maria zeigt …«) had been put into the caption of img002; moved back into the text after entry 4.
+- SCAN p016: chronograms corrected to »sVbCVraDoMInI IosephI« (article: »DoMIni«; with the capital I the sum is 1775 as stated) and »epIsCopI« (article: »epIsCopi«); »D. O. M.« with the final period.
+- SCAN p017: »IN PRO / GENIES« — the slash of the inscription restored. p018: slashes restored in »DIVITES / DIMISIT« and »NOSTROS / ABRAHAM«, »EXALTA- UIT« → »EXALTAVIT«.
+- SCAN p019: Magnificat inscriptions corrected to the printed form »SUSCEPIT / ISRAEL–PERUM SUUM / RECORDATUS–MISERICOR = DIAE–SUAE.«
+- OCR p016: »Im mediatort … Pflegam Filssen« → »Immediatort … Pflegamt Füssen«, »Ol« → »Öl«, »Lang- hauses« → »Langhauses«. p018: »ornamentalen-architektonische« → »ornamental-architektonische«, »Pendentifresken« → »Pendentiffresken«.
+- LAYOUT p017: label »Technik:« run into the Rahmen line — split off; Maße as wikitable (Stich column); »Φ7,80« → »Ø 7,80«.
+- LAYOUT p019: caption text »Altarraumgewölbe: D Nikolaus … E Verherrlichung der Eucharis« that sat in the running text removed and made the caption of p019 img001.
+- CHECK p017: the book prints no »Beschreibung« heading; entries A–E follow Erhaltungszustand inside »== Befund ==«. No heading added. Because of this, finalize.py found no painting section and marked no paintings — all 17 painting templates (A, B, C, 1–8, D, D<sub>1–4</sub>, E) were set by hand (titles: caption, or the Magnificat verse in normal case, »Hl. Gregor« etc. for D<sub>1–4</sub>). Re-running finalize.py would strip the plain-letter ones.
+- CAPTION p016 img003: »D St. Leonhard leistet der Königin …« (Bauerbach caption) → none; it is the floor plan of this church (p381), moved from Autor und Entstehungszeit to the end of Befund.
+- NOCAPTION p016 img003: floor plan, no caption printed.
+- CAPTION p017 img001: none → »A Tempelgang Mariens«. img002: entry-5 text → »B Himmelfahrt Mariens«. img003: »C Immaculata Conception« → »C Immaculata Conceptio«; each moved after its entry.
+- CAPTION p017 img008: »B Himmelfahrt Marien« → »8«; img004 → »2«, img007 → »7«, img006 (one crop with four medallions) → »3; 4; 5; 6«.
+- GALLERY 2, 3–6, 7, 8: medallions/cartouches in one gallery after entry 8.
+- CAPTION p019 img001: none → »Altarraumgewölbe: D Nikolaus und die unschuldigen Ritter; D<sub>1–4</sub> Kirchenväter; E Verherrlichung der Eucharistie« (scan); placed after the E entry, since it shows D, D<sub>1–4</sub> and E together.
+- BADCROP p017 img005: the box covers the text of entry 3 (top of the right column), not a picture; kept after entry 3 without caption.
+- MISSING p017: cartouche »1« (bottom of page 383, left of img004) has no crop.
+- ENTITY: rooms »Langhauses«, »Chorraum«, »AR« marked in Zum Bauwerk; »Alexander Sigmund« and »Clemens Wenzeslaus« (bishops) and »Bergmüller« (rejected attribution of the sketch) as Person.
+<!-- done: 2026-12-01T23:34:04+01:00 (migrated) -->

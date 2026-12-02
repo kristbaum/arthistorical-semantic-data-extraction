@@ -7,7 +7,7 @@ Picks the article(s) and prints, per article: the body with line numbers,
 `page_images.py` (which also writes the captions sheets to read next).
 
     S=.claude/skills/clean-cbd-skill/scripts
-    # next article not yet in the target (skips |Meta= articles):
+    # next article not finished in the target (no done stamp; skips |Meta=):
     uv run python $S/prepare.py --target data/cleaned --band Band01
     # just list the next five:
     uv run python $S/prepare.py --target data/cleaned --band Band01 --list 5
@@ -29,6 +29,7 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(HERE))
 
 from articles.helpers import iter_formatted_articles, parse_article_file  # noqa: E402
+from report import is_done, part_path  # noqa: E402
 
 
 def pending(target: Path, band: str | None):
@@ -36,7 +37,9 @@ def pending(target: Path, band: str | None):
         _, fields, _ = parse_article_file(path.read_text(encoding="utf-8"))
         if fields.get("Meta", "").strip():
             continue
-        if (target / path.parent.name / path.name).exists():
+        # finished = report part with a done stamp; a .wiki without one is an
+        # interrupted run and is cleaned again
+        if is_done(part_path(target, path.parent.name, path.stem)):
             continue
         yield path
 
