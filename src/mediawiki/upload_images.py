@@ -14,18 +14,12 @@ in the corresponding wiki/p*.wiki file.
 
 Setup
 -----
-Before running, configure pywikibot credentials. Create ``user-config.py`` in the
-working directory (or in ~/.pywikibot/) with at least:
+Run from the repository root: the tracked ``user-config.py`` there sets the bot
+user name and points to ``user-password.cfg`` (git-ignored). Create it from the
+template and fill in a bot password from Special:BotPasswords:
 
-    family = 'deckenmalerei'         # or your custom family name
-    mylang = 'de'
-    usernames['deckenmalerei']['de'] = 'YourBotUser'
-
-And a ``user-password.py`` (kept out of version control):
-
-    ('YourBotUser', BotPassword('YourBotUser', 'your-bot-password'))
-
-Or set the PYWIKIBOT_USERNAME / PYWIKIBOT_PASSWORD environment variables.
+    cp user-password.cfg.example user-password.cfg
+    chmod 600 user-password.cfg
 
 Updating
 --------
