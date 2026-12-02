@@ -13,6 +13,10 @@ content. This script reports what a reviewer should look at:
     shown text)
   - the body shrinking or growing by more than --max-ratio
 
+Blocks moved to or from a neighbour article with move.py ({clean-root}/
+_moves.jsonl) are taken into account: they are expected to be missing from
+the article they left and present in the one they went to.
+
 Usage:
     python .claude/skills/clean-cbd-skill/scripts/check_preservation.py \\
         data/formatted/Band01/Lemma.wiki out/Band01/Lemma.wiki
@@ -35,6 +39,9 @@ REPO_ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(REPO_ROOT / "src"))
 
 from articles.helpers import parse_article_file  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from move import adjustments  # noqa: E402  (text moved between neighbours)
 
 
 _CROP_RE = re.compile(r"^(?P<chunk>.+_chunk\d+)_(?P<page>p\d+)_img\d+\.\w+$")
@@ -110,18 +117,28 @@ def _fmt(counter: Counter, limit: int = 25) -> str:
     return ", ".join(items) + (f" … (+{more})" if more > 0 else "")
 
 
-def compare(orig_text: str, clean_text: str, max_ratio: float) -> tuple[list[str], bool]:
-    """Return (report lines, blocking) for one article pair."""
+def compare(orig_text: str, clean_text: str, max_ratio: float,
+            moved_out: str = "", moved_in: str = "") -> tuple[list[str], bool]:
+    """Return (report lines, blocking) for one article pair.
+
+    moved_out / moved_in: blocks recorded in the move ledger (move.py) that
+    left this article for a neighbour or came in from one — they are expected
+    to be missing / present."""
     o_tpl, _, o_body = parse_article_file(orig_text)
     c_tpl, _, c_body = parse_article_file(clean_text)
     report: list[str] = []
     blocking = False
+    if moved_out or moved_in:
+        report.append(f"INFO  move ledger: {len(_files(moved_out))} image(s) and "
+                      f"{len(_strip_markup(moved_out))} chars moved out, "
+                      f"{len(_files(moved_in))} image(s) and {len(_strip_markup(moved_in))} chars moved in")
 
     if o_tpl.strip() != c_tpl.strip():
         report.append("BLOCK template block differs")
         blocking = True
 
-    o_files, c_files = _files(o_body), _files(c_body)
+    o_files = [f for f in _files(o_body) if f not in _files(moved_out)] + _files(moved_in)
+    c_files = _files(c_body)
     if Counter(o_files) != Counter(c_files):
         lost = Counter(o_files) - Counter(c_files)
         added = Counter(c_files) - Counter(o_files)
@@ -140,18 +157,22 @@ def compare(orig_text: str, clean_text: str, max_ratio: float) -> tuple[list[str
     elif o_files != c_files:
         report.append("WARN  images reordered")
 
-    o_len, c_len = len(_strip_markup(o_body)), len(_strip_markup(c_body))
+    o_len = (len(_strip_markup(o_body)) - len(_strip_markup(moved_out))
+             + len(_strip_markup(moved_in)))
+    c_len = len(_strip_markup(c_body))
     if o_len and not (1 / max_ratio <= c_len / o_len <= max_ratio):
         report.append(f"BLOCK text length {o_len} → {c_len} chars")
         blocking = True
 
-    o_nums, c_nums = _numbers(o_body), _numbers(c_body)
+    o_nums = _numbers(o_body) - _numbers(moved_out) + _numbers(moved_in)
+    c_nums = _numbers(c_body)
     if o_nums - c_nums:
         report.append(f"CHECK numbers lost: {_fmt(o_nums - c_nums)}")
     if c_nums - o_nums:
         report.append(f"CHECK numbers added: {_fmt(c_nums - o_nums)}")
 
-    o_words, c_words = _words(o_body), _words(c_body)
+    o_words = _words(o_body) - _words(moved_out) + _words(moved_in)
+    c_words = _words(c_body)
     if o_words - c_words:
         report.append(f"CHECK words lost: {_fmt(o_words - c_words)}")
     if c_words - o_words:
@@ -187,9 +208,11 @@ def main() -> None:
         if not orig.exists():
             print(f"[MISSING ORIGINAL] {orig}")
             continue
+        moved_out, moved_in = adjustments(clean.parent.parent,
+                                          f"{clean.parent.name}/{clean.stem}")
         report, blocking = compare(
             orig.read_text(encoding="utf-8"), clean.read_text(encoding="utf-8"),
-            args.max_ratio,
+            args.max_ratio, moved_out, moved_in,
         )
         any_blocking |= blocking
         status = "FAIL" if blocking else ("REVIEW" if report else "OK")

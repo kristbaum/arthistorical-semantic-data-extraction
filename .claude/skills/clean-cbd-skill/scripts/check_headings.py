@@ -9,6 +9,9 @@ Fixed with --apply (deterministic, safe):
           -> paragraph  A '''AUFFINDUNG DER GEBEINE DES SELIGEN RATHARD'''
           (identifiers A, A<sub>2</sub>, EB<sub>1</sub>, 4, a; the text after
           the heading stays the entry's text, joined onto the same line).
+          A group head with an identifier range stays a paragraph of its own:
+            == A<sub>1</sub>-<sub>4</sub> EMBLEME ==
+          -> A<sub>1–4</sub> '''EMBLEME'''   (the next entry A<sub>1</sub> … is not joined)
   LABEL   an inline label without bold or colon at the start of a line:
             Erhaltungszustand: …        -> '''Erhaltungszustand:''' …
             '''Maße''' …                -> '''Maße:''' …
@@ -45,8 +48,17 @@ REPO_ROOT = Path(__file__).resolve().parents[4]
 
 _HEADING_RE = re.compile(r"^(=+)\s*(.+?)\s*\1\s*$")
 _ENTRY_HEADING_RE = re.compile(
-    r"^(=+)\s*((?:[A-Z]{1,2}(?:<sub>[^<]+</sub>|\d+(?:[–-]\d+)?)?|\d{1,2}|[a-z](?:[–-][a-z])?))"
+    r"^(=+)\s*((?:[A-Z]{1,2}(?:<sub>[^<]+</sub>(?:\s*[–-]\s*<sub>[^<]+</sub>)?|\d+(?:[–-]\d+)?)?"
+    r"|\d{1,2}|[a-z](?:[–-][a-z])?))"
     r"\s+(.+?)\s*\1\s*$")
+# an entry head at the start of a line (the next entry — never joined onto a group head)
+_LINE_HEAD_RE = re.compile(r"^(?:[A-Z]{1,2}(?:<sub>[^<]+</sub>)?|\d{1,2})\s+\S")
+
+
+def norm_ident(ident: str) -> str:
+    """»A<sub>1</sub>-<sub>4</sub>« / »A<sub>1-4</sub>« -> »A<sub>1–4</sub>«."""
+    ident = re.sub(r"</sub>\s*[–-]\s*<sub>", "–", ident)
+    return re.sub(r"(<sub>[^<]*?)-([^<]*</sub>)", r"\1–\2", ident)
 _CAPS_RE = re.compile(r"^[^a-zäöüß]*[A-ZÄÖÜ]{3}[^a-zäöüß]*$")
 # an entry title: starts with a caps word (a lower-case tail like »(Act 1,9–11)« is fine)
 _CAPS_START_RE = re.compile(r"^(?:[A-ZÄÖÜ][A-ZÄÖÜ.\-]+\b|ST\.)(?:\s+[A-ZÄÖÜ0-9][^\s]*)*")
@@ -103,12 +115,17 @@ def check_body(body: str) -> tuple[str, list[str]]:
         m = _ENTRY_HEADING_RE.match(s)
         if m and (_CAPS_START_RE.match(m.group(3)) or m.group(1) != "=="):
             # entry heading -> paragraph; join the next text line onto it
-            head = f"{m.group(2)} '''{m.group(3)}'''"
+            ident = norm_ident(m.group(2))
+            head = f"{ident} '''{m.group(3)}'''"
             j = i + 1
             while j < len(lines) and not lines[j].strip():
                 j += 1
             nxt = lines[j].strip() if j < len(lines) else ""
-            if nxt and not _HEADING_RE.match(nxt) and not nxt.startswith(("[[", "{|", "|", "*", "<")):
+            # a group head (»== A<sub>1</sub>-<sub>4</sub> EMBLEME ==«) is followed by
+            # its first member entry — never join an entry head onto it
+            if (nxt and "–" not in ident and not _LINE_HEAD_RE.match(nxt)
+                    and not _HEADING_RE.match(nxt)
+                    and not nxt.startswith(("[[", "{|", "|", "*", "<"))):
                 out.append(f"{head} {nxt}")
                 i = j + 1
             else:

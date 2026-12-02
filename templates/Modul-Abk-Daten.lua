@@ -107,6 +107,7 @@ return {
 		["Deut"] = { voll = "Deuteronomium (5 Mose)", typ = "bibel", kontext = "kapitel" },
 		["Ios"] = { voll = "Iosue (Josua)", typ = "bibel", kontext = "kapitel" },
 		["Iud"] = { voll = "Iudices (Richter)", typ = "bibel", kontext = "kapitel" },
+		["Jud"] = { voll = "Liber Judicum (Richter)", typ = "bibel", kontext = "kapitel" },
 		["Ruth"] = { voll = "Ruth", typ = "bibel", kontext = "kapitel" },
 		["1 Sam"] = { voll = "1 Samuelis seu 1 Regum (1 Samuel)", typ = "bibel", kontext = "kapitel" },
 		["2 Sam"] = { voll = "2 Samuelis seu 2 Regum (2 Samuel)", typ = "bibel", kontext = "kapitel" },

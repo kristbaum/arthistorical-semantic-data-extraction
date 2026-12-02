@@ -1,5 +1,5 @@
 ## Band01 / Hohenfurch, Pfarrkirche Mariä Himmelfahrt
-- FOREIGN p004: first paragraph »Gailler, Franciscus Salesius … Lechisarland 11, 1935, S. 115.« is the Literatur of the previous article (Haunshofen, Pfarrkirche St. Gallus, whose »== Quellen und Literatur ==« is empty) — kept, split off into its own paragraph; the Bauwerk template, which finalize.py had put on »Gailler«, moved by hand to »Pfarrkirche«.
+- LEFTOVER p004: first paragraph »Gailler, Franciscus Salesius … Lechisarland 11, 1935, S. 115.« is the Literatur of the previous article (Haunshofen, Pfarrkirche St. Gallus, whose »== Quellen und Literatur ==« is empty) — removed (see MOVED); the Bauwerk template, which finalize.py had put on »Gailler«, moved by hand to »Pfarrkirche«.
 - BARE-HEADING / LAYOUT p004: »Beschreibung« → »== Beschreibung ==«.
 - RESTORED p005: heading »== Ikonographie ==« before »Fresko B ist auf das Patrozinium …« — printed (bold, visible on the captions sheet and overview), lost in the article.
 - LAYOUT p005: »Luxuria. Der Spiegel verweist auf Vanitas, … Die Prunkkanne spielt auf Gula an.« had been put into the caption of p005 img001; moved back into the text after »Die Laute bezeichnet die Sinnenlust –«.
@@ -13,4 +13,5 @@
 - NOCAPTION p004 img001: floor plan, no caption printed; stays at the end of Befund.
 - OCR p005: Literatur »Bd 2, S. 71 KDB …« split into two entries with period; »des Baumeister Joseph Schmuzer« → »des Baumeisters« (Transkribus, overview); »22—23« → »22–23«.
 - ENTITY: Abt »Leopold Freiherr von Rost« (Rokoko furnishing of the choir) marked as Person; »Benedikt Weinmiller« (amtierender Pfarrer, listed under Auftraggeber) as Auftraggeber.
+- MOVED → Haunshofen, Pfarrkirche St. Gallus: 22 words »Gailler, Franciscus Salesius, Vindeliciae Sacrae Tomi 3... C…« — Literatur of Haunshofen printed at the top of p004; Haunshofen's section already holds it (restored when it was cleaned)
 <!-- done: 2026-12-01T23:46:25+01:00 (migrated) -->

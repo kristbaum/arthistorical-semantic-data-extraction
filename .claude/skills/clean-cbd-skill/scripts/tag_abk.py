@@ -14,8 +14,8 @@ labels''', <sub>/<sup>, comments; keys with kontext "manuell" (S, W, O, x).
 The text shown by {{Entität|…}} is tagged like running text; its
 named parameters (rolle=, titel=, bild=, qid=, id=) are not.
 Context rules: "vor_zahl" keys only before a number, "nach_zahl" only after
-one, "kapitel" (Bible books) only before chapter,verse or a chapter closed by
-) or ; — so »Rom 410 durch« and »Am 3.3.1687« stay plain but »Rom 12,5« and
+one, "kapitel" (Bible books) only before chapter,verse, a chapter range
+(»Esth 5–8«) or a chapter closed by ) or ; — so »Rom 410 durch« and »Am 3.3.1687« stay plain but »Rom 12,5« and
 »(Ps 50)« are tagged.
 
 Idempotent. Prints one SUSPECT line per tag of an ambiguous key (Bible books
@@ -58,7 +58,7 @@ _LETTER = "A-Za-zÄÖÜäöüß"
 # ambiguous in running German: report every tag of these for review
 _SUSPECT = {
     "Am", "Is", "Os", "Dan", "Bar", "Mal", "Rom", "Gen", "Ion", "Tit", "Act",
-    "Ex", "Num", "Iob", "Ruth", "Tob", "Nah", "Mich", "Hab", "Lam", "Io",
+    "Ex", "Num", "Iob", "Jud", "Ruth", "Tob", "Nah", "Mich", "Hab", "Lam", "Io",
     "AR", "OB", "NB", "MFr", "Schw",
 }
 
@@ -98,8 +98,9 @@ def _context_ok(key: str, ctx: str, text: str, start: int, end: int) -> bool:
     if ctx == "nach_zahl":
         return bool(re.search(r"\d\s?$", before))
     if ctx == "kapitel":
-        # »Lc 1,26«, also with a period after the key: »Act. 7,54«
-        return bool(re.match(r"\.?\s\d{1,3}(?:,\s?\d|\s?[);\]])", after))
+        # »Lc 1,26«, also with a period after the key: »Act. 7,54«; a chapter
+        # range without verse: »Esth 5–8«
+        return bool(re.match(r"\.?\s\d{1,3}(?:,\s?\d|\s?[);\]]|–\d{1,3}(?![\d,.]\d))", after))
     return True
 
 

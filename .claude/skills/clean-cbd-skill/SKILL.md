@@ -67,6 +67,9 @@ directory). Each subagent:
 - writes its findings only into its own article's part (§5), never into
   `_cleaning_report.md`;
 - does not edit the skill or `src/`, but returns improvement suggestions.
+- edits another agent's article only through `move.py add` (§3.8) and only
+  when that article is done (done stamp) — a move into an article that is
+  not done stays pending and is placed by whoever cleans it.
 
 **Session limit.** A Claude plan has a 5-hour usage window; agents cut off by
 it leave half-done articles. The model gets no warning — only the status line
@@ -90,7 +93,7 @@ When all are done, check that nothing was left half-done and rebuild the
 report:
 ```bash
 S=.claude/skills/clean-cbd-skill/scripts
-uv run python $S/report.py status "$TARGET_ROOT" --band {Band}   # INCOMPLETE/STARTED = redo
+uv run python $S/report.py status "$TARGET_ROOT" --band {Band}   # INCOMPLETE/STARTED = redo, MOVE = place/remove
 uv run python $S/report.py build "$TARGET_ROOT" --apply
 ```
 An agent that returns without error but leaves `INCOMPLETE` or `STARTED`
@@ -312,6 +315,15 @@ Reading the sheet:
 - One crop can hold **two pictures** (a fresco with the cartouche below it, two
   medallions side by side); the book then prints their captions side by side
   under it.
+- **Overlapping crops** — `page_images.py` prints `OVERLAP imgA lies NN %
+  inside imgB — near-duplicate | sub-crop of imgB`. Surya sometimes cut the
+  same picture two or three times (Inning p015 img003/004/005). Keep the one
+  crop that shows the whole picture; a near-duplicate or sub-crop that is an
+  `UNUSED-CROP` is **not** restored (log nothing beyond one `CHECK pNNN:
+  img004, img005 near-duplicates of img003 — not restored`). If duplicates
+  are already embedded, keep them (the image set must not change), give the
+  extra ones no caption and log `BADCROP` so they can be removed. If no crop
+  shows the whole picture, log `BADCROP` for the best one.
 
 ---
 
@@ -428,12 +440,39 @@ in the template already.
   (`== EINGEMEINDETE VORORTE ==`, `== ANHANG VERLORENE DECKENMALEREIEN ==`,
   `== NICHT HÖFISCHE BAUTEN ==`). Delete the heading and log `LEFTOVER`.
   `check_headings.py` lists the candidates (§3.14).
-- **Text from a neighbouring article** (the head of the next lemma, or the
-  tail of the previous one, often right after such a leftover heading) — do
-  not delete; log it as `FOREIGN` in the report (§5). Exception: if the same
-  text is already in the neighbour's article, delete the duplicate and log
-  `LEFTOVER` (Törringkapelle). An image of the neighbour likewise stays and
-  is logged `FOREIGN` (lint: `FOREIGN-CROP`, unless both share the spread).
+- **Text or images from a neighbouring article** (the head of the next
+  lemma, the tail of the previous one — often right after such a leftover
+  heading —, a neighbour's photo; lint: `FOREIGN-CROP`, unless both share the
+  spread) — **move** them to the article they belong to, never delete them.
+  Check on the overview that they really belong there (a floor plan or a
+  photo on the shared spread is often the article's own — Iffeldorf p008
+  img001). Then record the move; it takes the block out of this article:
+  ```bash
+  S=.claude/skills/clean-cbd-skill/scripts
+  cat > "$SCRATCH/block.txt" <<'EOF'
+  <the lines exactly as they stand in the FROM article>
+  EOF
+  uv run python $S/move.py add "$TARGET_ROOT" "$SRC_FROM" "$SRC_TO" "$SCRATCH/block.txt" \
+      --note "Literatur of Haunshofen, printed at the top of p004"
+  ```
+  The ledger `{target}/_moves.jsonl` tells `check_preservation.py` that the
+  block left FROM and arrives in TO (no false »words/images lost/added«), and
+  `move.py` writes a `MOVED` entry into both report parts. Then **place** it
+  in TO with an ordinary edit, following the rules for its kind (a
+  Literatur paragraph into TO's empty `== Quellen und Literatur ==`, as
+  bullets; an image after its entry with its caption, §3.11; a paragraph at
+  its place in reading order):
+  - TO already cleaned: `apply_edits.py` on the cleaned TO file (in place),
+    `finalize.py`, then `move.py check "$TARGET_ROOT"` — the move must show
+    `done`. TO keeps its done stamp.
+  - TO not cleaned yet: leave it; `prepare.py --target` shows the cleaner of
+    TO a `MOVE-IN` line with the block to insert (and the cleaner of a FROM
+    article not yet cleaned a `MOVE-OUT` line — remove the block there).
+  - The neighbour already holds the same text (its cleaner restored it from
+    the OCR): record the move anyway, nothing to insert — `move.py check`
+    sees it as placed (Hohenfurch → Haunshofen).
+  Moves are only between articles of the same band. Content whose home you
+  cannot decide stays where it is and is logged `FOREIGN`.
 - **The book's list of buildings of a place** at the top of the first article
   (»Kapelle Maria-Eich Pfarrhof S. 76«): if the place has its own overview
   article (Band01 »Andechs, Ehem. Benediktinerabtei«), it belongs there and is
@@ -535,8 +574,9 @@ image to its description, so check **every** caption against the
   book prints them: after the paragraph that precedes them in reading order
   on the page (use the overview). Never between two halves of a sentence.
 - An image whose entry is not in this article (it shows a neighbouring
-  article's fresco) stays in the file — the image set must not change — at
-  the end of the body; log it as `FOREIGN`.
+  article's fresco) is moved to that article with `move.py` (§3.8) and
+  placed there after its entry; only if its home is unclear it stays at the
+  end of the body, logged `FOREIGN`.
 - Entries marked `(keine Abbildung)` have no image; that is expected.
 
 **Series → gallery**
@@ -749,6 +789,11 @@ changes are allowed:
   `== A AUFFINDUNG DER GEBEINE DES SELIGEN RATHARD ==` becomes the entry
   paragraph `A '''AUFFINDUNG DER GEBEINE DES SELIGEN RATHARD''' <text>` (§3.4).
   `check_headings.py --apply` does this, joining the following text line.
+- **Group heads with an identifier range** (`== A<sub>1</sub>-<sub>4</sub> EMBLEME ==`)
+  become a paragraph of their own: `A<sub>1–4</sub> '''EMBLEME'''` (range with an
+  en dash inside one `<sub>`); the member entries `A<sub>1</sub> …` follow as
+  separate paragraphs. `--apply` does this and never joins an entry head onto
+  it. `finalize.py` marks the group head as one painting (`titel=Embleme`).
 - **Labels** without bold or colon (§3.9) — `--apply` for the plain cases.
 - **Caps headings** inside the article (`CAPS`): a running header
   (`== STADT FREISING ==`, `== WIES BEI STEINGADEN ==`) is deleted like any
@@ -784,7 +829,9 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
        --target "$TARGET_ROOT" --band {Band}        # next article not yet cleaned
    uv run python .claude/skills/clean-cbd-skill/scripts/prepare.py "$SRC"   # a given one
    ```
-   It prints the body with line numbers, `check_headings.py` (§3.14) for leftover
+   It prints the body with line numbers (blank lines as a bare number —
+   reproduce them in edit `old` blocks, or better copy those from the article
+   file itself), `check_headings.py` (§3.14) for leftover
    headings, entry headings and labels, `ocr_diff.py` (§2) for the doubtful
    spots without the ORDER lines, `check_support.py` (§2) for invented text, a
    **lint** section and, if the article has images, `page_images.py` (§2.2).
@@ -902,6 +949,7 @@ the done stamp last:
 - CHECK p008: »F<sub>3</sub> ist kein Emblem« — the book probably means F<sub>4</sub>; left as printed.
 - UNSURE p007: »Luc: 10. U 34.« — scan not readable at this spot.
 - FOREIGN: last paragraph »G1 … Misere.« may belong to the next article.
+- MOVED → Hagnberg: 1 image(s) »…« — photo of Hagnberg's fresco B (written by move.py).
 - SCAN p008: »A<sub>4</sub>« (Surya) vs »Al« (Transkribus) — scan shows A<sub>4</sub>.
 - CAPTION p011 img003: »Joseph W« → »W<sub>1</sub> St. Joseph« (from scan).
 - NOCAPTION p012 img002: no caption printed.

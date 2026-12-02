@@ -73,8 +73,11 @@ _IDENT = r"[A-Z]{1,2}(?:<sub>\d+</sub>)?"
 _SUBS = r"(?:\d+|[a-f])(?:–(?:\d+|[a-f]))?"
 _HEAD_IDENT = rf"(?:[A-Z]{{1,2}}(?:<sub>{_SUBS}</sub>)?|\d{{1,2}})"
 # an entry head, or the first identifier of a list head (»EU, EU<sub>1–4</sub> …«)
+# a subscripted identifier may also open a lower-case Latin motto
+# (Iffeldorf: »A<sub>1</sub> mereor candore coronam. – Lilie. …«)
 _HEAD_RE = re.compile(
-    rf"^({_HEAD_IDENT}|[a-h])(?=\s+(?:'''|\(|[A-ZÄÖÜ])|,\s+{_HEAD_IDENT}[\s,])")
+    rf"^({_HEAD_IDENT}|[a-h])(?=\s+(?:'''|\(|[A-ZÄÖÜ])|,\s+{_HEAD_IDENT}[\s,])"
+    rf"|^([A-Z]{{1,2}}<sub>{_SUBS}</sub>)(?=\s+[a-zäöü][^.;–]{{2,60}}\.?\s+–\s)")
 _SUB_RE = re.compile(r"(?<![\w:|=])([A-Z]{1,2}<sub>(?:\d+|[a-f])</sub>)(?![\w–-])")
 _LINK_OR_TPL_RE = re.compile(r"\[\[[^\]]*\]\]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}")
 _DETAIL_RE = re.compile(r"\b(?:Ausschnitt|Detail|Teilansicht)\b")
@@ -100,6 +103,10 @@ _LOWER_WORDS = {
     "bei", "ein", "eine", "einer", "eines", "einem", "nach", "vor", "für",
     "unter", "durch", "ohne", "gegen",
 }
+# short words that are abbreviations or ordinary words, not monograms
+_KEEP_LOWER_SHORT = {"st", "hl", "hll", "jh", "nr", "abb", "ab", "ad", "de", "ex", "et",
+                     "per", "pro", "sub", "cum", "non", "est", "sed", "sic", "me", "te",
+                     "ut", "nec", "tod", "see", "tag", "ort", "rat", "eva", "gut", "not"}
 _SEP_RE = re.compile(r"(\s+|[–/,;:()»«›‹-]+)")
 # German-only words: their presence marks a German title (else: Latin sentence case)
 _LATIN_WORDS = {"et", "in", "ab", "ad", "non", "sed", "sic", "de", "ex", "cum", "per",
@@ -129,6 +136,11 @@ def decaps(titel: str | None, body: str) -> str | None:
             return w
         core = w.rstrip(".")
         key = core.casefold()
+        # short caps words that never occur in lower case are monograms or
+        # acronyms: »IHS«, »AM« (Ave Maria) — keep them (not ST., HL., function words)
+        if (len(core) <= 3 and key not in seen and key not in _LOWER_WORDS
+                and key not in _KEEP_LOWER_SHORT and not latin and w == core):
+            return core
         if key in seen:
             new = seen[key].most_common(1)[0][0]
         elif key in _LOWER_WORDS or latin:
@@ -345,7 +357,8 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
             m = _HEAD_RE.match(line)
             if m:
                 has_ident_heads = True
-                offer(m[1], 0, li, m.start(1), m.end(1))
+                g = 1 if m[1] else 2
+                offer(m[g], 0, li, m.start(g), m.end(g))
         for off, chunk in _outside_markup(line):
             for m in _SUB_RE.finditer(chunk):
                 if paint:

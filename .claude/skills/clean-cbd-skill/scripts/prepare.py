@@ -11,8 +11,9 @@ Picks the article(s) and prints, per article: the body with line numbers,
     uv run python $S/prepare.py --target data/cleaned --band Band01
     # just list the next five:
     uv run python $S/prepare.py --target data/cleaned --band Band01 --list 5
-    # a given article:
-    uv run python $S/prepare.py "data/formatted/Band01/Aich, Wallfahrtskirche Maria Aich.wiki"
+    # a given article (--target also shows its pending moves, move.py):
+    uv run python $S/prepare.py "data/formatted/Band01/Aich, Wallfahrtskirche Maria Aich.wiki" \
+        --target data/cleaned
 """
 
 from __future__ import annotations
@@ -53,18 +54,25 @@ def run(script: str, path: Path, drop: str | None = None) -> None:
         print(line)
 
 
-def show(path: Path) -> None:
+def show(path: Path, target: Path | None = None) -> None:
     text = path.read_text(encoding="utf-8")
     lines = text.splitlines()
     start = next((i for i, l in enumerate(lines) if l.strip() == "}}"), -1) + 1
     print(f"##### {path.relative_to(ROOT) if path.is_absolute() else path}")
+    # blank lines are printed too (as a bare number): edit `old` blocks copied
+    # from here must reproduce them exactly
     for i, line in enumerate(lines[start:], start + 1):
-        if line.strip():
-            print(f"{i:4d}  {line}")
+        print(f"{i:4d}  {line}".rstrip())
     print("##### headings");  run("check_headings.py", path)
     print("##### ocr_diff");  run("ocr_diff.py", path, drop="ORDER")
     print("##### support (article text in neither OCR)"); run("check_support.py", path)
     print("##### lint"); lint(path, text)
+    if target:
+        from move import pending_for
+        moves = pending_for(target, f"{path.parent.name}/{path.stem}")
+        if moves:
+            print("##### moves (FOREIGN text/images to remove or insert, §3.8)")
+            print("\n".join(moves))
     if "[[File:" in text:
         print("##### page_images"); run("page_images.py", path)
 
@@ -134,7 +142,7 @@ def main() -> None:
     args = ap.parse_args()
 
     if args.article:
-        show(args.article)
+        show(args.article, args.target)
         return
     if not args.target:
         ap.error("give an article or --target")
@@ -147,7 +155,7 @@ def main() -> None:
     if nxt is None:
         print("nothing left to clean")
         return
-    show(nxt)
+    show(nxt, args.target)
 
 
 if __name__ == "__main__":

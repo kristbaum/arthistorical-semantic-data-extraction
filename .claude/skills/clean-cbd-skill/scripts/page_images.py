@@ -210,6 +210,31 @@ def write_captions(scan: Image.Image, boxes: dict[str, tuple], path: Path) -> No
 
 # ── main ──────────────────────────────────────────────────────────────────────
 
+OVERLAP_MIN = 0.5  # share of the smaller box covered by the other
+
+
+def overlaps(boxes: dict[str, tuple]) -> list[str]:
+    """Pairs of crops that cover the same picture: a near-duplicate (Inning
+    p015 img003/004/005) or a sub-crop of a larger crop (SKILL §2.2)."""
+    out, labels = [], sorted(boxes)
+    for i, a in enumerate(labels):
+        for b in labels[i + 1:]:
+            (ax1, ay1, ax2, ay2), (bx1, by1, bx2, by2) = boxes[a], boxes[b]
+            w = min(ax2, bx2) - max(ax1, bx1)
+            h = min(ay2, by2) - max(ay1, by1)
+            if w <= 0 or h <= 0:
+                continue
+            area_a = (ax2 - ax1) * (ay2 - ay1)
+            area_b = (bx2 - bx1) * (by2 - by1)
+            share = w * h / max(1, min(area_a, area_b))
+            if share >= OVERLAP_MIN:
+                small, big = (a, b) if area_a <= area_b else (b, a)
+                kind = ("near-duplicate" if min(area_a, area_b) / max(area_a, area_b) > 0.7
+                        else f"sub-crop of {big}")
+                out.append(f"  OVERLAP  {small} lies {share:.0%} inside {big} — {kind}")
+    return out
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("article", type=Path)
@@ -288,6 +313,8 @@ def main() -> None:
             cap = captions[n] or "(no caption)"
             print(f"  {label}  page {side}  box {box}  score {score:.2f}{flag}\n"
                   f"          article caption: {cap}")
+        for line in overlaps(boxes):
+            print(line)
         base = OUT_DIR / f"{chunk_name}_{stem}"
         write_overview(scan, boxes, base.with_name(base.name + "_overview.jpg"))
         write_captions(scan, boxes, base.with_name(base.name + "_captions.png"))

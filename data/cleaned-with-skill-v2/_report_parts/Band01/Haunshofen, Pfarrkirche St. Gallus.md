@@ -9,4 +9,5 @@
 - OCR p003: Rahmen »Stuckprofil Taskail« — garbage »Taskail« removed (neither the Transkribus nor the scan has it).
 - LAYOUT p003/p004: »… die Reste des Mahles« / »Auf Geheiß …« rejoined across the page break, period added.
 - ENTITY: Thaddäus Rauscher (»Ausmalung unter Pfarrer …«) marked as Auftraggeber; Joseph Mangold marked at »Als Deckenmaler ist Joseph Mangold« (earlier mentions are in a quotation and a signature). Researchers (Hofmann, Otten, Neu) and the »Restaurator Mangold« not marked.
+- MOVED ← Hohenfurch, Pfarrkirche Mariä Himmelfahrt: 22 words »Gailler, Franciscus Salesius, Vindeliciae Sacrae Tomi 3... C…« — Literatur of Haunshofen printed at the top of p004; Haunshofen's section already holds it (restored when it was cleaned)
 <!-- done: 2026-12-01T23:42:15+01:00 (migrated) -->
