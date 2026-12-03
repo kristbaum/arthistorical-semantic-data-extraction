@@ -17,6 +17,7 @@ dependencies = [
     { name = "pdf2image" },
     { name = "python-levenshtein" },
     { name = "pywikibot" },
+    { name = "rapidfuzz" },
     { name = "requests" },
 ]
 
@@ -33,6 +34,7 @@ requires-dist = [
     { name = "pdf2image", specifier = ">=1.17.0" },
     { name = "python-levenshtein", specifier = ">=0.27.3" },
     { name = "pywikibot", specifier = ">=11.0" },
+    { name = "rapidfuzz", specifier = ">=3.14.7" },
     { name = "requests", specifier = ">=2.32.5" },
 ]
 
