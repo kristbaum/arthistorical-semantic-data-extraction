@@ -1,0 +1,59 @@
+{{Artikel
+|Band=2
+|Chunk=3
+|Chunkseite=20
+|Originalseitenvon=137
+|Originalseitenbis=137
+|Lemma=Beuerberg, ehem. Augustinerchorherrenstift, Prälatenkapelle
+|Meta=
+|Typ=Sakral
+|Ort=Beuerberg
+|davor=Beuerberg, ehem. Augustinerchorherrenstift, Festsaal
+|danach=Beuerberg, ehem. Pfarrkirche St. Johannes u. Paulus
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Prälatenkapelle im ehem. Stiftsgebäude|rolle=Bauwerk|id=ay9otgdh}}
+
+'''Zum Bauwerk:''' Die Prälatenkapelle befindet sich im ersten Stock des 1729–53 errichteten Stiftsgebäudes. – Querrechteckiger Raum (2,75 × 5,30 m), im O stark eingezogener, rechteckiger {{Entität|{{Abk|AR}}|rolle=Raum|id=fc5829iz}} (2,75 × 2,15 m); Fenster nach N und S
+
+'''Auftraggeber:''' Propst {{Entität|Dominikus Lechner|rolle=Auftraggeber|id=nrr14q7o}} von Beuerberg (1752–70)
+
+'''Autor und Entstehungszeit:''' Der Stuck der Prälatenkapelle stammt ebenso wie der des Beuerberger Festsaals von {{Entität|Franz Doll|rolle=Stuckateur|id=ch8h7gm3}}. Der Festsaal ist 1758 datiert. Die Ausstattung der Prälatenkapelle dürfte etwa gleichzeitig entstanden sein. Der Maler der Kartuschbilder ist nicht bekannt.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Zwickel einer ovalen Flachkuppel im {{Abk|AR}}
+
+'''Rahmen:''' Rocaille-Ornamentkartuschen
+
+'''Technik:''' Öl auf Putz; polychrom
+
+'''Maße:''' 1–4 Höhe: 3,00 m; 0,30 × 0,25
+
+'''Erhaltungszustand und Restaurierungen:''' Alle vier Kartuschen sind wohl im 19. Jh. stark übermalt worden, so daß vom ursprünglichen Zustand wenig erhalten ist.
+
+== Bildabfolge ==
+
+Die kleinen Bildfelder zeigen Darstellungen der Evangelistensymbole, dazu jeweils ein Tintenfaß mit Feder und ein Buch.
+
+{{Entität|1|rolle=Deckenbild|titel=Engel (= Matthäus)|bild=Band02_chunk003_p019_img001.jpg|id=d5vrubr9}} (im NO) Engel (= Matthäus)
+
+{{Entität|2|rolle=Deckenbild|titel=Löwe (= Markus)|bild=Band02_chunk003_p019_img002.jpg|id=d9184olr}} (im SO) Löwe (= Markus)
+
+{{Entität|3|rolle=Deckenbild|titel=Stier (= Lukas)|bild=Band02_chunk003_p019_img003.jpg|id=y1lzqw5z}} (im SW) Stier (= Lukas)
+
+{{Entität|4|rolle=Deckenbild|titel=Adler (= Johannes)|bild=Band02_chunk003_p019_img004.jpg|id=bj4r0zhd}} (im NW) Adler (= Johannes)
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk003_p019_img001.jpg|1
+File:Band02_chunk003_p019_img002.jpg|2
+File:Band02_chunk003_p019_img003.jpg|3
+File:Band02_chunk003_p019_img004.jpg|4
+</gallery>
+
+Literatur siehe S. 142

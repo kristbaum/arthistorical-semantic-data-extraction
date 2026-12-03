@@ -112,7 +112,7 @@ Der symmetrisch angelegte Bildaufbau wird durch das geringfügige Herausrücken 
 
 [[File:Band01_chunk010_p017_img002.jpg|thumb|E Das unversehrte Herz des hl. Augustinus]]
 
-{{Entität|a–f|rolle=Deckenbild|id=zkr741p0}} In den monochrom goldfarben gemalten Kartuschen des Mittelschiffgewölbes verkörpern weibliche Figuren sechs Tugenden.
+{{Entität|a–f|rolle=Deckenbild|titel=Tugenden|id=zkr741p0}} In den monochrom goldfarben gemalten Kartuschen des Mittelschiffgewölbes verkörpern weibliche Figuren sechs Tugenden.
 
 {{Entität|W<sub>1–12</sub>|rolle=Deckenbild|id=htpeazak}} Die Fresken der Hochschiffwände im Mittelschiff zeigen Szenen aus dem Leben des hl. Augustinus. Sie weisen alle eine Diagonalkomposition auf, die auf der Nordseite von links nach rechts, auf der Südseite von rechts nach links, also jeweils von W nach O, auf den Altarraum zu verläuft. Dieses Kompositionsschema verleiht den Bildern im einzelnen dynamische Bewegung und in der Gesamtwirkung einen harmonisch vereinheitlichenden Rhythmus. Auch der bis auf zwei Ausnahmen (W<sub>2</sub>, W<sub>7</sub>) konsequent durchgeführte szenische Aufbau über Treppenstufen ordnet sich dieser zusammenbindenden Tendenz unter. Die wandbildgemäße Bildanlage weist mit Rücksicht auf den tiefer liegenden Standort des Betrachters geringe Verkürzungen und Untersichten auf. Die Farbigkeit entspricht im wesentlichen jener der Mittelschiffgewölbefresken, sie ist um geringes kräftiger und intensiver.
 
@@ -160,7 +160,7 @@ Die unterhalb der Figur Christi wiedergegebenen Händler sind in steiler Untersi
 
 Das Programm der Fresken ist zum überwiegenden Teil dem Ordenspatron Augustinus gewidmet. Als literarische Quellen liegen den Szenen die Schriften des Aurelius Augustinus zugrunde, in erster Linie die Confessiones, welche in {{Abk|Lib.}} 1–9 Ereignisse aus dem Leben des Heiligen bis zu dessen Bekehrung und zum Tode seiner Mutter wiedergeben. Bis zum Tode des Heiligen reicht die von Possidius, dem langjährigen Schüler und Biographen des Augustinus, verfaßte Vita. Die später entstandenen, u. a. in der Acta Sanctorum aufgeführten Legenden schließlich ergänzen den dargestellten Lebenszyklus. Die ikonographische Bestimmung der einzelnen Darstellungen wurde im wesentlichen von J. Mois (1953, S. 76–81) unternommen, dessen fundierte Monographie der Stiftskirche das historische Quellenmaterial gründlich auswertet.
 
-In zweimaliger W-O-Folge schildern die Bilder an Hochschiffwänden, Mittelschiff- und Querschiffgewölben (W<sub>1–12</sub>, A-H) Leben und Glorie des hl. Augustinus. Der Zyklus beginnt im W an der Südwand (W<sub>1</sub>) und schreitet, zwischen S- und N-Seite wechselnd, chronologisch bis W<sub>12</sub> an der N-Seite fort. Zwei hierzu gehörige Szenen (G und H) sind außerhalb der Ordnung in den bereits unter Propst Patritius Oswald ausgemalten Querschiffwölbungen zu finden. Die Mittelschiffgewölbefresken setzen, im W beginnend, die Folge chronologisch fort und enden mit dem Glorienbild im Vierungsgewölbe unmittelbar vor dem Altarraum (A–F).
+In zweimaliger W-O-Folge schildern die Bilder an Hochschiffwänden, Mittelschiff- und Querschiffgewölben (W<sub>1–12</sub>, A–H) Leben und Glorie des hl. Augustinus. Der Zyklus beginnt im W an der Südwand (W<sub>1</sub>) und schreitet, zwischen S- und N-Seite wechselnd, chronologisch bis W<sub>12</sub> an der N-Seite fort. Zwei hierzu gehörige Szenen (G und H) sind außerhalb der Ordnung in den bereits unter Propst Patritius Oswald ausgemalten Querschiffwölbungen zu finden. Die Mittelschiffgewölbefresken setzen, im W beginnend, die Folge chronologisch fort und enden mit dem Glorienbild im Vierungsgewölbe unmittelbar vor dem Altarraum (A–F).
 
 {{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Monika unterrichtet Augustinus|bild=Band01_chunk010_p020_img002.jpg|id=pemegm4n}} '''MONIKA UNTERRICHTET AUGUSTINUS''' Auf Stufen vor zwei Arkadenbögen sitzt der Knabe Augustinus vor seiner Mutter Monika. Sie zeigt ihm ein Buch mit der aufgeschlagenen Schriftstelle Fili mi ausculta / sermones meos / prov. / 4 V. 20. – Die Unterweisung im christlichen Glauben durch seine Mutter schildert Augustinus in den Confessiones (1,11). Die Mutter und die dahinter stehende Amme sind deutlich geschieden von dem noch nicht getauften Augustinus und den zwei Männern, in denen wohl der ungläubige Vater Patritius und ein heidnischer Lehrer zu sehen sind.
 
@@ -291,7 +291,7 @@ File:Band01_chunk010_p023_img005.jpg|H<sub>2</sub> Prudentia
 File:Band01_chunk010_p023_img006.jpg|H<sub>3</sub> Justitia
 </gallery>
 
-{{Entität|a–f|rolle=Deckenbild|titel=Tugenden|id=xfs6i1zb}} '''TUGENDEN''' Die folgenden Personifikationen bezeichnen Tugenden des klösterlichen Lebens
+a–f '''TUGENDEN''' Die folgenden Personifikationen bezeichnen Tugenden des klösterlichen Lebens
 
 {{Entität|a|rolle=Deckenbild|titel=Oboedientia|bild=Band01_chunk010_p024_img001.jpg|id=wukddmmh}} '''OBOEDIENTIA''' Eine verschleierte Frau in Betrachtung des Kruzifixes verkörpert den religiösen Gehorsam. Ein Joch ist das charakteristische Attribut dieser Tugend (vgl. Ripa s. v. obedienza).
 

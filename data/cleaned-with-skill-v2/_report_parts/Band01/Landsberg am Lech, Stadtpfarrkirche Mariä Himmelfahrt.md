@@ -23,4 +23,5 @@
 - LAYOUT p014: Maße as table; entry titles and emblem lemmas bolded; »a–d EMBLEME IM LANGHAUS:« and »EU<sub>1–4</sub> EMBLEME …« heading/caps lines made group-head paragraphs.
 - ENTITY: Latin lemma titles set by hand (automatic re-casing gave »VIS Nvlla Tenebit«, »EO Foecvndior«); EU<sub>1–4</sub> group titel added by hand; the a–d group head was not marked automatically.
 - CHECK p014: Erhaltungszustand says the Chor frescoes were renewed 1901/02, the Ikonographie and the plan say 1902/03 — left as printed.
+- ENTITY: lower-case group field was marked twice (Beschreibung and Ikonographie) — merged into one template by finalize.py (2026-12-03 tooling fix).
 <!-- done: 2026-12-02T06:17:21+01:00 -->

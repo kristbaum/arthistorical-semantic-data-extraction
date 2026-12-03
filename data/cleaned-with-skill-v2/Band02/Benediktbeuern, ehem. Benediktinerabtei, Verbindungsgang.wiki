@@ -1,0 +1,127 @@
+{{Artikel
+|Band=2
+|Chunk=2
+|Chunkseite=25
+|Originalseitenvon=96
+|Originalseitenbis=100
+|Lemma=Benediktbeuern, ehem. Benediktinerabtei, Verbindungsgang
+|Meta=
+|Typ=Sakral
+|Ort=Benediktbeuern
+|davor=Benediktbeuern, ehem. Benediktinerabtei, ehem. Zelle
+|danach=Benediktbeuern, ehem. Benediktinerabtei, Treppenhaus des Südtrakts
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+'''Zum Bauwerk:''' Der {{Entität|Verbindungsbau|rolle=Bauwerk|id=pzky4317}} zwischen dem Konventbau und dem 1728–32 errichteten Süd- oder Gästetrakt ist sicher während der Bauarbeiten an letzterem entstanden.
+
+Gang zu fünf Fensterachsen im ersten Geschoß, 19,20 × 5,00 m; Fenster nach O
+
+'''Auftraggeber:''' Als Auftraggeber für die Mehrzahl der Bilder (A, A<sub>1–4</sub>, M<sub>1–8</sub>) kommen Abt {{Entität|Amand II. Thomamiller|rolle=Auftraggeber|id=fnulp2az}} (1661–71) oder Abt {{Entität|Placidus Mayr|rolle=Auftraggeber|id=cv97gmht}} (1671–89) in Frage. Die Anbringung der Bilder an der jetzigen Stelle fand unter Abt {{Entität|Magnus Pachinger|rolle=Auftraggeber|id=qcezkqc8}} (1707–42) statt.
+
+'''Autor und Entstehungszeit:''' Sämtliche Bilder sind unsigniert und undatiert. A, A<sub>1–4</sub> und M<sub>1–8</sub> stammen von der gleichen Hand und können ins spätere 17. Jh. datiert werden. B und C können {{Entität|Giovanni Trubillio|rolle=Maler|id=afrl9bx2}} zugewiesen werden; es sind wohl Vorstudien für die Deckenbilder der Vier Winde im Zimmer der Elemente (Steinzimmer) der Münchner Residenz (1692/94), die vermutlich als Geschenk des kurfürstlichen Hofes nach Benediktbeuern gelangt sind. Die Bilder wurden um 1730 zu der jetzigen Deckendekoration zusammengefügt.
+
+A, A<sub>1–4</sub> und M<sub>1–8</sub> sind sicher Bestandteile einer früheren Deckendekoration. Aus ihnen läßt sich eine Kassettendecke mit Seitenschrägung rekonstruieren, die thematisch Übereinstimmungen mit dem Alten Festsaal zeigt (Elemente, Monate). Zwei Decken mit ähnlicher Thematik im gleichen Kloster sind schwer denkbar. Vielleicht wurde nach dem Tod des Abtes Amand Thomamiller und der Wahl des Abtes Placidus Mayr die Dekoration des Alten Festsaals neu geplant und die für die ursprünglich geplante Kassettendecke bestimmten Bilder überflüssig.
+
+M<sub>1–8</sub> zeigen motivische Übereinstimmungen mit den Monatsbildern {{Entität|Stephan Kesslers|rolle=Person|id=fwyphmzg}} im Alten Festsaal. Die stilistischen Übereinstimmungen mit den Monatsbildern im ehem. Speisesaal (S. 118) sind so groß, daß man M<sub>1–8</sub> und damit auch A und A<sub>1–4</sub> dem gleichen (unbekannten) Autor zuweisen kann.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flachdecke mit Hohlkehle
+
+'''Rahmen:''' Stuckprofil und Innenleisten aus Holz
+
+'''Technik:''' Öl auf Leinwand; polychrom
+
+'''Maße:''' Höhe des Ganges 3,95 m
+{| class="wikitable"
+|-
+! Bereich !! Maße
+|-
+| A || 1,20 × 2,65
+|-
+| B || 0,65 × 0,65
+|-
+| C || 0,65 × 0,65
+|-
+| A<sub>1–4</sub> || 1,45 × 2,40
+|-
+| M<sub>1–8</sub> || 1,20 × 1,65
+|}
+
+'''Erhaltungszustand:''' Die Bilder sind nicht restauriert. Sie sind durchweg durch starke Risse und viele kleine Sprünge beeinträchtigt. Die Farbsubstanz ist angegriffen. Alle Bilder sind auffallend blaß in den Farben, bei M<sub>3</sub> ist der Bildgegenstand kaum mehr erkennbar.
+
+[[File:Band02_chunk002_p024_img002.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Die Bilder A, A<sub>1–4</sub> und M<sub>1–8</sub> sind in Aufbau, Komposition und Perspektivsystem als Tafelbilder angelegt. Nur die Form ihrer Bildfelder (vgl. oben) zeigt, daß sie für eine Decke bestimmt waren. A, B und C sind mit Blickrichtung nach W, A<sub>1–2</sub>, M<sub>1–2</sub> und M<sub>5–6</sub> nach W, A<sub>3–4</sub>, M<sub>3–4</sub> und M<sub>7–8</sub> nach O zu betrachten.
+
+{{Entität|A|rolle=Deckenbild|titel=Erschaffung der Welt|bild=Band02_chunk002_p024_img004.jpg|id=jxg2wmt0}} '''ERSCHAFFUNG DER WELT''' Das Bild zeigt eine weite Weltlandschaft mit Wiese, Bäumen, Wäldern, Meer und Bergen im Hintergrund. Hauptszene ist die Erschaffung Evas. Diese Figurengruppe nimmt das Zentrum des Bildes ein. Gottvater in weißem Gewand und rotem Mantel hat die Hand segnend erhoben, zu seinen Füßen liegt der schlafende Adam. Eva kniet dicht an Adams Seite. Sie hat die Hände gefaltet und neigt das Haupt Gottvater zu. Noch zweimal ist Gottvater auf diesem Bild zu sehen: Im Mittelgrund links am Bildrand ist die Erschaffung der Tiere dargestellt: Gott breitet die Arme über einer Schar von Tieren aus. Im Hintergrund sieht man die Erschaffung der Vögel: Gott blickt zu einer großen Zahl von Vögeln im Himmel auf.
+
+[[File:Band02_chunk002_p024_img004.jpg|thumb|A Erschaffung der Welt]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Elemente|id=hiolp8s4}} '''ELEMENTE'''
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Wasser|bild=Band02_chunk002_p024_img003.jpg|id=b21rhqwt}} '''WASSER''' Das Wasser wird von einer jungen Frau verkörpert, die auf dem Haupt Korallen trägt und mit Perlen geschmückt ist. Sie sitzt am schilfigen Ufer eines weiten Gewässers; aus zwei großen runden Gefäßen gießt sie Wasser. Auf dem Meer, das sich weit in den Hintergrund erstreckt, sind Schiffe dargestellt.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Feuer|bild=Band02_chunk002_p024_img005.jpg|id=y6uac9jn}} '''FEUER''' Die Allegorie des Feuers ist rechts im Bildvordergrund dargestellt; es ist eine junge Frau, ihr Haupt ist von einem Flammenkranz umgeben, in der Linken hält sie ein Flammenbündel. Als Attribut hat sie einen Feuersalamander, der von einem Feuerschein umgeben ist. Da der Salamander nach Meinung antiker Autoren im Feuer leben konnte, wurde er zum geläufigen Feuer-Attribut. Im Hintergrund eine brennende Stadt.
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Luft|bild=Band02_chunk002_p025_img001.jpg|id=lshezgqg}} '''LUFT''' Die Allegorie der Luft ist eine junge Frau mit wehendem Gewand, die über Wolken schreitet. Rechts und links über ihr sowie zu ihren Füßen sind die vier Winde in Gestalt von blasenden Puttoköpfchen dargestellt. Der Hintergrund bildet eine Landschaft, die sich weit in die Ferne erstreckt. Sie ist Schauplatz einer mythologischen (?) Szene (es sind zwei Figürchen, eines stehend, eines wegeilend zu erkennen).
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Erde|bild=Band02_chunk002_p025_img003.jpg|id=uvcujut7}} '''ERDE''' Die Erde ist personifiziert durch eine junge Frau, die eine Mauerkrone auf dem Haupt trägt. Sie ist an einen steinernen Sockel gelehnt; zu ihren Füßen sieht man Blumen und Früchte, die Gaben der Erde. Ein Löwe ist ihr als Attribut beigegeben. Die Ketten in ihrer Hand und der große goldene Pokal ganz rechts im Bild bedeuten wohl die Schätze der Erde. Auch hier bildet eine weite Landschaft den Hintergrund.
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk002_p024_img003.jpg|A<sub>1</sub> Wasser
+File:Band02_chunk002_p024_img005.jpg|A<sub>2</sub> Feuer
+File:Band02_chunk002_p025_img001.jpg|A<sub>3</sub> Luft
+File:Band02_chunk002_p025_img003.jpg|A<sub>4</sub> Erde
+</gallery>
+
+B und C '''WINDGÖTTER''' Die acht noch vorhandenen Monatsbilder M<sub>1–8</sub> sind je zu viert im Quadrat einander zugeordnet, so daß in der Mitte jeder Vierergruppe ein um 45° gedrehtes Quadrat freier Deckenfläche entsteht. Die Mitte dieser Deckenfläche nehmen die ebenfalls quadratischen kleinen Bilder B und C ein. Diese Bilder sind offensichtlich als Deckengemälde konzipiert. Sie zeigen jeweils einen Windgott zusammen mit einem fliegenden Putto in Wolken. Die Körper sind in Verkürzung und Untersicht gegeben; Ansicht nach W. Beide Windgötter sind muskulöse Männergestalten mit Flügeln. Ihre Körper sind mit großem Interesse am anatomischen Detail durchgezeichnet.
+
+{{Entität|B|rolle=Deckenbild|titel=Windgott|bild=Band02_chunk002_p025_img002.jpg|id=pvojs12k}} Windgott; vor ihm ein Putto in einer Gebärde des Erstaunens
+
+{{Entität|C|rolle=Deckenbild|titel=Windgott|bild=Band02_chunk002_p025_img004.jpg|id=e2g17zq0}} Windgott; links über ihm ein fliegender Putto
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk002_p025_img002.jpg|B Windgott
+File:Band02_chunk002_p025_img004.jpg|C Windgott
+</gallery>
+
+{{Entität|M<sub>1–8</sub>|rolle=Deckenbild|titel=Monatsbilder|id=udv0dj46}} '''MONATSBILDER''' Von den ursprünglich sicher zwölf Monatsbildern sind an dieser Decke nur acht verwendet worden. In trapezförmigen Bildfeldern ist jeweils eine große Gestalt dargestellt bei einer für den Monat typischen Tätigkeit. Die weite Landschaft dahinter zeigt das für die Jahreszeit charakteristische Gepräge. In ihr sind Menschen bei den Arbeiten und Vergnügungen des Monats zu sehen.
+
+Der Reiz dieser Bilder liegt vor allem in den sehr detailliert gezeichneten, zartfarbigen Landschaften.
+
+{{Entität|M<sub>1</sub>|rolle=Deckenbild|titel=Januar|bild=Band02_chunk002_p025_img005.jpg|id=fp54g02n}} '''JANUAR''' Im Vordergrund steht ein alter Mann mit langem weißen Bart in warmer Kleidung. Der Hintergrund zeigt eine Parklandschaft nahe der Stadt mit einer Säulenarchitektur rechts. Ein Paar fährt in einem Schlitten, der von einem Pferd gezogen wird.
+
+{{Entität|M<sub>2</sub>|rolle=Deckenbild|titel=August|bild=Band02_chunk002_p025_img009.jpg|id=l40veu80}} '''AUGUST''' Eine junge Frau in bäuerlicher Kleidung hält eine Sichel und eine Getreidegarbe. Zu ihren Füßen liegt eine Heugabel. Auf zwei großen Getreidefeldern sind Bauern bei der Ernte. Im Hintergrund sieht man einen waldigen Hügel und in der Ferne eine Stadt.
+
+{{Entität|M<sub>3</sub>|rolle=Deckenbild|titel=November|bild=Band02_chunk002_p025_img006.jpg|id=zbkeugi1}} '''NOVEMBER''' (?) Die Hauptfigur zeigt einen Holzhacker (? das Bild ist weitgehend zerstört).
+
+{{Entität|M<sub>4</sub>|rolle=Deckenbild|titel=Juni|bild=Band02_chunk002_p025_img008.jpg|id=mbap0jym}} '''JUNI''' Vor einer weiten sommerlichen Landschaft, in der Bauern mit der Schafschur beschäftigt sind, steht eine junge Frau in ländlicher Tracht. Sie trägt unter dem Arm ein Schaf und hält ein Schermesser.
+
+{{Entität|M<sub>5</sub>|rolle=Deckenbild|titel=Mai|bild=Band02_chunk003_p001_img001.jpg|id=zickol81}} '''MAI''' Eine junge Frau in braunem Kleid mit heller Schürze hält in der einen Hand einen Strauß Blumen, in der anderen einen kleinen Rettich. Zu ihren Füßen liegt neben einer Blumenvase ein weiterer Rettich als erstes Gemüse, das der Frühling bringt. Zwischen baumbestandenen Hügeln liegt im Hintergrund ein Garten, von Hecken eingefaßt, mit einem Springbrunnen in der Mitte. Beim Garten vergnügt sich eine höfische Gesellschaft.
+
+{{Entität|M<sub>6</sub>|rolle=Deckenbild|titel=Dezember|bild=Band02_chunk002_p025_img010.jpg|id=klhajese}} '''DEZEMBER''' Ein dicker Schlächter in rot-grünem Gewand und Schürze steht im Vordergrund. Er hält ein Messer in der Hand; zu seinen Füßen sieht man ein geschlachtetes Tier und einen Kessel. Die Landschaft ist verschneit; auf dem Eis eines Flusses, der zu einer Stadt führt, vergnügen sich Schlittschuhläufer.
+
+{{Entität|M<sub>7</sub>|rolle=Deckenbild|titel=Juli|bild=Band02_chunk002_p025_img007.jpg|id=acohy09r}} '''JULI''' Eine junge Frau, barfuß, in ländlicher Tracht, trägt über der Schulter zwei Brotkörbe. In der Hand hält sie einen Rechen. Die Landschaft ist sommerlich, mit bewaldeten Hügeln und einer Stadt in der Ferne. Auf einer Wiese sind Erntearbeiter bei der Rast.
+
+{{Entität|M<sub>8</sub>|rolle=Deckenbild|titel=Februar|bild=Band02_chunk003_p001_img002.jpg|id=kn5l9vaj}} '''FEBRUAR''' Ein rotgekleideter, dicker Koch mit weißer Schürze hält eine Platte mit gebratenem Geflügel. Kahle Bäume ragen in den winterlichen Himmel. Vor Häusern am linken Bildrand sieht man Masken beim Karnevalstreiben.
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk002_p025_img005.jpg|M<sub>1</sub> Januar
+File:Band02_chunk002_p025_img009.jpg|M<sub>2</sub> August
+File:Band02_chunk002_p025_img006.jpg|M<sub>3</sub> November
+File:Band02_chunk002_p025_img008.jpg|M<sub>4</sub> Juni
+File:Band02_chunk003_p001_img001.jpg|M<sub>5</sub> Mai
+File:Band02_chunk002_p025_img010.jpg|M<sub>6</sub> Dezember
+File:Band02_chunk002_p025_img007.jpg|M<sub>7</sub> Juli
+File:Band02_chunk003_p001_img002.jpg|M<sub>8</sub> Februar
+</gallery>
+
+Literatur siehe S. 133

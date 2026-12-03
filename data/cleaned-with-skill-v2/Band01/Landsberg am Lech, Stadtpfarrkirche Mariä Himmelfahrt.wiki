@@ -80,7 +80,7 @@ Unmittelbar unterhalb des Himmelsschauplatzes stehen Bürger der Stadt hinter ei
 
 Die Farben dieser drei Fresken sind ziemlich hell und gebrochen im Tonwert. Der Farbklang Ockergelb oder gebrochenes Rot zu Schiefergrau und Blau ist bestimmend. Die Farben sind gleichwertig ohne lichte Transparenz; himmlisches Licht wird durch weiße Strahlen gegenständlich wiedergegeben.
 
-{{Entität|a–d|rolle=Deckenbild|id=zric9fty}} Vier Emblemkartuschen sind paarweise in den Jochen zwischen den Großfresken angeordnet.
+{{Entität|a–d|rolle=Deckenbild|titel=Embleme im Langhaus|id=zric9fty}} Vier Emblemkartuschen sind paarweise in den Jochen zwischen den Großfresken angeordnet.
 
 {{Entität|EU|rolle=Deckenbild|titel=St. Veit in der Glorie|bild=Band01_chunk003_p016_img001.jpg|id=tt6h7exr}} '''ST. VEIT IN DER GLORIE''' Das breitgelagerte vierpaßähnliche Bildfeld ist einansichtig komponiert. Der römische Heilige thront in der Mitte des Bildes auf einem Wolkenpolster (Kugel?), in der Rechten die Martyrerpalme. Engel tragen seinen roten Mantel und zahlreiche Blumengebinde. Ein Engel hält den Kurfürstenhut. Ganz links im Bild der bauchige Kessel, das Marterinstrument des Heiligen.
 
@@ -96,7 +96,7 @@ Dem ursprünglichen Patron der Landsberger Stadtpfarrkirche St. Veit ist im W de
 
 Während in EU – direkt über dem Altar – St. Veit sinngemäß in einer Gloriendarstellung wiedergegeben ist, zeigt das Gewölbefresko A den Heiligen als Patron, der die Strafe Christi von der Pfarrgemeinde abwendet. Dieser Darstellung entspricht inhaltlich weitgehend Fresko C, anstelle des hl. Veit ist hier der hl. Sebastian, der Patron der Sebastiansbruderschaft von Landsberg, dem auch ein Altar in der Kirche geweiht ist, wiedergegeben. Beide Bilder gehören zu den sog. Pestbildern (s. {{Abk|LCI}}, Bd 3, s. v. Pest, Pestbilder, Sp. 407–09) Heilige – Pestheilige – besänftigen durch ihre Fürbitte den der Menschheit zürnenden, strafedrohenden Gott. Sebastian ist seit dem 7. Jh. der Pestheilige, seine Pfeile weisen nicht nur auf sein Martyrium hin, sondern sind zugleich Symbol der Pest, so wie auch der Pfeil Gottes auf das Übel der Pest hinweisen kann. Veit, Patron der Epileptiker und anderer Geisteskranker, ist seit dem 15. Jh. einer der Vierzehn Nothelfer. Beide Heilige haben wärend des Barocks große Bedeutung im Kult und daher auch in den bildlichen Darstellungen der Pestbilder. Der zürnende Gott ist hier durch Christus in zwei verschiedenen Bildmotiven dargestellt. Während der blitzeschleudernde Christus – der auferstandene Salvator (Purpurmantel, Seitenwunde) – als Bildform üblich ist (vgl. {{Abk|LCI}}, Bd 1, s. v. Christus, Christusbild, Sp. 442), ist der pfeileschleudernde Jesusknabe auf dem Schoß seiner Mutter ein ungewöhnliches Motiv. Maria wird sonst als Fürbitterin der Menschheit gezeigt und das Kind Jesus nicht als Rächer.
 
-{{Entität|a–d|rolle=Deckenbild|titel=Embleme im Langhaus|id=umiizwqw}} '''EMBLEME IM LANGHAUS:'''
+a–d '''EMBLEME IM LANGHAUS:'''
 
 {{Entität|a|rolle=Deckenbild|titel=Vestigia solis adorant|bild=Band01_chunk003_p016_img002.jpg|id=ok6ovmqv}} '''VESTIGIA SOLIS ADORANT''' – Sonnenblumen im Beet eines Schloßparkes richten ihre Blütenköpfe nach der Sonne. Es handelt sich hier um ein sehr beliebtes Emblem, das allgemein für die auf Gott gerichtete, beständige Liebe steht. {{Abk|Picinelli}}, Liber 11, s. v. heliotropium, bringt die Sonnenblumen-Icon häufig, bei Nr. 58 mit dem sinngemäß ähnlichen Lemma »USQUE AD OCCASUM SEQUOR«.
 

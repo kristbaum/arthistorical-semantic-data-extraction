@@ -64,7 +64,7 @@ REPO_ROOT = Path(__file__).resolve().parents[4]
 _HEADING_RE = re.compile(r"^(=+)\s*(.+?)\s*\1\s*$")
 _ENTRY_HEADING_RE = re.compile(
     r"^(=+)\s*((?:[A-Z]{1,2}(?:<sub>[^<]+</sub>(?:\s*[–-]\s*<sub>[^<]+</sub>)?|\d+(?:[–-]\d+)?)?"
-    r"|\d{1,2}|[a-z](?:[–-][a-z])?))"
+    r"|\d{1,2}(?:[–-]\d{1,2})?|[a-z](?:[–-][a-z])?))"
     r"\s+(.+?)\s*\1\s*$")
 # an entry head at the start of a line (the next entry — never joined onto a group head)
 _LINE_HEAD_RE = re.compile(r"^(?:[A-Z]{1,2}(?:<sub>[^<]+</sub>)?|\d{1,2})\s+\S")
@@ -73,6 +73,7 @@ _LINE_HEAD_RE = re.compile(r"^(?:[A-Z]{1,2}(?:<sub>[^<]+</sub>)?|\d{1,2})\s+\S")
 def norm_ident(ident: str) -> str:
     """»A<sub>1</sub>-<sub>4</sub>« / »A<sub>1-4</sub>« -> »A<sub>1–4</sub>«."""
     ident = re.sub(r"</sub>\s*[–-]\s*<sub>", "–", ident)
+    ident = re.sub(r"^(\d{1,2})-(\d{1,2})$", r"\1–\2", ident)  # »1-4 PUTTI …« group head
     return re.sub(r"(<sub>[^<]*?)-([^<]*</sub>)", r"\1–\2", ident)
 _CAPS_RE = re.compile(r"^[^a-zäöüß]*[A-ZÄÖÜ]{3}[^a-zäöüß]*$")
 # an entry title: starts with a caps word (a lower-case tail like »(Act 1,9–11)« is fine)
@@ -111,8 +112,17 @@ def place_names() -> frozenset[str]:
 SHOW_SECTIONS = "--sections" in sys.argv
 
 
-def check_body(body: str) -> tuple[str, list[str]]:
-    """Return (body with the safe fixes, report lines)."""
+def _norm_title(s: str) -> str:
+    s = re.sub(r"^(?:ehem\.|ehemalige[rs]?)\s+", "", s.strip().lower())
+    return re.sub(r"[^\w]+", " ", s).strip()
+
+
+def check_body(body: str, lemma: str = "") -> tuple[str, list[str]]:
+    """Return (body with the safe fixes, report lines). `lemma` (the file
+    stem) lets a top heading that repeats the article's own sub-title
+    (»== Verbindungsgang ==« in »Benediktbeuern, …, Verbindungsgang«) count
+    as a leftover."""
+    own = _norm_title(lemma.split(",")[-1]) if "," in lemma else ""
     lines = body.split("\n")
     out, report = [], []
     # index after which only headings, images and comments follow
@@ -175,7 +185,8 @@ def check_body(body: str) -> tuple[str, list[str]]:
             if i >= tail_start and KNOWN_SECTIONS.match(title):
                 report.append(f"EMPTY   L{i + 1}: {s[:70]} — section without content at the end; "
                               "is its text missing (check the OCR) or does it belong elsewhere?")
-            elif i >= tail_start or ((caps or place) and i < first_para):
+            elif i >= tail_start or ((caps or place or (own and _norm_title(title) == own))
+                                     and i < first_para):
                 report.append(f"LEFTOVER L{i + 1}: {s[:70]} — left over from splitting? remove; "
                               "text after it that belongs to the next article -> FOREIGN")
             elif caps:
@@ -220,7 +231,8 @@ _RUNIN_LABEL_RE = re.compile(r"(?<=[\w.)])\s+(Rahmen|Technik|Maße|Erhaltungszus
                              r"|Träger der Deckenmalerei):\s")
 # an entry head at the start of a line: »A«, »A<sub>1</sub>«, »ED<sub>I</sub>«, »12«, »a«,
 # also already marked »{{Entität|A|…}}«, and lists »B<sub>1–2</sub>, A<sub>1–4</sub>«
-_IDENT_ONE = r"(?:[A-Z]{1,2}(?:<sub>[^<]{1,9}</sub>)?|\d{1,2}|[a-m])"
+# also bare ranges as group heads: »1-4 EMBLEME«, »a-d PUTTI …«
+_IDENT_ONE = r"(?:[A-Z]{1,2}(?:<sub>[^<]{1,9}</sub>)?|\d{1,2}(?:[–-]\d{1,2})?|[a-m](?:[–-][a-m])?)"
 _IDENT_TPL = r"\{\{Entität\|(?:1=)?" + _IDENT_ONE + r"\|[^{}]*\}\}"
 _ENTRY_START_RE = re.compile(rf"^((?:{_IDENT_TPL}|{_IDENT_ONE})(?:,\s*(?:{_IDENT_TPL}|{_IDENT_ONE}))*)\s+(?=\S)")
 
@@ -261,7 +273,12 @@ def bold_entry_title(line: str, sub_letters: frozenset = frozenset()) -> str | N
     if not run:
         return None
     letters = re.sub(r"[^A-ZÄÖÜ]", "", "".join(run))
-    if len(letters) < 4 or not any(len(re.sub(r"[^A-ZÄÖÜ]", "", t)) >= 3 for t in run):
+    # a three-letter single word counts when a capitalised sentence follows
+    # (»M<sub>5</sub> MAI Eine junge Frau …«, Verbindungsgang)
+    nxt = toks[len(run)] if len(toks) > len(run) else ""
+    short_ok = (len(run) == 1 and re.fullmatch(r"[A-ZÄÖÜ]{3}\.?", run[0])
+                and re.match(r"[A-ZÄÖÜ][a-zäöüß]", nxt))
+    if (len(letters) < 4 and not short_ok) or not any(len(re.sub(r"[^A-ZÄÖÜ]", "", t)) >= 3 for t in run):
         return None
     title = " ".join(run)
     tail = ""
@@ -269,7 +286,8 @@ def bold_entry_title(line: str, sub_letters: frozenset = frozenset()) -> str | N
     if mt:
         title, tail = title[:mt.start()], mt.group(0)
     after = rest[len(" ".join(run)):]
-    return f"{line[:m.end()]}'''{title}'''{tail}{after}"
+    lead = re.sub(r"^(\d{1,2}|[a-m])-(\d{1,2}|[a-m])(?=\s)", r"\1–\2", line[:m.end()])
+    return f"{lead}'''{title}'''{tail}{after}"
 
 
 _BOOKPART_RE = re.compile(
@@ -326,9 +344,13 @@ def main() -> None:
         if fields.get("Meta", "").strip():
             print(f"[skip: register/list page] {path}")
             continue
-        new_body, report = check_body(body)
+        new_body, report = check_body(body, path.stem)
+        # report file line numbers (as prepare.py lists them and @@L…@@ edits use)
+        pos = text.find(body) if body else -1
+        off = text[:pos].count("\n") if pos >= 0 else 0
         print(f"[{len(report)}] {path}")
         for line in report:
+            line = re.sub(r"\bL(\d+)\b", lambda m: f"L{int(m[1]) + off}", line, count=1)
             print("  " + line)
         if "--apply" in sys.argv and new_body != body:
             path.write_text(tpl.rstrip("\n") + "\n\n" + new_body.strip("\n") + "\n", encoding="utf-8")

@@ -1,0 +1,74 @@
+{{Artikel
+|Band=2
+|Chunk=6
+|Chunkseite=13
+|Originalseitenvon=273
+|Originalseitenbis=274
+|Lemma=Bayersoien, Pfarrkirche St. Georg
+|Meta=
+|Typ=Sakral
+|Ort=Bayersoien
+|davor=Bad Kohlgrub, Votivkapelle St. Rochus
+|danach=Dickelschwaig, Kapelle St. Gertrud
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=wjz6bjqj}}, Erzdiözese München und Freising; z. Z. der Ausmalung dem Augustinerchorherrenstift Rottenbuch inkorporiert, Kloster-Ettalisches-Gericht Ammergau
+
+'''Patrozinium:''' St. Georg
+
+'''Zum Bauwerk:''' Umgestaltung der spätgotischen Kirche 1717, aus dieser Zeit stammt auch die Stuckdekoration. Saalbau zu vier Jochen; Pilastergliederung; im W Doppelempore; gotischer, eingezogener zweijochiger {{Abk|AR}} mit 3/8-Schluß.
+
+'''Autor und Entstehungszeit:''' Durch Signatur oder Quellen ist kein Autor überliefert. Der stilistische Befund weist auf {{Entität|Franz Seraph Zwinck|rolle=Maler|id=ttgyn6fw}} (*1748 Oberammergau †1792 Oberammergau), den »Lüftlmaler« von Oberammergau. Die oval geformten Gesichter mit dem hinter den Ohren aufgesteckten Haar, die weichen Bewegungen der gerundeten Arme und Beine, die sich zum Teil unter bauschigen Kleidern abzeichnen, sind in Zwincks Bildern überall zu finden (vgl. Kappel, 1779, S. 350–54, besonders die Gestalt der Veronika in B mit der Spes in Bayersoien, und Kirchberg 1784, {{Abk|CBD}}, Bd 1, S. 422–25; Kirchen, die wie Bayersoien zu Kloster Rottenbuch gehörten. Vgl. auch Margarete Bauer-Heinhold, Bemalte Fassaden, München 1973, Register.) Die Entstehungszeit ist um 1780 anzusetzen.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Entität|{{Abk|LHs}}|rolle=Raum|id=z6kfjyni}} (A, B, C) Flachtonne mit Stichkappen
+
+'''Rahmen:''' A, B, C Stuckprofil, A und C in der Form zweier sich durchdringender Vierpässe, B verkröpfter Vierpaß
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 7,60 m || 2,70 × 2,70
+|-
+| B || 7,60 m || 2,70 × 2,70
+|-
+| C || 7,60 m || 2,70 × 2,70
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Bei der Restaurierung von 1878/79 wurde im {{Abk|AR}} an die Decke ein blauer Sternenhimmel gemalt, der 1930 wieder übertüncht wurde. Die Deckenbilder A, B und C im {{Abk|LHs}} zeigen Risse, Feuchtigkeitsschäden an den Rändern und Ausbesserungen. 1962/63 Restaurierung der Deckenbilder und Tönung der Gewölbedekoration durch {{Entität|Joseph Lang|rolle=Person|id=qhmurkft}}, Lechbruck.
+
+[[File:Band02_chunk006_p012_img005.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Die Bildkomposition der drei Fresken ist sehr ähnlich. Jede der drei theologischen Tugenden ist als weibliche Figur auf einer Wolkenbank wiedergegeben, eine lichte Himmelsglorie jeweils angedeutet. Puttopaare spielen in den Gewandfalten oder halten die Attribute. Die Figuren sind in leichter Untersicht und geringer Verkürzung gezeigt, der Betrachterstandort ist jeweils in der Mitte darunter. Farblich dominieren in dem hellen blau-rosa bis gelb abschattierten Himmel und den weiß-grauen bis rötlichen Wolken die Gewänder der Tugenden, die in unbunt wirkenden Blau- und Rottönen gehalten sind, bei Spes (B) überwiegt eine lichtgelbe gebauschte Gewandpartie.
+
+{{Entität|A|rolle=Deckenbild|titel=Caritas|bild=Band02_chunk006_p012_img006.jpg|id=mlyst80m}} '''CARITAS''' Die Liebe zu Gott und zum Nächsten, ist durch die geläufigen Symbolattribute Herz, Flamme und Kind bezeichnet (vgl. Ripa, S. 63–4). Die Symbole sind durch verschiedene Bildmotive variiert: ein Herz in der Hand der Caritas und viele auf einer Schale (= Opfer und Hingabe); Flammen auf dem Haupt der Caritas, auf allen Herzen und auf einer Fackel. Das Kind ist mit einem Putto spielend gezeigt.
+
+[[File:Band02_chunk006_p012_img006.jpg|thumb|A Caritas]]
+
+{{Entität|B|rolle=Deckenbild|titel=Spes|bild=Band02_chunk006_p013_img001.jpg|id=avmfwliv}} '''SPES''' hat den üblichen Anker, dazu ist im Hintergrund ein Segelschiff in Seenot als »fatto« dargestellt.
+
+[[File:Band02_chunk006_p013_img001.jpg|thumb|B Spes]]
+
+{{Entität|C|rolle=Deckenbild|titel=Fides-Ecclesia|bild=Band02_chunk006_p013_img002.jpg|id=y2fhk31j}} '''FIDES-ECCLESIA''' präsentiert Kreuz und Eucharistiekelch. Sie sitzt vor einem kleinen Rundbau, der wie die Hostie einen Strahlennimbus hat. Putti halten Papsttiara und -stab.
+
+[[File:Band02_chunk006_p013_img002.jpg|thumb|C Fides-Ecclesia]]
+
+Die Göttlichen Tugenden, die traditionell im Zusammenhang umfangreicher Bildprogramme als Begleitbilder auftreten, stellen in Bayersoien allein das Thema für die {{Abk|LHs}}-Ausstattung. Die Vereinfachung der Ikonologie ist bezeichnend für die Spätphase der barocken Deckenmalerei.
+
+== Quellen und Literatur ==
+
+* Mayer-Westermayer, Bd 3, S. 5–7.
+* KDB I OB (1), S. 577.
+* Hofmann, Sigfrid, Der Landkreis Schongau, München 1959, S. 51.

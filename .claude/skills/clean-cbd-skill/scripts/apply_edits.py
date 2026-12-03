@@ -81,6 +81,24 @@ def main() -> None:
         return "\n".join(src_lines[a - 1:b])
     raw = _BLOCK_RE.findall(edits_text)
     edits = [(expand(o), n) for o, n in raw]
+    # an @@L…@@ range is a position, not just text: when its text occurs more
+    # than once (a repeated one-line paragraph), pin it with markers at its
+    # own lines so it still matches exactly once
+    pins = []
+    for i, (o, _n) in enumerate(raw):
+        m = re.fullmatch(r"@@L(\d+)(?:-(\d+))?@@", o.strip())
+        if not m or body.count(edits[i][0]) <= 1:
+            continue
+        a = int(m[1])
+        start = sum(len(ln) + 1 for ln in src_lines[:a - 1]) - tpl_end
+        end = start + len(edits[i][0])
+        if start >= 0 and body[start:end] == edits[i][0] and all(
+                end <= s or start >= e for s, e, _ in pins):
+            pins.append((start, end, i))
+    for start, end, i in sorted(pins, reverse=True):
+        mark = f"\x00E{i}\x00"
+        body = body[:start] + mark + body[start:end] + mark + body[end:]
+        edits[i] = (mark + edits[i][0] + mark, edits[i][1])
     if not edits:
         sys.exit("no <<< === >>> blocks found")
     errors, skipped, warnings = [], [], []
@@ -88,8 +106,8 @@ def main() -> None:
     # source line of the range keeps few of its words in the replacement
     for i, (o, n) in enumerate(raw, 1):
         m = re.fullmatch(r"@@L(\d+)(?:-(\d+))?@@", o.strip())
-        if not m:
-            continue
+        if not m or not n.strip():
+            continue  # an empty new is a deliberate deletion
         new_words = {w.casefold() for w in re.findall(r"\w{4,}", n)}
         for ln in range(int(m[1]), int(m[2] or m[1]) + 1):
             line = src_lines[ln - 1] if ln <= len(src_lines) else ""
@@ -125,6 +143,8 @@ def main() -> None:
         body = body.replace(old, new)
     if errors:
         sys.exit("nothing written:\n  " + "\n  ".join(errors))
+    if "\x00" in body:  # a pinned range whose edit failed to consume its markers
+        body = re.sub(r"\x00E\d+\x00", "", body)
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(template + body, encoding="utf-8")
     print(f"  [{len(edits) - len(skipped)} edits] {target}")

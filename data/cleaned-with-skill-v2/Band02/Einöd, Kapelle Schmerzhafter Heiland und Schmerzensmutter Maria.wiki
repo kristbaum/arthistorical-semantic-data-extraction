@@ -1,0 +1,75 @@
+{{Artikel
+|Band=2
+|Chunk=4
+|Chunkseite=9
+|Originalseitenvon=165
+|Originalseitenbis=165
+|Lemma=Einöd, Kapelle Schmerzhafter Heiland und Schmerzensmutter Maria
+|Meta=
+|Typ=Sakral
+|Ort=Einöd
+|davor=Dietramszell, ehem. Augustiner-Chorherrenstift, ehem. Pfarrkirche
+|danach=Eurasburg, Schloss
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Kapelle|rolle=Bauwerk|id=t9rtyl7w}}, Privatbesitz Beham, Gemeinde und Pfarrei Dietramszell, Erzdiözese München und Freising; z. Z. der Ausmalung Landgericht Wolfratshausen
+
+'''Patrozinium:''' Wallfahrt zum Schmerzhaften Heiland und zur Schmerzensmutter Maria
+
+'''Zum Bauwerk:''' Rechteckiger, ungegliederter {{Entität|Saal|rolle=Raum|id=lw5cz2od}} (3,90 × 2,90 m) mit dreiseitig geschlossener Altarnische (1,20 × 2,50 m); Hochaltar bezeichnet 1652.
+
+'''Autor und Entstehungszeit:''' Bauernmalerei von geringer Qualität; der Autor ist nicht bekannt. Entstehungszeit frühes 18. Jh.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Kreuzgratgewölbe
+
+'''Rahmen:''' gemalte Laubgirlanden mit Agraffen
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:''' Scheitelhöhe der Kappen: 3,05 m;
+{| class="wikitable"
+|-
+! Bereich !! Maße
+|-
+| 1–4 || 0,75 × 0,50
+|-
+| 5–8 || 0,90 × 0,60
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Freigelegt 1959/1960. Die Farbsubstanz ist stark angegriffen.
+
+[[File:Band02_chunk004_p008_img001.jpg|thumb]]
+
+== Bildabfolge ==
+
+Anordnung der Bildfelder, in der Art von Medaillons, im ganzen Kapellenraum. Die ovalen Bilder 5–8 liegen in den Wangen der Tonne am Gewölbeansatz. Es handelt sich nicht um »barocke Deckenmalerei«, vielmehr um an die Decke und die Wand versetzte Tafelbildchen, die auch stilistisch der Malerei volkstümlicher Heiligenbilder und Votivtafeln entsprechen. Dargestellt ist die Passion Christi; die Zyklusfolge springt vom äußeren (1–4) zum inneren (5–8) Kreis (keine Abbildungen).
+
+{{Entität|1|rolle=Deckenbild|titel=Ölberg|id=bkhtbfme}} Ölberg
+
+{{Entität|2|rolle=Deckenbild|titel=Geißelung|id=t8cg844t}} Geißelung
+
+{{Entität|3|rolle=Deckenbild|titel=Kreuztragung|id=tirpcnfg}} Kreuztragung
+
+{{Entität|4|rolle=Deckenbild|titel=Gekreuzigter zwischen Maria und Johannes|id=ctzjdwdy}} Gekreuzigter zwischen Maria und Johannes
+
+{{Entität|5|rolle=Deckenbild|titel=Dornenkrönung|id=dx7622s6}} Dornenkrönung
+
+{{Entität|6|rolle=Deckenbild|titel=Auferstehung|id=m4uilynb}} Auferstehung
+
+{{Entität|7|rolle=Deckenbild|titel=Himmelfahrt|id=dnkovw7v}} Himmelfahrt
+
+{{Entität|8|rolle=Deckenbild|titel=Pfingsten|id=ym14er1b}} Pfingsten
+
+Sechs weitere Rundbogenbilder an den Wänden zeigen Heilige: im {{Abk|AR}} Ulrich und Nikolaus, im Gemeinderaum östlich Martin und Georg, westlich Antonius von Padua mit dem Nährvater Joseph und Isidor mit Notburga.
+
+== Quellen und Literatur ==
+
+* Mayer-Westermayer, Bd 3, S. 421 u. 424.
+* Der Landkreis Wolfratshausen in Geschichte und Gegenwart. Ein Heimatbuch (o. V.), München 1965, S. 183.

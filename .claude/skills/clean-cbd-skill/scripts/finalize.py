@@ -21,7 +21,7 @@ REPO_ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(REPO_ROOT / "src"))
 
 from articles.helpers import parse_article_file  # noqa: E402
-from articles.postprocess import postprocess  # noqa: E402
+from articles.postprocess import _LIT_HEADING_RE, postprocess  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from entities import mark_body  # noqa: E402
@@ -47,9 +47,12 @@ def bullet_bibliography(body: str) -> str:
     for line in body.split("\n"):
         s = line.strip()
         if s.startswith("=="):
-            in_lit = s.strip("= ").startswith(("Quellen", "Literatur"))
+            in_lit = bool(_LIT_HEADING_RE.match(s))
         elif (in_lit and s and not s.startswith(("{", "|", "[[", "<!--"))
-              and not _LABEL_LINE_RE.match(s)):
+              and not _LABEL_LINE_RE.match(s)
+              # a Befund/lead label with its text (a sub-article printed after
+              # the bibliography, Ettal Refektoriumsgang) is no entry
+              and not re.match(r"'''[^'\n]{3,60}:'''\s*\S", s)):
             for part in _SPLIT_BEFORE_RE.split(s.lstrip("* ")):
                 out.append("* " + part)
             continue

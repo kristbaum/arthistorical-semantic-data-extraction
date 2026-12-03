@@ -148,11 +148,14 @@ def lint(path: Path, text: str, target: Path | None = None) -> None:
     _tpl, fields, body = parse_article_file(text)
     found = False
     markdown: list[int] = []
-    for i, line in enumerate(body.splitlines(), 1):
+    # file line numbers, as the body listing above prints them
+    pos = text.find(body) if body else -1
+    off = text[:pos].count("\n") if pos >= 0 else 0
+    for i, line in enumerate(body.splitlines(), off + 1):
         s = line.strip()
         # an unclosed link swallows the rest of the article into its caption
         if s.startswith("[[") and s.count("[[") > s.count("]]"):
-            print(f"  UNCLOSED  body line {i}: {s[:90]}")
+            print(f"  UNCLOSED  L{i}: {s[:90]}")
             found = True
         # body text that ended up in a caption (Hurlach p005 img002, Arnried)
         m = re.match(r"\[\[(?:File|Datei):[^|\]]*\|thumb\|(.*?)\]*$", s)
@@ -162,14 +165,14 @@ def lint(path: Path, text: str, target: Path | None = None) -> None:
             words = re.findall(r"\w{4,}", m.group(1))[2:10]
             rest = "\n".join(body.splitlines()[:i - 1] + body.splitlines()[i:])
             missing = len(words) >= 4 and sum(w in rest for w in words) < len(words) / 2
-            print(f"  CAPTION-TEXT  body line {i}: caption looks like body text"
+            print(f"  CAPTION-TEXT  L{i}: caption looks like body text"
                   + (" — MISSING from the body: restore it as body text (entry, Literatur …),"
                      " keep only the printed caption" if missing else "")
                   + f": {m.group(1)[:70]}…")
             found = True
         # a section title that lost its == ==
         if s.rstrip(":") in _SECTION_WORDS:
-            print(f"  BARE-HEADING  body line {i}: »{s}« — make it `== {s.rstrip(':')} ==`")
+            print(f"  BARE-HEADING  L{i}: »{s}« — make it `== {s.rstrip(':')} ==`")
             found = True
         # pass 1 filler at a page break: »eine... typische Symbolik der...«
         # (the book's own ellipsis is spaced ». . .« or stands in a quotation)
@@ -178,7 +181,7 @@ def lint(path: Path, text: str, target: Path | None = None) -> None:
                 r"[a-zäöüß](?:\.\.\.|…)\s+[a-zäöüß]"
                 r"|\b(?:der|die|das|des|dem|den|ein|eine|einer|und|mit|von|zu|als)(?:\.\.\.|…)\s*$",
                 outside):
-            print(f"  ELLIPSIS  body line {i}: unspaced »…« after a word — pass-1 filler at a "
+            print(f"  ELLIPSIS  L{i}: unspaced »…« after a word — pass-1 filler at a "
                   f"page break? check the OCRs: {s[:70]}")
             found = True
         # the book's list of a place's buildings at the top of its first article
@@ -188,7 +191,7 @@ def lint(path: Path, text: str, target: Path | None = None) -> None:
         if i <= 6 and not s.startswith(("*", "=", "[[", "{{", "'''")) and not fields.get(
                 "Meta", "").strip() and (refs >= 2 and len(s.split()) <= 15 * refs or (
                 refs == 1 and len(s.split()) <= 8 and re.search(r"\bS\. \d{1,3}$", s))):
-            print(f"  BUILDING-LIST  body line {i}: the book's list of the place's buildings "
+            print(f"  BUILDING-LIST  L{i}: the book's list of the place's buildings "
                   f"(§3.8) — move it to the place's overview article if one exists, else "
                   f"delete it (LEFTOVER): {s[:70]}")
             found = True
@@ -205,16 +208,16 @@ def lint(path: Path, text: str, target: Path | None = None) -> None:
         # pass-1 placeholders for a quotation it did not copy (Steingaden,
         # St. Georgen: »{{ZITAT|005}}«, »{ZITAT|NNN}«) — the text is in the OCRs
         if re.search(r"\{\{?[A-ZÄÖÜ]{3,}\|[^{}]*\}\}?", s):
-            print(f"  PLACEHOLDER  body line {i}: pass-1 placeholder — restore the printed text "
+            print(f"  PLACEHOLDER  L{i}: pass-1 placeholder — restore the printed text "
                   f"from Transkribus: {s[:70]}")
             found = True
         # a leading space makes MediaWiki show a preformatted box
         if re.match(r"^ +\S", line) and not s.startswith(("|", "!", "{|")):
-            print(f"  INDENTED  body line {i}: leading space (preformatted on the wiki) — strip it")
+            print(f"  INDENTED  L{i}: leading space (preformatted on the wiki) — strip it")
             found = True
         # pass 1 wrote measurements as LaTeX (Leeder: »(19,50 × 14,10)«)
         if "<math" in s:
-            print(f"  MATH  body line {i}: <math> markup — restore the printed form: {s[:80]}")
+            print(f"  MATH  L{i}: <math> markup — restore the printed form: {s[:80]}")
             found = True
     # Maße printed as several lines/fields but not yet a table (§3.3; Unterigling)
     for m in re.finditer(r"Maße[^:\n]*:(?:''')?(.*?)(?=\n\s*\n|'''[A-ZÄÖÜ][^'\n]{2,40}:'''|^==)",
@@ -235,7 +238,7 @@ def lint(path: Path, text: str, target: Path | None = None) -> None:
                       f"was lost; restore it from the OCRs: {line.strip()[:60]}")
                 found = True
     if markdown:
-        print(f"  MARKDOWN  body lines {', '.join(map(str, markdown[:12]))}"
+        print(f"  MARKDOWN  L{', '.join(map(str, markdown[:12]))}"
               f"{' …' if len(markdown) > 12 else ''}: Markdown from pass 1 (**bold**, »- « "
               "bullets, numbered lists) — use wiki markup, check list numbers against the OCRs")
         found = True

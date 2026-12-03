@@ -99,7 +99,7 @@ File:Band01_chunk009_p019_img102.jpg|B<sub>2</sub> Paradiesesbaum
 
 == Ikonographie ==
 
-A '''HULDIGUNG DER ERDTEILE AN MARIA''' In diesem Bild verbinden sich drei theologische Vorstellungen: Die Immaculata, als welche Maria durch Sternenkranz, Mondsichel und Lilienzepter ausgewiesen ist, und ihre Himmelfahrt und Verherrlichung (Krönung). Die Huldigung der Erdteile ist mit der Vorstellung von Maria als Immaculata verbunden; auf diese beziehen sich auch die Kartuschen a-h. Die Aufwärtsbewegung in ihrem Schweben und die Krone, die von Christus und Gottvater über sie gehalten wird, sind ikonographische Merkmale der Himmelfahrt und Krönung, die an sich mit dem Thema der Immaculata nichts zu tun haben.
+A '''HULDIGUNG DER ERDTEILE AN MARIA''' In diesem Bild verbinden sich drei theologische Vorstellungen: Die Immaculata, als welche Maria durch Sternenkranz, Mondsichel und Lilienzepter ausgewiesen ist, und ihre Himmelfahrt und Verherrlichung (Krönung). Die Huldigung der Erdteile ist mit der Vorstellung von Maria als Immaculata verbunden; auf diese beziehen sich auch die Kartuschen a–h. Die Aufwärtsbewegung in ihrem Schweben und die Krone, die von Christus und Gottvater über sie gehalten wird, sind ikonographische Merkmale der Himmelfahrt und Krönung, die an sich mit dem Thema der Immaculata nichts zu tun haben.
 
 Die Erdteile weihen ihr Herz Maria. Der aus den Herzen aufsteigende Rauch symbolisiert das inbrünstige Gebet und die Hingabe. »BEATAM ME DICENT OMNES GENERATIONES. Lucae: C. 1. V. 48.« – diese Worte Mariens, gesprochen zu Elisabeth bei der Heimsuchung, sind hier auf die huldigenden Erdteile bezogen. Letztere sind in der üblichen Weise charakterisiert: Im Vordergrund links Europa mit Papstkreuz und Tiara, rechts Asia mit Turban und Räuchergefäß. Links im Hintergrund Africa, halb entblößt und schwarzhäutig, und rechts America, rothäutig, mit Federrock, Elefantenkopfschmuck und Bogen (vgl. die entsprechenden Personifikationen bei Ripa, s. v. mundo).
 
@@ -111,7 +111,7 @@ Die Erdteile weihen ihr Herz Maria. Der aus den Herzen aufsteigende Rauch symbol
 
 {{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band01_chunk009_p018_img005.jpg|id=mhqb1g7m}} '''LIBER GENE/RATIONIS''' ({{Abk|Mt}} 1,1) – Matthäus mit dem Engel
 
-{{Entität|a–h|rolle=Deckenbild|titel=Symbole der Reinheit Mariens|id=ri965clo}} '''SYMBOLE DER REINHEIT MARIENS''' Die aus der Bibel, aus theologischen oder liturgischen Texten stammenden Symbole bezeichnen die Unbefleckte Empfängnis und auch die jungfräuliche Mutterschaft Mariens. Es sind Symbole, die vor allem durch die Lauretanische Litanei populär wurden.
+a–h '''SYMBOLE DER REINHEIT MARIENS''' Die aus der Bibel, aus theologischen oder liturgischen Texten stammenden Symbole bezeichnen die Unbefleckte Empfängnis und auch die jungfräuliche Mutterschaft Mariens. Es sind Symbole, die vor allem durch die Lauretanische Litanei populär wurden.
 
 {{Entität|a|rolle=Deckenbild|titel=Ianua coeli|bild=Band01_chunk009_p018_img007.jpg|id=etygrjo7}} '''IANUA COELI''' ({{Abk|Gen}} 28, 17) – Eingangstor mit Säulen, Pilastern und Zierobelisken
 

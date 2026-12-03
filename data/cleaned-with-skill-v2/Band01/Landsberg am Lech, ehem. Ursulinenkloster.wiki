@@ -205,7 +205,7 @@ Dem Hauptfresko des Gemeinderaumes, in dem das Heilswirken der Dreifaltigkeit in
 
 Die Folge der schmalen Wandfresken in Chor und Gemeinderaum schließlich ist den Aposteln gewidmet, sie zeigt die Martyriumsszenen (vgl. Schnell, {{Abk|KKF}} Nr. 861, S. 8, 11 f.). Die Apostel sind symbolisch als die zwölf Säulen der Kirche Christi in das Programm einbezogen, sinngemäß zu den vier Evangelisten und den vier Kirchenlehrern gehörig.
 
-{{Entität|EU<sub>1–3</sub>|rolle=Deckenbild|titel=St. Ursula-Szenen|id=sguqumhl}} '''ST. URSULA-SZENEN''' Die Gewölbefresken der Orgelempore sind der Ordensheiligen St. Ursula gewidmet. Die erzählerischen Bilder geben wieder:
+{{Entität|EU<sub>1–3</sub>|rolle=Deckenbild|titel=St. Ursula-Szenen|bild=Band01_chunk004_p003_img001.jpg|id=sguqumhl}} '''ST. URSULA-SZENEN''' Die Gewölbefresken der Orgelempore sind der Ordensheiligen St. Ursula gewidmet. Die erzählerischen Bilder geben wieder:
 
 EU<sub>1</sub> die Schiffahrt der britischen Prinzessin und ihres Geleites während ihrer langen Pilgerfahrt von der britischen Insel den Rhein hinauf über die Alpen bis nach Rom. Am Bug ihres Schiffes ist ein Wappen angebracht, das auch im Stiegenhaus wiederkehrt (siehe dort). –
 

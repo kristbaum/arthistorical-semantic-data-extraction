@@ -31,7 +31,8 @@ def is_heading(line: str) -> bool:
     return s.startswith("== ") and s.endswith(" ==") and not s.startswith("=== ")
 
 
-_LIT_HEADING_RE = re.compile(r"^==\s*(?:Quellen|Literatur)")
+# »Quellen und Literatur«, »Spezialliteratur zum Gang«, »Literatur zur Ikonographie« …
+_LIT_HEADING_RE = re.compile(r"^==\s*(?:[QO]uellen\b|[^=\n]*[Ll]iteratur)")
 # a field letter as it is already written somewhere in the article: »A<sub>1</sub>«,
 # an entry head »A1 Petrus« / »B<sub>1–4</sub> '''EVANGELISTEN'''«
 _KNOWN_FIELD_RE = re.compile(r"(?<![\w'])([A-Z]{1,2})(?:<sub>|\d{1,2}(?:[-–]\d{1,2})?\s+(?:'''|[A-ZÄÖÜ]))")
@@ -154,8 +155,11 @@ def postprocess(text: str) -> str:
     # dashes (pass-2 rule 2): ranges inside <sub> and between identifiers use an
     # en dash; em dashes and spaced hyphens become spaced en dashes
     text = re.sub(r"<sub>(\w+)-(\w+)</sub>", r"<sub>\1–\2</sub>", text)
-    text = re.sub(r"<sub>(\w+)</sub>[–-](?:<sub>)?(\w+)(?:</sub>)?(?![\w<])",
-                  r"<sub>\1–\2</sub>", text)
+    # »A<sub>1</sub>–4« / »A<sub>1</sub>–<sub>4</sub>« fold into one <sub>; a second
+    # end with its own letter (»B<sub>1</sub>-C1«, Elbach) is a range between fields
+    text = re.sub(r"<sub>(\w+)</sub>[–-](?:<sub>(\w+)</sub>|(\d{1,2}|[a-z]|[IVX]{1,4}))(?![\w<])",
+                  lambda m: f"<sub>{m[1]}–{m[2] or m[3]}</sub>", text)
+    text = re.sub(r"(<sub>\w+</sub>)-(?=[A-Z]{1,2}(?:<sub>|\d))", r"\1–", text)
     # an em dash only between two subscripts: »A<sub>1</sub>—<sub>6</sub>« (Stoffen)
     text = re.sub(r"<sub>(\w+)</sub>—<sub>(\w+)</sub>", r"<sub>\1–\2</sub>", text)
     text = text.replace("—", "–")
@@ -165,6 +169,14 @@ def postprocess(text: str) -> str:
     # also at the start of a bibliography line »* -, Der Pfaffenwinkel«
     text = re.sub(r"(?<=\S) -(?=[,;.](?:\s|$))", " –", text, flags=re.M)
     text = re.sub(r"^(\*\s*)?-(?=,\s)", lambda m: (m[1] or "") + "–", text, flags=re.M)
+    # field ranges with a hyphen: »A-D«, »(A-C)«, »a-f,« -> en dash (rule 3.2);
+    # only ascending pairs of one case, standing alone
+    text = re.sub(r"(?<=[ (])([A-Z]-[A-Z]|[a-m]-[a-m])(?=[ ),.;:]|$)",
+                  lambda m: m[1].replace("-", "–") if m[1][0] < m[1][2] else m[1],
+                  text, flags=re.M)
+    # no space after the life-date signs: »(* 1679 † 1754)« -> »(*1679 †1754)«,
+    # also before »um/nach/vor/ca.« (rule 3.2); not a bullet at the line start
+    text = re.sub(r"(?<=[( ])([*†]) (?=(?:um |nach |vor |ca\. )?\d)", r"\1", text)
 
     lines = [ln.rstrip() for ln in text.splitlines()]
 

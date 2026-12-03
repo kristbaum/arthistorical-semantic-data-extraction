@@ -19,4 +19,5 @@
 - ADDED p019 img102: »B<sub>2</sub> Paradiesesbaum« — cut from the scan (R6), gallery after B<sub>1–2</sub>.
 - GALLERY A<sub>1</sub>–A<sub>4</sub>; GALLERY a–h; GALLERY B<sub>1</sub> B<sub>2</sub>.
 - ENTITY: automatic titel of a–h were title-cased (»Lilium Inter Spinas«, »VAS Insigne Devotionis«) — set to sentence case by hand. Painter Lederer is named only in the signatures (and »Requisit Lederers« in Beschreibung), so no Maler template.
+- ENTITY: lower-case group field was marked twice (Beschreibung and Ikonographie) — merged into one template by finalize.py (2026-12-03 tooling fix).
 <!-- done: 2026-12-02T06:38:56+01:00 -->

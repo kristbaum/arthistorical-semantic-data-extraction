@@ -62,7 +62,9 @@ _FILE_RE = re.compile(r"(?:\[\[|^[ \t]*)(?:File|Datei):([^|\]\n]+)", re.M)
 # the |thumb / |mini option disappears when an image moves into a gallery
 _THUMB_RE = re.compile(r"\|(?:thumb|mini)\b")
 _NUMBER_RE = re.compile(r"\d+(?:[,.]\d+)?")
-_TAG_RE = re.compile(r"<[^>]+>")
+# only real tags, never across a line: a stray »Hochzeit< bedeutet« (an OCR'd ›) must
+# not swallow the text up to the next »>« (Alter Festsaal)
+_TAG_RE = re.compile(r"</?(?:sub|sup|br|gallery|i|b|u|s|small|big|ref|blockquote|math|center|span|div|nowiki|poem)\b[^<>\n]*/?>", re.I)
 _WORD_RE = re.compile(r"[^\W\d_]+")
 # Joins hyphenated line-end remnants: "Chrono- gramm", "Moos¬ müller"
 _HYPHEN_GAP_RE = re.compile(r"(\w)[-¬]\s+(\w)")

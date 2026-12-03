@@ -29,4 +29,5 @@
 - CHECK: UNPLACED hints for »B1 Matthäus/B3/B4«, »EU1-3 …«, »EB1-6 …« are entry lines present in the article, not captions.
 - ENTITY: »Saalbau« marked as Raum for the Langhaus; Doppelempore (EU/EB paintings), AR and Oratorium as Raum. Johann Georg Bergmüller marked as Person (donor/painter of the high altar painting, not of the frescoes).
 - ENTITY: automatic template on »DER RATSCHLUSS DER ERLÖSUNG« (Ikonographie) removed — it is the high altar painting by Johann Georg Bergmüller, not a fresco. Do not re-run finalize.py without removing it again. titel set by hand for C (shared caption with W<sub>2</sub>) and C<sub>1–2</sub> (»Allegorische Figuren«).
+- ENTITY: EU<sub>1–3</sub> now carries bild= of the shared crop »Orgelempore: EU<sub>1–3</sub> …« (room-prefix captions are parsed since 2026-12-03).
 <!-- done: 2026-12-02T06:26:12+01:00 -->

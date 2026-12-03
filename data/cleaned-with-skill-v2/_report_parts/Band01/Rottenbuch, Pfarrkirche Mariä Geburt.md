@@ -27,4 +27,5 @@
 - SLIP: quotation »lacto« → printed »lactor« (both OCRs; consensus.py)
 - SLIP: »Namenpatron« → printed »Namenspatron« (both OCRs; consensus.py)
 - LAYOUT: spaced ellipsis ». . .« restored where an older finalize run had collapsed it to »...«.
+- ENTITY: lower-case group field was marked twice (Beschreibung and Ikonographie) — merged into one template by finalize.py (2026-12-03 tooling fix).
 <!-- done: 2026-12-02T10:12:02+01:00 -->

@@ -20,7 +20,7 @@
 
 '''Patrozinium:''' St. Laurentius
 
-'''Zum Bauwerk:''' Kirchenneubau wahrscheinlich von dem Münchner Hofmaurermeister {{Entität|Lorenz Sappel|rolle=Baumeister|id=f9vzuf83}} († 1759) von 1756 (Hochaltar) errichtet. – {{Entität|Saalbau|rolle=Raum|id=x8ltje20}} mit eingezogenem, halbrund geschlossenem {{Entität|{{Abk|AR}}|rolle=Raum|id=ymsuswl8}}; im W {{Entität|Empore|rolle=Raum|id=ihwihvr7}}
+'''Zum Bauwerk:''' Kirchenneubau wahrscheinlich von dem Münchner Hofmaurermeister {{Entität|Lorenz Sappel|rolle=Baumeister|id=f9vzuf83}} (†1759) von 1756 (Hochaltar) errichtet. – {{Entität|Saalbau|rolle=Raum|id=x8ltje20}} mit eingezogenem, halbrund geschlossenem {{Entität|{{Abk|AR}}|rolle=Raum|id=ymsuswl8}}; im W {{Entität|Empore|rolle=Raum|id=ihwihvr7}}
 
 '''Auftraggeber:''' Abt {{Entität|Bernhard Schütz|rolle=Auftraggeber|id=rrwf44c7}} von Andechs (1746–59); Kloster- und Abtswappen am Chorbogen
 

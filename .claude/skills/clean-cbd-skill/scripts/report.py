@@ -180,11 +180,17 @@ def cmd_start(target: Path, src: Path, redo: bool) -> int:
     if is_done(part) and not redo:
         print(f"[DONE] {band} / {lemma} is already finished — pass --redo to clean it again")
         return 1
+    # MOVED entries are written by move.py from the neighbour's run (a move
+    # into this article before it was cleaned) — they survive a (re)start
+    moved = []
     if part.exists():
+        moved = [ln for ln in part.read_text(encoding="utf-8").splitlines()
+                 if ln.startswith("- MOVED")]
         print(f"[RESTART] {part.relative_to(target)}: unfinished part from an earlier "
-              f"run discarded")
+              f"run discarded" + (f" ({len(moved)} MOVED entries kept)" if moved else ""))
     part.parent.mkdir(parents=True, exist_ok=True)
-    part.write_text(f"## {band} / {lemma}\n<!-- started: {now()} -->\n", encoding="utf-8")
+    part.write_text(f"## {band} / {lemma}\n<!-- started: {now()} -->\n"
+                    + "".join(ln + "\n" for ln in moved), encoding="utf-8")
     print(f"[STARTED] {part}")
     return 0
 

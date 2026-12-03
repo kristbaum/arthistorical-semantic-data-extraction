@@ -30,9 +30,9 @@
 
 '''Träger der Deckenmalerei:''' {{Abk|LHs}} und {{Abk|AR}} Flachtonne mit Stichkappen
 
-'''Rahmen:''' A, B, C Stuckprofil, D Stuckprofil von Rocaillen überlappt, a-d, B<sub>1–2</sub> imitierte Rocaillekartuschen, D<sub>1–2</sub>, D<sub>a</sub> Rocaillekartuschen
+'''Rahmen:''' A, B, C Stuckprofil, D Stuckprofil von Rocaillen überlappt, a–d, B<sub>1–2</sub> imitierte Rocaillekartuschen, D<sub>1–2</sub>, D<sub>a</sub> Rocaillekartuschen
 
-'''Technik:''' Fresko; A-D, a-d, W<sub>1–2</sub> polychrom, B<sub>1–2</sub>, D<sub>1–2</sub>, D<sub>a</sub> monochrom karmin
+'''Technik:''' Fresko; A–D, a–d, W<sub>1–2</sub> polychrom, B<sub>1–2</sub>, D<sub>1–2</sub>, D<sub>a</sub> monochrom karmin
 
 '''Maße:'''
 {| class="wikitable"

@@ -25,7 +25,7 @@
 
 '''Auftraggeber:''' Abt {{Entität|Magnus Pachinger|rolle=Auftraggeber|id=d1ygi1lc}} von Benediktbeuern (1707–42); dessen Wappen am Chorbogen mit dem Chronogramm: SVB HIS BIS GRATIOSIS / AVSPICIIS / MAGNI ABBATIS / BENEDICTOBVRANI. (= 1726). Auf einem Stuckband zusätzlich die Jahreszahl 17/26. Das Konventswappen befindet sich gegenüber, westlich im Gewölbe.
 
-'''Autor und Entstehungszeit:''' Für die Ausmalung des Chors ist das Jahr 1726 durch Chronogramm und Jahreszahl beim Abtswappen sowie durch ein weiteres Chronogramm in den Bildunterschriften der Chorfresken gegeben: OMnes (D<sub>1</sub>) – QVI (D<sub>2</sub>) – BIbent (D<sub>3</sub>) – DE FONTIBVS SALVATORIS (D) – Certo (D<sub>4</sub>) – saLVI (D<sub>5</sub>) – FIent (D<sub>6</sub>) (= 1726). Als Autor wird der Laienbruder {{Entität|Lucas Zais|rolle=Maler|id=vff11rno}} von Benediktbeuern (* 1674 Lambach/OO † 1739 Benediktbeuern) vermutet, der mit {{Entität|Marx|rolle=Person|id=pupx6gr5}} und Joseph Hainz, Maurer und Stukkator, etwa ab 1710 für das Kloster als Maler tätig war. Von den stark übermalten Kirchenfresken zeigen die Kartuschbilder im Chor D<sub>1–6</sub> noch am meisten barocke Substanz. Der Puttotypus dieser Bilder ist jenem in der Deckenmalerei von St. Jakob im Walchensee (S. 262–64) sehr ähnlich. Auch die Bildkomposition des Hauptfreskos D im Chor ist mit den Walchenseer Bildern A und B zu vergleichen. Historisch gesehen ist es wahrscheinlich, daß der Abt den malenden Laienbruder seines Konvents mit der Ausmalung der Filialkirchen von Benediktbeuern betraute.
+'''Autor und Entstehungszeit:''' Für die Ausmalung des Chors ist das Jahr 1726 durch Chronogramm und Jahreszahl beim Abtswappen sowie durch ein weiteres Chronogramm in den Bildunterschriften der Chorfresken gegeben: OMnes (D<sub>1</sub>) – QVI (D<sub>2</sub>) – BIbent (D<sub>3</sub>) – DE FONTIBVS SALVATORIS (D) – Certo (D<sub>4</sub>) – saLVI (D<sub>5</sub>) – FIent (D<sub>6</sub>) (= 1726). Als Autor wird der Laienbruder {{Entität|Lucas Zais|rolle=Maler|id=vff11rno}} von Benediktbeuern (*1674 Lambach/OO †1739 Benediktbeuern) vermutet, der mit {{Entität|Marx|rolle=Person|id=pupx6gr5}} und Joseph Hainz, Maurer und Stukkator, etwa ab 1710 für das Kloster als Maler tätig war. Von den stark übermalten Kirchenfresken zeigen die Kartuschbilder im Chor D<sub>1–6</sub> noch am meisten barocke Substanz. Der Puttotypus dieser Bilder ist jenem in der Deckenmalerei von St. Jakob im Walchensee (S. 262–64) sehr ähnlich. Auch die Bildkomposition des Hauptfreskos D im Chor ist mit den Walchenseer Bildern A und B zu vergleichen. Historisch gesehen ist es wahrscheinlich, daß der Abt den malenden Laienbruder seines Konvents mit der Ausmalung der Filialkirchen von Benediktbeuern betraute.
 
 [[File:Band02_chunk001_p011_img006.jpg|thumb|Abtswappen]]
 
@@ -35,13 +35,13 @@
 
 '''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, B, C, 1–8) Tonne mit Stichkappen; {{Abk|AR}} (D, D<sub>1–6</sub>) angeschnittene längsovale Flachkuppel mit Stichkappen
 
-'''Rahmen:''' A-D Stuckprofil von Akanthus und Rollwerk leicht überschnitten, D<sub>1–6</sub> Stuckkartuschen
+'''Rahmen:''' A–D Stuckprofil von Akanthus und Rollwerk leicht überschnitten, D<sub>1–6</sub> Stuckkartuschen
 
 '''Technik:''' Fresko; polychrom
 
 '''Maße:''' D Höhe 8,80 m; 4,10 × 3,20
 
-'''Erhaltungszustand und Restaurierungen:''' In C findet sich die Signatur Jos. Schäfer 1882. Dem stilistischen Befund nach sind die drei {{Abk|LHs}}-Bilder A-C vollständig erneuert.
+'''Erhaltungszustand und Restaurierungen:''' In C findet sich die Signatur Jos. Schäfer 1882. Dem stilistischen Befund nach sind die drei {{Abk|LHs}}-Bilder A–C vollständig erneuert.
 
 Im Kartuschbild 2 ist angegeben Renov. 1936. Die acht {{Abk|LHs}}-Kartuschen sind stark übermalt, von der Ikonographie her zu urteilen, überliefern sie wohl die ursprünglichen barocken Bildthemen. {{Abk|AR}}-Fresko D und die Kartuschen D<sub>1–6</sub> haben augenscheinlich noch barocke Malsubstanz; sie weisen Querrisse auf.
 

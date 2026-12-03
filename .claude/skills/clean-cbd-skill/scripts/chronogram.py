@@ -51,7 +51,7 @@ def _before(text: str) -> str:
     return " ".join(reversed(out)).strip("«» ")
 
 
-_BOUNDARY_RE = re.compile(r"\(\s*=\s*1[0-8]\d\d\s*\)|Chronogramm\w*|[:»\n]|'''")
+_BOUNDARY_RE = re.compile(r"\(\s*=\s*1[0-8]\d\d\s*[),]|Chronogramm\w*|[:»\n]|'''")
 _FIELD_REF_RE = re.compile(r"\(\s*[A-Z]{1,2}(?:<sub>[^<]*</sub>)?\s*\)")
 
 
@@ -90,7 +90,7 @@ def main() -> None:
         items.append((a.text, a.year))
     if a.file:
         body = a.file.read_text(encoding="utf-8")
-        for m in re.finditer(r"\(\s*=\s*(1[0-8]\d\d)\s*\)", body):
+        for m in re.finditer(r"(?:\(|(?<=«) )\s*=\s*(1[0-8]\d\d)\s*[),]", body):
             year = int(m[1])
             # the short run (back to a dash or a word without numerals) or the
             # whole run since the last boundary — whichever adds up, else the
@@ -123,7 +123,10 @@ def main() -> None:
                 if s2 == year:
                     text, s, used = " ".join(toks), s2, used2
                     break
-        verdict = "" if year is None else ("  OK" if s == year else f"  MISMATCH: printed {year}, diff {s - year:+d}")
+        verdict = "" if year is None else (
+            "  OK" if s == year else
+            "  OK (millennium left out — no M in the chronogram)" if s - year == -1000 else
+            f"  MISMATCH: printed {year}, diff {s - year:+d}")
         print(f"{s:5d}{verdict}  [{used}]  {text[:80]}")
         letters = re.sub(r"[^A-Za-zÄÖÜäöü]", "", text)
         if len(letters) >= 8 and letters.isupper() and year and s != year:

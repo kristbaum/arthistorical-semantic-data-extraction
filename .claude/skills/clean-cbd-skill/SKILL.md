@@ -426,6 +426,8 @@ but keep real compound hyphens (`Hell-Dunkel-Kontrasten`, `Barock-Stuck`).
   a spaced ellipsis `. . .` — no need to edit those by hand. It also puts
   the en dash into unspaced year ranges (`(1746-1759)`, `1737-70`), page
   ranges after `S.` and verse ranges (`Mt 16,18-19`).
+  It also drops the space after `*`/`†` before a year (`(* 1679 † 1754)` →
+  `(*1679 †1754)`, `*um 1728`).
 - Spaces: `z. Z.`, `z. B.`, `S. 334 f.`, `Bd 1` (as printed — the book writes
   `Bd` without a period), no space before `,.;:!?`, one space after.
 
@@ -480,7 +482,8 @@ becomes a table.
 
 ### 3.5 Quellen und Literatur as bullets (pass-2 rule 5, extended)
 One `* ` bullet per entry. `finalize.py` puts a bullet on every line of the
-section, so you only need to split run-together entries onto their own lines
+section (any `== …Literatur… ==` / `== Quellen … ==` heading, also
+`Spezialliteratur zum Gang`), so you only need to split run-together entries onto their own lines
 (and leave label lines like `Zum Bauwerk:` alone). It also splits before a
 known short title that follows a finished entry (`… Capitulum 12.
 Braun-Augsburg, …`, `KDB`, `Dehio`, `Mayer-Westermayer`, `Thieme-Becker`). Unprinted sources
@@ -599,7 +602,7 @@ plus at least one of the OCR sources: `rn`↔`m`, `l`/`I`/`1`, `ii`→`ü`,
 `Stichkappen`), glued words (`imChor` → `im Chor`).
 Chronograms are deliberate mixed case (`P. FeLIXpharMaCopaeVs`) — leave them.
 A chronogram's capitals must add up to the year the book prints with it:
-`chronogram.py --file "$TARGET"` checks every one before a `(= YYYY)`, and
+`chronogram.py --file "$TARGET"` checks every one before a `(= YYYY)` (also `(= 1786, zitiert …` and `« = 1076)`), and
 `chronogram.py "DVLCe LIgnVM …" --year 1779` a single one (`--file` also
 tries the whole run back to the previous `(= YYYY)`, »Chronogramm«, a colon
 or the paragraph start, without field references like `(D<sub>1</sub>)`, so
@@ -832,7 +835,11 @@ room, person and painting in the article.
   title of the entry, else the text before the first `;` (Asch: `B Huldigung
   an die Immaculata; …`), else a short entry as a whole; a member of a
   list inside a group paragraph (`B<sub>1</sub> Gregor, B<sub>2</sub>
-  Ambrosius, …`, Prem) gets the name after its identifier. An automatic
+  Ambrosius, …`, Prem) gets the name after its identifier.
+  A field letter the article never uses itself (no entry head, caption or
+  Befund mention) is another building's field (»Fresko S<sub>3</sub> von 1744
+  in Rottenbuch«) and is not marked. A room prefix in a caption
+  (»Kapitelsaal: A<sub>1</sub> Oboedientia«) is read past. An automatic
   `titel` drops a trailing Bible reference (`… generatio! Sap 4 v 1` →
   `… generatio!`), the printed line breaks of an inscription
   (`In / prin/cipio` → `In principio`) and a photo note in parentheses.
@@ -1048,7 +1055,8 @@ uv run python .claude/skills/clean-cbd-skill/scripts/check_headings.py "$TARGET"
    Edits apply in order; if any fails, nothing is written. An `old` that is only
    `@@L97-105@@` stands for those lines of SRC as `prepare.py` numbers them
    (exact, trailing spaces included) — use it in the first edits, before
-   others shift the text. `@@L…@@` blocks and text blocks can be mixed in
+   others shift the text. A range whose text stands twice in the article (a
+   repeated paragraph) is matched at its own lines. `@@L…@@` blocks and text blocks can be mixed in
    one edits file, and an empty `new` (nothing between `===` and `>>>`)
    deletes the block. A `WARN … range overshot?` means an `@@L…@@` replacement
    keeps few words of a long line in its range — a paragraph dropped by a

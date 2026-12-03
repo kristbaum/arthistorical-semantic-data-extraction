@@ -43,6 +43,9 @@ def _plain_templates(text: str) -> str:
     return text
 
 
+_DEUML = str.maketrans("ÄÖÜ", "AOU")
+
+
 def _words(toks: list[str]) -> list[str]:
     return [t for t in toks if re.match(r"\w", t)]
 
@@ -113,6 +116,12 @@ def main() -> None:
         # Transkribus' letter for a subscript, which Surya shares: »As« for A<sub>8</sub>
         if len(a) == len(b) == 1 and re.fullmatch(r"[A-Z]{1,2}\d{1,2}", a[0]) and re.fullmatch(
                 r"[A-Z]{1,2}[ilzsIZS]{1,2}", b[0]) and a[0].rstrip("0123456789") == b[0][:len(a[0].rstrip("0123456789"))]:
+            continue
+        # both OCRs drop the umlaut on a capital (»Otschmann«, »CACILIA«, »Alterer«):
+        # the article's umlaut is the print's (checked on scans many times)
+        if len(a) == len(b) and all(
+                x != y and x.translate(_DEUML) == y and re.search(r"[ÄÖÜ]", x)
+                or x == y for x, y in zip(a, b)):
             continue
         # old hyphenation »Dek-kenbild« = Deckenbild; italic V (Vers) read as U
         if ja == jb.replace("kk", "ck") or (ja, jb) == ("v", "u"):

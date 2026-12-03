@@ -1,0 +1,146 @@
+{{Artikel
+|Band=2
+|Chunk=7
+|Chunkseite=13
+|Originalseitenvon=323
+|Originalseitenbis=329
+|Lemma=Ettal, Benediktinerabtei, Kapitel- u. Chorsaal
+|Meta=
+|Typ=Sakral
+|Ort=Ettal
+|davor=Ettal, Benediktinerabtei, Sakristei
+|danach=Froschhausen, Filial- u. Wallfahrtskirche St. Leonhard
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Kapitelsaal und Chorsaal im Obergeschoß des Sakristei- oder Bibliothekstraktes|rolle=Bauwerk|id=iu17pb69}}
+
+'''Zum Bauwerk:''' Der 1714 begonnene und 1715 teilweise fertiggestellte Sakristeitrakt (vgl. S. 316) wurde nach dem Klosterbrand von 1744 fortgeführt, jedoch nie ganz vollendet. Kapitel- und Chorsaal wurden 1752/53 von {{Entität|Franz Xaver Schmuzer|rolle=Stuckateur|id=yyhhilx7}} stuckiert und anschließend ausgemalt. Die beiden Säle schließen in der O-W-Achse der Kirche an das Presbyterium an. Sie sind räumlich disponiert wie die in zwei Räume geteilte Sakristei darunter, haben jedoch keine Wandgliederung und keine Gewölbe wie diese. Der östliche querrechteckige Raum zu zwei Fensterachsen (N–S) ist der {{Entität|Kapitelsaal|rolle=Raum|id=dlqmwppa}}, er ist von O her über das unvollendet gebliebene Treppenhaus zu betreten. An der W-Wand sind seitlich zwei durch Türen verschlossene Durchgänge zu dem anschließenden westlichen Längsraum zu drei Fensterachsen, dem {{Entität|Chorsaal|rolle=Raum|id=nsgn6rw7}}. An der W-Seite sind die Ecken gerundet und die Wand schwingt in der Mitte konvex vor, der Form des {{Abk|AR}} folgend.
+
+'''Auftraggeber:''' Abt {{Entität|Benedikt III. Pacher|rolle=Auftraggeber|id=n01y9q37}} von Ettal (1739–59)
+
+'''Autor und Entstehungszeit:''' Signatur in Fresko A im Kapitelsaal Jo. Jacob Zeiller inv. & fecit. 1755. {{Entität|Johann Jakob Zeiller|rolle=Maler|id=r03xznep}} (*1708 Reutte in Tirol †1783 Reutte). Die Ausmalung von Kapitel- und Chorsaal war Zeillers letzte Arbeit in Ettal, laut Signatur 1755 beendet.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A, A<sub>1–4</sub> (Kapitelsaal) und B, B<sub>1–4</sub> (Chorsaal) Flachdecke mit Hohlkehle
+
+'''Rahmen:''' A, A<sub>1–4</sub> Stuckprofil, B, B<sub>1–4</sub> Stuckprofil, von Rocailleornamenten überspielt
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 4,80 m || 5,70 × 7,00
+|-
+| B || 4,80 m || 8,50 × 7,20
+|}
+
+'''Erhaltungszustand:''' Bisher wurden an den Fresken noch keine Restaurierungen vorgenommen. Der Zustand sämtlicher Deckenfresken ist bis auf Längsrisse in A und B und Farbveränderungen bei Ultramarin sehr gut.
+
+[[File:Band02_chunk007_p012_img002.jpg|thumb]]
+
+== Beschreibung ==
+
+== Kapitelsaal ==
+
+{{Entität|A|rolle=Deckenbild|titel=Nathan predigt König David|bild=Band02_chunk007_p013_img005.jpg|id=oxtjt6a7}} '''NATHAN PREDIGT KÖNIG DAVID''' ({{Abk|2 Sam}} 12, 1–14) Das etwa vierpaßförmige, querformatige Fresko ist in der Mitte der durch Stuckprofile in Felder gegliederten Decke und wird von vier kleineren Fresken, A<sub>1–4</sub>, in Diagonalordnung begleitet. Die Basis der einansichtigen Darstellung liegt am W-Rand des Freskos (Betrachterstandort unterhalb des östlichen Randes). Die Szene ist in mäßiger Untersicht und Verkürzung durchgeführt.
+
+Eine Treppe mit reich ornamentiertem Geländer führt schräg zu einem Stufenpodest. Darüber erhebt sich links eine prunkvolle, tempiettoähnliche Ornamentarchitektur, ein Kuppelraum mit rocaillemäßig geformten Strebepfeilern. Daraus geht weinend David – in königlichen, prächtigen Kleidern – Nathan entgegen. Der Prophet tritt mit demonstrativer Geste auf David zu und hält ihm eine Strafpredigt. Im Hintergrund ein sich auftürmender Berg mit einer mauerbewehrten Stadt davor. Rechts im Bild, hinter der Marmorbrüstung, führt ein Knabe ein Lamm am Strick, eine Anspielung auf die Parabel Nathans.
+
+Im Vergleich mit Zeillers Hauptkuppelfresko der Kirche (S. 286–88) wirken die Bilder im Kapitel- wie auch im Chorsaal heller und klarer. Im Kapitelsaalfresko ist das farbig nuancierte Lichtweiß der Bildarchitektur bestimmend. Es überstrahlt die Buntwerte der Gewänder von König und Prophet. Leuchtendes Ultramarin als dominierender Buntwert, Karminbraun und verschattetes Gelbokker verstärken im Kontrast die Lichtwirkung; sie sind in den vom Licht abgewandten Gewandpartien (Ultramarin und Karmin bei David, Gelbocker beim Propheten und dem Knaben abseits der Szene) und in der Repoussoirzone (Ultramarin der Vorhangdraperie, Karminbraun von Brüstung und Geländer) eingesetzt. Die Landschaft im Hintergrund ist hell, in verschwimmenden blassen Grün- und Grauwerten mit zartblauem Himmel gegeben.
+
+Nathan verweist mit der Parabel vom Reichen, der das einzige Lämmchen des armen Mannes nahm und es einem Gast zubereitete, auf Davids sündiges Verhalten gegenüber Uria und dessen Weib Bathseba. Die aufgeschlagenen Notenbücher auf dem Marmortisch weisen auf David als den Psalmendichter hin.
+
+[[File:Band02_chunk007_p013_img005.jpg|thumb|Kapitelsaal: A Nathan predigt König David]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Allegorien zum Thema Schuld und Busse|id=j5i921ve}} '''ALLEGORIEN ZUM THEMA SCHULD UND BUSSE''' Das Hauptbild wird von vier Allegorien in den Eckfeldern begleitet. Es sind ganzfigurige Darstellungen; die Schauplätze (Architektur oder Landschaft) sind sparsam, aber eindeutig charakterisiert. (Ikonographie S. 328)
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk007_p013_img001.jpg|Kapitelsaal: A<sub>1</sub> Oboedientia
+File:Band02_chunk007_p013_img003.jpg|Kapitelsaal: A<sub>2</sub> Correctio
+File:Band02_chunk007_p013_img002.jpg|Kapitelsaal: A<sub>3</sub> Dilatio Poenitentiae
+File:Band02_chunk007_p013_img004.jpg|Kapitelsaal: A<sub>4</sub> Patientia
+</gallery>
+
+== Chorsaal ==
+
+{{Entität|B|rolle=Deckenbild|titel=David psallens und die Vierundzwanzig Ältesten|bild=Band02_chunk007_p014_img005.jpg|id=xwqplnue}} '''DAVID PSALLENS UND DIE VIERUNDZWANZIG ÄLTESTEN''' ({{Abk|Apoc}} 5, 8) Die vierpaßförmig gerahmte Himmelsszene an der durch Rocaillen und Blumengirlanden etwas reicher dekorierten Chorsaaldecke hat einen zentralen Betrachterstandort und ist in Blickrichtung gegen W angelegt. Die Bildkomposition hebt entschieden die Querachse des Bildfeldes hervor. Die Figuren sind teilweise in betonter Untersicht, dabei mäßig verkürzt dargestellt.
+
+Im Zentrum des Bildes kniet König David beim Harfenspiel auf Wolken, die von Engeln getragen werden. Die Gestalt Davids in der vorderen Bildebene ist wirkungsvoll von dem diffus hellen Himmelsgrund abgehoben. In weitem Bogen um ihn geschart, die Querachse des Bildfeldes einnehmend, sind die anbetenden Vierundzwanzig Ältesten der Apokalypse versammelt. Sie huldigen mit Räucherschalen und -fässern der Bundeslade, die von Engeln herabgetragen wird. Das Zeichen Jahwes in der Glorie darüber sendet Lichtstrahlen herab.
+
+Die große Zahl gleichartiger Figuren ist durch die Bildkomposition vorzüglich gemeistert, durch Variieren der bewegten Körperstellungen, Hervorheben von Einzelfiguren gegenüber zusammengefaßten Gruppen und durch das Vor- und Zurücktretenlassen der Gruppen. Die Himmelsszene ist dem 1752 geschaffenen Glorienfresko Zeillers in der Anastasiakapelle von Benediktbeuern (S. 65, 67) verwandt. Die Gestalt Davids ist eine kaum variierte Wiederholung der 1752 in Bichl gemalten Figur (S. 144). Das Zurücknehmen von Umrißzeichnung und Farben in diffusem Licht, verbunden mit der perspektivischen Verkleinerung distanzieren illusionistisch Glorie, Bundeslade und die hinteren Bildfiguren. Vor dem sehr hellen Himmelsgrund sind in den Gewandfiguren der vorderen Bildebene Buntwerte, vor allem Ultramarin, Gelb und Grün, in Kontrastwirkung eingesetzt.
+
+[[File:Band02_chunk007_p014_img005.jpg|thumb|Chorsaal: B David psallens und die Vierundzwanzig Ältesten]]
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|id=i9yd78iz}} '''EVANGELISTEN''' Das Hauptbild wird in den Eckfeldern von ganzfigurigen Darstellungen der Evangelisten begleitet, die auf Wolken thronen und schreiben. Putti sind spielerisch mit den Attributen beschäftigt. Lichtstrahlen (in B<sub>2</sub> vom Dreifaltigkeitssymbol ausgehend) bezeichnen die göttliche Inspiration.
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Johannes|bild=Band02_chunk007_p014_img001.jpg|id=jvup1cft}} Johannes mit Adler, der das Tintenfaß hält und dem seltenen Attribut der Lilie als Symbol der Reinheit
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band02_chunk007_p014_img003.jpg|id=otu8ched}} Matthäus mit Engel
+
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Markus|bild=Band02_chunk007_p014_img002.jpg|id=fflxyeua}} Markus mit Löwe
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Lukas|bild=Band02_chunk007_p014_img004.jpg|id=hsj2v434}} Lukas mit Stier, der von einem Putto bekränzt wird. Malstock, Palette und Pinsel weisen auf den Madonnenmaler hin, Mörser und Stößel auf den Arzt
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk007_p014_img001.jpg|Chorsaal: B<sub>1</sub> Johannes
+File:Band02_chunk007_p014_img003.jpg|Chorsaal: B<sub>2</sub> Matthäus
+File:Band02_chunk007_p014_img002.jpg|Chorsaal: B<sub>3</sub> Markus
+File:Band02_chunk007_p014_img004.jpg|Chorsaal: B<sub>4</sub> Lukas
+</gallery>
+
+== Ikonographie und Ikonologie ==
+
+== Kapitelsaal ==
+
+A<sub>1–4</sub> '''ALLEGORIEN ZUM THEMA SCHULD UND BUSSE''' Diese vier bisher noch nicht richtig gedeuteten Allegorien (Fischer, S. 50) behandelt Gosbert Schüßler in einem Aufsatz über den Ettaler Kapitelsaal.
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Oboedientia|bild=Band02_chunk007_p013_img001.jpg|id=lhvfqj94}} '''OBOEDIENTIA''' Als Allegorie des Gehorsams ist eine junge Frau dargestellt, die in kahler, felsiger Landschaft kniet; sie hat ihre Augen zum Himmel gerichtet, aus dem Strahlen auf sie fallen; ein Zügel mit Trense senkt sich herab und sie ergreift ihn. Diese Figur findet sich bei Ripa: »Donna modesta, e humile, stara con la testa china, e con gl'occhi rivolti al Cielo, donde esca un raggio di splendore, dal quale penda un freno, e ella allegramente porga le braccia per prenderlo« (Ripa, s. v. obedienza, S. 363; Schüßler, {{Abk|loc. cit.}}).
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Correctio|bild=Band02_chunk007_p013_img003.jpg|id=o3m15uls}} '''CORRECTIO''' In einem gewölbten Innenraum sitzt als Allegorie der Zurechtweisung eine alte Frau an einem Tisch und schreibt mit der Feder in einem Buch. In der Linken hält sie eine Geißel als Instrument der Strafe. Ripa beschreibt diese Figur als: »Donna vecchia, grinza, che sedendo nella sinistra mano tenga una ferula, overo uno staffile, e nell'altra con la penna emendi una scrittura, aggiungendo, e togliendo varie parole« (Ripa, s. v. correttione, S. 92; Schüßler, {{Abk|loc. cit.}}).
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Dilatio Poenitentiae|bild=Band02_chunk007_p013_img002.jpg|id=of6587eo}} '''DILATIO POENITENTIAE''' Als Quelle zu der Allegorie der aufgeschobenen Buße nennt Schüßler ({{Abk|loc. cit.}}) das um 1720 in Nürnberg erschienene Werk von Christoph Weigel (1654–1725): »Viel nutzende und erfindungen reichende Sinnbild-Kunst, oder Hieroglyphische Bilder, vorstellung der Tugenden, Laster, Gemüts-bewegungen, Künste und Wissenschaften . . . «, der die Figur folgendermaßen beschreibt: »Aufgeschobene Busse. Ein Bauer auf einem Acker lehnet sich auf seine Schauffel/ und wartet auf Regen/ in der andern Hand hat er einen Raben welcher/ weil er sonst immer cras, cras, zu schreyen pfleget/ ein Bild der muthwilligen Sünder ist/ die ihre Busse auf cras, morgen/ zu verschieben pflegen. Hinter ihm steht ein Öl-Baum/ unter welchem die Gesetz-Taflen als hingeworffen/ ligen. Über ihm bricht ein Blitz aus den Wolcken« (S. 51; Abb. auf der dieser Seite gegenüberliegenden Tafel 17). Eine Auslegung bis ins Detail gibt Vincenzo Ricci (Geroglifici morali, Neapel 1626, S. 345). Danach ist »die ›penitenza, che si procrastina‹ bzw. der verstockte Sünder einem Bauern vergleichbar, der Tag für Tag seine Feldarbeit aufschiebt, weil er erst den Regen abwarten will. Auf das Verschieben auf morgen alludiert auch der Rabe, dessen Gekrächze, onomatopoetisch als ›cras, cras‹ wiedergegeben, im Lateinischen soviel wie ›morgen, morgen‹ bedeutet. Im Vertrauen auf die Barmherzigkeit Gottes, deren Sinnbild der Ölbaum ist, glaubt der Unbußfertige seine Umkehr immer wieder hinauszögern zu können. Die zu Boden geworfenen Gesetzestafeln zeigen an, daß zugleich mit dem andauernden Hinausschieben der Buße das Gesetz Gottes vertrieben und mit Füßen getreten wird. Nach einer Zeit geduldigen Zusehens läßt Gott den Sünder vom flammenden Blitz seines Zornes getroffen werden, indem der Verstockte eines jähen Todes stirbt und der ewigen Verdammnis anheimfällt« (Schüßler, {{Abk|loc. cit.}}).
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Patientia|bild=Band02_chunk007_p013_img004.jpg|id=ob1cr8ql}} '''PATIENTIA''' Eine junge Frau mit bedecktem Haupt und langem Gewand schreitet über Dornen. Sie hat die Hände ineinander gelegt und trägt ein Joch auf ihren Schultern. Als Vorbild für diese Allegorie kann wieder Weigel gelten ({{Abk|loc. cit.}}, S. 34; Abb. auf der S. 33 gegenüberliegenden Tafel 17), der sie folgendermaßen beschreibt: »Die Gedult. Ein betrübtes Weibs-Bild/ trägt ein Joch auf ihren Schultern/ legt die Hände zusammen/ und gehet auf Dornen« (Schüßler, {{Abk|loc. cit.}}).
+
+== Chorsaal ==
+
+B '''DAVID PSALLENS UND DIE VIERUNDZWANZIG ÄLTESTEN''' Bei der Anbetung der Vierundzwanzig Ältesten sind abweichend vom Text der Apokalypse anstelle des Lammes, dem die Huldigung gilt, die Lade des Alten Bundes und dazu König David psallens eingesetzt. Dadurch wird die Textstelle aus dem ersten Buch der Chronik, {{Abk|1 Par}} 15, 25–29, apostrophiert, die von der Zeremonie der Bundesladenüberführung handelt. Die Anbetung der Ältesten und David psallens sind als voneinander unabhängige Bildthemen sehr verbreitet, eine Verknüpfung wie hier in Ettal ist ungewöhnlich. Beide Themen beziehen sich auf den Chorsaal als den liturgischen Ort des täglichen Mönchsoffiziums mit der Rezitation von Psalmen im Wechselgesang. Die Engel zu Füßen Davids präsentieren dem Betrachter das »Neue Lied« ({{Abk|Apoc}} 5, 9), ein Choralnotenblatt mit dem Anfang von Psalm 32, 3 Cantate / Domino / ticum / vum (= canticum novum).
+
+David ist hier in seiner Eigenschaft als Verfasser der Psalmen dargestellt. In den beiden Sälen mit völlig verschiedenen Programmen ist er jeweils die ikonographische Hauptfigur und stellt so einen inhaltlichen Zusammenhang her.
+
+Die vier Evangelisten verweisen im Zusammenhang des Chorsaals auf die Lesungen der neutestamentarischen Perikopen innerhalb des Offiziums.
+
+Der Bestimmung des Kapitelsaals entsprechend behandeln die Deckenbilder Anklage und Zurechtweisung, Reue und Buße. »Mit Achtung vor dem Sünder, jedoch unerbittlich im Aufdecken der Schuld, handle der Zurechtweisende und Anklagende; der Schuldiggewordene dagegen zeige sich einsichtig und reumütig (A). Die vier, das Zentralfresko umgebenden Personifikationen helfen mit, diese Aussage zu vertiefen. Die Correctio ruft dem Ankläger seine schwierige Aufgabe ins Gedächtnis, konsequent, doch von brüderlicher Liebe getragen, die Fehler anzuprangern und für ihre Ausmerzung Sorge zu tragen. Die übrigen Allegorien gelten dem Schuldigen: Die Dilatio Poenitentiae redet ihm ins Gewissen, nicht im eitlen Vertrauen auf Gottes Barmherzigkeit die Buße zu verschieben, sondern die Gelegenheit die ihm das Schuldkapitel zur Besserung bietet, zu ergreifen; Patientia und Oboedientia fordern ihn schließlich auf, Ermahnung und Strafe in Geduld und Gehorsam anzunehmen, wie dies auch David einst getan hat« (Schüßler, {{Abk|loc. cit.}}).
+
+== Spezialliteratur zum Kapitelsaal ==
+
+* Schüßler, Gosbert, J. J. Zeillers Fresken im Ettaler Kapitelsaal, in: Festschrift Ettal 1980, Publikation in Vorbereitung.
+
+* Literatur siehe S. 320
+
+== Refektoriumsgang ==
+
+im Parterre des Pfortentrakts, Stirnwand über der Tür zum heutigen Frühstückszimmer, Klausurbereich
+
+'''Autor und Entstehungszeit:''' Das Fresko ist unsigniert. Es ist aus stilistischen und koloristischen Gründen {{Entität|Franz Seraph Zwinck|rolle=Maler|id=ax2vx37u}} aus Oberammergau (*1748 †1792; s. Kappel S. 350) zuzuschreiben. Entstehungszeit um 1780. Von Franz Seraph Zwinck finden sich in Ettal außerdem noch eine Kreuzwegfolge im Chorumgang, Szenen aus der Leidensgeschichte in den Gewänden der Beichtstühle und einige Ölbilder in den Mittelfeldern der Ankleideschränke in der Sakristei (Koch, S. 77 f.).
+
+'''Erhaltungszustand:''' Die Erhaltung des Wandfreskos ist bis auf einige Quersprünge im Mauerwerk gut. Die Sprünge verlaufen unmittelbar durch die Engelsgestalt.
+
+[[File:Band02_chunk007_p015_img001.jpg|thumb|Wandfresko im Refektoriumsgang: Gründungslegende]]
+
+== Beschreibung und Ikonographie ==
+
+'''{{Entität|GRÜNDUNGSLEGENDE VON KLOSTER ETTAL|rolle=Deckenbild|titel=Gründungslegende von Kloster Ettal|bild=Band02_chunk007_p015_img001.jpg|id=hvk8d04y}}''' Das Wandfresko setzt unmittelbar über dem Türstock an und endet in der Tonnenwölbung des Kreuzgratgewölbes, das das Rahmenornament oben beschneidet. Die kartuschartige Rocaille-Rahmung, in braun-roten blassen Farbwerten gegeben, dringt mit einem großen C-Bogen in die bildliche Darstellung ein und gibt einen Ausblick in die Alpenlandschaft von Oberammergau mit dem Kofel und dem Barockkloster Ettal frei. Ein auf dem C-Bogen sitzender Engel überreicht auf einem Wolkenpolster das Ettaler Gnadenbild dem gegenüberknienden Kaiser Ludwig in Rüstung und Hermelinmantel. Der ihm zugeordnete Putto hält auf einem blauen Kissen die Insignien des Römischen Kaisers empor.
+
+Es dominieren, vor allem im Hintergrund und bei der Figur Ludwigs des Bayern, Braun- und Rottöne. Das Gegengewicht hierzu bildet der Engel mit dem schwungvollen orangen und lindgrünen Mantel. Die satten, etwas stumpf wirkenden Farben werden durch viele gelblich-weiße aufgesetzte Lichter und Schattierungen aufgelockert und zum Licht hin entwickelt.
+
+Das Thema der Ettaler Klostergründung hatte Zwinck bereits in den beiden Wandfresken der {{Abk|LHs}}-Oratorien in der Pfarrkirche St. Ulrich zu Egling behandelt ({{Abk|CBD}}, Bd 1 S. 60), wobei er sich eng an J. J. Zeillers Triumphbogenfresko {{Entität|W<sub>1</sub>|rolle=Deckenbild|id=h7ylg9l7}} in der Ettaler Klosterkirche hielt (S. 288).

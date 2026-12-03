@@ -1,0 +1,32 @@
+## Band02 / Benediktbeuern, ehem. Benediktinerabtei, ehem. Benediktinerabteikirche
+<!-- started: 2026-12-03T04:30:00+01:00 -->
+- LEFTOVER p020: the book's list of the abbey's buildings with page numbers (»Ehem. Benediktinerabteikirche S. 39 … Literatur S. 133«) removed — no overview article for the abbey exists. The intro line »Ehem. Benediktinerabtei Diözese Augsburg …« and the Übersichtsplan stay at the top.
+- CAPTION p020 img001: added »Kloster Benediktbeuern, Übersichtsplan« (printed in small caps).
+- NOCAPTION p021 img001: church floor plan, no caption — moved to the end of Befund.
+- RESTORED p050–p057: Surya and pass 1 had dropped the side-fresco lists — c<sub>1–3</sub> KREUZES-SZENEN with c<sub>1</sub>–c<sub>3</sub>, d<sub>1</sub>–d<sub>3</sub>, e<sub>1</sub>–e<sub>3</sub>, f<sub>1</sub>–f<sub>3</sub>, g<sub>1</sub>–g<sub>3</sub>, i<sub>1</sub>–i<sub>7</sub> (and the »i<sub>5</sub> zeigt …« note), the head of entry k »GLORIE DES HL. JOSEPH Das hochovale Bildfeld zeigt den hl. Joseph auf Wolken kniend, von Engeln«, and EB<sub>1</sub> »Abt mit Stab (auf der Mitra zwei Rosetten)«. All taken from Transkribus and checked against the overviews.
+- RESTORED p056: room heading »== Josephskapelle ==« (missing). Also made »Leonhardskapelle« and »Emporenunterseite und Emporenbrüstung« into headings like the other chapel headings (LAYOUT).
+- LAYOUT: group heads that pass 1 had turned into headings (»== d<sub>1-3</sub> ANTONIUS-SZENEN ==«, e, f, g, h, k) are now entry paragraphs. Pass 1 had also put »1 ÜBERTRAGUNG …« (OCR) where the book prints »i«, and »CB<sub>1-3</sub>« where it prints »EB<sub>1–3</sub>«. Fixed both.
+- LAYOUT: sentences split by images or page breaks are rejoined: »Malerische« Elemente, »Johannes den Kreuzstab«, »Am unteren Bildrand«, »dem ruhigen Thronen Mariens«, »seinem Bein den Rahmen«. Removed the debris line »1 2/16«. Replaced the garbage »T'. 1 C 100« with the printed »Literatur siehe S. 133«. Removed the caption line »g Übertragung … (links oben Entwurfsskizze zu g (links unten)« from the body text (it is now the two captions).
+- LAYOUT p062: »… der Kirche zu verstehen d und d1-3 ANTONIUS-SZENEN« split into two paragraphs, and the missing period was restored.
+- CAPTION p022–p025: the captions were shifted by one: img001 of p023/p024/p025 had »D Auferstehung Christi«, »F Taufe Iesu« and »Entwurfsskizze zu b«. They are now »C Himmelfahrt Christi«, »E Verklärung Jesu« and »G Geburt Jesu«. Also added »A Jüngstes Gericht«, »D …«, »F Taufe Jesu«, »Entwurfsskizze zu b« and »b Die monastische Profeß«.
+- CAPTION p050–p061: almost all side-chapel crops had no caption or the wrong one (»3 Predigt an die Fische«, »f3 Irene …« on img007 p002 was correct, »Speculati lustre«, »MI St. Flacidus«, »EU1 Fides« on K<sub>2</sub>, »FF«, »FR«). All are now the printed captions; h<sub>2</sub>/h<sub>3</sub> share one crop (»h<sub>2</sub> St. Apollonia; h<sub>3</sub> St. Lucia«). EB<sub>1–3</sub> carry only their printed labels.
+- GALLERY c<sub>1–3</sub>; d<sub>1–3</sub>; e<sub>1–3</sub>; f<sub>1–3</sub>; g<sub>1–3</sub>; h<sub>1–3</sub>; i<sub>1–7</sub>; k<sub>1–7</sub>; EB<sub>1–3</sub>.
+- RESTORED p063 img001, img002: pass 1 had dropped these crops. They are »i Übertragung des Hl. Hauses nach Loreto« and »k Glorie des hl. Joseph«, now placed after the i and k entries in Beschreibung.
+- ADDED p056 img101: »i<sub>7</sub> Lilium inter spinas« — cut from the scan (R2), in the i gallery.
+- ADDED p056 img102: »i<sub>2</sub> Civitas Dei« — cut from the scan (R4), in the i gallery.
+- RECROPPED p057 img008: the crop held body text and part of k<sub>7</sub> — re-cut to k<sub>7</sub> »Tod Josephs« (R9).
+- SCAN p042: inscription »LI=/BER / VI=/TAE« restored (pass 1: »LIBER / VITAE«).
+- SLIP p042: »DEO QU / MVND« restored (pass 1: »DEO QUID MUND«).
+- SLIP p046: »ECCE ANGNV DEEI 1684« restored (pass 1: »ANGV«).
+- SLIP p045: »zum großen Teil« (pass 1: »größten«); p042 »daß« (pass 1: »dass«).
+- SCAN p041: Technik »i<sub>5</sub>, k<sub>5</sub> orange und ocker« (pass 1: »i5–7, k5–7«).
+- OCR p039: »vom hl. Bonifatius« (Surya »von«); »i<sub>2</sub> über dem Torbogen 1686« (OCR »12«).
+- OCR: »h ST. CÄCILIA«, »Ätna« ×2, »Ältesten«, »Übergabe« (Surya dropped the umlauts; scan shows them), »Lamm« (Surya »Lamn«), »»Herrenfeste««, »S. 569«, »XVII<sup>e</sup>«, »d<sub>3</sub>« (was <sup>), »Bd 2, Freiburg«, »Kirchenväter, Bd 20«, »S. 79–82).«.
+- SCAN p062: »Propst von Loreto, Pietro di Giorgio Tolomei« (pass 1 had a period); »(†1473)«.
+- SCAN p057: »k7·« — the dot is a print speck; the entry is written »k<sub>7</sub> Tod Josephs …«.
+- CHECK p048: »c und d, c<sub>3</sub> und d<sub>3</sub> haben ihre Basis im O; c<sub>3</sub> und d<sub>3</sub> im W« — the scan prints c<sub>3</sub>/d<sub>3</sub> twice (probably c<sub>2</sub>/d<sub>2</sub> is meant); left as printed.
+- CHECK p049: »bei h (Katharina)« — Katharina is fresco g in the book; left as printed.
+- CHECK: check_support flags »annähernd ovale Kartuschfelder i5 und k5 sind Querrechtecke mit« only because both OCRs read the subscripts as »is«/»ks«. The text is correct. The remaining consensus hits are of the same kind (di/gi/hi letters, umlauts the scan confirms, the Leonhardskapelle heading).
+- ENTITY: lowercase fields with subscripts (c<sub>1</sub> … k<sub>7</sub> and their group heads) were marked by hand, because finalize.py does not handle them. Do not run finalize.py on this article again: it duplicates the templates of a, b, f and i in Ikonographie (see the tooling note).
+- ENTITY: »Doppelempore« is marked as Raum for the EU paintings, and the Leonhardskapelle for K<sub>1–3</sub>.
+<!-- done: 2026-12-03T04:44:06+01:00 -->
