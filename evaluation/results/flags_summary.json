@@ -1,0 +1,22 @@
+{
+ "omission (Transkribus only) | no reference": 12408,
+ "insertion (word) | no reference": 5436,
+ "omission (Surya only) | no reference": 3012,
+ "insertion (passage) | no reference": 636,
+ "omission (both) | no reference": 993,
+ "insertion (word) | outside reference": 115,
+ "insertion (passage) | outside reference": 7,
+ "omission (both) | outside reference": 7,
+ "omission (Transkribus only) | outside reference": 65,
+ "omission (Surya only) | outside reference": 27,
+ "insertion (word) | corroborated": 41,
+ "omission (Transkribus only) | not in reference": 65,
+ "insertion (word) | unsupported": 132,
+ "insertion (passage) | unsupported": 18,
+ "omission (Surya only) | not in reference": 80,
+ "omission (Transkribus only) | confirmed": 92,
+ "insertion (passage) | corroborated": 2,
+ "omission (both) | confirmed": 23,
+ "omission (Surya only) | confirmed": 5,
+ "omission (both) | not in reference": 2
+}

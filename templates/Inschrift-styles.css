@@ -1,0 +1,6 @@
+/* {{Inschrift}}: text as printed; a faint underline marks it as an inscription */
+.inschrift {
+	text-decoration: underline dotted;
+	text-decoration-color: #a2a9b1;
+	text-underline-offset: 0.2em;
+}

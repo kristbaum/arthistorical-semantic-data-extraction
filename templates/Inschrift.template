@@ -1,0 +1,34 @@
+<noinclude><templatedata>
+{
+    "description": "Markiert eine Inschrift im Artikeltext: Text, der auf dem Objekt selbst steht (im Bild, in einer Kartusche, auf einem Spruchband, am Chorbogen, eine Signatur, ein Chronogramm, ein Emblem-Lemma), so wie das Buch ihn wiedergibt. Nicht für Zitate aus Quellen, Archivalien oder Emblembüchern, die nur zum Vergleich angeführt werden. Der Text bleibt unverändert sichtbar; die Vorlage macht Inschriften für die Wikidata-Extraktion (Eigenschaft »Inschrift«, einsprachiger Text) auffindbar.",
+    "params": {
+        "1": {
+            "label": "Text",
+            "description": "Die Inschrift genau wie gedruckt, mit » / « für Zeilenumbrüche. Enthält sie ein »=«, als 1=… angeben.",
+            "type": "content",
+            "required": true,
+            "example": "ECCLESIA RENOVATA / 1753"
+        },
+        "sprache": {
+            "label": "Sprache",
+            "description": "Sprachcode der Inschrift (ISO 639), für Wikidata nötig: la, de, el, he … Frühneuhochdeutsch und barockes Deutsch sind »de«. Leer, wenn unklar.",
+            "type": "string",
+            "suggestedvalues": ["la", "de", "el", "he", "it", "fr"],
+            "example": "la"
+        },
+        "typ": {
+            "label": "Typ",
+            "description": "Art der Inschrift: Bauinschrift (Bau, Erneuerung, Stiftung, Weihe), Signatur (Künstler, auch Restaurator), Chronogramm, Lemma (Emblem-Motto), Bibelzitat, Beischrift (benennt Figur oder Szene, auch Titulus wie INRI), Monogramm (IHS, Initialenreihe). Leer, wenn keiner passt.",
+            "type": "string",
+            "suggestedvalues": ["Bauinschrift", "Signatur", "Chronogramm", "Lemma", "Bibelzitat", "Beischrift", "Monogramm"]
+        },
+        "jahr": {
+            "label": "Jahr",
+            "description": "Das Jahr, das die Inschrift nennt oder (Chronogramm) ergibt – als Beleg für die Datierung, nicht unbedingt das Entstehungsjahr der Malerei.",
+            "type": "number",
+            "example": "1753"
+        }
+    },
+    "format": "inline"
+}
+</templatedata></noinclude><templatestyles src="Inschrift/styles.css" /><span class="inschrift" title="{{#if:{{{typ|}}}|{{{typ}}}|Inschrift}}{{#if:{{{jahr|}}}|, {{{jahr}}}}}"{{#if:{{{sprache|}}}| lang="{{{sprache}}}"}}{{#if:{{{typ|}}}| data-typ="{{{typ}}}"}}{{#if:{{{jahr|}}}| data-jahr="{{{jahr}}}"}}>{{{1}}}</span>
