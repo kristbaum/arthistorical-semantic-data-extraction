@@ -9,8 +9,8 @@ content. This script reports what a reviewer should look at:
   - numbers (years, measurements, page numbers) lost or added
   - words lost or added, ignoring markup, punctuation, hyphenation and case
     (identifier links [[:File:…|A<sub>2</sub>]] count as their label only,
-    {{Abk|…}} as the abbreviation it wraps, {{Entität|…}} as its
-    shown text)
+    {{Abk|…}} as the abbreviation it wraps, {{Entität|…}} and
+    {{Inschrift|…}} as their shown text)
   - the body shrinking or growing by more than --max-ratio
 
 Blocks moved to or from a neighbour article with move.py ({clean-root}/
@@ -43,6 +43,7 @@ from articles.helpers import parse_article_file  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from move import adjustments  # noqa: E402  (text moved between neighbours)
 from recrop import new_files  # noqa: E402  (crops cut from the scan)
+from wikitext import shown_text  # noqa: E402
 
 
 _CROP_RE = re.compile(r"^(?P<chunk>.+_chunk\d+)_(?P<page>p\d+)_img\d+\.\w+$")
@@ -74,18 +75,8 @@ _HYPHEN_GAP_RE = re.compile(r"(\w)[-¬]\s+(\w)")
 _FILE_LINK_RE = re.compile(r"\[\[:(?:File|Datei):[^|\]]*\|([^\]]*)\]\]")
 
 
-# {{Abk|key}} / {{Abk|key|shown}} -> the text as printed
-_ABK_RE = re.compile(r"\{\{Abk\|([^|}]*)(?:\|([^|}]*))?[^}]*\}\}")
-
-
-# {{Entität|text|rolle=…|bild=…|qid=…}} -> text (after {{Abk}} is gone)
-_POPOVER_RE = re.compile(
-    r"\{\{Entität\|(?:1=)?([^{}]*?)(?:\|(?:rolle|titel|bild|qid|id)=[^|{}]*)*\}\}")
-
-
 def _unlink(body: str) -> str:
-    body = _ABK_RE.sub(lambda m: m.group(2) or m.group(1), body)
-    body = _POPOVER_RE.sub(r"\1", body)
+    body = shown_text(body)  # {{Abk}}, {{Entität}}, {{Inschrift}} -> as printed
     return _THUMB_RE.sub("", _FILE_LINK_RE.sub(r"\1", body))
 
 

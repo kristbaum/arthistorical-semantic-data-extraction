@@ -33,6 +33,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from find_sources import REPO_ROOT, find_pages, source_paths  # noqa: E402
 from ocr_diff import normalise  # noqa: E402
+from wikitext import shown_text  # noqa: E402
 
 sys.path.insert(0, str(REPO_ROOT / "src"))
 from articles.helpers import parse_article_file  # noqa: E402
@@ -57,10 +58,7 @@ def strip_markup(body: str) -> str:
     # wikitables: drop the markup and header row, keep the cell contents
     body = re.sub(r"^(?:\{\|.*|\|-.*|\|\}.*|!.*)$", " ", body, flags=re.M)
     body = re.sub(r"^\|\s?|\s?\|\|\s?", " ", body, flags=re.M)
-    for _ in range(3):  # {{Entität|{{Abk|LHs}}|…}} – innermost first
-        body = re.sub(r"\{\{Abk\|([^{}|]*)(?:\|[^{}]*)?\}\}", r"\1", body)
-        body = re.sub(r"\{\{Entität\|(?:1=)?([^{}|]*)(?:\|[^{}]*)?\}\}", r"\1", body)
-    return body
+    return shown_text(body)
 
 
 N = 4  # n-gram length for the support check

@@ -29,6 +29,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from find_sources import REPO_ROOT, find_pages, source_paths  # noqa: E402
 from ocr_diff import _trivial, tokens  # noqa: E402
+from wikitext import shown_text  # noqa: E402
 
 sys.path.insert(0, str(REPO_ROOT / "src"))
 from articles.helpers import parse_article_file  # noqa: E402
@@ -36,11 +37,7 @@ from articles.helpers import parse_article_file  # noqa: E402
 MAX = 3  # at most this many tokens on either side
 
 
-def _plain_templates(text: str) -> str:
-    # {{Entität|shown|…}} / {{Abk|LHs}} -> their shown text
-    for _ in range(3):
-        text = re.sub(r"\{\{(?:Entität|Abk)\|([^{}|]*)(?:\|[^{}]*)?\}\}", r"\1", text)
-    return text
+_plain_templates = shown_text  # {{Entität}} / {{Abk}} / {{Inschrift}} -> shown text
 
 
 _DEUML = str.maketrans("ÄÖÜ", "AOU")

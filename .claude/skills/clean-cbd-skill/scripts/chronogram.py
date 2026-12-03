@@ -21,6 +21,8 @@ import argparse
 import re
 from pathlib import Path
 
+from wikitext import shown_text
+
 VALUES = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
 
 
@@ -30,7 +32,7 @@ def total(text: str, strict: bool = False, w: bool = False) -> tuple[int, str]:
         vals |= {"U": 5, "J": 1}
     if w:
         vals["W"] = 10
-    text = re.sub(r"\{\{[^{}|]*\|([^{}|]*)[^{}]*\}\}|<[^>]+>|'{2,}", r"\1", text)
+    text = re.sub(r"<[^>]+>|'{2,}", "", shown_text(text))
     used = [c for c in text if c in vals]
     return sum(vals[c] for c in used), "".join(used)
 
@@ -89,7 +91,7 @@ def main() -> None:
     if a.text:
         items.append((a.text, a.year))
     if a.file:
-        body = a.file.read_text(encoding="utf-8")
+        body = shown_text(a.file.read_text(encoding="utf-8"))
         for m in re.finditer(r"(?:\(|(?<=«) )\s*=\s*(1[0-8]\d\d)\s*[),]", body):
             year = int(m[1])
             # the short run (back to a dash or a word without numerals) or the

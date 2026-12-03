@@ -177,8 +177,10 @@ The user reads the report and the final summary, not a running commentary.
 6. **Mark the inscriptions** (§3.15, [references/inscriptions.md](references/inscriptions.md)):
    ```bash
    uv run python $S/inscriptions.py "$TARGET"            # numbered candidates
-   uv run python $S/inscriptions.py "$TARGET" --wrap 1,3,5-7 [--text "…"]
+   uv run python $S/inscriptions.py "$TARGET" --wrap 1,3:de:Bei,5-7 [--text "…|la|Lemma"]
    ```
+   Each candidate shows the guessed `sprache`, `typ` and `jahr`. Check them
+   and correct only what is wrong, behind a colon after the number.
 7. **Tag the abbreviations** (§3.12) and review every `SUSPECT` line. Unwrap
    false matches by hand and don't run the tagger again:
    ```bash

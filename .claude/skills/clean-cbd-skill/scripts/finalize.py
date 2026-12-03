@@ -4,8 +4,9 @@
 Runs `postprocess()` from src/articles/postprocess.py over the body (spaces
 before punctuation, blank lines, one blank line around == headings ==), puts
 one `* ` bullet on every line of the bibliography, marks the building and the
-paintings with {{Entität}} (entities.py), leaves the
-{{Artikel …}} template untouched, and ensures one trailing newline.
+paintings with {{Entität}} (entities.py), keeps {{Inschrift}} marks
+(inscriptions.py), leaves the {{Artikel …}} template untouched, and ensures
+one trailing newline.
 Run it again after fixing captions — it is idempotent.
 
 Usage:
@@ -25,6 +26,7 @@ from articles.postprocess import _LIT_HEADING_RE, postprocess  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from entities import mark_body  # noqa: E402
+from inscriptions import rewrap, unwrap_all  # noqa: E402
 
 # a line that is only a label: '''Zum Bauwerk:''' / Zur Ausstattung:
 # (also »Augustinus-Literatur und Quellen:«, Rottenbuch)
@@ -67,7 +69,14 @@ def main() -> None:
         path = Path(arg)
         text = path.read_text(encoding="utf-8")
         template_block, _fields, body = parse_article_file(text)
-        new = template_block.rstrip("\n") + "\n\n" + mark_body(bullet_bibliography(postprocess(body))).strip("\n") + "\n"
+        # {{Inschrift}} is set after finalize (rule 3.15); a re-run must keep it,
+        # but the cleanups and entities.py work on the plain text
+        body, inscriptions = unwrap_all(body)
+        body = mark_body(bullet_bibliography(postprocess(body)))
+        body, lost = rewrap(body, inscriptions)
+        for text in lost:
+            print(f"  [WARN] {{{{Inschrift}}}} lost, wrap it again: »{text}«")
+        new = template_block.rstrip("\n") + "\n\n" + body.strip("\n") + "\n"
         if new != text:
             path.write_text(new, encoding="utf-8")
             print(f"  [FINALIZED] {path}")

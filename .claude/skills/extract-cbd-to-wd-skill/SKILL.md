@@ -60,6 +60,14 @@ Skip articles with a non-empty `|Meta=` and front/back matter.
   → `Pfarrkirche`, `A<sub>1</sub>` → `A1`, `'''Technik:'''` → `Technik:`,
   table rows as `A – 3,30 m – 1,75 × 1,40` (empty cells: `– –`).
   `texts/<id>.txt`, written by make_bundle, is exactly that text.
+- `{{Inschrift|…}}` (cleaned articles) marks text written on the object:
+  each one is a `P1684` candidate for the painting (or building) whose
+  entry it stands in, verbatim from the template. Quote it plain like
+  `{{Entität}}`. Unmarked »quotations« are sources, not inscriptions.
+  Take the language of the monolingual value from `sprache=` (no
+  `sprache` → decide yourself). `typ=Signatur` is evidence for the painter,
+  `typ=Bauinschrift`/`Chronogramm` with `jahr=` is evidence for a date. Use
+  them as hedged support, never as the date of the painting by themselves.
 - The lab wiki (`https://deckenmalerei-lab.badw.de`) holds the **older,
   uncleaned** text. Quotes come from the cleaned file; make_bundle saves the
   lab text as `texts/<id>.lab.txt`, and `claim-bundle anchors` builds the

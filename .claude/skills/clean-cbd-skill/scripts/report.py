@@ -95,6 +95,7 @@ TAG_KIND = {
     "OCR": "OCR misreadings",
     "LAYOUT": "Layout / structure",
     "ABK": "Abbreviations",
+    "INSCRIPTION": "Inscriptions",
     "ENTITY": "Entity decisions",
     "UNSURE": "Unresolved",
     "TODO": "Template / source data",

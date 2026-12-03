@@ -63,16 +63,17 @@ before `tag_abk.py` (step 7, which leaves wrapped inscriptions alone):
 ```bash
 S=.claude/skills/clean-cbd-skill/scripts
 uv run python $S/inscriptions.py "$TARGET"              # numbered candidates
-uv run python $S/inscriptions.py "$TARGET" --wrap 1,2,4-7 [--text "missed one"]
+uv run python $S/inscriptions.py "$TARGET" --wrap 1,2:Bei,4-7 [--text "missed one|de|Lemma"]
 ```
 
-Each line is `[n] L<line> <kind> <lang> »text« …context`. Kinds: `caps`,
-`lemma` (bold caps title read as Latin), `quote` (»…« after Inschrift,
-Lemma, Spruchband, signiert …), `chrono`, `initials`, `motto`. The list is
-generous: about a third are not inscriptions (emblem-book comparisons,
-literature quotes, a German title). Decide each from its context and pass
-only the numbers you want. Don't retype any text. `--wrap all --except 3,5`
-is fine when most fit.
+Each line is `[n] L<line> <kind> <sprache> <typ> <jahr> »text« …context`.
+Kinds: `caps`, `lemma` (bold caps title read as Latin), `quote` (»…« after
+Inschrift, Lemma, Spruchband, signiert …), `chrono`, `initials`, `motto`.
+The list is generous: about a third are not inscriptions (emblem-book
+comparisons, literature quotes, a German title). Decide each from its
+context and pass only the numbers you want. Don't retype any text.
+`--wrap all --except 3,5` is fine when most fit (overrides then with
+`--set 4:de:Bei`).
 
 What the list misses, add with `--text "exact string"`. The usual misses are
 mixed-case inscriptions in running text and German mottos without an entry
@@ -81,6 +82,49 @@ head. Read the passages around »Inschrift«, »Spruchband«, »Lemma«,
 whose span is wrong (too short, or including the book's words) is skipped and
 the right span given with `--text`. To undo a wrap, remove the template with
 an ordinary edit.
+
+## Parameters: `sprache`, `typ`, `jahr`
+
+```
+{{Inschrift|ECCLESIA RENOVATA / 1753|sprache=la|typ=Bauinschrift|jahr=1753}}
+```
+
+The script writes its guesses as shown in the list (`?` / `-` = left out).
+**Check the three columns of every candidate you wrap** and correct only
+what is wrong, after a colon behind the number: `3:de`, `3:Beischrift` (or
+a unique prefix: `Bau`, `Sig`, `Chr`, `Lem`, `Bib`, `Bei`, `Mon`), `3:1754`,
+`3:-typ` / `3:-jahr` / `3:-sprache` to drop a guess. Several are chained:
+`3:de:Bei:-jahr`. With `--text`, the same tokens follow the text after `|`.
+
+- **`sprache`**: ISO 639 code, needed by Wikidata (`P1684` is
+  monolingual text). `la`, `de` (also Early New High German and Baroque
+  German: `seyn`, `Gfahren`), `el`, `he`. The script guesses `la`/`de` from
+  word cues and leaves the rest open. Fill in an open `?` when the language
+  is plain. Leave it out only for a monogram or initials (`IHS`, `M.A.I.M.`)
+  and when the language is honestly unclear. A mixed inscription takes its
+  main language.
+- **`typ`**: exactly one of
+  | typ | for |
+  |---|---|
+  | `Bauinschrift` | building, renovation, foundation, donation, consecration (`ECCLESIA RENOVATA`, `ME FECIT … ANNO`) |
+  | `Signatur` | the artist's (or restorer's) signature, with or without date (`PINXIT`, `pInXerat …`, »Die Signatur »Kirzinger««) |
+  | `Chronogramm` | a chronogram that is not better described as one of the above |
+  | `Lemma` | an emblem motto (bold caps title, mixed-case motto after an entry head) |
+  | `Bibelzitat` | a Bible text, usually with a reference after it (`Sap 4 v 1`, `psal: 67. V. 33`) |
+  | `Beischrift` | names a figure or scene or labels an attribute: `INRI`, `S./JOSEPH`, a book title, scroll text that is no quotation |
+  | `Monogramm` | `IHS`, an initial series (`I.C.D.A.M.D.S.E.B.C.A.M.C.`) |
+
+  When two fit, take the more specific one for research: a dated signature
+  is `Signatur`, a chronogram on the chancel arch about the renovation is
+  `Bauinschrift` (its year still goes into `jahr`). Leave `typ` out when
+  none fits.
+- **`jahr`**: the year the inscription itself states or encodes: the book's
+  `(= 1759)` after a chronogram, `ANNO MDCCLX`, `1753`, or the sum of a
+  mixed-case chronogram (`pInXerat InDIgnVs …` = 1736). It is evidence, not
+  automatically the painting's date. Never take it from the surrounding
+  sentence. If `chronogram.py` shows a misread letter, fix the text first.
+  If the sum still disagrees with the year the book prints, the book's year
+  goes in (log `CHECK`).
 
 `finalize.py` may be re-run afterwards. It keeps the templates (and prints
 `WARN {{Inschrift}} lost` if it cannot re-find one; wrap that one again).
