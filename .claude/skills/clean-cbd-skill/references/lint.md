@@ -22,6 +22,7 @@ column is what to do; the § points at the full rule.
 | `DUPLICATE-TEXT` | a sentence that stands twice (pass-1 repeat at a page break) | keep one, `SLIP`; a bibliography entry printed twice stays |
 | `MASSE-TABLE?` | several measurements after `Maße:` but no table | §3.3 |
 | `DITTO-DASH` | a Literatur line starting with »,«: the ditto dash »–,« was lost | restore it |
+| `REPEATED-IDENT` | an identifier opens entries in two description sections (Nymphenburg Steinerner Saal: `A` of 1701 and `A` of 1755) — `finalize.py` makes one template per section | check each section's `titel`/`bild` after `finalize.py`; if one occurrence is really a room label (`I Vorzimmer`), make it a heading (§3.13) |
 
 For a page without images (no overview), use
 `scan_crop.py PAGE --box 0,0,1,1 --out …` to see the layout.

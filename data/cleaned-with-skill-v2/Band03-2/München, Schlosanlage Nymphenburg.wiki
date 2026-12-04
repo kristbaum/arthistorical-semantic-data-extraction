@@ -1,0 +1,204 @@
+{{Artikel
+|Band=32
+|Chunk=8
+|Chunkseite=2
+|Originalseitenvon=354
+|Originalseitenbis=354
+|Lemma=München, Schlosanlage Nymphenburg
+|Meta=
+|Typ=Profan
+|Ort=München
+|davor=München, ehem. Hofgartengalerie
+|danach=München, Schloss Nymphenburg, Großer oder Steinerner Saal
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Lüdicke, Lore
+}}
+
+{{Entität|Ehemalige Sommerresidenz der bayerischen Kurfürsten und Könige|rolle=Bauwerk|id=xivqk335}} bestehend aus dem Hauptschloß mit inneren und äußeren Pavillons den flankierenden Hofgevierten sowie der Gartenanlage mit den Parkburgen Pagodenburg, Badenburg, Magdalenenklause und Amalienburg, jetzt unter der Bayerischen Verwaltung der staatlichen Schlösser, Gärten und Seen. Öffentlich zugänglich sind die Museumsräume sowie die Parkburgen.
+
+* Baugeschichtlicher Überblick S. 354
+* Hauptschloß
+** Großer oder Steinerner Saal S. 355
+*** Ausmalung 1675/79, nicht erhalten S. 355
+*** Ausmalung 1701/02, nicht erhalten S. 356
+*** Ausmalung 1755/57 S. 361
+** Die kurfürstlichen Appartements S. 379
+** Schloßkapelle S. 397
+* Parkburgen
+** Pagodenburg S. 401
+** Badenburg S. 410
+** Magdalenenklause S. 417
+** Amalienburg S. 421
+* Verlorene Deckenmalereien S. 424
+** Drei ehemalige Kabinette im Hauptschloß S. 424
+** Ehemaliges Kaffeezimmer im Orangeriegebäude S. 424
+** Klosterkirche der Chorfrauen von Notre Dame, zerstört, S. 425
+* Quellen und Literatur S. 425
+
+== Baugeschichtlicher Überblick ==
+
+=== Hauptschloß ===
+
+{| class="wikitable"
+|-
+| 1663 || Kurfürst Ferdinand Maria kauft die Schwaige Kemathen, die Hofmark Menzing und den Hof Hartmannshofen und schenkt sie seiner Gemahlin Henriette Adelaide aus Anlaß der Geburt des Kurprinzen Max Emanuel (11. Juli 1662)
+|-
+| 1664 || Baubeginn in Kemathen, das bereits Nymphenburg genannt wird: Schwaighaus, Stallungen und Grundaushub zum Schloß
+|-
+| 1668–72 || Rohbau des Mittelpavillons
+|-
+| 1672 || Fertigstellung des Rohbaus und Aufsetzen des Dachstuhls. Im Herbst Beginn des Innenausbaus
+|-
+| 1673 || Übertragung der Bauaufsicht an Enrico Zuccalli
+|-
+| 1673–79 || Innenausbau und Rohbau zweier mit dem Mittelpavillon durch Galerien verbundener Seitenpavillons
+|-
+| 1679 || Nach dem Tod Ferdinand Marias Einstellung aller Bauarbeiten
+|-
+| 1685/86 || Abbruch der Pavillons und Verwendung des Materials beim Schloßbau in Lustheim
+|-
+| 1701 || Wiederaufnahme der Bauarbeiten nach Plänen Zuccallis und Giovanni Antonio Viscardis. Umbau des Mittelpavillons
+|-
+| 1702–04 || Bau der zwei nördlichen und zwei südlichen Pavillons, von denen die inneren durch Galerien mit dem Mittelpavillon verbunden sind. Nach der Schlacht von Höchstädt 1704 Einstellung der Bauarbeiten. Zu diesem Zeitpunkt sind Hauptschloß und erster südlicher Pavillon bewohnbar, der erste nördliche befindet sich im Ausbau, der zweite nördliche steht im Rohbau und der zweite südliche ist erst begonnen
+|-
+| 1715–19 || Nach der Rückkehr Max Emanuels aus dem Exil und der Ernennung Joseph Effners zum Hofbaumeister werden Ausbau und Dekoration vor allem in den beiden nördlichen Pavillons fortgesetzt
+|-
+| 1726 || Nach dem Tod Max Emanuels Umbau- und Neudekorationsarbeiten im ersten südlichen Pavillon für den neuen Kurfürsten Karl Albrecht und seine Gemahlin Maria Amalia
+|-
+| 1755–57 || Neuausstattung des Großen Saals (Steinerner Saal) unter François Cuvilliés d. Ä.
+|-
+| 1754–66 || Umbauten in den Appartements im ersten südlichen Pavillon
+|-
+| 1759 || Neuausstattung der Schloßkapelle
+|-
+| 1763/64 || Neuausstattung der beiden Kabinette in den Appartements des Hauptbaus
+|}
+
+=== Parkburgen ===
+
+{| class="wikitable"
+|-
+| 1716–19 || Errichtung der Pagodenburg durch Joseph Effner
+|-
+| 1718–21 || Errichtung der Badenburg durch Joseph Effner
+|-
+| 1725–28 || Errichtung der Magdalenenklause durch Joseph Effner
+|-
+| 1734–39 || Errichtung der Amalienburg durch François Cuvilliés d. Ä.
+|-
+| ab 1730 || Bau von Kloster und Kirche für die aus Luxemburg berufenen Chorfrauen im Ostflügel des nördlichen Hofgevierts
+|-
+| 1758 || Ausstattung eines Kaffeezimmers im ersten Stock über der Orangerie im Südtrakt des nördlichen Hofgevierts
+|}
+
+Die Anlage von Nymphenburg nahm ihren Ausgang von dem Mitteltrakt des heutigen Schlosses. Er wurde 1664–75 für Kurfürstin Henriette Adelaide als freistehendes Landhaus errichtet, dem auf der N- und S-Seite je ein mit dem Hauptbau durch Galerien verbundener Pavillon angefügt war. Die noch nicht vollendeten Pavillons wurden 1684/87 wieder abgebrochen und das Baumaterial für Schloß Lustheim verwendet.
+
+1701, nach der Rückkehr Max Emanuels aus Brüssel, projektierte man, gleichzeitig mit Schleißheim, für Nymphenburg den Ausbau zur Sommerresidenz, die den gesamten Hof aufnehmen sollte. Dem vorhandenen Hauptbau wurden, in Anlehnung an die ursprüngliche Bauidee, auf jeder Seite zwei übereck gestaffelte Pavillons angefügt und durch je eine Galerie mit dem Hauptbau verbunden. Gegen die Stadt hin entstand dadurch ein Ehrenhof, der schließlich durch die in symmetrischer Staffelung angeordneten Wirtschafts- und Stallgebäude zu einem riesigen Vorplatz ausgeweitet und durch die im Halbkreis stehenden Kavaliersbauten abgeschlossen wurde. Auf der Rückseite des Schlosses schuf man eine große Gartenanlage mit einem Kanal als Mittelachse, der auch gegen die Stadtseite weiter geführt wurde, hier begleitet von zwei Auffahrtsalleen. Innerhalb des ursprünglich ganz symmetrisch gestalteten Gartens waren die Parkburgen Pagodenburg und Badenburg auf der Querachse symmetrisch angeordnet. Auch die Magdalenenklause und die Amalienburg sind in ihrer Lage aufeinander bezogen.
+
+== Quellen und Literatur zur Schloßanlage Nymphenburg ==
+
+* BHStA I, HR I 201/20a, 202/20b, 284–86, HR I 115/89.
+
+* BHStA I, HR II 19–29, Lustgebäude
+
+* BHStA I, Kasten schwarz 524
+
+* BHStA III, GHA Korr. Akt 668 I, II, III; Korr. Akt 669.
+
+* BSV, Baumanuale.
+
+* BSB, Oefeleana 5/VI
+
+* Inventaire des Tableaux de la Résidence de Nymphenburg 1751, BHStA I, HR I 200/12/1.
+
+* Faßmann, Benedikt, Beschreibung deren in der Churfürstlichen Residence zu Nymphenburg dan denen darzue gehörigen Garttenschlössern befindlichen Mahlereyen 1758, StAM, Ämternachlaß Törring, Karton 2.
+
+* –, Nymphenburg, Mahlerey Beschreibung De Anno 1763, BSGS, Inv. Nr. A 763/1.
+
+* –, Beschreibung der Gemälden in der Churfürstlichen Résidence zu Nymphenburg verfast im Jahr 1767, BHStA I, FS 780 i.
+
+* –, Beschreibung der Gemälden in der Churfürstlichen Résidence zu Nymphenburg verfast im Jahr 1769, BHStA I, FS 780 k.
+
+* –, Beschreibung der Gemälden, Welche sich in der Churfürstlichen Résidence zu Nymphenburg befinden, 1770, BSB, Cgm 2122.
+
+* Wening 1701, S. 48.
+
+* Bretagne 1722 = Bretagne, Pierre de, Réjouissances et fêtes magnifiques, qui se sont Faites en Bavière l’an 1722, au marriage de S.A.S. monseigneur le prince electoral, München 1723, S. 45–66.
+
+* Westenrieder 1782, S. 64–70.
+
+* Nicolai 1781, Bd 7, S. 4–28.
+
+* Sckell, Carl August, Das königliche Lustschloß Nymphenburg, München 1837.
+
+* Buchinger, Dr., Geschichtliche Nachrichten über die ehemalige Grafschaft und das Landgericht Dachau bis 1800, in: OAVG 6, 1845, S. 366–69: Kemnaten.
+
+* Claretta, Gaudenzio, Adelaida di Savoia e i suoi tempi, Turin 1877.
+
+* Schmid, Hermann von, Das Königreich Bayern, Bd 1, München 1879, S. 61 f.
+
+* Remlein, Theodor, Lustschloß Nymphenburgs Vergangenheit und Gegenwart, München 1884.
+
+* Heigel, Carl Theodor, Nymphenburg (= Bayerische Bibliothek 25), Bamberg 1891.
+
+* Merkel, Carlo, Adelaida di Savoia, Elettrice di Baviera, Turin 1892.
+
+* Oertel, Friedrich, Schloß Nymphenburg, München 1899.
+
+* KDB I OB (1), S. 793–98.
+
+* Schiedermair, Ludwig, Künstlerische Bestrebungen am Hofe des Kurfürsten Ferdinand Maria von Bayern, in: Forschungen zur Geschichte Bayerns X, 1902.
+
+* Hauttmann-Kunstleben.
+
+* Paulus, Richard, Der Baumeister Henrico Zuccalli am Kurbayerischen Hofe zu München, Straßburg 1912, S. 156 ff.
+
+* Hauttmann, Max, Der kurbayerische Hofbaumeister Joseph Effner (= Studien zur Deutschen Kunstgeschichte Heft 164), Straßburg 1913.
+
+* Hager, Luisa und Heinrich Kreisel, Nymphenburg, Schloß, Park und Burgen, Amtlicher Führer 1938..
+
+* Kreisel, Heinrich, Farbiges Nymphenburg, München 1944.
+
+* Bomhard, Peter von, Die Schloßbaukunst des 17. Jahrhunderts in Süddeutschland, ungedr. Diss. München 1943, S. 46 f.
+
+* Bayern, Adalbert Prinz von, Schloß Nymphenburg und seine Bewohner, München 1950.
+
+* Hager, Luisa, Nymphenburg, Schloß, Park und Parkburgen, München 1955.
+
+* –, Nymphenburg, Königstein i. T., 1964.
+
+* Volk, Peter, Guillielmus de Grof (1676–1742), Studien zur Plastik am kurbayerischen Hof im 18. Jahrhundert, Witterschlick 1966.
+
+* Lippert, Karl-Ludwig, Giovanni Antonio Viscardi, München 1969, S. 130f., 143.
+
+* Hager, Luisa und Michael Petzet, Nymphenburg, Schloß, Park und Burgen, Amtlicher Führer, München 1969.
+
+* Lieb-München.
+
+* Hojer, Gerhard, Die Baugeschichte des Schlosses Nymphenburg, in: Fee Schlapper u. a., Schloß Nymphenburg, München 1972.
+
+* Petzet, Michael, Entwürfe für Schloß Nymphenburg, in: Zwischen Donau und Alpen, Festschrift für Norbert Lieb, (= Zeitschrift für bayerische Landesgeschichte 35, Heft 1), München 1972, S. 202–12.
+
+* Vierl, Peter, Neue Erkenntnisse zur Baugeschichte des Schlosses Nymphenburg, in: Jahrbuch der bayerischen Denkmalpflege 29, 1972/74, S. 97–115.
+
+* Baumstark, Reinhold, Abbild und Überhöhung in der höfischen Malerei unter Henriette Adelaide und dem jungen Max Emanuel, in: Kat. Max Emanuel 1976, I S. 171–206.
+
+* Hohenzollern, Johann Georg Prinz von, Die französischen Hofmaler Max Emanuels, in: Kat. Max Emanuel 1976, I, S. 207–20.
+
+* Hojer, Gerhard, Die Münchner Residenzen des Kurfürsten Max Emanuel – Stadtresidenz München – Lustheim – Schleißheim – Nymphenburg, in: Kat. Max Emanuel 1976 I, S. 142–70.
+
+* Volk, Peter, Die bildende Kunst am Hofe Max Emanuels, in: Kat. Max Emanuel 1976, I, S. 125–41.
+
+* Thon, Christina, Johann Baptist Zimmermann als Stukkator, München-Zürich 1977.
+
+* Schmid, Elmar D., Nymphenburg, München 1979.
+
+* Bary, Roswitha von, Henriette Adelaide von Savoyen, München 1980.
+
+* Hojer, Gerhard und Elmar Schmid, Nymphenburg, Schloß, Park und Burgen, Amtlicher Führer, München <sup>15</sup>1983.
+
+* Bauer-Wild, Anna, Die erste Bau- und Ausstattungsphase des Schlosses Nymphenburg 1662–80, München 1986.
+
+* Hojer, Gerhard, Die Amalienburg. Rokokojuwel im Nymphenburger Schloßpark, München-Zürich 1986.
+
+* Braunfels, Wolfgang, François Cuvilliés. Der Baumeister der galanten Architektur des Rokoko, München 1986.

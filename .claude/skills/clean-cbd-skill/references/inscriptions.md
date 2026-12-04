@@ -126,8 +126,11 @@ a unique prefix: `Bau`, `Sig`, `Chr`, `Lem`, `Bib`, `Bei`, `Mon`), `3:1754`,
   If the sum still disagrees with the year the book prints, the book's year
   goes in (log `CHECK`).
 
-`finalize.py` may be re-run afterwards. It keeps the templates (and prints
-`WARN {{Inschrift}} lost` if it cannot re-find one; wrap that one again).
+`finalize.py` may be re-run afterwards. It keeps the templates, each at the
+same occurrence of its text (counted as a whole word, captions apart from
+running text: a monogram `ME` never lands inside `MONOGRAMME` or in a gallery
+caption), and prints `WARN {{Inschrift}} lost` if it cannot re-find one; wrap
+that one again.
 `check_preservation.py`, `check_support.py`, `consensus.py` and
 `chronogram.py` read a template as its text.
 

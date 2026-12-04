@@ -3,7 +3,11 @@
 every {{Entität}} a stable id.
 
 The deterministic part of the entity markup; persons are marked by hand.
-Every entity gets exactly one template — its first (best) mention.
+Every entity gets exactly one template — its first (best) mention. An
+identifier that opens entries in several description sections (palace
+volumes: the 1701 and the 1755 ceiling of one hall, both »A«) names a
+different painting in each: one template per section, with that section's
+image (see section_openings / repeated_idents).
 
 1. Building: the part of the article's first sentence that names it, up to
    the first comma or semicolon:
@@ -33,7 +37,9 @@ Every entity gets exactly one template — its first (best) mention.
 Building and painting templates are removed and rebuilt on every run, so they
 follow the current captions; a `qid=` or `titel=` already set is carried
 over (keyed by role and shown text) — so a hand-fixed titel survives; delete
-it to have it rebuilt from a changed caption. Finally every {{Entität}} —
+it to have it rebuilt from a changed caption. `bild=` is rebuilt from the
+captions; an old one is used only when no caption names the field, and
+`bild=-` (no image) is kept. Finally every {{Entität}} —
 also the persons marked by hand — without `id=` gets a new unique id
 (8 characters a-z0-9); an existing id is never changed. The id is the key the
 Wikidata extraction notes for each item, and apply_qids.py writes the QID back

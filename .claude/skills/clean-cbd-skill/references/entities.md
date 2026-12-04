@@ -47,15 +47,36 @@ room, person and painting in the article.
   — *Beschreibung*, *Beschreibung und Ikonographie*, *Bildabfolge (und
   Inschriften)*, *Darstellung*, *Rekonstruierende …*, *Erste Ausstattung*,
   *Ikonographie*, room headings — i.e. every section except *Befund*,
-  *Quellen und Literatur*, *Zeichnung/Entwurf* and registers. Entry heads may
-  be letters, subscripts or numbers (`1 Zacharias …` medallions). The template
+  *Quellen und Literatur*, *Zeichnung/Entwurf*, registers and the plans and
+  views of a palace (*Pläne und Historische Ansichten*, *Ansichten*,
+  *Baugeschichtlicher Überblick*: the plan numerals `IV`, `IX` of a legend are
+  no paintings). Entry heads may be letters, subscripts or numbers
+  (`1 Zacharias …` medallions), and in palace articles Roman room numerals
+  (`III`, `III<sub>1–4</sub>`, `VIII`). A Roman numeral before a room name
+  (`I Vorzimmer`, `III, IV Kabinette`) is a room label, not an entry head —
+  make it a heading (`==== I Vorzimmer ====`). The template
   goes on the entry head, else the first mention in such a section, else the
   first mention anywhere if the field has an image. `titel` comes from the
   caption (its own part, before `und B<sub>1</sub> …`), else the bold caps
   title of the entry, else the text before the first `;` (Asch: `B Huldigung
   an die Immaculata; …`), else a short entry as a whole; a member of a
   list inside a group paragraph (`B<sub>1</sub> Gregor, B<sub>2</sub>
-  Ambrosius, …`, Prem) gets the name after its identifier.
+  Ambrosius, …`, Prem) gets the name after its identifier. After `und`/`mit`
+  in a caption a bare capital pair counts as a second field only if the
+  article opens an entry with it (`… mit Initialen FM und HA`: `HA` is a
+  monogram). An automatic `titel` drops a trailing state or collection note
+  (`(verschollen)`, `(Kriegsverlust; …)`, `, BSGS`).
+- **Repeated identifiers** (palace volumes: a hall painted in 1701 and again
+  in 1755, both with `A`, `A<sub>1</sub>`, `W<sub>1</sub>` …): when an
+  identifier opens entries in more than one description section (`==`
+  level; *Ikonographie*/*Ikonologie*/*Ergänzungen* and the topic sections
+  after them only comment on the paintings already described and don't
+  count), each section's painting gets its own template, `titel`, `bild` and
+  `id`. Its scope runs from its section heading to the next such section (the
+  first scope also covers everything before); `bild` comes from the images
+  in its own section, else in its scope — never from the other painting's.
+  Hand-made templates and hand-set values are kept per scope too.
+  `prepare.py` flags such articles with `REPEATED-IDENT`.
   A field letter the article never uses itself (no entry head, caption or
   Befund mention) is another building's field (»Fresko S<sub>3</sub> von 1744
   in Rottenbuch«) and is not marked. A room prefix in a caption
@@ -127,10 +148,14 @@ later runs keep it and never rebuild one.
   image: `der {{Entität|hl. Benedikt|rolle=Deckenbild|titel=Hl. Benedikt|bild=Band01_chunk001_p019_img001.jpg}}`.
   `finalize.py` leaves such hand-made painting templates alone — also a
   hand-made template on a bare identifier the automatic pass would not mark
-  (Bauerbach: »Die in {{Entität|D|…}} wiedergegebene Szene«). A hand-set
-  `bild=` on an automatic template is kept like `titel`/`qid`/`id`, and an
-  existing `rolle=Bauwerk` template is never rebuilt (fix it by hand if the
-  automatic one is too long).
+  (Bauerbach: »Die in {{Entität|D|…}} wiedergegebene Szene«). On an
+  automatic template `titel`/`qid`/`id` are always kept, but `bild=` is
+  rebuilt from the captions on every run: a hand-set `bild` survives only
+  when no caption (in the field's scope) starts with the identifier. To
+  change the image, fix the caption; for a field that should have no image
+  although a caption names it (a whole-ceiling view), set `bild=-` — later
+  runs keep it. An existing `rolle=Bauwerk` template is never rebuilt (fix it
+  by hand if the automatic one is too long).
 - **No opening building sentence** (sub-articles that start with
   `'''Zum Bauwerk:'''`, Perchting Kalvarienberg): `finalize.py` builds no
   Bauwerk template; mark the building by hand at its first naming in

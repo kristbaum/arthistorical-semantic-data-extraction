@@ -1,0 +1,36 @@
+## Band03-2 / München, Residenz, Theatinergang
+<!-- started: 2026-12-04T06:37:02+01:00 -->
+- LEFTOVER: own title »THEATINERGANG« as first body line, caption/header debris »== RESIDENZ ==«, »=== 2 Nobilitas ===«, »'''1-17''' Allegorien auf das Land Bayern (zerstört)«, »'''10 Landshut'''«, »S/8 Münch« inside the P1 inscription — removed; signature »B. V.-K« removed.
+- RESTORED p025: list of the 17 Candid sketches (»1. Concordia, 4,8 × 3,1 cm, Inv. Nr. 32 134« … »17. Religio …«) and the Käppler drawings »Zu 2 Nobilitas« (1./2. Fassung), »Zu 4 Academia«, »Zu 5 Lycus«, »Zu 8 Monachium«, »Zu 9 Bavaria« — dropped by Surya; from Transkribus, numbers checked on crops.
+- RESTORED p001: entries 10 LANDISHUTA, 11 STRAUBINGA, 12 OENUS, 13 ISARIA, 14 SALINAE — dropped by Surya (column beside the images); from Transkribus, checked on a crop.
+- RESTORED p004: end of P<sub>20</sub> »… eingeschnittenes Barett. Wappen: Wie 16. Inschrift OTHO II. COMES / SCHIRENSIS PALA / TINVS BOIARIAE. / 20. – (Fortitudo Leonina, XXIII; Ahnengalerie, Nr. 19; vgl. Seelig, Nr. 19.)« — lost at the page break; from Transkribus + scan (XXIII smudged on the scan, follows from the sequence XXII/XXIV).
+- RESTORED p005: end of P<sub>36</sub> »vgl. Seelig, Nr. 38).« — from Transkribus.
+- SCAN p025: Surya garbles fixed from the scan: »seine Lehre« (pass 1: »sein Lehrjahr«), »Liedke-Meisterbuch, S. 31, 36, 55« (»S. 336, 55«), »Außer ihm«, »Papier«, »bisher«, »floralen«, »Krumper«, »Stukkatoren Nr. 153; 450 fl. am 5. September« (»Stukkatore Nr 159: 450 fl am 5 September«), »einem Mitarbeiter«, »Thieme-Becker«.
+- SLIP p024: »im folgendem Jahr« restored (pass 1: »folgenden«; both OCRs agree).
+- SLIP p002–p003: pass 1 added a colon after »Inschrift« in P<sub>1</sub>–P<sub>9</sub> (»Inschrift: ANSBERTVS …«) — removed as printed.
+- SLIP p002: entry 15 »breitrandigen … in ihren Händen als Allegorie des Fischfangs« restored (pass 1: »breitragenden … in ihren Hals allegorisch«); »umfaßt« restored (pass 1: »umfasst«).
+- SLIP p004: P<sub>21</sub> inscription »WITTELSPACH« (pass 1: »WITTELSBACH«), P<sub>25</sub> »RHENI VTR: / BAVARIAE« (pass 1 expanded to »VTRIUSQUE«), P<sub>15</sub> »ARNVLPHVS ALIAS« (pass 1: »ARNOLPHVS«) — from both OCRs / scan.
+- SLIP p005–p006: Maximilian's letter: »nit biß auf«, »Weil aber«, »Ob nun«, »von Dir«, »mit dem chur huet und habit zu malen« (pass 1: »Kurhuet und Habit«) restored from Transkribus; »»Wollet inall-« / »weg« rejoined.
+- OCR p005: Aventin quote »Das ganz land …, viech, vischen …, dient, ist … getrieben, gefüert« (Surya: »Da«, »dien«, »getrieber«); »ihre übrigen Attribute«; »Bavaria (9)« twice (Surya »(d«, »(0)«); »OAVG 39« (scan); »(P<sub>1–36</sub>)« (pass 1: »P<sub>1-26</sub>«, scan); lost ›…‹ restored around ›Fortitudo Leonina‹, ›Genealogia‹, ›Bayerischen Chronik‹, ›Tellus Bavarica‹, ›Bayerischen Landtafeln‹, ›De sacri … commentarius‹ (Transkribus/scan).
+- OCR p003/p005: »Bekröntes Wappen«, »XIII; Ahnengalerie«, »Gewolds ›Genealogia‹«, »im Gegensinn;«, »Kat. Wittelsbach«, »Platz gefunden«, »Theatinergangs« (»Theatiner-gang«).
+- OCR p006: Literatur »Faßmann 1770, nach Nr. 1009« (Surya: 1000), »Kloos, S. 229 f.« (220), »Erichsen« (»Enichson«) — scan; run-together list split one entry per line.
+- LAYOUT: »Rekonstruierende Beschreibung und Ikonographie:« (bold run-in in the book) made a heading »== Rekonstruierende Beschreibung und Ikonographie ==« as in the other Band 3 articles; Befund labels bolded, Maße built as table; »Zu 2 Nobilitas« was a heading (»== lu 2 Nobilitas ==«) — made a paragraph; sentences split by images rejoined (P<sub>33</sub> »Wilhelms / IV.«, Ikonologie »ununterbrochener / Reihenfolge«, »eine / politische«).
+- CHECK p025: »quadriert 18,5 14,8 cm« (2. Fassung zu 2 Nobilitas) — the × is missing in print; left as printed.
+- CAPTION p025 img001–016: no or wrong captions (»u. 8 Münchner«) → printed »zu 1 Concordia« … »zu 16 Militia« (img001 also carries the printed line »P. Candid, Skizzen zu 1–17, München«).
+- GALLERY zu 1–17: Candid sketches p025 img001–016 + p001 img001 (»P. Candid, Skizze zu 17 Religio«) in one gallery after the sketch list, in number order.
+- CAPTION p001 img003/img004: added »4 Academia« / »3 Venatio«; placed after entries 4 and 3.
+- CAPTION p002 img001/img002: grid photos of the allegories, captions added as printed (»1 Concordia; 5 Lech; …; 1–17 Allegorien auf das Land Bayern (zerstört)«, »11 Straubing; …; 16 Militia«); placed after entries 9 and 17.
+- CAPTION p003–p005: all portrait crops captioned from the sheets (p003 img002 had »<sub>a</sub> Bernhard«; p004 img006 »der Kelheimer Par Otto«, img010 »Albrecht II. (IV.), der Weise«, img012 the P<sub>32</sub> inscription; p005 img003 had the vault caption, img005 »P<sub>22</sub> Wilhelm I. (IV.)«, img006 »P<sub>31</sub> …«) — all replaced by the printed captions.
+- GALLERY P<sub>1</sub>–P<sub>36</sub>: all portrait crops in identifier order after P<sub>36</sub>; P<sub>29</sub>/P<sub>30</sub> are only on the vault photo p005 img006 (thumb after P<sub>30</sub>, bild set by hand for P<sub>29</sub>).
+- CHECK p004 img012: the book captions the Stephan portrait »P<sub>23</sub> Stephan II.« (its number tablet reads 28) — caption kept as printed, placed in the P<sub>28</sub> slot of the gallery; bild of P<sub>28</sub> set to it by hand.
+- CHECK p003: printed group caption »P<sub>1–36</sub> Porträts Wittelsbacher Regenten (zerstört)« under the P<sub>5</sub>–P<sub>8</sub> row is on no single image — not placed.
+- ADDED p003 img101: »P<sub>5</sub> Pippin« — cut from the scan (R4), in the P gallery.
+- ADDED p003 img102: »P<sub>6</sub> Karl Martell« — cut from the scan (R5), in the P gallery.
+- ADDED p004 img101: »P<sub>32</sub> Albrecht II. (IV.), der Weise« — cut from the scan (R11), in the P gallery.
+- ADDED p005 img101: »P<sub>36</sub> Maximilian I.« — cut from the scan (R6), in the P gallery.
+- BADCROP p004 img010: sub-crop of img009 (inscription tablet of P<sub>26</sub> only) — kept caption-less after the P gallery; can be removed.
+- BADCROP p025 img009, img011 (zu 5 Lech, zu 7 Burghausen): crops cut the picture edge / reach into the neighbour sketch — kept in the gallery.
+- BADCROP p003 img012 (P<sub>14</sub>), p004 img012 (Stephan), p005 img004 (P<sub>34</sub>): crops offset from the medallion — kept, re-cut not done (budget).
+- ENTITY: titles of 5–17 come from the printed captions (Lech, Donau, Landshut …), not from the Latin caps titles (LYCUS …); P<sub>30</sub> titel set to »Ernst«.
+- INSCRIPTION: the Latin caps titles of 1–17 (CONCORDIA …) wrapped as Beischrift — they are the names painted on the pedestals (»eine lateinische Inschrift auf dem Sockelabschnitt … bezeichneten die Figur«; scan shows ACADEMIA, VENATIO).
+<!-- done: 2026-12-04T06:47:47+01:00 -->

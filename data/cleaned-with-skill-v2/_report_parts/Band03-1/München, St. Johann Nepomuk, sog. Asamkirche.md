@@ -1,0 +1,33 @@
+## Band03-1 / München, St. Johann Nepomuk, sog. Asamkirche
+<!-- started: 2026-12-04T06:16:55+01:00 -->
+- SLIP p020: »die Tochter des am kurfürstli- / Der in der Hoftätigkeit des Hofmalers« — pass-1 garble across the floor plan; printed »am kurfürstlichen Hof tätigen Hofmalers« restored.
+- SLIP p020: pass-1 modernisations reverted to the print: »Anschluss« → »Anschluß«, »plazierte« → »placierte«, »signiert«/»malt« → »signierte«/»malte«.
+- SLIP p024/p001/p002: consensus words restored: »Seilfessel«, »vornehme Herren«, »nahenden Prozessionen«, »Drohungen«.
+- SLIP p001: duplicated »Übergeordneter Sinnzusammenhang der Hauptszene ist« at the end of the previous paragraph removed.
+- SLIP p024: guillemets around the chronogram »DeXtra rebeLLes …« removed (not printed; italic in the book).
+- OCR p021: quotation rebuilt from Transkribus: »ienseitige Wel- / en« → »jenseitige Welten«, »oberhalb. enseits« → »oberhalb, jenseits«, »Dunke« → »Dunkel«, »sinnenfälige« → »sinnenfällige«; also »Dekkenbildes« → »Deckenbildes«, »Ubergang« → »Übergang«.
+- OCR: »Frieden vor Rastatt« → »von«, »Flußgot« → »Flußgott«, »trauernd von« → »vor«, »darge stellt«, »Marter Szene« → »Marter-Szene«, »Hl.-Geist-Tauben« → »Hl.-Geist-Taube.«, »am 8. 2 1734« → »8. 2. 1734«, »Münchner Werke« → »Werken«, »Asam- Haus« → »Asam-Haus«, chronogram »DeII- CIo«/»DelICIo« → »DeIICIo«.
+- SCAN p023: »(Mayer-Westermayer, S. 278)« → »S. 378).« (Transkribus and overview).
+- SCAN p002: »Westenrieder 1782« → »1783«; Obernberg »S. 241« confirmed.
+- CHECK p002: the book prints »über dem Hochalter« (both OCRs and scan) — restored as printed; probably a misprint for »Hochaltar«.
+- CHECK p020: the book prints »Spanischen Erfolgekrieges« (for Erbfolgekrieg) — left as printed.
+- CHECK p019: chronogram in Autor und Entstehungszeit is printed »… VInDex IgnaVos« (lower-case x, crop checked) and adds up to 1725, not the printed 1735; the same chronogram on p024 prints »VInDeX« = 1735. Left as printed.
+- LAYOUT p001/p002: running title of the next article »EHEM. KARMELITERKLOSTER« removed from inside the Stuckengel paragraph; paragraph rejoined (»Wandbild W,« → »W<sub>1</sub>«, comma »Der Patron der Kirche,« per scan).
+- LAYOUT p025: debris lines »Südliches Wandfresko V / Nördliches Wandfresko W« (caption remnants) removed.
+- LAYOUT: paragraphs split by page/column breaks and images rejoined (»Die Wand ist durch / eine«, »Mächtige / Voluten«, »des Kochs wird / von«, »die / einen blassen Knaben«, »von / Sphingen«, »über der / Szene«, »auf der / Brust«).
+- LAYOUT: the scene titles inside entry A (printed as plain lines, partly made `==` headings, one run into its text) are now uniformly `===` subheadings: Mahner vor König Wenzel … Allegorie auf die Kanonisation. Please confirm `===` is wanted for these run-in scene titles.
+- CAPTION p021 img001: none → »Teilansicht der NO-Ecke: Johann von Nepomuk als Mahner vor König Wenzel (Photo 1943)«.
+- CAPTION p022 img001: »Teilansicht der O-Seite … Altbunzlau« (belongs to img002) → »Teilansicht der NW-Seite: Büßende und Verehrende aus allen Volksschichten, darüber, im Dom, Beichte der Königin (Photo 1943)«.
+- CAPTION p023 img001: none → »Teilansicht der SO-Ecke: Johann von Nepomuk weist den Bestechungsversuch König Wenzels ab (links), rechts Gefangennahme«.
+- CAPTION p024 img001: »Kurfürst Karl Albrecht und Bavaria …« (belongs to img003) → »Teilansicht der SW-Ecke: Hl. Michael im Kampf gegen die Türken (Photo 1943)« (caption printed above the image).
+- CAPTION p024 img002: none → »Teilansichten der W-Seite, über dem Altar: Verehrende Fürsten (Photo 1943)«.
+- CAPTION p025 img001/img002: W<sub>2</sub> caption sat on img001, img002 had none → »Südliches Wandfresko W<sub>1</sub> Verehrung des Grabmals …« / »Nördliches Wandfresko W<sub>2</sub> Verehrung der Zungen-Reliquie …«.
+- RESTORED p021 img002: crop dropped by pass 1, added »Teilansicht der NO-Seite: Folterung des Kochs (Photo 1943)«.
+- RESTORED p022 img002: crop dropped by pass 1, added »Teilansicht der O-Seite, über der Orgelempore: Wallfahrt zum Gnadenbild von Altbunzlau (Photo 1943)«.
+- RESTORED p024 img003: crop dropped by pass 1, added »Kurfürst Karl Albrecht und Bavaria bringen Ecclesia, Fides und Spes die Herzen der Bevölkerung dar (Photo 1943)«.
+- ADDED p020 img101: »Zustand des Gewölbes vor der Restaurierung 1973/77« — cut from the scan (R0), placed after the paragraph it follows in reading order (Münchner Werke excursus).
+- GALLERY W<sub>1</sub>, W<sub>2</sub> (after the W<sub>2</sub> entry); painting templates given bild= and titel= by hand (captions start with »Südliches/Nördliches Wandfresko«, so finalize did not link them).
+- LAYOUT: floor plan p019 img003 moved from mid-sentence to the end of Befund; A overview p020 img001 moved after the last paragraph of entry A; other photos kept at their printed reading-order position, moved out of split sentences.
+- ENTITY p021: »Vorraum« and »Rechteckraum« (= Langhaus) marked as Raum; Vorhalle painting marked by hand on »Sonnengesicht« (no identifier, no printed title).
+- INSCRIPTION p002: the Hohlkehle banderoles (ECCE PANIS ANGELORUM …) and the Stuckengel scroll (CLAMABUNT …) are stucco, not painted — wrapped as inscriptions of the building, no typ set.
+<!-- done: 2026-12-04T06:23:16+01:00 -->

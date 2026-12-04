@@ -1,0 +1,44 @@
+{{Artikel
+|Band=32
+|Chunk=9
+|Chunkseite=14
+|Originalseitenvon=425
+|Originalseitenbis=425
+|Lemma=München, Schloss Nymphenburg, Ehemaliges Kaffeezimmer im Orangeriegebäude
+|Meta=
+|Typ=Profan
+|Ort=München
+|davor=München, Klosterkirche der Chorfrauen von Notre Dame
+|danach=Oberschleißheim, Altes Schloss Schleißheim
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Kirche|rolle=Bauwerk|id=nq4t86dp}}, z. Z. der Ausmalung Pfarrei Sendling, 1944 zerstört, Deckenbilder bereits 1937 übertüncht
+
+'''Patrozinium:''' Hl. Dreifaltigkeit
+
+'''Zum Bauwerk:''' Das Kloster der Chorfrauen von Nôtre Dame, die am 19. Juli 1730, von Kurfürst Karl Albrecht gerufen, aus Luxemburg in München ankamen, wurde ab 1730 im Ostflügel des nördlichen Hofgevierts errichtet. Beginn des Baues der Klosterkirche 1734, Weihe 1739. 1937 wurde das Klostergebäude für ein Jagdmuseum vorgesehen und die Klosterkirche zur Bibliothek bestimmt; die Fresken wurden überstrichen. Am 4. Oktober 1944 wurde die Kirche durch eine Luftmine völlig zerstört. 1965–67 Bau einer Volksschule an der Stelle des alten Klosters und der Kirche (Maria-Ward-Str. 1).
+
+Die Kirche war ein zweigeschossiger Saalbau zu sechs Achsen, von O und W belichtet, mit gerundetem Schluß im N. Emporen an beiden Längsseiten. Flache Spiegeldecke.
+
+'''Auftraggeber:''' Kurfürst {{Entität|Karl Albrecht von Bayern|rolle=Auftraggeber|id=sk6590cv}} (1726–40)
+
+'''Autor und Entstehungszeit:''' Als Autor der Deckenbilder ist – aufgrund einer früheren Signatur? – {{Entität|Johann Baptist Zimmermann|rolle=Maler|id=rvwo3v2d}} überliefert.
+
+'''Verbleib:''' Die Deckenmalereien wurden 1937 übertüncht.
+
+== Darstellungen ==
+
+Drei vierpaßförmige Bildfelder, von S nach N:
+
+{{Entität|Gottvater|rolle=Deckenbild|titel=Gottvater|id=jtawf9dn}} {{Entität|Christus|rolle=Deckenbild|titel=Christus|id=w1kg3el9}} {{Entität|Hl. Geist|rolle=Deckenbild|titel=Hl. Geist|id=irozdfa9}}
+
+== Quellen und Literatur ==
+
+* Hager (1955), S. 54.
+
+* Heine, Barbara, Tiepolos Dreifaltigkeitsbild in der Klosterkirche zu Nymphenburg, in: Pantheon 33, 1974, S. 144 ff.
+
+* Thon 1977, S. 334.
+
+* Eckardt, Donatilla von, Vom Bau der Institutskirche München-Nymphenburg bis zu ihrer Zerstörung, in: OA 101, 1976, S. 383 ff.
