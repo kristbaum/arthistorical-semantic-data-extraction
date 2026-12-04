@@ -2,7 +2,8 @@
 """Add up a chronogram: the capital Roman-numeral letters of an inscription.
 
 Settles OCR misreadings of single letters (I/l, C/G, V/U) without the scan:
-the printed year (»(= 1779)« after the inscription, or --year) must equal
+the printed year (»(= 1779)« or »… ergibt die Jahreszahl 1779« after the
+inscription, or --year) must equal
 the sum. Lists which capitals were counted.
 
     S=.claude/skills/clean-cbd-skill/scripts
@@ -92,8 +93,11 @@ def main() -> None:
         items.append((a.text, a.year))
     if a.file:
         body = shown_text(a.file.read_text(encoding="utf-8"))
-        for m in re.finditer(r"(?:\(|(?<=«) )\s*=\s*(1[0-8]\d\d)\s*[),]", body):
-            year = int(m[1])
+        # »… (= 1779)« and the prose form »DeXtra … VInDex IgnaVos ergibt die
+        # Jahreszahl 1735« (chronogram right before the verb)
+        for m in re.finditer(r"(?:\(|(?<=«) )\s*=\s*(1[0-8]\d\d)\s*[),]"
+                             r"|«?\s+ergibt(?: ebenfalls)? die Jahreszahl (1[0-8]\d\d)\b", body):
+            year = int(m[1] or m[2])
             # the short run (back to a dash or a word without numerals) or the
             # whole run since the last boundary — whichever adds up, else the
             # short one is reported

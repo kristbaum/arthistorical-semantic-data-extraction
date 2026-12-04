@@ -246,6 +246,11 @@ changes are allowed:
   running header (§3.8); the title of a group of entries
   (`== PAULUSFOLGE ==`, `== GLORREICHER ROSENKRANZ ==`) becomes
   `=== Paulusfolge ===` (§3.4). Decide by the scan or the context.
+- **Room-group heads inside a section** (palace articles: `Erdgeschoß`,
+  `Obergeschoß`, `Erstes Vorzimmer` inside *Befund* or *Beschreibung*), and
+  scene titles printed as their own line inside one large entry, become
+  `=== Title ===`, never `==` (a `==` ends the section early). Keep the
+  printed wording.
 - **Leftovers from splitting** (`LEFTOVER`): delete (§3.8). This includes the
   book's running header / part line `LANDKREIS TRAUNSTEIN · GRASSAU`,
   `STADT FREISING` — with or without `== ==`, also glued to the start of a

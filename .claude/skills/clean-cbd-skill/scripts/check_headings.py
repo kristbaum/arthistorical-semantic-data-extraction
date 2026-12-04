@@ -62,12 +62,17 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[4]
 
 _HEADING_RE = re.compile(r"^(=+)\s*(.+?)\s*\1\s*$")
+# field letters: one or two capitals, or a Roman numeral of a palace room
+# (Band 3: »III«, »III<sub>1–4</sub>«, »VIII«); a room heading in a palace
+# article (»==== I Vorzimmer ====«) is a heading, no painting entry — as in entities.py
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from entities import _CAP, ROOM_RE as _ROOM_RE  # noqa: E402
 _ENTRY_HEADING_RE = re.compile(
-    r"^(=+)\s*((?:[A-Z]{1,2}(?:<sub>[^<]+</sub>(?:\s*[–-]\s*<sub>[^<]+</sub>)?|\d+(?:[–-]\d+)?)?"
+    r"^(=+)\s*((?:" + _CAP + r"(?:<sub>[^<]+</sub>(?:\s*[–-]\s*<sub>[^<]+</sub>)?|\d+(?:[–-]\d+)?)?"
     r"|\d{1,2}(?:[–-]\d{1,2})?|[a-z](?:[–-][a-z])?))"
     r"\s+(.+?)\s*\1\s*$")
 # an entry head at the start of a line (the next entry — never joined onto a group head)
-_LINE_HEAD_RE = re.compile(r"^(?:[A-Z]{1,2}(?:<sub>[^<]+</sub>)?|\d{1,2})\s+\S")
+_LINE_HEAD_RE = re.compile(r"^(?:" + _CAP + r"(?:<sub>[^<]+</sub>)?|\d{1,2})\s+\S")
 
 
 def norm_ident(ident: str) -> str:
@@ -82,7 +87,8 @@ _CAPS_START_RE = re.compile(r"^(?:[A-ZÄÖÜ][A-ZÄÖÜ.\-]+\b|ST\.)(?:\s+[A-ZÄ
 LEAD_LABELS = ("Patrozinium", "Zur Geschichte", "Zum Bauwerk", "Auftraggeber",
                "Autor und Entstehungszeit")
 BEFUND_LABELS = ("Träger der Deckenmalerei", "Rahmen", "Technik", "Maße",
-                 "Erhaltungszustand und Restaurierungen", "Erhaltungszustand")
+                 "Erhaltungszustand und Restaurierungen", "Erhaltungszustand",
+                 "Verbleib")
 _LABELS = "|".join(re.escape(x) for x in sorted(LEAD_LABELS + BEFUND_LABELS, key=len, reverse=True))
 _PLAIN_COLON_RE = re.compile(rf"^({_LABELS}):\s*")
 _BOLD_NOCOLON_RE = re.compile(rf"^'''({_LABELS})'''\s*:?\s*")
@@ -156,7 +162,8 @@ def check_body(body: str, lemma: str = "") -> tuple[str, list[str]]:
                 i += 1
                 continue
         m = _ENTRY_HEADING_RE.match(s)
-        if m and (_CAPS_START_RE.match(m.group(3)) or m.group(1) != "=="):
+        if m and (_CAPS_START_RE.match(m.group(3)) or m.group(1) != "==") and not (
+                re.fullmatch(r"[IVX]+", m.group(2)) and _ROOM_RE.match(m.group(3))):
             # entry heading -> paragraph; join the next text line onto it
             ident = norm_ident(m.group(2))
             head = f"{ident} '''{m.group(3)}'''"
@@ -232,7 +239,7 @@ _RUNIN_LABEL_RE = re.compile(r"(?<=[\w.)])\s+(Rahmen|Technik|Maße|Erhaltungszus
 # an entry head at the start of a line: »A«, »A<sub>1</sub>«, »ED<sub>I</sub>«, »12«, »a«,
 # also already marked »{{Entität|A|…}}«, and lists »B<sub>1–2</sub>, A<sub>1–4</sub>«
 # also bare ranges as group heads: »1-4 EMBLEME«, »a-d PUTTI …«
-_IDENT_ONE = r"(?:[A-Z]{1,2}(?:<sub>[^<]{1,9}</sub>)?|\d{1,2}(?:[–-]\d{1,2})?|[a-m](?:[–-][a-m])?)"
+_IDENT_ONE = r"(?:" + _CAP + r"(?:<sub>[^<]{1,9}</sub>)?|\d{1,2}(?:[–-]\d{1,2})?|[a-m](?:[–-][a-m])?)"
 _IDENT_TPL = r"\{\{Entität\|(?:1=)?" + _IDENT_ONE + r"\|[^{}]*\}\}"
 _ENTRY_START_RE = re.compile(rf"^((?:{_IDENT_TPL}|{_IDENT_ONE})(?:,\s*(?:{_IDENT_TPL}|{_IDENT_ONE}))*)\s+(?=\S)")
 

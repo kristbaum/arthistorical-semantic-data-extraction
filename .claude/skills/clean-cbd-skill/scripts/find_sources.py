@@ -108,16 +108,28 @@ def main() -> None:
         print("  no page with matching citation comments found")
     pattern = re.compile(args.grep, re.IGNORECASE) if args.grep else None
 
+    hits = 0
     for cdir, stem, printed in pages:
-        print(f"\n{cdir.name}/{stem}  printed p{'/'.join(map(str, printed))}")
+        # with --grep, only pages and sources with a hit are printed
+        block = [f"\n{cdir.name}/{stem}  printed p{'/'.join(map(str, printed))}"]
+        page_hit = False
         for name, path in source_paths(cdir, stem).items():
             shown = path.relative_to(REPO_ROOT) if path and path.exists() else "—"
-            print(f"  {name:6} {shown}")
+            lines = []
             if pattern and name != "scan" and path and path.exists():
                 text, line_of = _joined(path.read_text(encoding="utf-8"))
                 for m in pattern.finditer(text):
                     start, end = max(m.start() - 60, 0), m.end() + 60
-                    print(f"         {line_of(m.start()):4}: …{text[start:end].strip()}…")
+                    lines.append(f"         {line_of(m.start()):4}: …{text[start:end].strip()}…")
+            if not pattern or lines:
+                block.append(f"  {name:6} {shown}")
+                block += lines
+            page_hit = page_hit or bool(lines)
+        if not pattern or page_hit:
+            print("\n".join(block))
+        hits += page_hit
+    if pattern and not hits:
+        print(f"  no match for {args.grep!r} in any source page")
 
 
 def _joined(raw: str):

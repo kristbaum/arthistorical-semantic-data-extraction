@@ -111,12 +111,16 @@ _YEAR_RANGE_RE = re.compile(r"(?<![\w/.,-])(1[0-9]{3})-(\d{2}|1[0-9]{3})(?![\w/-
 _PAGE_RANGE_RE = re.compile(r"(?<=\bS\. )(\d{1,4})-(\d{1,4})(?![\w/-])")
 # verse ranges »Mt 16,18-19«, »Act 9,3-6« (chapter,verse-verse)
 _VERSE_RANGE_RE = re.compile(r"(?<![\w,.])(\d{1,3},\d{1,3})-(\d{1,3})(?![\w,/-])")
+# the same with a space after the comma, as Band 3 prints them (»Lc 7, 37-50«);
+# only after a short book abbreviation, so number lists stay untouched
+_SPACED_VERSE_RANGE_RE = re.compile(
+    r"\b((?:[1-4] ?)?[A-Z][a-z]{0,3}\.? \d{1,3}, \d{1,3})-(\d{1,3})(?![\w,/-])")
 
 
 def dash_ranges(text: str) -> str:
     """En dash in unspaced year and page ranges (pass-2 rule 2):
     »(1746-1759)«, »1737-70« -> »1746–1759«, »1737–70«; »S. 337-43« -> »S. 337–43«;
-    verses »Mt 16,18-19« -> »Mt 16,18–19«.
+    verses »Mt 16,18-19«, »Lc 7, 37-50« -> »Mt 16,18–19«, »Lc 7, 37–50«.
     Only when the second year lies after the first; file names and templates
     are left alone."""
     def year(m: re.Match) -> str:
@@ -126,7 +130,8 @@ def dash_ranges(text: str) -> str:
 
     def fix(chunk: str) -> str:
         chunk = _PAGE_RANGE_RE.sub(r"\1–\2", _YEAR_RANGE_RE.sub(year, chunk))
-        return _VERSE_RANGE_RE.sub(r"\1–\2", chunk)
+        chunk = _VERSE_RANGE_RE.sub(r"\1–\2", chunk)
+        return _SPACED_VERSE_RANGE_RE.sub(r"\1–\2", chunk)
 
     out, pos = [], 0
     for m in _LINK_OR_TPL_RE.finditer(text):

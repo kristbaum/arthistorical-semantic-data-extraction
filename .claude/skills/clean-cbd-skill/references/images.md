@@ -165,6 +165,9 @@ image to its description, so check **every** caption against the
   end of `== Befund ==`, after Erhaltungszustand. So does the single image of
   an article with one fresco and no identifiers (Fürstensaal: »Das
   Wittelsbacher Wappen«) — never inside the Befund list.
+- An image without identifier whose caption names the room of a room-led
+  entry (palace articles: caption `Salon, Decke mit …` for the entry
+  `Salon '''GROTESKEN''' …`) goes after that room's entry, like an identifier.
 - Other images without an identifier (general views, details) stay where the
   book prints them: after the paragraph that precedes them in reading order
   on the page (use the overview). Never between two halves of a sentence.

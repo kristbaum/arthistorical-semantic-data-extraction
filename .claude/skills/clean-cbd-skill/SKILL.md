@@ -103,7 +103,7 @@ The user reads the report and the final summary, not a running commentary.
    It prints the body with line numbers (blank lines as a bare number:
    reproduce them in `old` blocks, or better, copy those from the file),
    `check_headings.py` (§3.14), `ocr_diff.py` without the ORDER lines,
-   `check_support.py`, `consensus.py` (§2), a **lint** section
+   `check_support.py` (and `--missing`: dropped OCR text), `consensus.py` (§2), a **lint** section
    ([references/lint.md](references/lint.md)) and, if the article has images,
    `page_images.py` (§2.2). Then read the captions sheet. For long articles,
    redirect the output to a scratch file and Read it.
@@ -150,7 +150,8 @@ The user reads the report and the final summary, not a running commentary.
      `prepare.py` numbers them (exact, trailing spaces included). Use it in
      the first edits, before others shift the text. A range whose text stands
      twice is matched at its own lines. Range and text blocks mix freely.
-   - An empty `new` deletes the block. Edits apply in order; if any fails,
+   - An empty `new` deletes the block (a deleted `@@L…@@` range takes its
+     blank-line gap with it). Edits apply in order; if any fails,
      nothing is written, and the closest article line is printed.
    - `WARN … range overshot?` means an `@@L…@@` replacement keeps few words of
      a long line in its range (a paragraph dropped by a wrong range). Check it.

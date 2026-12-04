@@ -46,6 +46,7 @@ a dry run:
 """
 
 import re
+from bisect import bisect_right
 from collections import Counter
 import secrets
 import string
@@ -68,11 +69,22 @@ _EVERY_TPL_RE = re.compile(r"\{\{Entität\|" + _INNER + r"\}\}")
 ROLLEN = ("Bauwerk", "Raum", "Auftraggeber", "Maler", "Stuckateur", "Baumeister",
           "Stecher", "Kistler", "Vergolder", "Person", "Deckenbild")
 
-_IDENT = r"[A-Z]{1,2}(?:<sub>\d+</sub>)?"
+# field letters: one or two capitals; palace articles (Band 3) number rooms and
+# their fields with Roman numerals (»III«, »III<sub>1–4</sub>«, »VIII«) — the
+# three/four-letter ones are listed (no arbitrary caps words)
+_ROMAN3 = r"(?:XVIII|XVII|XIII|VIII|XIV|XVI|XIX|XII|VII|III)"
+_CAP = rf"(?:{_ROMAN3}|[A-Z]{{1,2}})"
+_IDENT = rf"{_CAP}(?:<sub>\d+</sub>)?"
+# the text after a Roman numeral that names a room, not a painting (palace
+# articles: »I Vorzimmer«, »VI Vorzimmer. Erstes Zimmer von N«, »III, IV Kabinette«)
+ROOM_RE = re.compile(
+    r"^(?:[\w.\-]+,?\s+){0,3}?[\wäöüÄÖÜß]*(?:zimmer|saal|säle|kabinett|cabinet|kammer|stube|galerie|"
+    r"kapelle|retirade|alkoven|camera|halle|gang|raum|sakristei|appartement|vestibül|treppenhaus|"
+    r"garderobe|bibliothek|oratorium|loggia|grotte|antiquarium)\w{0,2}\b", re.I)
 # subscripts are numbers or letters: A<sub>1–4</sub>, W<sub>a–b</sub>, also
 # Roman numerals (Vilgertshofen ED<sub>I</sub>)
 _SUBS = r"(?:\d+|[a-f]|[IVX]{1,4})(?:–(?:\d+|[a-f]|[IVX]{1,4}))?"
-_HEAD_IDENT = rf"(?:[A-Z]{{1,2}}(?:<sub>{_SUBS}</sub>)?|\d{{1,2}})"
+_HEAD_IDENT = rf"(?:{_CAP}(?:<sub>{_SUBS}</sub>)?|\d{{1,2}})"
 # lower-case fields: cartouche grids run a … k (Winkl: a–h, i, k; »j« is skipped in print)
 _LC = r"[a-m]"
 # every identifier a painting template of this script can carry — also lower-case
@@ -84,8 +96,9 @@ _OURS_IDENT = rf"(?:{_HEAD_IDENT}|{_LC}(?:<sub>{_SUBS}</sub>)?|{_LC}–{_LC}|\d{
 # (Iffeldorf: »A<sub>1</sub> mereor candore coronam. – Lilie. …«)
 _HEAD_RE = re.compile(
     rf"^({_HEAD_IDENT}|{_LC}–{_LC}|{_LC})(?=\s+(?:'''|\(|[A-ZÄÖÜ])|,\s+{_HEAD_IDENT}[\s,])"
-    rf"|^([A-Z]{{1,2}}<sub>{_SUBS}</sub>)(?=\s+[a-zäöü][^.;–]{{2,60}}\.?\s+–\s)")
-_SUB_RE = re.compile(r"(?<![\w:|=])([A-Z]{1,2}<sub>(?:\d+|[a-f]|[IVX]{1,4})</sub>)(?![\w–-])")
+    rf"|^({_CAP}<sub>{_SUBS}</sub>)(?=\s+[a-zäöü][^.;–]{{2,60}}\.?\s+–\s)")
+_COMPASS = {"N", "S", "O", "W", "NO", "SO", "SW", "NW"}
+_SUB_RE = re.compile(r"(?<![\w:|=])(" + _CAP + r"<sub>(?:\d+|[a-f]|[IVX]{1,4})</sub>)(?![\w–-])")
 _LINK_OR_TPL_RE = re.compile(r"\[\[[^\]]*\]\]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}")
 _DETAIL_RE = re.compile(r"\b(?:Ausschnitt|Detail|Teilansicht|aus gesehen)\b")
 # a caption that only names the viewpoint is no title (Wies: »ED<sub>2</sub> vom Altarraum aus gesehen«)
@@ -95,11 +108,15 @@ _GALLERY_OPEN_RE = re.compile(r"<gallery\b[^>]*>")
 _TITLE_HEAD_RE = re.compile(r"^'''([A-ZÄÖÜ0-9][^'a-zäöüß]{2,})'''(?=\s)")
 _BOLD_AFTER_HEAD_RE = re.compile(r"^\s*(?:\(keine Abbildung\)\s*)?'''([^']+)'''")
 # »… und B<sub>1</sub> …«, »… mit C<sub>1–4</sub> Evangelisten«, »…; B …«
-_NEXT_FIELD_RE = re.compile(r"\s*(?:\bund\b|\bmit\b|;)\s*(?=[A-Z]{1,2}(?:<sub>|\s))")
+_NEXT_FIELD_RE = re.compile(r"\s*(?:\bund\b|\bmit\b|;)\s*(?=" + _CAP + r"(?:<sub>|\s))")
 _ABK_RE = re.compile(r"\{\{Abk\|([^|}]*)(?:\|([^|}]*))?[^}]*\}\}")
 _NOT_PAINTINGS_RE = re.compile(
     r"^(?:Befund|Quellen|Literatur|Spezialliteratur|Nachrichten in den Quellen|"
-    r"Zeichnung|Entwurf|Entwurfszeichnung|.*[Rr]egister|.*Lemmata|Bildmotive|Dank)", re.I)
+    r"Zeichnung|Entwurf|Entwurfszeichnung|.*[Rr]egister|.*Lemmata|Bildmotive|Dank|"
+    # plans and views of a palace (Residenz: »Pläne und Historische Ansichten
+    # (I–XI)«, plan numerals in the legend) and its building history
+    r"Pl(?:ä|ae)ne\b|Plan\b|(?:Historische\s+)?Ansichten\b|Grundri(?:ss|ß)|"
+    r"Baugeschicht)", re.I)
 
 
 def _plain(s: str) -> str:
@@ -213,9 +230,30 @@ def _captioned_files(body: str):
             yield fname, caption
 
 
-def image_map(body: str) -> dict[str, tuple[str, str]]:
+_CAPTION_SPLIT_RE = re.compile(
+    rf"(?:;|\s+und|\s+mit)\s+(?={_HEAD_IDENT}(?:\s|;|$))|;\s+(?={_LC}(?:\s|;|$))")
+
+
+def _split_caption(full: str, heads: frozenset | None) -> list[str]:
+    """A caption split before each further field it names. After »und«/»mit«
+    a bare capital pair counts only as a field the article opens an entry
+    with (»… mit Initialen FM und HA«: »HA« is a monogram, no field)."""
+    parts, pos = [], 0
+    for m in _CAPTION_SPLIT_RE.finditer(full):
+        if heads is not None and not m.group(0).startswith(";"):
+            nxt = re.match(_HEAD_IDENT, full[m.end():])[0]
+            if re.fullmatch(r"[A-Z]{2}|" + _ROMAN3, nxt) and nxt not in heads:
+                continue
+        parts.append(full[pos:m.start()])
+        pos = m.end()
+    parts.append(full[pos:])
+    return parts
+
+
+def image_map(body: str, heads: frozenset | None = None) -> dict[str, tuple[str, str]]:
     """identifier → (file, caption without identifier): the first full view,
-    an »Ausschnitt«/»Detail« only when the field has no full view."""
+    an »Ausschnitt«/»Detail« only when the field has no full view. `heads`:
+    the identifiers that open entries (see _split_caption)."""
     # rank (detail, shared, via range): a full view of this field alone beats a crop shared
     # with other fields (»B Esthers Gastmahl; B<sub>1</sub> und B<sub>2</sub>«),
     # which beats a detail
@@ -226,7 +264,7 @@ def image_map(body: str) -> dict[str, tuple[str, str]]:
             out[ident] = (fname, own, rank)
         # a range »A<sub>1–4</sub>« also stands for its members A<sub>1</sub> … A<sub>4</sub>
         # (shared crop, no title of their own)
-        r = re.fullmatch(r"([A-Z]{1,2})<sub>(\d+|[a-f])–(\d+|[a-f])</sub>", ident)
+        r = re.fullmatch(rf"({_CAP})<sub>(\d+|[a-f])–(\d+|[a-f])</sub>", ident)
         if r and r[2].isdigit() == r[3].isdigit():
             lo, hi = (int(r[2]), int(r[3])) if r[2].isdigit() else (ord(r[2]), ord(r[3]))
             for i in range(lo, hi + 1) if hi - lo < 30 else ():
@@ -240,7 +278,7 @@ def image_map(body: str) -> dict[str, tuple[str, str]]:
         # one crop, two printed captions: »EU<sub>1</sub> Caritas; EU<sub>2</sub> Spes«
         # also »C Marienkrönung mit C<sub>1</sub> Mariä Tod«, »… und B<sub>1</sub> …«
         # and lower-case fields after »;« (Unterigling: »B Predigt …; a Taufe Jesu; b …«)
-        parts = re.split(rf"(?:;|\s+und|\s+mit)\s+(?={_HEAD_IDENT}(?:\s|;|$))|;\s+(?={_LC}(?:\s|;|$))", full)
+        parts = _split_caption(full, heads)
         for caption in parts:
             # a room prefix before the field: »Kapitelsaal: A<sub>1</sub> Oboedientia«,
             # »Sommersakristei: B Abels und Kains Opfer« (Ettal)
@@ -285,11 +323,13 @@ def _sd(text: str, rolle: str, titel: str | None = None, bild: str | None = None
             + (f"|id={ref}" if ref else "") + "}}")
 
 
-def _strip(body: str, keep: frozenset = frozenset()) -> tuple[str, dict[tuple[str, str], dict[str, str]]]:
+def _strip(body: str, keep: frozenset = frozenset(), skey=None) -> tuple[str, dict[tuple, dict[str, str]]]:
     """Remove the templates this script makes (all Bauwerk, identifier and
     title-head Deckenbild ones) and old file links; keep their qid and titel
-    (keyed by role and shown text)."""
-    kept: dict[tuple[str, str], dict[str, str]] = {}
+    (keyed by role and shown text — for an identifier repeated in several
+    sections by role and (text, scope), `skey(text, line)`)."""
+    kept: dict[tuple, dict[str, str]] = {}
+    nl = [i for i, c in enumerate(body) if c == "\n"] if skey else []
 
     def unwrap(m: re.Match) -> str:
         text, params = m.group(1), m.group(2)
@@ -297,12 +337,13 @@ def _strip(body: str, keep: frozenset = frozenset()) -> tuple[str, dict[tuple[st
         line_start = body.rfind("\n", 0, m.start()) + 1
         title_head = body[line_start:m.start()] == "'''"
         # an existing Bauwerk template stays as it is (hand fixes survive)
-        ours = (rolle == "Deckenbild" and text not in keep and (
+        key = skey(text, bisect_right(nl, m.start())) if skey and rolle == "Deckenbild" else text
+        ours = (rolle == "Deckenbild" and key not in keep and (
             re.fullmatch(_OURS_IDENT, text) or title_head))
         if not ours:
             # hand-made: keep, but under the current template name
             return re.sub(r"^\{\{" + _TPL_NAMES + r"\|", "{{" + TPL + "|", m.group(0))
-        k = kept.setdefault((rolle, text), {})
+        k = kept.setdefault((rolle, key), {})
         for name, rx in (("qid", _QID_RE), ("titel", _TITEL_RE), ("id", _ID_RE),
                          ("bild", _BILD_RE)):
             v = rx.search(params)
@@ -411,6 +452,11 @@ def _tidy_titel(titel: str) -> str:
     t = re.sub(r"\s+/\s+|(?<=[^\W\d])/\s+|\s+/(?=[^\W\d])", " ", t)
     t = re.sub(r"\s*\([^()]*(?:Aufnahme|Foto|Photo|photograph|Zustand vor)[^()]*\)", "", t,
                flags=re.IGNORECASE)
+    # a state or location note at the end: »… (verschollen)«, »… (Kriegsverlust; …)«,
+    # »…, BSGS« (Residenz: the painting's present collection)
+    t = re.sub(r"\s*\([^()]*\b(?:verschollen|Kriegsverlust|nicht erhalten|zerstört|BSGS)\b[^()]*\)\s*$",
+               "", t)
+    t = re.sub(r",\s*(?:BSGS|BSV)\b[^,;()]*$", "", t)
     return t.strip() or titel
 
 
@@ -438,15 +484,126 @@ def _outside_markup(text: str):
     yield pos, text[pos:]
 
 
+def _head_members(line: str, images) -> list[tuple[str, int, int]]:
+    """The identifiers an entry head opens: [(ident, start, end)] — one, or
+    the members of a list head (»B<sub>1–2</sub>, A<sub>1–4</sub> ZWÖLF
+    APOSTEL«, »1–4, W<sub>1–2</sub> …«); [] if the line is no entry head."""
+    m = _HEAD_RE.match(line)
+    # compass points heading a list (Badenburg: »NO Sternzeichen
+    # Widder …«) are no field identifiers unless a caption uses them
+    if not m or (m[1] in _COMPASS and m[1] not in images):
+        return []
+    g = 1 if m[1] else 2
+    if re.fullmatch(r"[IVX]+", m[g]) and ROOM_RE.match(
+            re.sub(rf"^(?:,\s*{_CAP})+", "", line[m.end(g):]).strip()):
+        return []  # a room label (»I Vorzimmer«), the room's paintings follow
+    members = [(m[g], m.start(g), m.end(g))]
+    pos = m.end(g)
+    while True:
+        nxt = re.match(rf"(?:,|\s+und)\s*({_HEAD_IDENT}|\d{{1,2}}–\d{{1,2}})(?=[\s,])", line[pos:])
+        if not nxt:
+            break
+        members.append((nxt[1], pos + nxt.start(1), pos + nxt.end(1)))
+        pos += nxt.end()
+    return members
+
+
+# sections that only comment on the paintings described before (»Ikonographie«,
+# »Ikonologie«, »Ergänzungen zur Ikonographie«, and the topic sub-sections
+# after them, Ettal »Engel«): an entry head there is the same painting again
+_COMMENTARY_RE = re.compile(r"^(?:Ergänzungen|Nachträge|Zur Ikono|Ikono)(?!.*Beschreibung)", re.I)
+# a heading that ends such a commentary stretch
+_MAIN_SECTION_RE = re.compile(r"Beschreibung|Bildabfolge|Ausmalung|Ausstattung|Darstellung", re.I)
+_SECTION_RE = re.compile(r"^==[^=].*==$")
+
+
+def section_openings(lines: list[str], images=frozenset()) -> dict[str, list[tuple[int, str]]]:
+    """identifier → [(heading line, section name)] of every `==` section in
+    which it opens an entry — description sections only, not the commentary
+    (Ikonographie, Ikonologie …) that discusses the same paintings again."""
+    out: dict[str, list[tuple[int, str]]] = {}
+    section, start, commentary, in_gallery = "", -1, False, False
+    for li, line in enumerate(lines):
+        s = line.strip()
+        if _GALLERY_OPEN_RE.match(s):
+            in_gallery = True
+        if in_gallery:
+            in_gallery = not s.startswith("</gallery")
+            continue
+        if _SECTION_RE.match(s):
+            section, start = s.strip("= "), li
+            if _NOT_PAINTINGS_RE.match(section) or _MAIN_SECTION_RE.search(section):
+                commentary = False
+            if _COMMENTARY_RE.match(section):
+                commentary = True
+            continue
+        if not section or commentary or _NOT_PAINTINGS_RE.match(section):
+            continue
+        for ident, _s, _e in _head_members(line, images):
+            lst = out.setdefault(ident, [])
+            if not lst or lst[-1][0] != start:
+                lst.append((start, section))
+    return out
+
+
+def repeated_idents(body: str) -> dict[str, list[str]]:
+    """Identifiers that open entries in two or more description sections
+    (palace volumes: the 1701 and the 1755 ceiling of one hall, both »A«) →
+    the section names. Each gets its own template per section."""
+    plain, _ = _strip(body)
+    lines = plain.split("\n")
+    opened = section_openings(lines, image_map(plain, _entry_heads(lines)))
+    return {k: [name for _li, name in v] for k, v in opened.items() if len(v) > 1}
+
+
+def _entry_heads(lines: list[str]) -> frozenset:
+    """Every identifier that opens an entry somewhere in the article."""
+    return frozenset(k for line in lines for k, _s, _e in _head_members(line, ()))
+
+
 def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
     original = body
-    body, kept = _strip(body, _keep)
+    # an identifier that opens entries in several description sections names a
+    # different painting in each (Nymphenburg Steinerner Saal: A of 1701 and
+    # A of 1755): its templates, images and kept values are per scope — scope k
+    # runs from the k-th such section up to the next (the first also covers
+    # everything before)
+    pre, _ = _strip(body)
+    pre_lines = pre.split("\n")
+    heads = _entry_heads(pre_lines)
+    opened = {k: v for k, v in section_openings(pre_lines, image_map(pre, heads)).items() if len(v) > 1}
+    starts = {k: [li for li, _n in v] for k, v in opened.items()}
+
+    def skey(text: str, li: int):
+        st = starts.get(text)
+        return text if not st else (text, max(1, bisect_right(st, li)))
+
+    body, kept = _strip(body, _keep, skey if starts else None)
     qid = lambda rolle, text: kept.get((rolle, text), {}).get("qid")  # noqa: E731
     ref = lambda rolle, text: kept.get((rolle, text), {}).get("id")  # noqa: E731
     old_titel = lambda text: kept.get(("Deckenbild", text), {}).get("titel")  # noqa: E731
     old_bild = lambda text: kept.get(("Deckenbild", text), {}).get("bild")  # noqa: E731
-    images = image_map(body)
+    images = image_map(body, heads)
     lines = body.split("\n")
+
+    def scope_text(key: tuple[str, int]) -> tuple[str, str]:
+        """(the section, the whole scope) of a repeated identifier's scope."""
+        st, k = starts[key[0]], key[1]
+        sec_end = next((j for j in range(st[k - 1] + 1, len(lines)) if _SECTION_RE.match(lines[j].strip())),
+                       len(lines))
+        lo, hi = (0 if k == 1 else st[k - 1]), (st[k] if k < len(st) else len(lines))
+        return "\n".join(lines[st[k - 1]:sec_end]), "\n".join(lines[lo:hi])
+
+    def scope_images(key) -> tuple[dict, str]:
+        """(identifier → image, captions text) for a template key: the whole
+        article, or for a repeated identifier the images of its own section,
+        else of its scope."""
+        if isinstance(key, str):
+            return images, body
+        sec, whole = scope_text(key)
+        found = image_map(whole, heads)
+        found.update(image_map(sec, heads))
+        return found, whole
 
     # --- classify lines: section, gallery, skippable -------------------------
     section, in_gallery, info, sections = "", False, [], []
@@ -479,7 +636,7 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
         if hm:
             own.add(re.match(r"[A-Za-z]*", hm[1] or hm[2])[0])
         if sections[li] == "Befund":
-            own.update(re.findall(r"(?<![\w'])([A-Z]{1,2})(?=<sub>|[\s,;:.)]|$)", line))
+            own.update(re.findall(rf"(?<![\w'])({_CAP})(?=<sub>|[\s,;:.)]|$)", line))
     own.discard("")
 
     # --- candidates for each painting: (priority, line, start, end, ident) ----
@@ -490,7 +647,7 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
         if key not in cand or c < cand[key]:
             cand[key] = c
 
-    bare = sorted((k for k in images if re.fullmatch(r"[A-Z]{1,2}", k)), key=len, reverse=True)
+    bare = sorted((k for k in images if re.fullmatch(_CAP, k)), key=len, reverse=True)
     bare_re = re.compile(rf"(?<![\w<>/'’.\-–])({'|'.join(bare)})(?![\w<'’\-])") if bare else None
     has_ident_heads = False
     for li, line in enumerate(lines):
@@ -498,34 +655,24 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
         if skip:
             continue
         if paint:
-            m = _HEAD_RE.match(line)
-            if m:
+            members = _head_members(line, images)
+            if members:
                 has_ident_heads = True
-                g = 1 if m[1] else 2
-                # »B<sub>1–2</sub>, A<sub>1–4</sub> ZWÖLF APOSTEL«, »1–4, W<sub>1–2</sub> …«
-                members = [(m[g], m.start(g), m.end(g))]
-                pos = m.end(g)
-                while True:
-                    nxt = re.match(rf"(?:,|\s+und)\s*({_HEAD_IDENT}|\d{{1,2}}–\d{{1,2}})(?=[\s,])", line[pos:])
-                    if not nxt:
-                        break
-                    members.append((nxt[1], pos + nxt.start(1), pos + nxt.end(1)))
-                    pos += nxt.end()
                 # a list head (»A, A<sub>1–4</sub>, E<sub>1–4</sub> THEATRUM MUNDI«) ranks
                 # below an entry head of the identifier alone further on
                 # (»A DER HL. ISIDOR«, Bayrischzell; Alter Festsaal)
                 for key, s0, e0 in members:
-                    offer(key, 0 if len(members) == 1 else 0.5, li, s0, e0)
+                    offer(skey(key, li), 0 if len(members) == 1 else 0.5, li, s0, e0)
         for off, chunk in _outside_markup(line):
             for m in _SUB_RE.finditer(chunk):
                 if own and re.match(r"[A-Za-z]+", m[1])[0] not in own:
                     continue
                 if paint:
-                    offer(m[1], 1, li, off + m.start(1), off + m.end(1))
+                    offer(skey(m[1], li), 1, li, off + m.start(1), off + m.end(1))
                 elif m[1] in images and sections[li] and not re.match(
                         r"Befund|Quellen|Literatur", sections[li]):
                     # not in the lead labels, Befund or the bibliography
-                    offer(m[1], 2, li, off + m.start(1), off + m.end(1))
+                    offer(skey(m[1], li), 2, li, off + m.start(1), off + m.end(1))
             if paint and bare_re:
                 # a bare field letter in running text (Kaufering: »Das Bild C über
                 # dem Altar«) — only fields that have a captioned image
@@ -536,38 +683,42 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
                             or (chunk[m.end():m.end() + 1] == "."
                                 and re.search(r"\b[A-Z]\.\s*$", before))):
                         continue  # bold title, quotation, initials »J. B. Zimmermann«
-                    offer(m[1], 3, li, off + m.start(1), off + m.end(1))
+                    offer(skey(m[1], li), 3, li, off + m.start(1), off + m.end(1))
 
     # an identifier template the automatic pass would not re-create was made by
     # hand (Bauerbach: »in D wiedergegebene Szene«) — keep it as it is
     if not _keep:
         lost = frozenset(t for (r, t) in kept if r == "Deckenbild"
-                         and re.fullmatch(_OURS_IDENT, t) and t not in cand)
+                         and re.fullmatch(_OURS_IDENT, t if isinstance(t, str) else t[0])
+                         and t not in cand)
         if lost:
             return mark_body(original, lost)
 
     # --- wraps per line: (start, end, replacement) ----------------------------
     wraps: dict[int, list] = {}
-    for ident, (prio, li, start, end) in cand.items():
-        bild, cap = images.get(ident, (None, None))
-        bild = bild or old_bild(ident)
+    for key, (prio, li, start, end) in cand.items():
+        ident = key if isinstance(key, str) else key[0]
+        found, captions = scope_images(key)
+        bild, cap = found.get(ident, (None, None))
+        # »bild=-«: no image for this field, set by hand — never rebuilt
+        bild = "-" if old_bild(key) == "-" else bild or old_bild(key)
         if cap and ((prio < 1 and _DETAIL_RE.search(cap) and _BOLD_AFTER_HEAD_RE.match(lines[li][end:]))
                     or _VIEWPOINT_RE.match(cap)):
             cap = None  # only »Ausschnitt …« views: the entry's caps title (Weilheim Leichenhaus A)
-        titel = old_titel(ident) or cap or decaps(
+        titel = old_titel(key) or cap or decaps(
             # »A<sub>1–2</sub>, B<sub>1–4</sub> runde Medaillons«: skip the list tail
             _entry_title(re.sub(r"^\s*(?:zeigen|sind|enthalten)\s+", "", re.sub(
                 rf"^(?:(?:,|\s+und)\s*(?:{_HEAD_IDENT}|\d{{1,2}}–\d{{1,2}}))+", "", lines[li][end:])))
             if prio < 1 else None, body)
         if not titel and prio == 1:
             titel = _list_member_title(lines[li], end)
-        if titel and not old_titel(ident):
+        if titel and not old_titel(key):
             titel = _tidy_titel(titel)
         if not bild and titel:
             # caption printed without identifier: »Antoniuswunder« under entry A
-            bild = next((f for f, c in _captioned_files(body)
+            bild = next((f for f, c in _captioned_files(captions)
                          if c and _norm(c) == _norm(titel)), None)
-        rep = _sd(ident, "Deckenbild", titel, bild, qid("Deckenbild", ident), ref("Deckenbild", ident))
+        rep = _sd(ident, "Deckenbild", titel, bild, qid("Deckenbild", key), ref("Deckenbild", key))
         wraps.setdefault(li, []).append((start, end, rep))
 
     # bold caps titles without identifier: the only painting of an article, or
@@ -590,7 +741,7 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
                     # (Prälatenkapelle main fresco), not a group or altar title
                     # (Ursulinenkloster »DER RATSCHLUSS DER ERLÖSUNG«)
                     continue
-                bild = bild or old_bild(m[1])
+                bild = "-" if old_bild(m[1]) == "-" else bild or old_bild(m[1])
                 rep = "'''" + _sd(m[1], "Deckenbild", old_titel(m[1]) or cap or ((d := decaps(m[1], body)) and _tidy_titel(d)), bild,
                                   qid("Deckenbild", m[1]), ref("Deckenbild", m[1])) + "'''"
                 wraps.setdefault(li, []).append((0, m.end(), rep))

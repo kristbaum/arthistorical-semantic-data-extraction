@@ -94,6 +94,15 @@ hunting scene), the model's own notes left in the text (Polling Bibliothek:
 apologetic filler (Iffeldorf: »… aufgrund des Scanfragments nicht vollständig
 rekonstruierbar«), and text of the neighbouring article.
 
+**Check for dropped text** — the reverse: `prepare.py` also runs
+`check_support.py --missing`, which lists every OCR stretch inside the
+article's part of its pages that the article lacks (`trkb`: only
+Transkribus has it, typically lines Surya dropped next to an image and
+pass 1 inherited; `surya`: confirmed by Transkribus). Restore each from
+Transkribus (checked on the scan when the reading is doubtful), log it
+`RESTORED`; a caption, page furniture or the neighbour's text is not
+restored. The cleaned article should print `[OK]` here too.
+
 **Check single words both OCRs read alike** — `ocr_diff.py` compares the
 OCRs with each other and `check_support.py` needs 8 words in a row, so a
 single word pass 1 changed (»Umgebung« for printed »Umgegend«, »gemeinte«

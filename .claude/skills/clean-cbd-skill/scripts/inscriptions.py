@@ -482,25 +482,95 @@ def find_unwrapped(body: str, text: str, frm: int = 0) -> int:
 # --- used by finalize.py ------------------------------------------------------
 
 
-def unwrap_all(body: str) -> tuple[str, list[tuple[str, str]]]:
-    items = [(m.group(1), m.group(2)) for m in INSCHRIFT_RE.finditer(body)]
-    return INSCHRIFT_RE.sub(r"\1", body), items
+_GALLERY_RE = re.compile(r"<gallery\b[^>]*>.*?</gallery>", re.S)
+_THUMB_RE = re.compile(r"\[\[(?:File|Datei):[^\]]*\]\]")
 
 
-def rewrap(body: str, items: list[tuple[str, str]]) -> tuple[str, list[str]]:
-    """Wrap each (text, params) again, in document order. Returns the body and
-    the texts that could not be found (printed as a warning by finalize)."""
-    lost, cursor = [], 0
-    for text, params in items:
-        i = find_unwrapped(body, text, cursor)
-        if i == -1:
-            i = find_unwrapped(body, text, 0)
+def _occurrences(body: str, text: str, bounded: bool) -> list[tuple[int, bool]]:
+    """(offset, in a caption) of every occurrence of `text` outside templates
+    and links; `bounded`: only as a whole word (»ME« not in »MONOGRAMME«)."""
+    masked = list(_mask(body))
+    captions = [(m.start(), m.end()) for m in _GALLERY_RE.finditer(body)]
+    # the caption of a thumb counts as caption text, not as a masked link
+    for m in _THUMB_RE.finditer(body):
+        link = m.group(0)
+        depth, cut = 0, None
+        for i, ch in enumerate(link):
+            depth += (link[i:i + 2] == "{{") - (link[i - 1:i + 1] == "}}" if i else 0)
+            if ch == "|" and depth == 0:
+                cut = i + 1
+        if cut is None:
+            continue
+        a, b = m.start() + cut, m.end() - 2
+        for t in _TEMPLATE_RE.finditer(body, a, b):
+            a2 = t.start()
+            if a2 > a:
+                masked[a:a2] = body[a:a2]
+            a = t.end()
+        if b > a:
+            masked[a:b] = body[a:b]
+        captions.append((m.start() + cut, m.end()))
+    masked = "".join(masked)
+    pat = re.escape(text)
+    if bounded:
+        pat = (r"(?<!\w)" if re.match(r"\w", text) else "") + pat + (
+            r"(?!\w)" if re.search(r"\w$", text) else "")
+    out = []
+    for m in re.finditer(pat, body):
+        if MASK not in masked[m.start():m.end()]:
+            out.append((m.start(), any(a <= m.start() < b for a, b in captions)))
+    return out
+
+
+def unwrap_all(body: str) -> tuple[str, list[tuple]]:
+    """Body without {{Inschrift}}, and per inscription (text, params, k, in
+    caption, bounded): it is the k-th such occurrence of its text (whole word
+    or not, in a gallery caption or not) — rewrap() puts it back there."""
+    found, parts, pos, length = [], [], 0, 0
+    for m in INSCHRIFT_RE.finditer(body):
+        before = body[pos:m.start()]
+        parts += [before, m.group(1)]
+        found.append((m.group(1), m.group(2), length + len(before)))
+        length += len(before) + len(m.group(1))
+        pos = m.end()
+    plain = "".join(parts) + body[pos:]
+    items = []
+    for text, params, at in found:
+        after = plain[at + len(text):at + len(text) + 1]
+        bounded = not (at > 0 and re.match(r"\w", plain[at - 1]) and re.match(r"\w", text)) and not (
+            after and re.match(r"\w", after) and re.search(r"\w$", text))
+        occ = _occurrences(plain, text, bounded)
+        here = next(((p, c) for p, c in occ if p == at), None)
+        if here is None:
+            items.append((text, params, None, False, bounded))
+            continue
+        k = [p for p, c in occ if c == here[1]].index(at)
+        items.append((text, params, k, here[1], bounded))
+    return plain, items
+
+
+def rewrap(body: str, items: list[tuple]) -> tuple[str, list[str]]:
+    """Wrap each inscription again at the same occurrence it had (counted
+    among the whole-word occurrences outside templates, captions apart from
+    running text); last first, so the counts before each stay valid. Returns
+    the body and the texts that could not be found (printed as a warning by
+    finalize)."""
+    lost = []
+    for item in reversed(items):
+        text, params = item[0], item[1]
+        k, caption, bounded = item[2:5] if len(item) >= 5 else (None, False, True)
+        occ = _occurrences(body, text, bounded)
+        same = [p for p, c in occ if c == caption]
+        if k is not None and k < len(same):
+            i = same[k]
+        else:
+            # not found where it was: the first whole-word one outside captions
+            i = next((p for p, c in _occurrences(body, text, True) if not c), -1)
         if i == -1:
             lost.append(text)
             continue
         body = wrap_span(body, i, i + len(text), params)
-        cursor = i + len(TPL) + 5 + len(text)
-    return body, lost
+    return body, lost[::-1]
 
 
 # --- CLI ----------------------------------------------------------------------

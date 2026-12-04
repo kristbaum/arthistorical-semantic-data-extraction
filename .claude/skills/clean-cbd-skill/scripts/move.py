@@ -137,9 +137,12 @@ def update(target: Path, moves: list[dict]) -> list[dict]:
 
 
 def adjustments(target: Path, key: str) -> tuple[str, str]:
-    """(text that left the article, text that came in) — for check_preservation."""
+    """(text that left the article, text that came in) — for check_preservation.
+
+    The halves are recomputed from the files (not saved), so a move counts as
+    soon as it happened, without a `move.py check` run first."""
     out, inc = [], []
-    for m in load(target):
+    for m in update(target, load(target)):
         if m["from"] == key and m.get("removed"):
             out.append(m["block"])
         if m["to"] == key and m.get("placed"):

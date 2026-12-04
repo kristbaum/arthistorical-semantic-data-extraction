@@ -66,6 +66,8 @@ def show(path: Path, target: Path | None = None, out: Path | None = None) -> Non
     print("##### headings");  run("check_headings.py", path)
     print("##### ocr_diff");  run("ocr_diff.py", path, drop="ORDER")
     print("##### support (article text in neither OCR)"); run("check_support.py", path)
+    print("##### missing (OCR text on the article's pages that the article lacks)")
+    run("check_support.py", path, extra=("--missing",))
     print("##### consensus (article differs where both OCRs agree)"); run("consensus.py", path)
     print("##### lint"); lint(path, text, target)
     if target:
@@ -159,7 +161,10 @@ def lint(path: Path, text: str, target: Path | None = None) -> None:
             found = True
         # body text that ended up in a caption (Hurlach p005 img002, Arnried)
         m = re.match(r"\[\[(?:File|Datei):[^|\]]*\|thumb\|(.*?)\]*$", s)
-        if m and (len(m.group(1)) > 90 or re.search(r"[a-zäöüß]{3}\. [A-ZÄÖÜ]", m.group(1))):
+        # a long real caption ends in its photo note (»Teilansicht … (Photo 1943)«)
+        photo_note = m and len(m.group(1)) < 200 and re.search(
+            r"\((?:Photo|Foto|Aufnahme)[^()]*\)\W*$", m.group(1))
+        if m and not photo_note and (len(m.group(1)) > 90 or re.search(r"[a-zäöüß]{3}\. [A-ZÄÖÜ]", m.group(1))):
             # the only copy of the text (Rott: a whole entry and the Literatur
             # heading sat in a caption): then it is a restore, not a move
             words = re.findall(r"\w{4,}", m.group(1))[2:10]
@@ -237,6 +242,18 @@ def lint(path: Path, text: str, target: Path | None = None) -> None:
                 print(f"  DITTO-DASH  Literatur line starts with »,« — the ditto dash »–,« "
                       f"was lost; restore it from the OCRs: {line.strip()[:60]}")
                 found = True
+    # the same identifier opening entries in two description sections: two
+    # paintings (Nymphenburg Steinerner Saal: A of 1701 and A of 1755) —
+    # entities.py marks each per section; check each one's bild/titel
+    from entities import repeated_idents
+    repeated = repeated_idents(body)
+    if repeated:
+        secs = sorted({s for v in repeated.values() for s in v}, key=lambda x: body.find(x))
+        print(f"  REPEATED-IDENT  {', '.join(repeated)} open entries in several sections "
+              f"({' / '.join('»' + x + '«' for x in secs)}) — read as one painting per section "
+              "(finalize.py gives each its own template: check every one's titel/bild); "
+              "a room label line (»I Vorzimmer«) must become a heading instead")
+        found = True
     if markdown:
         print(f"  MARKDOWN  L{', '.join(map(str, markdown[:12]))}"
               f"{' …' if len(markdown) > 12 else ''}: Markdown from pass 1 (**bold**, »- « "

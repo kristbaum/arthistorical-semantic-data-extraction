@@ -140,6 +140,13 @@ def main() -> None:
             errors.append(f"edit {i}: old text found {n}× — {old[:70]!r}"
                           + (_closest(template, body, old) if n == 0 else ""))
             continue
+        if not new.strip() and re.fullmatch(r"@@L\d+(?:-\d+)?@@", raw[i - 1][0].strip()):
+            # a deleted line range takes its blank-line gap with it, so the
+            # text around it reads as one gap (later edits spanning it match)
+            body = body.replace(old, "\x01")
+            body = re.sub(r"(\n*)\x01(\n*)",
+                          lambda m: "\n" * min(2, max(len(m[1]), len(m[2]))), body)
+            continue
         body = body.replace(old, new)
     if errors:
         sys.exit("nothing written:\n  " + "\n  ".join(errors))

@@ -75,6 +75,14 @@ room, person and painting in the article.
   ERLÖSUNG«). A real painting with such a title but no captioned image is
   marked by hand (`'''{{Entität|ANGELA MERICI|rolle=Deckenbild|titel=Angela Merici}}'''`);
   later runs keep it.
+- **Not automatic — mark by hand:** a bold caps title after a room name
+  (palace articles, Band 3: `Küche '''GROTESKENMALEREI''' …`,
+  `Vorraum im S '''GROTESKEN''' …`). Wrap only the title, inside the bold:
+  `Küche '''{{Entität|GROTESKENMALEREI|rolle=Deckenbild|titel=Groteskenmalerei|bild=…}}'''`
+  (`bild=` from the caption naming that room). Several rooms with the same
+  title each get their own template; later runs keep them. Compass points
+  heading a list (`NO Sternzeichen Widder …`) are not field identifiers and
+  are not marked, unless an image is captioned with them.
 
 Check the automatic `titel` values in the dry run
 (`entities.py FILE.wiki`). A missing or wrong `titel` (a description

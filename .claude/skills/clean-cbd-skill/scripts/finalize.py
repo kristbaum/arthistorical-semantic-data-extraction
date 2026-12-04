@@ -74,8 +74,8 @@ def main() -> None:
         body, inscriptions = unwrap_all(body)
         body = mark_body(bullet_bibliography(postprocess(body)))
         body, lost = rewrap(body, inscriptions)
-        for text in lost:
-            print(f"  [WARN] {{{{Inschrift}}}} lost, wrap it again: »{text}«")
+        for gone in lost:
+            print(f"  [WARN] {{{{Inschrift}}}} lost, wrap it again: »{gone}«")
         new = template_block.rstrip("\n") + "\n\n" + body.strip("\n") + "\n"
         if new != text:
             path.write_text(new, encoding="utf-8")
