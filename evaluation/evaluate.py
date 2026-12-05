@@ -297,7 +297,9 @@ def main() -> None:
         w.writeheader()
         w.writerows(summary_rows)
 
-    by_article = write_by_article(valid_ids, seg_by_id, main_stages, results)
+    by_article = write_by_article(
+        valid_ids, seg_by_id, main_stages, results, partial, coverage
+    )
     strata = layout_strata(valid_ids, main_stages, results, page_of)
     write_table(
         blocks, summary_rows, by_article, deviations, valid, excluded, page_of, strata
@@ -329,7 +331,15 @@ def write_segments(valid_ids, seg_by_id, stages, results, page_of, coverage) -> 
             w.writerow(row)
 
 
-def write_by_article(valid_ids, seg_by_id, stages, results) -> list[dict]:
+def write_by_article(
+    valid_ids, seg_by_id, stages, results, partial=(), coverage=None
+) -> list[dict]:
+    """CER/WER per reference article.
+
+    A partial stage (one that covers only some of an article's paragraphs) gets
+    three columns: the characters it covers, the article split's CER on just
+    those paragraphs, and its own CER there – so the two are comparable.
+    """
     rows = []
     by: dict[str, list[str]] = defaultdict(list)
     for sid in valid_ids:
@@ -343,6 +353,17 @@ def write_by_article(valid_ids, seg_by_id, stages, results) -> list[dict]:
         }
         for st in stages:
             c, wr = micro([results[st]["strict"][i] for i in ids])
+            row[f"{st} CER"] = c
+            row[f"{st} WER"] = wr
+        for st in partial:
+            sub = [i for i in ids if i in coverage[st]]
+            row[f"{st} chars"] = sum(results[st]["strict"][i].ref_chars for i in sub)
+            if sub:
+                base = micro([results[SPLIT_STAGE]["strict"][i] for i in sub])[0]
+                c, wr = micro([results[st]["strict"][i] for i in sub])
+            else:
+                base = c = wr = None
+            row[f"{SPLIT_STAGE} on {st} subset CER"] = base
             row[f"{st} CER"] = c
             row[f"{st} WER"] = wr
         rows.append(row)
@@ -497,14 +518,34 @@ def write_table(
         )
 
     lines.append("\n## Per article (strict CER %)\n")
-    st_cols = [k.removesuffix(" CER") for k in by_article[0] if k.endswith(" CER")]
-    lines.append("| Article | Bd. | chars | " + " | ".join(st_cols) + " |")
-    lines.append("|---|---|---:|" + "---:|" * len(st_cols))
+    # main stages, then per partial stage: covered chars, split on that subset, stage
+    cols: list[tuple[str, str]] = []  # (header, row key)
+    for k in by_article[0]:
+        if k.endswith(" chars") and k != "ref_chars":
+            st = k.removesuffix(" chars")
+            cols.append((f"{st}: chars covered", k))
+        elif k.endswith(" CER"):
+            cols.append((k.removesuffix(" CER"), k))
+
+    def cell(r: dict, key: str) -> str:
+        v = r[key]
+        if v is None:
+            return "–"
+        return f"{v:,}" if key.endswith(" chars") else pct(v)
+
+    lines.append("| Article | Bd. | chars | " + " | ".join(h for h, _ in cols) + " |")
+    lines.append("|---|---|---:|" + "---:|" * len(cols))
     for r in sorted(by_article, key=lambda r: -r["ref_chars"]):
         lines.append(
             f"| {r['article']} | {r['band']} | {r['ref_chars']:,} | "
-            + " | ".join(pct(r[f"{c} CER"]) for c in st_cols)
+            + " | ".join(cell(r, k) for _, k in cols)
             + " |"
+        )
+    if any(k.endswith(" chars") and k != "ref_chars" for k in by_article[0]):
+        lines.append(
+            "\nStages that cover only some paragraphs are scored on those paragraphs "
+            "only; the column before each such stage gives the article split on the "
+            "same paragraphs for comparison (– = no paragraph of the article covered).\n"
         )
 
     lines.append("\n## Reference noise\n")

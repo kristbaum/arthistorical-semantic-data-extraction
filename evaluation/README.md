@@ -225,7 +225,10 @@ uv run python evaluation/evaluate.py --stage "Skill cleaning=data/cleaned-with-s
 ```
 
 A stage that covers only some articles gets an additional table block, in
-which every stage is scored on just the paragraphs that stage covers.
+which every stage is scored on just the paragraphs that stage covers. In the
+per-article table (and `by_article.csv`) such a stage adds three columns: the
+characters it covers, the article split's CER on those same paragraphs, and its
+own CER there.
 
 ### Extending the reference to every volume
 
