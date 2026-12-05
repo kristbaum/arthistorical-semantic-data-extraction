@@ -1,0 +1,77 @@
+{{Artikel
+|Band=32
+|Chunk=5
+|Chunkseite=10
+|Originalseitenvon=216
+|Originalseitenbis=218
+|Lemma=München, Residenz, Galerie mit Kabinett der Kurfürstin Henriette Adelaide vor 1667
+|Meta=
+|Typ=Profan
+|Ort=München
+|davor=München, Residenz, Turnierhaus im Hofgarten
+|danach=München, Residenz, Zwei ehemalige Vorzimmer und der sog. Goldene Saal der Kurfürstin Henriette Adelaide
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Raumfolge mit Vorraum|rolle=Bauwerk|id=ogkuo3hw}}, Galerie und anschließendem Kabinett, abgebrochen bei der Errichtung des Königsbaus 1827, ein Deckenbild erhalten
+
+'''Zum Bauwerk:''' Wening beschreibt den Schwarzen Saal und den anstoßenden achteckigen Raum: » ... eines von diesen Portalen [des Schwarzen Saales] leitet in das an dem Saal gebaute schöne, mit acht Thürn prangende Rundell, so eben wie der Saal gepflastert; durch die erste auß solchen Thüren [die erste links], und mittelst eines schönen Vorfletz (wo sich ein Hinab-Gang zu dem grossen Baum- oder Residentz-Garten zeiget) betritt man eine feine Gallerie, von Ihro Churfürstl. Durchl. Adelheid erbauet, dero Decke sehr zierliche Emblemata vom Mahler Faistenauer enthaltet, in denen vier Ecken der Wänd findet man schöne eingelegte Kästlein, unnd zu End diser Gallerie ein kleines Cabinet, darinn sich allerhand weise Sprüch Salomonis vom Caspar Amort gar annemblich gemahlen befinden.«
+
+Auf dem Plan, der den Zustand der Residenz in diesem Bereich um 1693/95 zeigt (s. S. 25), ist diese Galerie zu sehen. Die Fassade zum Residenzgarten hin zeigt Wenings Stich der Residenz von 1696/97 (S. 30). Man betrat vom Achteck-Saal aus zunächst einen einachsigen Vorraum, von dem aus die Galerie beheizt werden konnte. Durch eine Tür in der Mitte kam man in die {{Entität|Galerie|rolle=Raum|id=hq46qjxd}} zu vier Fensterachsen. Die Fenster nach W waren zum südlichen Residenzgarten gerichtet, die nach O auf das Treppenhaus zum Schwarzen Saal und den nach S anschließenden Gang zum Alten Hof. Der letzte Raum war ein einachsiges {{Entität|Kabinett|rolle=Raum|id=qfg08fu5}} mit einem Fenster nach O. Im Außenbau zeigte das Gebäude sechs Fenster (teilweise Blindfenster, s. Kabinett).
+
+'''Auftraggeber:''' Kurfürstin {{Entität|Henriette Adelaide von Bayern|rolle=Auftraggeber|id=daa70mrw}}, geb. Prinzessin von Savoyen (*1636 †1676); die Summe für die Malereien Amorts wurde in den Hofzahlamtsrechnungen unter ihren Privatausgaben geführt, die Malereien Faistenauers wurden unter der Rubrik »Garten und Malerei« abgerechnet.
+
+'''Autor und Entstehungszeit:'''
+
+Galerie {{Entität|Andreas Faistenauer|rolle=Maler|id=jh63z907}} (1638 in München als Maler nachgewiesen, 1658 Hofmaler, †14. 5. 1664 München) 1658
+
+Kabinett {{Entität|Caspar Amort|rolle=Maler|id=dwsypaet}} (s. u.) 1658
+
+Die zwei von Wening genannten Bildausstattungen (s. zum Bauwerk) können mit zwei Bezahlungen aus dem Jahr 1658 in Zusammenhang gebracht werden: »Dem Faisstenberger [irrtümlich statt Faistenauer] Mallern, für Ausmallung der Regierenden Churfürstin Galleria, laut Zetl f. 900,-« ({{Abk|BHStA}} I, KHZ 107, {{Abk|fol.}} 487 v; s. auch {{Abk|BSB}}, {{Abk|Oefeleana}} 5, V {{Abk|fol.}} 109); »Caspar Amorth Mallern, pr. mehr underschidliche arbeit, laut Zetl f. 900,-« (KHZ 107, {{Abk|fol.}} 269; s. auch {{Abk|BSB}}, {{Abk|Oefeleana}} 5, VI, {{Abk|fol.}} 28).
+
+In den Depotbeständen der BSV (Residenz) befindet sich ein ehemaliges Deckenbild, das, aus Münchner Hofbesitz stammend, während des Dritten Reichs in Nazibesitz war und heute der Bundesrepublik Deutschland gehört; es ist der BSV als Dauerleihgabe überlassen (BSV, {{Abk|Inv.}} Nr. 2941; BRD, {{Abk|Inv.}} Nr. K 1717). Dieses Bild steht wohl in Zusammenhang mit den von Wening erwähnten Deckenbildern im Kabinett an der Galerie Henriette Adelaides. Es ist offensichtlich als Deckenbild konzipiert und es zeigt »weise Sprüch Salomonis« bzw. Inschriften aus den Proverbia, die als Werk Salomons gelten. Es ist in das dritte Viertel des 17. Jh. zu datieren. Mit gesicherten Werken Amorts, den Hochaltarblättern der Kirchen St. Sylvester in München und Flintsbach ({{Abk|OB}}, Lkr. Rosenheim) zeigt es so viele stilistische Übereinstimmungen, daß man es Caspar Amort zuweisen kann (Übereinstimmungen finden sich auch mit dem Amort zugeschriebenen Hauptbild des Alten Festsaals in Benediktbeuern, Lk. Bad Tölz, s. {{Abk|CBD}}, Bd 2, S. 75).
+
+Die Darstellung der Minerva mit den Attributen der Spinn- und Webkunst weist auf einen Anbringungsort in den Gemächern einer Frau hin.
+
+Caspar Amort d. Ä. (*1612 Jachenau †1675 wohl in München) war Schüler {{Entität|Hans Donauers|rolle=Person|id=iz2dyzio}}; nach einem Aufenthalt in Italien wurde er 1640 Meister in München und 1642 Hofmaler. Schon 1653 malte er in der Wohnung der Kurfürstin-Witwe {{Entität|Maria Anna von Österreich|rolle=Person|id=hzkuuueu}}: »Casparn am Orth mallern p: mehrere der Churfrl: Drl: unser Gdisten Frauen in dero Zimmer verrichtete Mallerey arbeit, laut Zetl 900,-« ({{Abk|BHStA}} I, KHZ 102 {{Abk|fol.}} 249 v). Es handelte sich bei dieser Arbeit vermutlich um Deckenbilder, die beim Umbau zum Appartement der Kurfürstin Henriette Adelaide (S. 219) verlorengingen. Amort war bis zu seinem Tod häufig mit dekorativen Malereien für den Hof beschäftigt, für Theater und Feste aber auch mit Freskoarbeiten ornamentaler und figürlicher Art.
+
+== Befund ==
+
+=== Galerie ===
+
+Über die Art der Decke in der spätestens 1827 abgebrochenen Galerie ist nichts bekannt.
+
+=== Kabinett ===
+
+Über die Art der Decke des Kabinetts ist nichts bekannt; es dürfte eine Holzkassettendecke gewesen sein.
+
+'''Technik:''' Öl auf Holz
+
+'''Maße des einzigen erhaltenen Bildes:''' 2,11 × 1,12 m; Quadrat mit oben und unten angeschobenen gestelzten Halbkreisen
+
+'''Erhaltungszustand und Verbleib:''' Das ehemalige Deckenbild befindet sich als Dauerleihgabe bei der BSV, es ist im Triergang der Residenz deponiert. Das Bild ist verhältnismäßig gut erhalten; es wurde in jüngerer Zeit nicht restauriert. Es zeigt Übermalungen aus früherer Zeit, besonders an den unteren Gewandpartien und an den Wolken, auf denen die Figur der Minerva steht.
+
+== Rekonstruierende Beschreibung und Ikonographie ==
+
+Nach der Beschreibung Wenings (s. zum Bauwerk) befanden sich an der Decke der Galerie »sehr zierliche Emblemata« und an der des Kabinetts »allerhand weise Sprüch Salomonis«. Bis auf ein Gemälde, das wahrscheinlich aus dem ehemaligen Kabinett stammt, ist die Ausstattung der Räume zerstört bzw. verschollen. Schriftlich ist außer der Beschreibung bei Wening nichts überliefert. Das erhaltene Bild war vermutlich das Hauptbild des Kabinetts.
+
+'''{{Entität|MINERVA ALS PERSONIFIKATION WEIBLICHER TUGENDEN|rolle=Deckenbild|titel=Minerva als Personifikation weiblicher Tugenden|bild=Band03-2_chunk005_p009_img002.jpg|id=r2uiqb55}}''' Das Bild ist in konsequenter Untersicht angelegt. Als beherrschende Figur steht auf einer Wolke Minerva, von drei Putti umgeben, sie trägt Rüstung und Helm, in der Rechten hält sie eine Lanze, in der Linken einen Schild mit dem Gorgoneion. Zwei Putti zu ihrer Linken halten Spinnrad und Spindel sowie Spinnrocken, der Putto zur Rechten ein Weberschiffchen und eine Fahne. Am unteren Bildrand wird auf einem kleinen Hügel der Pegasus von einem Mann in Harnisch geführt. Zwei Schriftbänder rahmen die Figur oben und unten ein, oben {{Inschrift|EGO|sprache=la|typ=Bibelzitat}} [Sapientia] {{Inschrift|HABITO IN CONSILIO ET ERUDITIS INTERSUM COGITAT|sprache=la|typ=Bibelzitat}} [ionibus] ({{Abk|Prov}} 8, 12; Ich, die Weisheit, wohne bei der Klugheit, und über tiefe Erkenntnis verfüge ich), unten {{Inschrift|MULIEREM FORTEM QUIS INVENIET PR XXXI|sprache=la|typ=Bibelzitat}} (= {{Abk|Prov}} 31,10; Eine starke Frau, wer wird sie finden?).
+
+[[File:Band03-2_chunk005_p009_img002.jpg|thumb|Minerva als Personifikation weiblicher Tugenden, BSV]]
+
+Vor dem Graublau des Himmels- und Wolkengrundes sind als Lokalfarben Gold, Grünblau und Rot (Rüstung und Helmbusch) und das lebhaft wirkende, rötlich verschattete Inkarnat eingesetzt.
+
+Die Bildkomposition mit einer beherrschenden Figur und umgebenden Putti ist deutlich von Candid abhängig, dessen Mitarbeiter Hans Donauer, der Lehrer Caspar Amorts, war. An Candids Werke erinnern auch die Monumentalität der Gestalt, durch üppige Gewanddraperien verstärkt, und die klare Zeichnung.
+
+Minerva ist in der Darstellung als Schutzherrin und Erfinderin der Spinn- und Webkunst (vgl. {{Abk|Cartari}}, S. 193, mit Abb.) wiedergegeben, die weibliche Komponente ihres Wesens ist damit hervorgehoben. Die Figur des Pegasus weist auf Minerva als Beschützerin der Künste und Wissenschaften. Die Inschriften deuten auf zwei Haupttugenden der Göttin: Weisheit und Stärke.
+
+Das erste Appartement der Kurfürstin Henriette Adelaide vor ihrem Umzug in das große Appartement, das nach dem Tod der Kurfürstin-Witwe Maria Anna (*1665) ausgebaut wurde, ist wohl über dem Antiquarium zu suchen, von wo aus Verbindung zu den Räumen des Kurfürsten ebenso wie zu ihrer Galerie gegeben war. Dieser Bereich wurde mehrfach baulich verändert (vgl. Pläne II a, II b und III; s. S. 24f.). Bei Wening befanden sich hier Räume mit »zierlich vergoldte Decken von Schreiner-Arbeit«. Im westlichen Teil befand sich ein Audienzzimmer »welches an der Decken die vier Theil der Welt, von der Hand des alten Loths vorstellet«. {{Entität|Johann Ulrich Loth|rolle=Person|id=gj8uvim0}} (*um 1600 München †1662 München) kam nach seiner italienischen Lehrzeit 1623 nach München zurück. Auch nach Beendigung seiner festen Anstellung bei Hof 1626 war er immer wieder mit Aufträgen für die Residenz beschäftigt (s. Schreibstübl der Maria Anna, S. 215). Über den Verbleib dieser Deckenbilder, bei denen es sich nicht um Fresken gehandelt haben kann, ist nichts bekannt. Ferner befand sich in diesem Raumkomplex ein Kabinett, »welches an der Dekken, und obenher an den Wänden mit schönsten Emblematen gezieret.«
+
+== Quellen und Literatur ==
+
+* BHStA I, KHZ 107 (1658).
+* BSB Oefeleana 5, VI fol. 28; 5, fol. 109.
+
+* Wening 1701, S. 6.
+* Haeutle 1880, S. 77 f.
+* KDB I OB (2), S. 1074.
