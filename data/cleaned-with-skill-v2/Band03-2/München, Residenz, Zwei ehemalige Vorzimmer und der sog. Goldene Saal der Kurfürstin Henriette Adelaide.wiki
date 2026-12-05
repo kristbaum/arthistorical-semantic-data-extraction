@@ -1,0 +1,404 @@
+{{Artikel
+|Band=32
+|Chunk=5
+|Chunkseite=12
+|Originalseitenvon=220
+|Originalseitenbis=233
+|Lemma=München, Residenz, Zwei ehemalige Vorzimmer und der sog. Goldene Saal der Kurfürstin Henriette Adelaide
+|Meta=
+|Typ=Profan
+|Ort=München
+|davor=München, Residenz, Galerie mit Kabinett der Kurfürstin Henriette Adelaide vor 1667
+|danach=München, Residenz, Grottenzimmer, Schlafzimmer und Herzkabinett der Kurfürstin Henriette Adelaide
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Repräsentationsräume|rolle=Bauwerk|id=dzz4byhi}}, Privatgemächer und Galerie mit Kabinetten im Hauptgeschoß an der SW-Ecke der Residenz, ab 1810 verändert bzw. zerstört. Deckenbilder zum großen Teil erhalten; im folgenden in drei Raumgruppen abgehandelt.
+
+== Baugeschichte und ehem. bauliche Situation ==
+
+Nach dem Tod Maria Annas von Österreich (†1665), der Witwe Maximilians I., wurde der Bereich der Residenz, in dem sie gewohnt hatte, durch einen Um- und Neubau weitgehend umgestaltet, um ein weitläufiges und repräsentatives Appartement für die Kurfürstin Henriette Adelaide zu schaffen, die bis dahin im ersten Geschoß des Antiquariumstraktes gewohnt hatte (den baulichen Zustand vor dem Umbau zeigt in etwa der Pariser Plan, den nach dem Umbau der Verschaffeltplan, s. S. 24f., 28). Eine dreiachsige Verlängerung der Front an der Schwabingergasse wurde als Verbindung zwischen dem maximilianischen Trakt im N und dem Witwenstock im S gebaut und damit die letzte Lücke der westlichen Residenzfront geschlossen. Das erste Geschoß des von diesem Verbindungsstück nach O führenden Trakts im N des Residenzgartens, wo sich die privaten Räume der Kurfürstinwitwe befunden hatten, wurde in der Inneneinteilung verändert, im Witwenstock zwischen der Schwabingergasse und dem Residenzgarten im ersten Geschoß eine Galerie mit flankierenden Kabinetten eingerichtet. Von der S- Seite dieses Galeriegebäudes aus nach W verlief ein sehr schmaler und langer Trakt südlich des Residenzgartens als Riegel zwischen dem Areal der Residenz und dem im S anschließenden Ridler-Regel- Haus. Hier wurde im ersten Stock die Bibliothek der Kurfürstin eingerichtet, so daß Privatgemächer, Galerie und Bibliothek hufeisenförmig um den westlichen Teil des Residenzgartens lagen.
+
+Vom maximilianischen Teil an der Schwabingergasse wurde der sogenannte Hartschiersaal als Ritter- oder Vorsaal zum Appartement der Kurfürstin benützt. Darauf folgten nach S, immer noch im maximilianischen Trakt, die erste und zweite Antecamera (I und II). Das nach S anschließende Audienzzimmer, der sogenannte Goldene Saal (III, heute Raum 71) liegt bereits im Neubau von 1666/ 67. Von ihm zweigen nach O die Privatgemächer der Kurfürstin ab: das Grottenzimmer, das auch für private Audienzen benutzt wurde (IV), das Schlafzimmer mit Alkoven (V) und das Herzkabinett (VI, heute Raum 67). Nördlich vom Alkoven lag die Josephskapelle, an diese im O anschließend das Vorzimmer zur Kapelle (später viertes Sommerzimmer, S. 292). Im NO-Winkel zwischen dem Trakt an der Schwabingergasse und den Privaträumen lagen die Serviceräume und die Treppe. Anschließend an den Goldenen Saal nach S, mit dem Grottenzimmer durch einen kleinen Gang verbunden, folgte das Liebeskabinett (VII), darauf die Galerie (VIII) und das Rosen- und Lilienzimmer (IX). Von hier aus kam man sowohl in die nach O abbiegende Bibliothek als auch über eine Treppe in den Residenzgarten.
+
+Baubeginn am 8. Mai 1666, Beendigung der eigentlichen Bauarbeiten noch im gleichen Jahr. Baumeister war {{Entität|Marx Schinnagl|rolle=Baumeister|id=n5ik6oak}}. Die Planung wurde dem Baumeister der Theatinerkirche, {{Entität|Agostino Barelli|rolle=Person|id=gwvngqbp}}, zugeschrieben (Haeutle, S. 79); in den Quellen findet sich darauf kein Hinweis.
+
+Ende des Jahres 1666 begann der Innenausbau, zunächst mit den Fußböden in Einlegearbeit aus Ahorn-, Kirsch- und Nußholz, mit den Fenstern und Türen. Ab 1667 wurde an den schweren, geschnitzten Holzdecken gearbeitet, wobei als erste die Decken der Privaträume und des Goldenen Saals angefertigt wurden. 1669 entstanden als letzte die Decken der drei Räume im Galeriebau. Die Kistlerarbeiten waren von Marx Schinnagl und mehreren Kistlermeistern aus der Stadt, die Bildhauerarbeiten von {{Entität|Balthasar Ableitner|rolle=Person|id=i5gmh47d}}, {{Entität|Matthias Schütz|rolle=Person|id=zbkorm82}}, {{Entität|Matthias Steinhardt|rolle=Person|id=f4txsa3z}} und {{Entität|Johann Pader|rolle=Person|id=tlj7er60}}. Die Vergoldungen an Decken, Fenstern und Türen führten {{Entität|Nikolaus Prugger|rolle=Vergolder|id=gy1v9wl7}}, Caspar Amort, {{Entität|Johann Zäch|rolle=Vergolder|id=buq2e9ot}}, {{Entität|Dominikus Schöfftlhuber|rolle=Vergolder|id=bosc97y6}} und {{Entität|Franz Gottbewahr|rolle=Vergolder|id=ase440z0}} aus.
+
+Im Grottenzimmer und im Vorzimmer der Josephskapelle wurden von {{Entität|Christoph Langenbuecher|rolle=Person|id=nbserxru}} Tuffsteinbrunnen mit Verzierungen aus Muscheln, Korallen und Blumen aus Blech angebracht.
+
+Andreas und Theresia Römer führten die Scagliolaarbeiten im Grottenzimmer aus und restaurierten die noch aus den Zeiten der Kurfürstinwitwe stammenden Scagliolaarbeiten im Herzkabinett.
+
+Caspar Amort malte noch im Herbst 1666 die Fassade des Neubaues und des Galeriegebäudes zur Schwabingergasse hin al fresco: »Casparn Amort Maller, so den neupau außwendig unnd daran bey 40 lebensgrosse Bilder, 10 Blindtfenster, daß ybrig mit früchten unnd Ziraden alles von Stainfarben gemahlt« ({{Abk|BHStA}} I, HR II, 13/Nr. 378). Er freskierte außerdem ein Gewölbe, wohl das des Vorzimmers zur Josephskapelle (ebd., Nr. 381), außerdem hat er »... in Ihr Churfrl. Drl. Unserer gdisten Frauen Bibliothec an die Mauer die 7 freyen künsten in weibsfiguren, sambt vielen Kündln und Landschafften gemahlt ...« (Nr. 430). Auch dabei handelte es sich wohl um eine Fassadenbemalung zum Residenzgarten hin.
+
+1667 begann man mit der Möblierung der schon fertiggestellten Räume. Die Stoffe für Vorhänge, Betthimmel und Möbelbezüge kamen aus Italien: »vellutto a fondo d'oro«. Die Einrichtung der Zimmer war in den Farben Blau und Gold gehalten. »L'Apartement de Madame l'Electrice ... n'est qu'or et azur ... les meubles y sont magnifiques et les ajustemens si galans, que si je n'avois pas seu qu'elle fût de la Royale maison de Savoye ...« (Patin, S. 85 f.). Die Öfen waren blau, mit vergoldeten Zieraten.
+
+Der Abbruch der Alkovenwand im alten Appartement und der Einbau im neuen im Herbst 1667 gibt das Datum für den Bezug der neuen Räume. Fertiggestellt waren die Privaträume und der Goldene Saal.
+
+'''Auftraggeber:''' {{Entität|Kurfürstin Henriette Adelaide von Bayern|rolle=Auftraggeber|id=fc59eqyk}}, geb. Prinzessin von Savoyen (*1636 †1676)
+
+== I, II, III Repräsentationsräume ==
+
+Zwei ehemalige Vorzimmer und ein Audienzzimmer, im ersten Geschoß des Traktes an der Schwabinger Gasse (heute Residenzstraße), nach den betreffenden Bildprogrammen sog. Heldinnen- (I) und Liebeszimmer (II) und nach den reichen vergoldeten Schnitzereien sog. Goldener Saal (III), Enfilade von drei Räumen, an den Hartschiersaal (heute Raum 103) südlich anschließend.
+
+Die Ausstattung des Ersten Vorzimmers wurde beim Residenzbrand 1674 fast gänzlich zerstört und nicht mehr wiederhergestellt. Das Zweite Vorzimmer und der Goldene Saal sind beim Brand nur leicht beschädigt und im gleichen Jahr noch restauriert worden. Anstelle der beiden Vorzimmer entstanden ab 1810 die sogenannten Staatsratszimmer (Thoma/Kreisel, Räume 114-16). Kriegszerstörung 1944; Wiederaufbau der Staatsratszimmer in veränderter Form (jetzige Silberkammern, Räume 100-02), des Goldenen Saals (Deckenbilder erhalten) an alter Stelle (Raum 71).
+
+'''Zum Bauwerk:''' Die Flucht von drei Räumen entstand beim Umbau 1666 (s. oben). Beendigung der Bauarbeiten und Einbau der schweren geschnitzten und vergoldeten Decken im Goldenen Saal und im Heldinnenzimmer 1667, im Liebeszimmer 1669. Gleichzeitig erhielt auch der Hartschiersaal, der als Vorsaal diente, eine neue Decke.
+
+Erstes Vorzimmer, sogenanntes Heldinnenzimmer (I): Vier Fenster nach W; Zugang vom Hartschiersaal im N her, Türen nach O zu einem kleinen Vorraum und ins Treppenhaus, nach S zum Zweiten Vorzimmer. Beim Umbau 1810 wurde der Raum durch eine Querwand geteilt: Es entstanden das Erste und Zweite Staatsratszimmer (Thoma/Kreisel, Räume 114/15). Beim Wiederaufbau nach dem Krieg wurde die Wand zwischen zweitem und drittem Staatsratszimmer um eine Fensterachse nach S verlegt, so daß anstelle des ehemaligen Ersten Vorzimmers heute die dritte Silberkammer (Raum 102) und die nördlichen zwei Achsen der zweiten Silberkammer (Raum 101) liegen.
+
+Zweites Vorzimmer, sogenanntes Liebeszimmer (II): Vier Fenster nach W zur Schwabinger Gasse; Zugang vom ersten Vorzimmer im N, Türen nach O zu einem großen Nebenraum und nach S zum Goldenen Saal. Beim Umbau 1810 entstand an gleicher Stelle das dritte Staatsratszimmer (Thoma/Kreisel, Raum 116). Beim Wiederaufbau nach dem Krieg wurde der Raum um die nördliche Fensterachse verkürzt und als erste Silberkammer eingerichtet (Raum 100).
+
+Audienzzimmer, sogenannter Goldener Saal (III): Drei Fenster nach W zur Schwabinger Gasse; Zugang vom zweiten Vorzimmer im N, Türen nach O in die Privatgemächer der Kurfürstin (IV-VI), nach S in das Liebeskabinett (VII) und die anschließende Galerie (VIII). Von der Kriegszerstörung 1944 blieben nur die ausgelagerten Deckenbilder verschont; sie wurden beim Wiederaufbau des Raumes 1958 in eine einfache Holzkassettendecke eingesetzt (Raum 71).
+
+[[File:Band03-2_chunk005_p011_img002.jpg|thumb|Goldener Saal, Ansicht nach SO (Vorkriegszustand)]]
+
+'''Autor und Entstehungszeit:'''
+
+I Erstes Vorzimmer: {{Entität|Antonio Zanchi|rolle=Maler|id=l6hrmh0t}} (*1631 Este †1722 Venedig) 1667
+
+Eine zeitgenössische Lobschrift auf Zanchi in Briefform (Galleria di Minerva II, 1697, S. 63–69), auf die Riccoboni (1966, S. 127) aufmerksam machte, nennt als Werk Zanchis die fünf Deckenbilder des Heldinnenzimmers: »In Baviera ... Nella prima Camera
+
+1. Ipsicratea sù bellicoso destriere appresso il marito Mitridate, conduttrice d'eserciti, che servendoli d'impedimento la folta selva delle sue chiome al grave peso dell'elmo, generosamente gli taglia.
+
+2. Artemisia Regina di Caria, alzata la tomba dell'estinto Mausoleo la superba machina del sepolcro, raccordevole à sì cara rimembranza de'suoi affetuosi doveri, beve in tazza d'oro le ceneri.
+
+3. Clelia consegnata per la fede publica a Porsenna Rè de'Toschi, colla generosità del proprio coraggio fuori del campo hostile si spinge ed a vista dell'Esercito passa a nuoto la rapidezza del Tevere.
+
+4. Ersilia, forse pretesa dalla multiplicità de'Rivali, assiste al duello de'prodi campioni Turno, ed Enea.
+
+5. Zenobia Regina de'Palmireni nella Siria, morto il Consorte Odenato, si muove contro Aureliano, da cui non men Vincitrice che vinta viene condotta in trionfo.« (Text wörtlich nach Pallavicino, S. 48f.; den auswärtigen Künstlern wurde offenbar Pallavicinos Bildprogramm als Anweisung gegeben.)
+
+'''Zeichnung'''
+
+Zu I<sub>4</sub> Zum Bild von Zenobia und Odenatus existiert eine Zeichnung Zanchis, Feder laviert, Florenz, Gabinetto dei Disegni e delle Stampe, {{Abk|Inv.}} Nr. 7982 (Riccoboni 1966, S. 120, Abb. 109; s. auch Barry Hannegang, Antonio Zanchi and the ceiling of the Salone of the Palazzo Barbaro Curtis. in: Arte Veneta 37, 1983, S. 201–05).
+
+Die Bildausstattung war im Herbst 1667 vollendet, wie aus einem Audienzbericht vom 20. 9. 1667 hervorgeht: »... am Abend ... hat er bey ... unser gdisten Frauen audienz gehabt, so auch dem ganzen Hofstaat ist angesagt worden und auf dem Saal [Hartschiersaal], wo das neu gemahlen Zimer, zwei Korporalschafft ... « ({{Abk|StAM}}, Ämternachlaß Törring, Karton 23).
+
+Als Autor der Dekorationsmalerei, vor allem der Bilder unter den Fenstern, kommt {{Entität|Felice Orlando|rolle=Maler|id=zbpsstw7}} (†1681) in Frage, ein italienischer Wanderkünstler und Dekorationsmaler, der vom 16. 4. 1667 bis 1. 9. 1669 am Münchner Hof mit 500 {{Abk|fl.}} Jahresbesoldung als Hofmaler der Kurfürstin angestellt war ({{Abk|BHStA}} I, KHZ 116-118; Fürstensachen 645 f.), und ab 1670 bei der Ausmalung des Schlosses von Osnabrück tätig war. Er ist wahrscheinlich identisch mit dem in den Baurechnungen von 1667 (Nr. 408) erwähnten »welschen Maler«, da sich in der fraglichen Zeit kein anderer italienischer Dekorationsmaler am Münchner Hof aufhielt.
+
+II Zweites Vorzimmer: {{Entität|Pietro Liberi|rolle=Maler|id=mc3g2qxs}} (*1614 Padua †1687 Venedig) 1667/69.
+
+Faßmann nennt in seiner Residenzbeschreibung von 1770 Pietro Liberi als Autor der damals noch in situ befindlichen Deckenbilder. Durch die Entdeckung des verschollenen Mittelbildes und der Photographien der verschollenen Nebenbilder kann die Autorschaft Liberis bestätigt werden. Sie zeigen eine auffallende stilistische Abhängigkeit von Paolo Veronese in der Darstellung der weiblichen Figuren (bes. Evadne), von Jacopo Tintoretto in der Komposition der jäh in den Bildraum verkürzt liegenden Figur des Capaneus (II). Dies ist ebenso wie die Farbigkeit mit dem beherrschenden Rosa-Dunkelblau-Kontrast charakteristisch für Liberi. An Details sind die kleinteilig gefältelten Gewandbahnen zu nennen, die Bildung der Gesichtstypen und des Lockenhaars mit den punktuellen Weißhöhungen in den Lichtern. Die Deckenbilder wurden wohl gleichzeitig mit der Fertigstellung der Decke 1669 angebracht.
+
+Pietro Liberi gehörte im dritten Viertel des 17. Jh. in Venedig ebenso wie Zanchi zu den vielbeschäftigten Malern. Er arbeitete in Fresko- und Öltechnik und wurde oft mit größeren Bildzyklen, auch Deckenmalereien, beauftragt, die er offenbar als Dekorationsmalerei auffaßte und flüchtiger als andere Bilder ausführte, oft mit weitgehender Hilfe von Mitarbeitern; dies dürfte auch auf das Münchner Bild zutreffen.
+
+Für die Emblemmalereien unter den Fenstern kommt wie im ersten Vorzimmer Felice Orlando in Frage.
+
+III Audienzimmer, sogenannter Goldener Saal: {{Entität|Johann Heinrich Schönfeld|rolle=Maler|id=gbm0srn1}} (*1609 Biberach an der Riß †1684 Augsburg) 1667; Signatur in III rechts unten JH (lig.) Schönfeldt. Die Deckenbilder sind in der Hofzahlamtsrechnung von 1667 verrechnet: »Herrn Schönfeldt mallern von Augsburg, für 5 gemachte Stuckh, in das Audienz zimer laut Zetl f. 600.- ... Gemelten Schönenfeldt, umb under schidlich gemahlte Stuckh, in unser Gdisten Curfürstin neu gemachte Zimer laut Zetl f. 712.-« ({{Abk|BHStA}} I, KHZ 116, fol 453).
+
+'''Zeichnung'''
+
+Zum Hauptbild III Die Gerechtigkeit des Kaisers Trajan existiert eine Vorzeichnung Schönfelds, Feder in Grau, grau laviert, quadriert, 22,6 × 34,9 cm, Berlin, Staatliche Museen preußischer Kulturbesitz, Kupferstichkabinett, {{Abk|Inv.}} Nr. KdZ 26240 (Rolf Biedermann, Die Zeichnungen des Johann Heinrich Schönfeld, in: Jahrbuch der Staatlichen Kunstsammlungen in Baden-Württemberg 8, 1971, S. 157 f. Abb. 39; Pée, S. 174, Kat. Nr. 109 a; Baumstark, S. 180, Abb. 67).
+
+[[File:Band03-2_chunk005_p012_img001.jpg|thumb|Johann Heinrich Schönfeld, Entwurfszeichnung zu III Trajan, Berlin]]
+
+Autor der Friesbilder und Embleme, die sämtlich verschollen sind, war {{Entität|Caspar Amort|rolle=Maler|id=zsgpxstp}} (*1612 Jachenau †1675 München), der 1667 »... für in das neu gemachte Curfürstl. Audienz Zimer gemachte Arbeith laut Zetl f. 300.-« erhielt ({{Abk|BHStA}} I, KHZ 116, {{Abk|fol.}} 453).
+
+== Befund ==
+
+=== I Erstes Vorzimmer (Ausmalung nicht erhalten) ===
+
+'''Träger der Deckenmalerei:''' Geschnitzte und vergoldete Flachdecke
+
+'''Rahmen:''' Die Bilder waren in die Deckenfelder eingelassen
+
+'''Technik:''' Öl auf Leinwand
+
+'''Maße:''' nicht bekannt
+
+'''Verbleib:''' Drei der Deckenbilder, das vermutliche Mittelbild I (Hypsicratea) und zwei Nebenbilder I<sub>2</sub> und I<sub>3</sub> (Cloelia und Hersilia) wurden beim Residenzbrand 1674 zerstört. Zwei Nebenbilder I<sub>1</sub> und I<sub>4</sub> (Artemisia und Zenobia) wurden gerettet und waren 1770 nach Faßmann (Nr. 556 und 557) als Supraporten im Zweiten Vorzimmer angebracht. Diese beiden Bilder, bei der Einrichtung der Staatsratszimmer vermutlich in die Zentralgemäldegalerie verbracht, sind verschollen.
+
+Die Bilder unter den Fenstern I-F<sub>a–d</sub> fielen wohl auch dem Residenzbrand von 1674 zu Opfer.
+
+=== II Zweites Vorzimmer (II erhalten) ===
+
+'''Träger der Deckenmalerei:''' Geschnitzte und vergoldete Flachdecke
+
+'''Rahmen:''' Die Bilder waren in die Felder der Decke eingelassen
+
+'''Technik:''' Öl auf Leinwand
+
+'''Maße:'''
+{| class="wikitable"
+| II || (nicht in situ) 3,06 × 4,28 m
+|-
+| II<sub>1–4</sub> || (verschollen) Ø 2,20 m
+|}
+
+'''Erhaltungszustand, Verbleib:''' Beim Brand 1674 wurden die Bilder nur leicht beschädigt und von Caspar Amort im gleichen Jahr restauriert. 1770 waren sie nach Faßmann an Ort und Stelle erhalten. Beim Umbau 1810 wurden sie ausgebaut und kamen in die Zentralgemäldegalerie.
+
+Das Mittelbild II (Evadne und Capaneus, BSGS, {{Abk|Inv.}} Nr. 3774) kam als Leihgabe um 1870 in das {{Abk|BNM}} ({{Abk|Inv.}} Nr. R 7367), wo es als Deckenbild in Raum 49 angebracht wurde. 1955 wurde es in den BSGS deponiert. Seine ursprüngliche Herkunft war unbekannt. Das Bild ist relativ gut erhalten, die Leinwand doubliert. Bei nur teilweise erhaltenem Überspann sind Partien der bemalten Leinwand wiederum als Überspann benutzt; hinzu kommen unten rechts und links Anstückungen bis zu 8 cm Breite, bedingt durch die Schwierigkeit, das große Bildformat mit den Abmessungen des Keilrahmens in Einklang zu bringen.
+
+Die vier Nebenbilder II<sub>1–4</sub> sind in den BSGS mit den {{Abk|Inv.}} Nr. 3492, 3493, 10458, 10459 verzeichnet; sie wurden an das {{Abk|BNM}} abgegeben, wo sie die {{Abk|Inv.}} Nr. R 7373, R 7374, R 7375 und R 7376 hatten; sie sind verschollen, aber durch photographische Aufnahmen dokumentiert.
+
+Verloren sind die Bilder unter den Fenstern II-F<sub>a–d</sub>.
+
+[[File:Band03-2_chunk005_p011_img001.jpg|thumb|Wohnung der Kurfürstin Henriette Adelaide, Grundriß nach Plan VI: I Erstes Vorzimmer, sog. Heldinnenzimmer, schematische Übersicht über die Bildthemen, Abfolge nach Pallavicino; II Zweites Vorzimmer, sog. Liebeszimmer, Rekonstruktion der Bildanordnung. Fest liegen Abfolge und Zuordnung der Bilder, nicht ihre Position im einzelnen, mit Ausnahme des Mittelbildes]]
+
+=== III Audienzzimmer (III, III<sub>1–8</sub> erhalten) ===
+
+'''Träger der Deckenmalerei:''' Holzkassettendecke mit wenigen vergoldeten Ornamenten (1958). Ehemals Holzkassettendecke mit überreichen Schnitzereien in den Feldern, auf den Stegen und Kassettenvertiefungen, vergoldet. Breiter geschnitzter Fries mit teilweise vollplastischen Ornamentmotiven, vergoldet.
+
+'''Rahmen:''' Die Bilder sind in die Felder der Decke eingelassen. Die Friesbilder III-Fr<sub>1–8</sub>, III-Fr<sub>a–q</sub> waren in schmalen ornamentierten Rahmen am Fries angebracht.
+
+'''Technik:''' Öl auf Leinwand
+
+'''Maße:''' Raumhöhe 5,40 m
+{| class="wikitable"
+| III || 2,01 × 3,45
+|-
+| III<sub>1</sub>, III<sub>5</sub> || Ø 1,39
+|-
+| III<sub>3</sub>, III<sub>7</sub> || Ø 1,09
+|-
+| III<sub>2, 4, 6, 8</sub> || 1,12 × 0,90
+|}
+
+'''Erhaltungszustand, Restaurierungen und Verbleib:''' Die Decken- und Friesbilder wurden beim Residenzbrand 1674 leicht beschädigt und im gleichen Jahr von Caspar Amort restauriert. Während des letzten Krieges waren sie ausgelagert und blieben erhalten, während die Decke und der Fries 1944 zerstört wurden. Die Bilder sind heute wieder an Ort und Stelle. Vor der Wiederanbringung 1958 wurden sie restauriert und sind in gutem Zustand. Die heutige Anordnung entspricht nicht der von Faßmann überlieferten. Die Friesbilder, auf Vorkriegsaufnahmen vom Raum noch zu erkennen, sind seit dem Krieg verschollen.
+
+Die Bilder unter den Fenstern sind verloren.
+
+[[File:Band03-2_chunk005_p014_img003.jpg|thumb|Wohnung der Kurfürstin Henriette Adelaide: III Audienzzimmer, sog. Goldener Saal. Im Fries und unter den Fenstern Rekonstruktion der Bildanordnung des Zustands von 1667; fest liegt die Abfolge der Bilder, nicht ihre Position im einzelnen]]
+
+== Rekonstruierende Beschreibung und Ikonographie ==
+
+Die Beschreibung der verlorenen oder verschollenen Bilder erfolgt nach dem Programm von Pallavicino (1667 S. 48–60), an das man sich bei der Ausführung bis auf wenige Abweichungen streng hielt, und nach der Residenz-Gemäldebeschreibung von Benedikt Faßmann (1770).
+
+=== I Erstes Vorzimmer, sogenanntes Heldinnenzimmer (Antonio Zanchi; Bildausstattung verloren) ===
+
+Im sogenannten Heldinnenzimmer beschäftigte sich das Bildprogramm mit dem heldenmütigen Verhalten von Frauen; als Vorbilder wurden Angehörige verschiedener Völker ausgewählt. Als ikonographische Vorlage spielte das Buch »Gallerie des femmes fortes« von Pierre Lemoyne, Paris 1647, eine Rolle ({{Abk|Kemp}}, S. 132).
+
+{{Entität|I|rolle=Deckenbild|titel=Hypsicratea|id=j78uh28m}} '''HYPSICRATEA''' (Plutarch, Pompeius 32; Valerius Maximus, IV, ext. 2) Hypsicratea war eine Nebenfrau des Königs Mithridates, die in Männerkleidern ihrem Gemahl in den Krieg folgte und sich die Haare, da sie beim Tragen des Helms hinderlich waren, abschnitt. Inschrift {{Inschrift|FORTIS HYPSI CRATEA BELLO CONJUX|sprache=la}} (Hypsicratea, im Krieg eine starke Gemahlin).
+
+{{Entität|I<sub>1</sub>|rolle=Deckenbild|titel=Artemisia|id=vj7n530r}} '''ARTEMISIA''' (Strabo, Lib. IV; Lemoyne, S. 115 ff.) Artemisia war die Gemahlin des Königs Mausolus von Karien, die ihrem Gemahl ein prächtiges Grabmal errichtete und dessen Asche, mit Wein vermischt, aus einem goldenen Gefäß trank, um ihrem Gemahl in ihrem eigenen Körper ein Grab zu bereiten. Inschrift {{Inschrift|MEMOR EXTINCTI MAUSOLI ARTEMISIA|sprache=la}} (Artemisia, des toten Mausolus eingedenk).
+
+{{Entität|I<sub>2</sub>|rolle=Deckenbild|titel=Cloelia|id=j92i466c}} '''CLOELIA''' (Titus Livius, II, 13, 6; Lemoyne S. 183 ff.) Die römische Jungfrau Cloelia war von dem Etruskerkönig Porsenna zur Geisel genommen worden. Sie floh aus dem feindlichen Lager und entkam vor den Augen des Heeres schwimmend durch den Tiber. Inschrift {{Inschrift|FELIX OBSIDIS CLELIA PER TYBERIM FUGA|sprache=la}} (Die glückliche Flucht der Geisel Cloelia durch den Tiber).
+
+{{Entität|I<sub>3</sub>|rolle=Deckenbild|titel=Hersilia|id=z627nghu}} '''HERSILIA''' »Ersilia, forse pretesa dalla moltiplicità de'rivali, assiste al duello de'prodi competitori Turno, & Enea: {{Inschrift|PRO MICANTIS HERSILIAE FORMA DIMICANTES TURNUS, & AENEAS|sprache=la}}« (Pallavicino, S. 49; Die wegen der Schönheit der zitternden Hersilia kämpfenden Turnus und Aeneas). Bei der Beschreibung dieser Darstellung lag offenbar ein Irrtum vor. Turnus und Aeneas kämpften um Lavinia; Hersilia dagegen war eine der geraubten Sabinerinnen, wurde Gattin des vornehmen Römers Hostilius und gebar ihm zwei Kinder. Beim Kampf der Römer und Sabiner trat sie als Vermittlerin auf (Plutarch, Romulus 14, 18, 19). Nach Pallavicinos Beschreibung ist denkbar, daß der Moment ihres Eintretens für die Römer im Kampf dargestellt war.
+
+{{Entität|I<sub>4</sub>|rolle=Deckenbild|titel=Zenobia|id=h3qysaeg}} '''ZENOBIA''' (Trebellius Pollio, Triginta Tyranni, vita Zenobiae; Lemoyne, S. 152 ff.) Zenobia, nach dem Tod ihres Gemahls Königin von Palmyra in Syrien, wurde von Kaiser Aurelianus besiegt und von ihm 274 n.Chr. im Triumph mitgeführt. Inschrift {{Inschrift|VICTRIX ZENOBIA TRIUMPHANTE AURELIANO|sprache=la}} (Zenobia, Siegerin über den triumphierenden Aurelianus).
+
+Die Darstellung bezog sich wohl auf eine von Lemoyne mitgeteilte Überlieferung, die Pallavicino nicht erwähnt. Zenobia wurde vom Kaiser ehrenvoll behandelt; eine ihrer Töchter wurde später Gattin des Kaisers und »... Zenobie eut la satisfaction de voir son sang sur le Throne des Cesars et son Image adorée à Rome« (Lemoyne, S. 152).
+
+I-F<sub>a–d</sub> '''EMBLEME''' Vier Embleme befanden sich unter den Fenstern.
+
+{{Entität|I-F<sub>a</sub>|rolle=Deckenbild|titel=Foeminei decoris propugnaculum|id=rux4124j}} {{Inschrift|FOEMINEI DECORIS PROPUGNACULUM|sprache=la|typ=Lemma}} (Schutzwehr weiblichen Anstandes) – Pallas Athene mit dem Schild.
+
+{{Entität|I-F<sub>b</sub>|rolle=Deckenbild|titel=Achillis cura ferit, & curat|id=nj7pv2z6}} {{Inschrift|ACHILLIS CURA FERIT, & CURAT|sprache=la|typ=Lemma}} (Achills Sorge schlägt und heilt) – Amazone, die eine Lanze hält.
+
+Die Darstellung bezieht sich auf die wunderbare Lanze Achills, die den Telephus verwundete und deren Metallstaub später die gleiche Wunde heilte.
+
+{{Entität|I-F<sub>c</sub>|rolle=Deckenbild|titel=Muliebris virtutis lapidescat stupore|id=ds68now1}} {{Inschrift|MULIEBRIS VIRTUTIS LAPIDESCAT STUPORE|sprache=la|typ=Lemma}} (Vor Staunen über die weibliche Tugend soll er zu Stein erstarren) – Amazone mit dem Haupt der Medusa und einem zu Stein gewordenen Mann.
+
+{{Entität|I-F<sub>d</sub>|rolle=Deckenbild|titel=Habet quo probet orbem|id=grx7xi06}} {{Inschrift|HABET QUO PROBET ORBEM|sprache=la|typ=Lemma}} (Sie hat, womit sie die Welt erproben mag) – Amazone mit einem gespannten Bogen.
+
+Die Beschreibung der Embleme bei Pallavicino ist nicht eindeutig. Es ist fraglich, ob die Lemmata korrekt wiedergegeben sind. In allen vier Fällen handelte es sich offenbar um eine gerüstete weibliche Gestalt. Schild, Speer, Medusenhaupt und Bogen, die ihnen als Waffen beigegeben waren, bedeuteten die Waffen, mit denen die weibliche Tugend verteidigt wird, eine Thematik, in der das Programm von der heldenhaften Tugend der Frauen in den Deckenbildern fortgeführt wurde (Ripa, s. v. virtù: »Donna in guisa d'un' Amazone«).
+
+=== II Zweites Vorzimmer, sog. Liebeszimmer (Pietro Liberi; Hauptbild II erhalten, II<sub>1–4</sub> verschollen, Photographien) ===
+
+Die Decke wurde durch ein großes querovales Mittelbild beherrscht. Vier Nebenbilder begleiteten es entweder in den Achsen oder in den Diagonalen. Alle fünf Deckenbilder hatten Geschichten von Liebespaaren zum Gegenstand, die in Ovids ›Ars Amatoria‹ aufgeführt sind. Die Liebesthematik, die schon im Heldinnenzimmer angeschlagen ist, wurde damit fortgeführt.
+
+{{Entität|II|rolle=Deckenbild|titel=Evadne und Capaneus|bild=Band03-2_chunk005_p013_img001.jpg|id=hheukgnk}} '''EVADNE UND CAPANEUS''' (BSGS {{Abk|Inv.}} Nr. 3774; nicht in situ) Das Bild, bei Liberi in Venedig als Deckenbild bestellt, zeigt kaum illusionistische Effekte. Eine schlüssige untersichtige Darstellung des Bildraums fehlt, es finden sich nur in den einzelnen Figuren Untersichten und Verkürzungen.
+
+In der Mitte des Vordergrunds liegt ein nackter junger Mann auf einem Scheiterhaufen; eine Figur, die in starker perspektivischer Verkürzung vom Vordergrund in den Bildraum ragt. Vom Scheiterhaufen steigt in gekräuselten Wolken Rauch auf, der sich vor dem weißbewölkten, blauen Himmel zu einer dichten, braungrauen Wolke verdichtet. Von rechts naht in heftiger Bewegung eine reich gekleidete junge Frau und stürzt sich mit ausgebreiteten Armen auf den im Feuer liegenden Mann. Sie trägt ein blaues Kleid, das die rechte Brust freiläßt, und eine rosa Draperie, die in vielen kleinen Bauschen ihre Gestalt umflattert. Links steht ein Feldherr in Rüstung und Helm mit rotweißem Busch, neben ihm ein Mann in rotweißem Turban, der auf die Szene weist. Im Hintergrund sind, grau in grau, Krieger und Volk dargestellt. Rechts von Evadne sieht man vier junge Frauen in Gebärden des Schreckens.
+
+In der Farbgebung dominiert der Kontrast von Dunkelblau und Rosa in den Gewändern der Evadne.
+
+Evadne war die Gemahlin von Capaneus, einem der sieben Fürsten, die gegen Theben zogen. Bei der Erstürmung der Stadt kam er ums Leben und wurde auf einem Scheiterhaufen verbrannt. Aus übergroßer Liebe stürzte sich Evadne in das Feuer und fand dort den Tod (Ovid, Ars Amatoria III, 21–23; Statius Thebais XII, 88 ff.; Hyginus Fabeln 143).
+
+[[File:Band03-2_chunk005_p013_img001.jpg|thumb|II Evadne und Capaneus, BSGS]]
+
+{{Entität|II<sub>1</sub>|rolle=Deckenbild|titel=Acontius und Cydippe|bild=Band03-2_chunk005_p013_img002.jpg|id=dx0cdf98}} '''ACONTIUS UND CYDIPPE''' (Ovid, Ars Amatoria 1, 457 f.; Heroides 20) Das Photo zeigt den Innenraum eines Tempels. In einer Nische im Hintergrund sieht man die Statue der Göttin Diana, davor opfernde Priester. Den Vordergrund nimmt die Gestalt einer vornehm gekleideten jungen Dame ein. Von hinten neigt sich ein Jüngling in einfachem Gewand zu ihr und reicht ihr eine Kugel. Von links beobachten zwei junge Damen die Szene, deren vordere ein Hündchen (Symbol ehelicher Treue) im Arm hält.
+
+Acontius, ein Jüngling von geringem Stand, verliebte sich in die schöne und vornehme Cydippe. Er warf ihr im Tempel der Diana von Delos deshalb einen Apfel mit der Inschrift »Iuro tibi sane per mystica sacra Dianae, Me tibi venturam comitem sponsamque futuram« vor die Füße. Cydippe hob den Apfel auf und las die Inschrift laut; damit hatte sie unabsichtlich im Tempel der Göttin den Schwur getan, Acontius zu heiraten, der durch diese List Hand und Liebe der Cydippe gewann. Bei Pallavicino und Faßmann wird die Geschichte so erzählt, daß Cydippe den Apfel mit der Inschrift {{Inschrift|ME TIBI NUPTURAM (FELIX EAT OMEN) ACONTI|sprache=la}} dem Acontius zuwirft.
+
+[[File:Band03-2_chunk005_p013_img002.jpg|thumb|II<sub>1</sub> Acontius und Cydippe (verschollen)]]
+
+{{Entität|II<sub>2</sub>|rolle=Deckenbild|titel=Hero und Leander|bild=Band03-2_chunk005_p013_img003.jpg|id=f7q427a6}} '''HERO UND LEANDER''' (Ovid, Ars Amatoria 2, 249 ff.; Heroides 19) Am Meeresufer, an dem links hinten ein Schloß mit Turm zu sehen ist, sitzt die entkleidete Hero. Putten lösen ihr die Sandalen, Putten entkleiden sie und weisen nach oben zum Himmel. Hero zeigt ein hingebungsvolles Lächeln. – Als Hero bemerkte, daß ihr Geliebter Leander, der allnächtlich den Hellespont durchschwamm, um zu ihr zu gelangen, ertrunken war, folgte sie ihm in die Fluten nach.
+
+[[File:Band03-2_chunk005_p013_img003.jpg|thumb|II<sub>2</sub> Hero und Leander (verschollen)]]
+
+{{Entität|II<sub>3</sub>|rolle=Deckenbild|titel=Atalante und Hippomenes|bild=Band03-2_chunk005_p013_img004.jpg|id=fnh7641p}} '''ATALANTE UND HIPPOMENES''' (Ovid, Ars Amatoria 2, 186; Heroides 16, 263 ff.) Das Rundbild wird beherrscht von der leichtfüßig voranlaufenden Gestalt des Jünglings Hippomenes, der von Amoretten an den Schultern geschoben bzw. gezogen wird. Hinter ihm, zu seinen Füßen, bückt sich Atalante, um etwas aufzuheben. In den Wolken erscheint die Liebesgöttin Venus auf ihrem von Tauben gezogenen Wagen.
+
+Atalante, die alle ihre Freier im Wettlauf besiegte, erlag der List des Hippomenes, der ihr während des Wettlaufs drei goldene Äpfel, die er von Venus erhalten hatte, vor die Füße warf. Atalante bückte sich nach ihnen und unterlag damit dem Hippomenes, der durch diese List ihre Hand gewann.
+
+[[File:Band03-2_chunk005_p013_img004.jpg|thumb|II<sub>3</sub> Atalante und Hippomenes (verschollen)]]
+
+{{Entität|II<sub>4</sub>|rolle=Deckenbild|titel=Herkules und Omphale|bild=Band03-2_chunk005_p013_img005.jpg|id=n59d5n9q}} '''HERKULES UND OMPHALE''' (Ovid, Ars Amatoria 2, 219 ff.; Heroides 9, 53) Am Ufer eines Flusses lagert die schöne, geschmückte und halb entkleidete Gestalt der jungen Königin Omphale. Von hinten beugt sich Herkules über sie, dem Putti einen Spinnrocken und eine Spindel in die Hand drücken. Rechts im Hintergrund sieht man einen Flußgott.
+
+Herkules wurde zur Strafe für seinen Mord an Eurytos der Omphale, Königin von Lydien, als Knecht verkauft. Er verliebte sich so sehr in die Königin, die ihn wiederliebte, daß er ihr zuliebe Frauenkleider trug und Frauenarbeit verrichtete.
+
+[[File:Band03-2_chunk005_p013_img005.jpg|thumb|II<sub>4</sub> Herkules und Omphale (verschollen)]]
+
+II-F<sub>a–d</sub> '''EMBLEME''' Vier Embleme unter den Fenstern führten die Liebesthematik weiter:
+
+{{Entität|II-F<sub>a</sub>|rolle=Deckenbild|titel=A poco a poco|id=ksqxvbeq}} {{Inschrift|A POCO A POCO|sprache=it|typ=Lemma}} (Nach und nach) – Noch nicht vollendeter Donnerkeil, der von Kyklopen geschmiedet wird. Bild und Lemma wiesen auf das allmähliche Wachsen der Liebe hin.
+
+{{Entität|II-F<sub>b</sub>|rolle=Deckenbild|titel=E tal mi pinse amore|id=mlqmn485}} {{Inschrift|E TAL MI PINSE AMORE|sprache=it|typ=Lemma}} (Und so malte mich die Liebe) – Cupido, der das Porträt einer schönen Frau hält, war Hinweis darauf, daß dem Liebenden die Geliebte immer schön erscheint.
+
+{{Entität|II-F<sub>c</sub>|rolle=Deckenbild|titel=E qui tronca m'avvivo|id=kvazrpop}} {{Inschrift|E QUI TRONCA M'AVVIVO|sprache=it|typ=Lemma}} (Und hier schneidet man und ich belebe mich) – Armband, aus Haar gemacht, daran ein goldenes Schild mit einem abgeschnittenen Zopf. Opfer vermehren die Liebe.
+
+{{Entität|II-F<sub>d</sub>|rolle=Deckenbild|titel=Scritta mia fè ti giuro|id=rfwztvy0}} {{Inschrift|SCRITTA MIA FÈ TI GIURO|sprache=it|typ=Lemma}} (Meine Schrift bedeutet: Ich schwöre dir Treue) – Die Treue wird mit dem eigenen Blut besiegelt.
+
+Faßmann nennt in diesem Raum außerdem drei Supraporten von Pietro Liberi (sämtlich verschollen):
+
+* Tiberius Gracchus und seine Frau Cornelia finden in ihrem Bett ein Schlangenpaar,
+* Zenobia bewaffnet Odenatus,
+* Artemisia trinkt die Asche des Mausolus.
+
+Im folgenden (Goldenen) Saal nennt Faßmann ebenfalls zwei Supraporten von Liberi, die bis zum Zweiten Weltkrieg dort vorhanden waren (jetzt verschollen):
+
+* Portia bringt sich eine Wunde am Fuß bei, um ihrem Gemahl Brutus zu beweisen, daß ihre Verschwiegenheit durch Martern nicht zu brechen sei,
+* Plotina, die Gemahlin des Kaisers Trajan, schneidet ihre langen Haare ab, um ihm in Kriegerrüstung in die Schlacht folgen zu können.
+
+Die Photos der beiden letzten, ebenfalls verschollenen Bilder bestätigen Faßmanns Zuweisung an Pietro Liberi. Nach der Komposition und der perspektivischen Anlage hat es sich bei diesen Bildern nicht um Deckenbilder gehandelt. Thematisch dagegen sind die fünf von Faßmann genannten Bilder der Bildausstattung des Heldinnen- oder, wahrscheinlicher, des Liebeszimmers zuzuordnen; mit dem Programm des Goldenen Saals haben die Bilder von Portia und Plotina nichts zu tun. Es könnte sich bei diesen Bildern, deren Themen von Pallavicino nicht genannt werden (außer Artemisia, s. I<sub>1</sub>), wohl um eine Ausweitung des ursprünglich geplanten Programms in Form von Friesbildern gehandelt haben.
+
+<gallery mode="packed" heights="160" caption="Zwei von fünf Friesbildern aus dem Liebeszimmer (?), spätere Supraporten im Goldenen Saal (verschollen)">
+File:Band03-2_chunk005_p014_img001.jpg|Portia gibt ihrem Gemahl Brutus ein Zeichen ihrer Verschwiegenheit
+File:Band03-2_chunk005_p014_img002.jpg|Plotina schneidet ihre Haare ab, um Trajan in den Kampf zu folgen
+</gallery>
+
+=== III Audienzzimmer sog. Goldener Saal (Deckenbilder von Johann Heinrich Schönfeld erhalten, Friesbilder von Caspar Amort verschollen) ===
+
+Die Decke des Goldenen Saales (1944 zerstört, durch eine einfache moderne Kassettendecke ersetzt) hatte eine Kassettenaufteilung in rechteckigen Feldern; in den Achsen und in den Diagonalen waren in diese Felder runde bzw. ovale Bildfelder mit Rahmen eingeschrieben. Das Hauptbild ist ein Querrechteck mit gekurvten Ecken. Die reiche geschnitzte Ornamentierung der Decke stammte von Balthasar Ableitner. Stege, Rahmen und Felder waren mit floralen, Muschel- und Trophäenmotiven besetzt. Die teilweise fast vollplastischen Zierate des Frieses waren von Matthias Schütz. Sie zeigten zwischen den schweren Kartuschen, die die Friesbilder rahmten, Engel und Genien mit Posaunen, Trophäen oder den Initialen des Kurfürstenpaares (HA und FM), bzw. im Kampf mit Fabelwesen.
+
+Decke und Fries waren vergoldet. »La Camera dell Vdienza, d'ordine composito, compone un Armeria non men colorita, che dorata; hà l'ornamento bellicoso di tanti trofei ...« (Pallavicino, S. 52).
+
+III, {{Entität|III<sub>1–8</sub>|rolle=Deckenbild|titel=Herrscher bei der Audienz|id=eggdv3r5}} '''HERRSCHER BEI DER AUDIENZ''' Die Deckenbilder waren wie auch die Friesbilder in ihrer Thematik eng auf die Bestimmung des Raumes bezogen. In historischen Beispielen wird das positive bzw. negative (III-Fr<sub>1–3</sub>) Verhalten des Fürsten gegenüber den Sorgen und Anliegen seiner Untertanen gezeigt.
+
+Ausgangspunkt beim Entwurf des Programms für den Goldenen Saal war mit größerer Wahrscheinlichkeit das Werk des Jesuiten Andreas Mendo ›Principe perfecto y ministros aiustados, Documentos politicos, y morales en Emblemas‹, verfaßt 1659 in Salamanca, erschienen 1662 in Leon. In Kapitel 61 (Doc. LXI) beschreibt Mendo das Verhalten guter Fürsten in der Begegnung mit ihren Untertanen, in Kapitel 62 (Doc. LXII) die zu fordernde Gerechtigkeit des Fürsten in allen Anliegen der Untertanen. Danach sollen diese stets und ohne Schwierigkeiten Zugang zu ihrem Fürsten haben, er solle ihre Sorgen aufmerksam und geduldig anhören, sich freundlich erweisen, gerecht urteilen. Der Fürst müsse prompt seine Bescheide erteilen, er dürfe die Untertanen nicht vertrösten. Alle diese Forderungen sind Leitgedanken des Programms im Goldenen Saal und werden hier in zahlreichen Beispielen illustriert, die Mendo aufführt: In Doc. LXI: Philipp von Makedonien (III–Fr<sub>1</sub>), Demetrios Poliorketes (III–Fr<sub>2</sub>), Rudolf I. (III–Fr<sub>5</sub>), Ludwig IX. (III–Fr<sub>6</sub>), Trajan (III–Fr<sub>p</sub>) und Titus (III–Fr<sub>q</sub>). In Doc. LXII: Bokchoris (III<sub>4</sub>), Vespasian (III<sub>5</sub>), Alexander Severus (III<sub>6</sub>), die Apollostatue der Lakedämonier (III–Fr<sub>b</sub>) und die Jupiterstatue des Priamus (III–Fr<sub>c</sub>).
+
+Als weitere Quelle bei der Programmgestaltung sind die ›Monita und Exempla Politica‹ des Justus Lipsius zu betrachten (1613), die sich ebenfalls mit dem Verhalten des Fürsten im Umgang mit seinen Untertanen befassen (Lib. II, 7 und 9). Hier nennt Lipsius folgende Beispiele, die sich auch im Goldenen Saal finden: Vespasian (III<sub>5</sub>), Philipp von Makedonien (III–Fr<sub>1</sub>), Demetrios Poliorketes (III–Fr<sub>2</sub>) und Rudolf I. (III–Fr<sub>5</sub>). In Pallavicinos Bildprogramm wurden, von diesen beiden Schriften ausgehend, die Beispiele noch vermehrt und zu einem umfangreichen Zyklus erweitert, ohne daß an dem Grundgedanken und der Aussage Mendos etwas verändert worden wäre.
+
+Die neun Deckenbilder Johann Heinrich Schönfelds sind ohne illusionistische Effekte, ohne Untersichten oder Verkürzungen als reine Quadri riportati konzipiert. In verhältnismäßig kleinen Feldern zeigen sich vielfigurige Szenen in landschaftlichen oder architektonischen Schauplätzen.
+
+{{Entität|III|rolle=Deckenbild|titel=Die Gerechtigkeit des Kaisers Trajan|bild=Band03-2_chunk005_p014_img004.jpg|id=lbyw2dap}} '''DIE GERECHTIGKEIT DES KAISERS TRAJAN''' (Johannes Diaconus von Rom, Vita Gregori magni Lib. II, Cap. V, 44, in: {{Abk|AASS}}, Tom. VII, 12. 3.) Das querformatige Bild zeigt Kaiser Trajan, wie er, eben vom Pferd abgestiegen, die Bittschrift einer knienden Frau entgegennimmt. Ein Page hält sein Pferd; der Kaiser ist von Reitern mit Fahnen und Lanzen umgeben. Im Hintergrund sieht man vor einem Gebirgszug das römische Heer.
+
+Das Bild schildert eine Begebenheit, die Johannes Diaconus in seiner ›Vita Gregori Magni‹ berichtet. Kaiser Trajan, dessen Milde und Gerechtigkeit von antiken Autoren gerühmt wird, sei einst vor einer Schlacht von einer Witwe aufgehalten worden, deren Sohn Unrecht geschehen war.
+
+Er vertröstete sie auf später, worauf sie fragte, was sei, wenn er in der Schlacht sein Leben ließe. Er antwortete, sein Nachfolger werde ihr Gerechtigkeit widerfahren lassen. Die Witwe sagte ihm darauf: Was nützt es Dir, wenn mir ein anderer Gerechtigkeit gewährt. Trajan stieg vom Pferd und half der Frau.
+
+Diese Episode überdachte später Gregor d. Gr. auf dem Trajansforum. Er erkannte den Willen Trajans, für die eigene unsterbliche Seele Gutes zu tun, flehte Gott um Trajans Erlösung an und wurde erhört ({{Abk|AASS}}, 12. 9 [1668], dort bereits theologisch angefochten). Die Darstellung beschränkt sich auf die überlieferte historische Begebenheit; die nachträgliche christlich-moralische Auslegung durch Gregor d. Gr. verlieh ihr vermutlich eine Schlüsselposition innerhalb des Bildprogramms, indem der Güte und der Gerechtigkeit des Fürsten im Hinblick auf seine Heilserwartung ein so hoher Stellenwert zugemessen wird.
+
+[[File:Band03-2_chunk005_p014_img004.jpg|thumb|III Die Gerechtigkeit des Kaisers Trajan]]
+
+{{Entität|III<sub>1</sub>|rolle=Deckenbild|titel=Artaxerxes Mnemon|bild=Band03-2_chunk005_p015_img001.jpg|id=jx4d74dw}} '''ARTAXERXES MNEMON''' (Plutarch, Artaxerxes {{Abk|Cap.}} 4,5) Das Bild zeigt einen von Pferden gezogenen Wagen, auf dem ein Königspaar sitzt. Der König neigt sich zu einem Bittsteller. Das Gespann wird von einem Knappen geführt und von zwei Soldaten begleitet.
+
+Artaxerxes Mnemon (bei Pallavicino fälschlich A. Longimanus) war Neffe des Artaxerxes Longimanus. Er wird von Plutarch als besonders freundlich und leutselig seinen Untergebenen gegenüber geschildert. Er war jederzeit zu sprechen. Am Wagen seiner Gemahlin Stateira duldete er keine Vorhänge, »per concedere à chi che sia la liberta d'accostarsi« (Pallavicino, S. 53).
+
+[[File:Band03-2_chunk005_p015_img001.jpg|thumb|III<sub>1</sub> Artaxerxes Mnemon]]
+
+{{Entität|III<sub>2</sub>|rolle=Deckenbild|titel=König von Babylon|bild=Band03-2_chunk005_p015_img003.jpg|id=rdajdedh}} '''KÖNIG VON BABYLON''' In einem weiten Saal sitzt links der König, der einen Turban mit Krone trägt und ein Zepter in der Hand hält, auf einem Thronsessel neben einer großen Säule. Vor ihm neigt sich ein Bittsteller, der eine Bittschrift überreicht. Das Geschehen wird von mehreren Personen im Hintergrund verfolgt. Pallavicino gibt keinen Hinweis auf die Identität des Königs: »(il Rè) di Babilonia, che ascolta in trono assiso entro una gran sala incrostata di Zaffiri in forma di Cielo regolato co' finti moti delle sfere dall' artifizio di bellissimi ordegni« (S. 54). Der Thronsaal wurde nicht in der geplanten Form ausgeführt.
+
+[[File:Band03-2_chunk005_p015_img003.jpg|thumb|III<sub>2</sub> König von Babylon]]
+
+{{Entität|III<sub>3</sub>|rolle=Deckenbild|titel=König in Indien|bild=Band03-2_chunk005_p015_img002.jpg|id=co2yj3fj}} '''KÖNIG IN INDIEN''' In einem prächtigen Raum, wo man auf einer Estrade, zu der eine Treppe führt, königliche Ruhelager sieht, steht der König im Unterkleid und kämmt sein Haar. Vor ihm kniet ein Bittsteller, im Hintergrund halten Höflinge Krone und Gewänder bereit. Die dargestellte Szene bezieht sich auf eine Bemerkung von Curtius Rufus über das Verhalten der Könige in Indien: »Regia adeuntibus patet, cum capillum pectit atque ornat: tunc responsa legationibus, tunc iura popularibus reddit« (VIII, 9, 32).
+
+[[File:Band03-2_chunk005_p015_img002.jpg|thumb|III<sub>3</sub> König in Indien]]
+
+{{Entität|III<sub>4</sub>|rolle=Deckenbild|titel=König Bokchoris von Ägypten|bild=Band03-2_chunk005_p015_img004.jpg|id=iey2u5jf}} '''KÖNIG BOKCHORIS VON ÄGYPTEN''' Rechts sitzt der König in hellem Gewand, auf dem Haupt einen Turban mit einer Krone. Mit dem Zepter weist er auf einen knienden Bittsteller. Oben links im Bild erscheint ein Drache.
+
+König Bokchoris war ein berühmter König und Gesetzgeber (er regelte z.B. die Schuldgesetze), der bei den Griechen wegen seiner Gerechtigkeit sprichwörtlich war (Diodor Siculus, Lib. I, 94).
+
+[[File:Band03-2_chunk005_p015_img004.jpg|thumb|III<sub>4</sub> König Bokchoris von Ägypten]]
+
+{{Entität|III<sub>5</sub>|rolle=Deckenbild|titel=Kaiser Vespasian|bild=Band03-2_chunk005_p015_img005.jpg|id=pkxcs76y}} '''KAISER VESPASIAN''' Auf dem Sterbebett liegt der Kaiser, im Hintergrund sieht man trauernde Angehörige. Der Kaiser hat sich halb aufgerichtet und hört der Rede eines orientalischen Gesandten zu.
+
+Sueton berichtet über das Ende des Kaisers Vespasian, daß er sich, als er seinen Tod nahen fühlte, auf sein Landgut zurückzog und, obwohl sich sein Zustand rasch verschlimmerte, wie gewohnt seine Regierungsgeschäfte besorgte und sogar Abordnungen im Bett liegend anhörte (Vespasian, {{Abk|Cap.}} 24; s. Erasmus, Apophtegmata VI).
+
+[[File:Band03-2_chunk005_p015_img005.jpg|thumb|III<sub>5</sub> Kaiser Vespasian]]
+
+{{Entität|III<sub>6</sub>|rolle=Deckenbild|titel=Alexander Severus|bild=Band03-2_chunk005_p015_img007.jpg|id=gz7a4wof}} '''ALEXANDER SEVERUS''' In der Bildmitte sitzt der jugendliche Kaiser Severus auf seinem Thron; er blickt zu seiner Mutter auf, die neben ihm steht. Ihm nähern sich Bittsteller. »La madre d'Alessandro, che imbevuto il Figlio di generoso alimento co'l latte, lo avvezza fanciullo à trattenersi nelle publiche udienze« (Pallavicino, S. 54). »A Alexandro Severo aconsejaba frequentemente su madre Mamea, que se hallase presente en los Tribunales« (Mendo, Doc. LXII nach Herodianus, lib. 6, 1).
+
+[[File:Band03-2_chunk005_p015_img007.jpg|thumb|III<sub>6</sub> Alexander Severus]]
+
+{{Entität|III<sub>7</sub>|rolle=Deckenbild|titel=Kaiser von China|bild=Band03-2_chunk005_p015_img006.jpg|id=k244ygre}} '''KAISER VON CHINA''' In der Mitte des Bildes thront ein gekrönter Herrscher. Vor den Stufen des Throns sind eine Glocke und eine Trommel zu sehen, auf die ein Kniender schlägt. Von rechts naht ein Bittsteller; links steht ein Wächter.
+
+»Quel della China che, per isuegliarsi al tuono delle querele, e replicate istanze de'malcontenti, avanti la camera del suo riposo vole una campana, e tamburro, perche, tocco da'sudetti, senza dimora ben tosto vengano alla bramata udienza introdotti« (Pallavicino, S. 53 f.).
+
+[[File:Band03-2_chunk005_p015_img006.jpg|thumb|III<sub>7</sub> Kaiser von China]]
+
+{{Entität|III<sub>8</sub>|rolle=Deckenbild|titel=König von Persien|bild=Band03-2_chunk005_p015_img008.jpg|id=v833by1h}} '''KÖNIG VON PERSIEN''' Das Bild zeigt eine Szene vor einem rechts aufragenden Königspalast. Eine Menge Volks hat sich versammelt und hält Bittschriften und flehend ausgestreckte Arme zum König empor, der mit Turban, Krone und Zepter an einem Fenster des Obergeschosses erscheint. Zwei Männer ziehen an einer langen Kette, die von der Straße bis zum Obergeschoß reicht. »Il rè di Persia, che nodrito frà le delizie, come narra Atteneo raccordevole di non haversi à perdere frà la morbidezza di quelle in pregiudizio de' suoi popoli, ordinata nel gran Pallazzo una gran finestra, da cui nella strada publica pendente casca una grossa catena, alla quale attaccata la moltiplicità di quelli, che si reputano ingiustamente aggravati caschino con tale strepito le ante, onde mosso da tal rumore il Rè corre ad affacciarsi al balcone, e chiamarli« (Pallavicino, S. 53).
+
+Pallavicino bezieht sich auf das Deipnosophiston des Athenaios von Naukratis, in dem diese Geschichte mitgeteilt wird (XII, 4).
+
+[[File:Band03-2_chunk005_p015_img008.jpg|thumb|III<sub>8</sub> König von Persien]]
+
+III-Fr<sub>1–8</sub>, III-Fr<sub>a–q</sub> '''FRIESBILDER''' (Kriegsverlust, keine Abbildungen, Reihenfolge und Beschreibung nach Pallavicino)
+
+III-Fr<sub>1–8</sub> Die acht großen Friesbilder, je drei an der O- und W-Seite und je eines in der Mitte der N- und S-Seite, zeigten historische Szenen, in denen der Zyklus der Deckenbilder fortgeführt wurde.
+
+III-Fr<sub>a–q</sub> waren 16 kleine Emblembilder, von denen an der O- und W-Seite je vier mit den großen Bildern alternierten, an der N- und S-Seite je vier die großen Bilder in der Mitte flankierten.
+
+{{Entität|III-Fr<sub>1</sub>|rolle=Deckenbild|titel=Philipp von Makedonien|id=y0au66rl}} '''PHILIPP VON MAKEDONIEN''' (Plutarch, Demetrios 42) König Philipp, der die Anliegen einer alten Frau nicht anhören wollte, bekam von ihr den Vorwurf zu hören: {{Inschrift|SI NON VIS AUDIRE, NEC REGNES|sprache=la}} (Wenn Du nicht zuhören willst, sollst Du auch nicht herrschen).
+
+{{Entität|III-Fr<sub>2</sub>|rolle=Deckenbild|titel=Demetrios Poliorketes|id=dny8hasn}} '''DEMETRIOS POLIORKETES''' (Plutarch, Demetrios 42) Da nach dem Tod des Königs Kassandros seine Söhne Alexander und Antipater um die Herrschaft in Makedonien kämpften, fiel das Land Demetrios Poliorketes zu, der mit seinem Heer herbeieilte. Demetrios, der überhaupt ungern seine Untertanen anhörte, warf einst ihre Bittschriften ungelesen in den Fluß Axios (heute Wardar). Als das Kriegsglück des Demetrios sich wendete, fielen die Makedonen von ihm ab (Plutarch, Demetrios 45) »... viene abbandonato, e derelitto con improvisa fuga per la scortesìa del tratto incivile: {{Inschrift|IUSTITIAE DESERTOREM DESERUERUNT|sprache=la}}« (Sie verließen den, der die Gerechtigkeit vernachlässigte; Pallavicino, S. 55). »Denn nichts ist so sehr Aufgabe eines Königs wie die Pflege des Rechts« (Plutarch, Demetrios 42).
+
+{{Entität|III-Fr<sub>3</sub>|rolle=Deckenbild|titel=Aristippus und Dionysius|id=juztponr}} '''ARISTIPPUS UND DIONYSIUS''' (Diogenes Laertius II, 79; Erasmus, Apophthegmata III) Der Philosoph Aristippus, der lange Zeit keine Audienz beim Tyrannen Dionysius von Syrakus erlangen konnte, fiel diesem endlich zu Füßen. Auf die Vorwürfe anderer Philosophen wegen dieser Würdelosigkeit antwortete er {{Inschrift|NON EGO SUM IN CULPA, SED DIONYSIUS, HABENS AURES IN PEDIBUS|sprache=la}} (Nicht ich habe Schuld, sondern Dionysius, der seine Ohren in den Füßen hat).
+
+{{Entität|III-Fr<sub>4</sub>|rolle=Deckenbild|titel=Kaiser Konstantin|id=kxccv3ow}} '''KAISER KONSTANTIN''' Konstantin gab seinen Räten den Befehl: {{Inschrift|OMNIBUS IURA POSCENTIBUS, FACILES ADITUS PANDITE|sprache=la}} (Allen, die ihr Recht fordern, öffnet leichten Zugang).
+
+{{Entität|III-Fr<sub>5</sub>|rolle=Deckenbild|titel=Kaiser Rudolf I.|id=oubfohqx}} '''KAISER RUDOLF I.''' »Rodolfo Cesare rivolto à molti cavalieri, che ardirono di rampognarlo per la troppa facilità nell' ascoltar turbe di meschini cenciosi, risponde: {{Inschrift|NON IDEO IMPERATOR SUM, UT ARCULA INCLUDAR|sprache=la}}« (Ich bin nicht deshalb Kaiser, um in ein Kästchen eingeschlossen zu werden; Pallavicino, S. 55).
+
+{{Entität|III-Fr<sub>6</sub>|rolle=Deckenbild|titel=König Ludwig IX. von Frankreich, der Heilige|id=b0q8yizi}} '''KÖNIG LUDWIG IX. VON FRANKREICH. DER HEILIGE''' »Luigi santo Rè della Francia al figlio Filippo insegna la vera massima di ben regnare: {{Inschrift|AUSCULTA QUERELAS PAUPERUM, ET SATAGE, UT VERITATEM INTELLIGAS|sprache=la}}.« (Höre auf die Klagen der Armen, und trachte, daß Du die Wahrheit erfährst; Pallavicino, S. 56).
+
+Ludwig der Heilige hinterließ seinem Sohn und Nachfolger Philipp dem Kühnen kurz vor seinem Tod einen Brief mit Ratschlägen für eine christliche und weise Herrschaft. Der Brief ist in mehreren Versionen überliefert ({{Abk|AASS}}, 25.8). Die Stelle in der Version aus der Vita Ludwigs von seinem Beichtvater Jean de Joinville lautet: »Soutiens la plainte du pauvre jusques à tant que la vérité soit declarée«...
+
+{{Entität|III-Fr<sub>7</sub>|rolle=Deckenbild|titel=Alexander der Große|id=ah1qqxa7}} '''ALEXANDER DER GROSSE''' (Pierio {{Abk|Valeriano}} Bolzani, Lib. XXXIII, s.v. Aures, Aequum Dominium; Erasmus, Apophthegmata III, Nr. 46) Alexander lieh bei Rechtsstreitigkeiten ein Ohr dem Kläger, eines dem Beklagten »... con uguaglianza di bilanciata giustizia: {{Inschrift|AUREM NON MINUS ACCUSATORI, QUAM REO ACCOMMODAT|sprache=la}}« (Er leiht sein Ohr nicht weniger dem Ankläger als dem Beklagten; Pallavicino, S. 56).
+
+{{Entität|III-Fr<sub>8</sub>|rolle=Deckenbild|titel=Cambyses von Persien|id=cchhid52}} '''CAMBYSES VON PERSIEN''' (Valerius Maximus VI, 3, extern 3) König Cambyses ließ seinen ungerechten Richter Sisannis töten und mit seiner Haut den Richterstuhl bespannen, um den Nachfolger, den Richter Oranus, immer daran zu erinnern, daß er Recht zu sprechen habe: {{Inschrift|IUS UNICUIQUE SUUM TRIBUE|sprache=la}} (Gib jedem sein Recht).
+
+III-Fr<sub>a–q</sub> '''EMBLEME''' In den kleineren Bildfeldern im Fries befanden sich Darstellungen mit Emblemen, von denen neun (III-Fr<sub>a–i</sub>) den ›Hieroglyphica‹ des Giovanni Pierio {{Abk|Valeriano}} Bolzani, Lyon 1626, entnommen sind; die sieben anderen (III-Fr<sub>k–q</sub>) zeigten Darstellungen von Herrschern oder Richtern und deren Verhalten den Anliegen der Untergebenen gegenüber: »Li sedici Geroglifici allusivi all' apparato Istorico, animati da' loro motti, spiegano le bone qualità d'un vero Principe nel dar le publiche udienze« (Pallavicino, S. 56).
+
+{{Entität|III-Fr<sub>a</sub>|rolle=Deckenbild|titel=Et regit, et regitur|id=i3kd38iq}} {{Inschrift|ET REGIT, ET REGITUR|sprache=la|typ=Lemma}} (Er regiert und wird regiert) »Una mano che sostenta lo scettro de gli Egizii con l'occhio in cima« (ebd. S. 56): Nach {{Abk|Valeriano}} stellt das Zepter die Herrschaft dar, das Auge kann ein Sinnbild Gottes sein (Lib. XXXIII, s.v. oculus). – Der Herrschende ist der Macht Gottes unterworfen.
+
+{{Entität|III-Fr<sub>b</sub>|rolle=Deckenbild|titel=Sit celer aure manus|id=nqycgdfi}} {{Inschrift|SIT CELER AURE MANUS|sprache=la|typ=Lemma}} (Die Hand sei so schnell wie das Ohr) »L'Appolline de'Lacedemoni con quattro orecchie, e quattro mani« (Pallavicino, S. 56). Nach {{Abk|Valeriano}} hatten die Lakedämonier ein Apollobild mit vier Ohren und vier Händen, die »... nihil aliud significabant, nisi sapientiam, cuius Deus ille symbolum esset. Eam autem et multarum rerum auscultatione, et operibus identidem agendis comparari« (Lib. XXXIII, s.v. aures). – Die Weisheit des Fürsten zeigt sich in Zuhören und Handeln.
+
+{{Entität|III-Fr<sub>c</sub>|rolle=Deckenbild|titel=Plus vident oculi, quam oculus|id=xytdfgjt}} {{Inschrift|PLUS VIDENT OCULI, QUAM OCULUS|sprache=la|typ=Lemma}} (Mehrere Augen sehen mehr als eines) »La statua di Giove riverita da Priamo con trè grand'occhi in testa« (Pallavicino, S. 57). {{Abk|Valeriano}} berichtet von einer Jupiterstatue, zu der Priamus nach der Eroberung Trojas floh und die nach Pausanias drei Augen hatte: ein Sinnbild für ... »eius providentiam, qua coelestia maritima et inferna curat« (Lib. XXXIII, s.v. oculi).
+
+{{Entität|III-Fr<sub>d</sub>|rolle=Deckenbild|titel=Arrigit, ut dirigat|id=r5uzj812}} {{Inschrift|ARRIGIT, UT DIRIGAT|sprache=la|typ=Lemma}} (Er merkt gespannt auf, um zu leiten) Hirsche, die ihrem Leittier folgen, das aufmerksam auf Gefahren lauscht ({{Abk|Valeriano}}, Lib. VII, s.v. cervus). – Die Aufmerksamkeit des Fürsten befähigt ihn zum Regieren.
+
+{{Entität|III-Fr<sub>e</sub>|rolle=Deckenbild|titel=Sic te frequentes audiant capillati|id=mxpx1j2q}} {{Inschrift|SIC TE FREQUENTES AUDIANT CAPILLATI|sprache=la|typ=Lemma}} (So mögen Dich zahlreiche vornehme Jünglinge hören) »Quello, che mostra nell'orecchio un formicaio, aggiuntovi il verso di Marziale« (Pallavicino, S. 57). Dieselbe Stelle findet sich bei {{Abk|Valeriano}} zitiert: »At solis literarum professoribus laetum est, ex Onirocritarum disciplina formicas: in aures obambulantes imaginari: siquidem aiunt puerorum multitudinem hinc significari, quae ad audiendum cumulato numero sit adventura, unde Martialis ... ait: Sic te frequentes audiant cappillati« (Lib. VIII, s.v. formica). Das Sinnbild steht für Auditorum Frequentia, und ist auf die große Zahl der Anwesenden bei der Audienz bezogen.
+
+[[File:Band03-2_chunk005_p016_img001.jpg|thumb|Goldener Saal, NO-Ecke mit III-Fr<sub>d–e</sub> (Vorkriegszustand)]]
+
+{{Entität|III-Fr<sub>f</sub>|rolle=Deckenbild|titel=Ut aliquid sibi animantia significent|id=ctc7zba3}} {{Inschrift|UT ALIQUID SIBI ANIMANTIA SIGNIFICENT|sprache=la|typ=Lemma}} ([Sieh] wie einem die Tiere etwas anzeigen) »L'Egizio di Pierio Valeriano, dedotto da Aristotele con una tavoletta in mano, in cui resta dipinto l'orecchio del Toro« (Pallavicino, S. 57). Nach {{Abk|Valeriano}} wurde durch das Ohr des Stieres ›Audiendi promptitudo‹ symbolisiert (Lib. III, s.v. taurus). – Der Fürst soll seine Untertanen ohne Verzögerung anhören.
+
+{{Entität|III-Fr<sub>g</sub>|rolle=Deckenbild|titel=Per aures, per nares, quem effundit, spiritum recipit|id=g5rqhs5z}} {{Inschrift|PER AURES, PER NARES, QUEM EFFUNDIT, SPIRITUM RECIPIT|sprache=la|typ=Lemma}} (Durch die Ohren, durch die Nase nimmt sie den Atem auf, den er ausströmt) »Uno, à cui sopra il petto veggasi accarezzata rampante una Capra« (Pallavicino, S. 57). »Hominem auditu praepollentem Aegyptii hieroglyphice significare si vellent, Capram ponere soliti sunt, quam per aures perinde atque per nares spiritum et emittere, et vicissim recipere una cum Aegyptius tam Archelaus quam Alcmaeon authores gravissimi prodidere« ({{Abk|Valeriano}}, Lib. X, s.v. capra). Bedeutung: Audiendi promptitudo.
+
+{{Entität|III-Fr<sub>h</sub>|rolle=Deckenbild|titel=Qui habet aures audiendi, audiat|id=jtggvgal}} {{Inschrift|QUI HABET AURES AUDIENDI, AUDIAT|sprache=la|typ=Lemma}} (Wer Ohren hat zu hören, der höre; {{Abk|Mt}} 11,15; 13,9; {{Abk|Apoc}} 2,7) »Un core con le due orecchie dalla natura impresse e formate« (Pallavicino, S. 57). Dieses Bild konnte als einziges bei {{Abk|Valeriano}} nicht nachgewiesen werden. Es scheint eine Nachschöpfung im Stil der ›Hieroglyphica‹ zu sein. Der Sinn ist, daß der Fürst seine Untertanen mit dem Herzen anhören soll.
+
+{{Entität|III-Fr<sub>i</sub>|rolle=Deckenbild|titel=Polleat auditu, qui pollet imperio|id=p3e30b7r}} {{Inschrift|POLLEAT AUDITU, QUI POLLET IMPERIO|sprache=la|typ=Lemma}} (Der, der die Macht hat, soll auch stark sein im Zuhören) »Una mano, che sostenta lo scettro con l'orecchio in Cima« (Pallavicino, S. 58) – Das für die Untertanen offene Ohr des Fürsten gehört zum guten Regiment.
+
+{{Entität|III-Fr<sub>k</sub>|rolle=Deckenbild|titel=Rex sedens in solio dissipat omne malum|id=pns9557t}} {{Inschrift|REX SEDENS IN SOLIO DISSIPAT OMNE MALUM|sprache=la|typ=Lemma}} (Der König auf dem Thron verjagt jedes Übel) »Un principe sopra il soglio« (ebd.). Das Anhören der Untertanen ist Voraussetzung für die Abstellung von Mißständen.
+
+{{Entität|III-Fr<sub>l</sub>|rolle=Deckenbild|titel=Nihil iniucundius, aures illius, qui regnat, non patere|id=ozg36e6u}} {{Inschrift|NIHIL INIUCUNDIUS, AURES ILLIUS, QUI REGNAT, NON PATERE|sprache=la|typ=Lemma}} (Es gibt nichts Unerfreulicheres, als wenn die Ohren dessen, der regiert, nicht offen sind) »Un altro (= principe), che mostri di chiuder l'orecchio à gli astanti« (ebd.). Sein Ohr den Klagen der Untertanen zu verschließen, ist Zeichen der schlechten Herrschaft.
+
+{{Entität|III-Fr<sub>m</sub>|rolle=Deckenbild|titel=Nec de occupatione causari|id=e1qap4y7}} {{Inschrift|NEC DE OCCUPATIONE CAUSARI|sprache=la|typ=Lemma}} (Man soll auch keine Beschäftigung vorschützen) »Un altro (= principe) in mezzo al popolo, che benignamente lo ascolti« (ebd.). Dem Fürsten soll kein Geschäft wichtiger sein als das Anhören seiner Untertanen.
+
+{{Entität|III-Fr<sub>n</sub>|rolle=Deckenbild|titel=Ne visio ipsa praesidis cum pretio|id=yk3pjpg3}} {{Inschrift|NE VISIO IPSA PRAESIDIS CUM PRETIO|sprache=la|typ=Lemma}} (Es soll auch der Anblick des Vorgesetzten nichts kosten) »Un Giudice sedente con molti appresso« (ebd.). Das Zuhören des Richters soll nicht käuflich sein.
+
+{{Entität|III-Fr<sub>o</sub>|rolle=Deckenbild|titel=Cura aures tuas quaerelis omnium|id=dn5pxmbt}} {{Inschrift|CURA AURES TUAS QUAERELIS OMNIUM|sprache=la|typ=Lemma}} (Leihe deine Ohren den Klagen aller) »Marco Tullio (Cicero) in figura di filosofo à suo fratello« (ebd.: Cicero, Brief an Quintus 1,25).
+
+{{Entität|III-Fr<sub>p</sub>|rolle=Deckenbild|titel=Audiuntur statim subditi, dimittuntur statim|id=to68q5hy}} {{Inschrift|AUDIUNTUR STATIM SUBDITI, DIMITTUNTUR STATIM|sprache=la|typ=Lemma}} (Die Untertanen werden sofort gehört und sofort wieder entlassen) – Kaiser Trajan, »che spedisce molti dalla sua udienza« (ebd.). Der Fürst soll die Anliegen der Untertanen sofort hören und sofort entscheiden.
+
+{{Entität|III-Fr<sub>q</sub>|rolle=Deckenbild|titel=Non oportet, quemquam a sermone principis tristem discedere|id=v7lx4k6t}} {{Inschrift|NON OPORTET, QUEMQUAM A SERMONE PRINCIPIS TRISTEM DISCEDERE|sprache=la|typ=Lemma}} (Es ist nicht gut, daß einer von der Audienz beim Fürsten traurig hinweggehe) – Kaiser Titus »nel mezzo à gran folla di gente« (Pallavicino, S. 59; Sueton, Titus, {{Abk|Cap.}} 8; Inschrift nach Erasmus, Apophtegmata VI).
+
+III-F<sub>a–c</sub> '''EMBLEME''' Die Embleme unter den Fenstern führten das Thema der Decke und des Frieses weiter.
+
+{{Entität|III-F<sub>a</sub>|rolle=Deckenbild|titel=Omnibus idem|id=wq9ccoif}} {{Inschrift|OMNIBUS IDEM|sprache=la|typ=Lemma}} (Allen das Gleiche) – Sonne, die das Hohe und Niedrige gleichmäßig erwärmt »Un Sole, che non men riscalda co' raggi l'altera fronte di superbo palagio, di quello illumini la bassa capanna di rustico abitatore« (ebd.). – Vor dem Fürsten soll es keine Standesunterschiede geben, wenn es sich um die Rechtsprechung handelt.
+
+{{Entität|III-F<sub>b</sub>|rolle=Deckenbild|titel=Videt, inde videtur|id=sz6idwtw}} {{Inschrift|VIDET, INDE VIDETUR|sprache=la|typ=Lemma}} (Er sieht, daher wird er gesehen) – »uno specchio« (ebd.). – Der Spiegel ist Hinweis auf die Wechselwirkung zwischen Fürst und Untertan.
+
+{{Entität|III-F<sub>c</sub>|rolle=Deckenbild|titel=Metitur, et aequat|id=wxef48fl}} {{Inschrift|METITUR, ET AEQUAT|sprache=la|typ=Lemma}} (Es mißt uns gleicht an) »un archipenzolo« (ebd.). – Das Richtblei ist Hinweis auf die notwendige Gerechtigkeit des Fürsten.
+
+== Ergänzungen zur Ikonographie ==
+
+Der Goldene Saal war das persönliche Audienzzimmer der Kurfürstin; das des Kurfürsten Ferdinand Maria lag in seinem eigenen Appartement. Erst im 18. Jh. wurde der Goldene Saal auch als mögliches Audienzzimmer des Kurfürsten benutzt. Obwohl die Gemahlin eines Herrschers in ihren Audienzen sowohl auswärtige Gesandte als auch Bittsteller empfangen konnte bzw. diese Empfänge vom Protokoll vorgeschrieben waren, ist doch das Herrscherprogramm im Goldenen Saal, gemessen an der geringen Macht einer fürstlichen Gemahlin in politischer, rechtlicher und finanzieller Hinsicht (ihr standen nur ihre Privateinkünfte und ihr Privatvermögen zur Verfügung – das war im Fall Henriette Adelaides allerdings nicht wenig) einigermaßen anspruchsvoll, denn die Entscheidungsgewalt selbst über geringfügige Dinge lag beim Kurfürsten.
+
+Der Anlaß zu diesem Programm ist in der besonderen persönlichen und politischen Situation Henriette Adelaides in den betreffenden Jahren zu sehen. 1662 war Maximilian von Kurz, der Verfechter der österreichfreundlichen Politik am bayerischen Hof und 1665 Maria Anna von Österreich, die Schwiegermutter der Kurfürstin, gestorben. »Nach dem Tod der Kurfürstinwitwe bemühte sich Adelheid in verstärktem Maße, ihre Animosität gegen den Kaiserhof auch auf Ferdinand Maria zu übertragen« (Bary, S. 275). Ihr leidenschaftlicher Wunsch war die Annäherung an Frankreich und damit an Ludwig XIV. »In den politischen Beziehungen zu Frankreich stand Adelheid in diesen Jahren gleichberechtigt neben dem Kurfürsten und war die treibende Kraft der ›bonne intelligence‹ zwischen den beiden Staaten« (Bary, S. 277).
+
+1666 wurde die Kurfürstin in den Geheimen Rat aufgenommen. Zusammen mit Hermann von Fürstenberg und Caspar von Schmid bildete sie die »sogenannte »Trinität««, die einen Bündnisvertrag mit Frankreich anstrebte« (Bary, S. 278), und deren Werk die strikte Neutralität Bayerns beim Einmarsch Frankreichs in die spanischen (habsburgischen) Niederlande war. Da der Einfluß Henriette Adelaides auf Ferdinand Maria in diesen Jahren groß war, drängten sich Gesandte, Geheimbotschafter in wichtigen Missionen ebenso wie Bittsteller aus dem Volk zu ihren Audienzen.
+
+Aus ihrer neuen politischen Wirksamkeit, ihrer daraus resultierenden Möglichkeit zu selbständigem Handeln und ihrer wachsenden Beliebtheit am Hofe, bei der Geistlichkeit wie bei der Bevölkerung, ist auch der hohe Repräsentationsanspruch zu erklären, der sich im Prunk und im Bildprogramm des Audienzzimmers, des Orts der zeremoniellen Begegnung zwischen dem Fürsten und der Außenwelt ausdrückt. Bemerkenswert ist dabei, daß Henriette Adelaide trotz ihrer neuen politischen Rolle das Programm des Audienzzimmers fast ausschließlich auf den Umgang des Fürsten mit seinem Volk und auf die entsprechenden Herrschertugenden der Großherzigkeit, Gerechtigkeit und Milde beschränkte (zum Gesamtprogramm s. S. 269–74).

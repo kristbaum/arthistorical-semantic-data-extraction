@@ -1,2 +1,10 @@
 ## Band03-2 / München, Residenz, Ehemalige Appartements im sog. Charlottentrakt
 <!-- started: 2026-12-05T11:08:11+01:00 -->
+- CAPTION p017: img002 is the right half of the floor plan but had the caption »Aucupium – Vogelfang, BNM«, which belongs to img003. The plan (img001+img002) is now a gallery at the end of Befund, captioned from the drawing: »Ehem. Appartements im sog. Charlottentrakt, Rekonstruktion der Bildanordnung«. Missing captions restored from the scan: I Aucupium – Vogelfang, BNM; II Venatio – Jagd, BNM; IV Ölbaumkultur, BSV; V Weinbau, BSV. »III Piscatus - Fischfang BNM« / »VI Getreideernte BSV« normalised (dash, comma). Each image now follows its entry.
+- SCAN p018 img003 (IV Ölbaumkultur): BADCROP (cut off the cartouche and top); recropped with recrop.py --replace from region R2 (not uploaded yet).
+- LEFTOVER/SLIP p019: entry VI ended »hochblickende Figur.« and the page-break remnant »kende Gestalt. Dem Bild fehlen … Pendant zu I.« was left after the images; rejoined as printed, »… hochblickende Gestalt. Dem Bild fehlen die Kartusche und die Festons, da es beschnitten ist. Pendant zu I.« The signature »B V-K« was removed.
+- OCR: »Messi« + split paragraph → »Messis (= Ernte)«; »Appartemente«/»Appartement.« → »Appartements«; »erhaltene Gemälde« → »erhaltenen«; »in Format« → »im Format«; »Handwerktätigkeiten« → »Handwerkstätigkeiten«, and the Wening quotation »Abwart- und Einsammlung des« → »Abwart- vnnd Einsamblung deß«, where both OCRs agree; »Neuveste den« → »Neuveste, den«; Literatur »RDR« → »RDK«, entries split one per line.
+- LAYOUT: Maße as two wikitables (formats; per-painting measurements); »Erhaltungszustand, Verbleib und Restaurierungen:« bolded; caps titles of I, II, IV, VI bolded by hand (check_headings caught only III and V).
+- ENTITY: persons marked (Maximilian I., Candid, Brüderl, Reiter as Vergolder, Käppler, Nothhelfer). Automatic titles »…, BNM« trimmed; the Bauwerk span cut to »Zwei Appartements«.
+- INSCRIPTION: none. The Latin cartouche titles (AVCVPIVM, VENATIO, PISCATVS) are visible in the photos but not quoted in the text.
+<!-- done: 2026-12-05T11:10:23+01:00 -->
