@@ -1,0 +1,172 @@
+{{Artikel
+|Band=2
+|Chunk=5
+|Chunkseite=21
+|Originalseitenvon=239
+|Originalseitenbis=245
+|Lemma=Schlehdorf, ehem. Augustinerchorherrenstift, Stiftskirche
+|Meta=
+|Typ=Sakral
+|Ort=Schlehdorf
+|davor=St. Leonhard, Wallfahrtskirche St. Leonhard
+|danach=Schlehdorf, ehem. Augustinerchorherrenstift, Psallierchor
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+Ehem. Augustinerchorherrenstift, jetzt Kloster der Missionsdominikanerinnen, Erzdiözese München und Freising, Verwaltungsgemeinschaft Kochel am See
+
+{{Entität|Ehem. Augustinerchorherrenstiftskirche|rolle=Bauwerk|id=htz5k8q7}}, jetzt Pfarrkirche in bayerischem Staatsbesitz
+
+'''Patrozinium:''' St. Tertulin
+
+'''Zum Bauwerk:''' Der 1727 unter Mitwirkung von {{Entität|Johann Michael Fischer|rolle=Baumeister|id=l1dgi2f1}} begonnene Neubau der Kirche mußte bereits 1732 wegen Geldmangels wieder eingestellt werden. Zweiter Bauabschnitt 1736–40, ab 1757 Wölbung von {{Entität|Chor|rolle=Raum|id=enuxxof8}} und {{Entität|Vierung|rolle=Raum|id=fye7w5a7}} und Beginn der Innenausstattung unter Propst {{Entität|Innozenz Strasser|rolle=Auftraggeber|id=tlfpu5ct}}. 1773–80 Fertigstellung des {{Entität|{{Abk|LHs}}|rolle=Raum|id=h43ub51o}}, der Dekoration (Stukkator: {{Entität|Thassilo Zöpf|rolle=Stuckateur|id=lq81xpuu}} aus Wessobrunn) und der Inneneinrichtung; Weihe am 25. August 1780.
+
+Wandpfeilerkirche mit einer Vorhalle und darüberliegender Empore, 3 Hauptjochen, einem querschiffartig erweiterten Vierungsjoch und einem kaum eingezogenen, gerade geschlossenen {{Abk|AR}}. Pilastergliederung, rund umlaufende Gesimszone, Belichtung durch Rundbogen- und darüberliegende halbrunde Obergadenfenster.
+
+'''Auftraggeber:''' Propst Innozenz Strasser von Schlehdorf (1755–88). Geldgeber für die Fertigstellung der Kirche war der Münchner Wachsbleicher {{Entität|Georg Melchior Honifstingl|rolle=Auftraggeber|id=s0j3g3ys}} (*1707 †1787 in Schlehdorf, Epitaph in der Kirche gegenüber der Kanzel), Bruder des Chorherrn {{Entität|P. Tertulin|rolle=Person|id=w2zi90vn}}.
+
+'''Autor und Entstehungszeit:''' Die Deckenbilder sind sämtlich unsigniert und undatiert. Meidinger schreibt in seiner Historischen Beschreibung . . . von 1787 (S. 372): »Fresko in der Hauptkuppel von Joseph Zitter und Joseph Winter. Die übrigen 4 Kapellen aber sammt den 12 Aposteln von Johann Baader.« Die Angabe Meidingers, die Kuppel sei von Joseph Zitter (= {{Entität|Franz Joseph Zitter|rolle=Maler|id=l4oz860u}}, *1712 Bruchsal †1777 München), wird durch den stilistischen Befund bestätigt (vgl. St. Georgen, {{Abk|LKr.}} Landsberg am Lech, s. {{Abk|CBD}}, Bd 1, S. 212–15). Welcher Anteil Winter an dem Kuppelfresko zuzuschreiben ist, bleibt fraglich, da die Identität des Malers ungeklärt ist. Es kann sich sowohl um {{Entität|Johann Georg Winter|rolle=Person|id=ws7rohrx}}, *1715/20, ∞ 1750 mit {{Entität|Dorothea Hennenfueß|rolle=Person|id=r97hhe83}}, einer Schwägerin {{Entität|Franz Michael Zimmermanns|rolle=Person|id=wpuvqu11}}, †22. 1. 1768 München, St. Peter, von 1751–68 kurfürstlicher hofbefreiter Maler in München, wie um dessen Sohn {{Entität|Joseph Georg Winter|rolle=Person|id=r5er1ggf}}, *30. 5. 1751 München, St. Peter, †26. 9. 1789 München, St. Peter, als auch um {{Entität|Franz Joseph Winter|rolle=Person|id=ydcqqe9s}}, *1690, †11. 1. 1757 München St. Peter, Hofportraitmaler, handelt (alle biographischen Angaben frdl. Mitt. Peter von Bomhard †; Erzbischöfliches Ordinariatsarchiv München). Keiner der Maler ist mit weiteren Deckenbildern bekanntgeworden. Johann Georg Winter, der mit Altargemälden in Erscheinung getreten ist ({{Abk|Thieme-Becker}}, Bd 36, [1947], S. 77 f.), wird bei Lipowsky, Nagler und {{Abk|Thieme-Becker}} für das Schlehdorfer Kuppelfresko mit der Entstehungszeit 1744 aufgeführt. Bei dem Datum muß es sich aber um einen Irrtum handeln, {{Abk|AR}} und Vierung wurden erst ab 1757 eingewölbt (Hartig, S. 234). Nach Hartig entstanden Gewölbedekoration und -malerei ab 1773; dem entspricht der stilistische Befund der Dekoration, die klassizistische Formen aufweist.
+
+Die »4 Kapellen« von Baader bezeichnen die Fresken B, C, D und F, die Baaders unverwechselbaren persönlichen Stil zeigen. Von den 12 Apostelmedaillons sind von seiner Hand jedoch nur die acht C, D, E, F begleitenden 3–10. {{Entität|Johann Baptist Baader|rolle=Maler|id=dczfyl2x}} (*1715 Lechmühlen) starb während der Arbeit am 28. 8. 1780 in Schlehdorf; dort ist er begraben.
+
+Als Maler für das Fresko über der Orgelempore (A) ist der Maler »Pallauf« überliefert (Kalender für Katholische Christen, S. 42; KDB, S. 723). Es handelt sich um den bischöflich Augsburgischen Hofmaler {{Entität|Ignaz Baldauf|rolle=Maler|id=pae66hbz}} (*1715 Inchenhofen †1795 ebenda), der sicherlich die durch den Tod Baaders unterbrochene Ausmalung zu Ende brachte. Dazu gehören auch die vier Apostelmedaillons in den beiden westlichen Jochen 1–2 und 11–12. Anscheinend arbeitete er nach Entwürfen Baaders: die Bildanlage spricht für Baader, die Ausführung zeigt Baldaufs persönlichen Stil. Baldauf signierte 1781 die Fresken der Kirche in Unterwössen ({{Abk|OB}}, {{Abk|LKr.}} Traunstein); da er im übrigen fast ausschließlich im Augsburgischen Raum beschäftigt war, ist anzunehmen, daß er Schlehdorf und Unterwössen unmittelbar nacheinander ausgeführt hat. Die Entstehungszeit der Ausmalung in Schlehdorf ist somit eingegrenzt: der Beginn muß zwischen 1773 und 1777, dem Tod Zitters, liegen, die Vollendung 1780/81. Da Baader sich in der Gloriendarstellung (F) offensichtlich von der Vierungskuppel (E) inspirieren ließ – er entlehnt daraus die für sein übriges Werk ganz atypische spiralenförmige Wolkenbildung –, muß die Vierungskuppel zuerst ausgemalt worden sein. Aber auch zwischen Baaders Chorfresko und den {{Abk|LHs}}-Fresken sind Unterschiede festzustellen; letztere fallen gegenüber dem Chorfresko qualitativ weit ab. F zeigt in Detail und Ausführung noch ein eigenhändiges Werk Baaders, A–D lassen zwar seinen Stil erkennen, sind in der Ausführung jedoch von schemenhafter Starre, steif und unlebendig. Inwieweit dieser qualitative Unterschied durch einen zeitlichen Abstand, den fortschreitenden körperlichen Verfall Baaders (vgl. hierzu eine Briefstelle des Pollinger Paters {{Entität|Gerhoh Steigenberger|rolle=Person|id=wghyjdzt}} über Baader vom 29. 1. 1778, zitiert in {{Abk|CBD}}, Bd 1, S. 459) oder durch Gehilfenarbeit etwa eines einheimischen Malers zu erklären ist, muß offen bleiben.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A–D) quergelagerte Muldengewölbe, die durch Gurte voneinander getrennt sind, Vierungsjoch (E) annähernd runde Flachkuppel, über quergelagertem Muldengewölbe; {{Abk|AR}} (F) flache Ovalkuppel über quergelagertem Muldengewölbe
+
+'''Rahmen:''' vergoldete Stuckprofilrahmen, A–D mit klassizistischen Ornamentbändern, E mit Blattkranz und Mäander, D mit blütenumwundenem Stabkranz dekoriert
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Stich !! Maße
+|-
+| A || 18,20 m || || 3,00 × 6,40
+|-
+| B || 18,20 m || || 3,80 × 6,40
+|-
+| C || 18,20 m || || 3,80 × 6,40
+|-
+| D || 18,20 m || || 3,80 × 6,40
+|-
+| E || 19,30 m || 2,60 || 6,70 × 6,90
+|-
+| F || 17,60 m || 0,90 || 3,80 × 6,40
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Restaurierung 1864/65; 1966 Reinigung der Deckenbilder durch Joseph Hilz und geringfügige Übermalungen. In allen {{Abk|LHs}}-Fresken mehrere größere Längs-Scheitelrisse, z. T. verkittet. In B am Taufbecken und in 12 große Schimmelstellen. Ausblühungen in der linken Bildhälfte von B und C und in 3 und 10. Auffallende Übermalungen in D (Thron mit Kaiser), in F (Gewänder) und in den Apostelbildern 5–9. Am besten erhalten ist das Kuppelfresko E von Zitter und Winter.
+
+[[File:Band02_chunk005_p020_img005.jpg|thumb]]
+
+== Beschreibung ==
+
+=== Tertulin-Szenen ===
+
+Die Anordnung der Fresken folgt der Jocheinteilung. Die Bildfelder nehmen in den undekorierten – nur rosa getünchten – Wölbungsfeldern einen ungewöhnlich kleinen Raum ein.
+
+In den vier Gewölbejochen im {{Abk|LHs}} und im {{Abk|AR}} sind in ovalen Medaillons Szenen aus der Tertulin-Vita dargestellt (A–D, F).
+
+Die Bildschauplätze der Tertulin-Szenen sind sehr einfach angelegt, sie bestehen im wesentlichen aus einer flachen Vordergrundsrampe und charakterisierenden Versatzstücken an den Seiten wie Thron, Torbogen, Statue, Baum. In der Darstellung der Figuren und ihrer Bewegungen wird eine fortschreitende Unsicherheit Baaders deutlich, eine Typisierung auf Kosten der Differenziertheit früherer Fresken. Auffallend ist die Anhäufung von Repertoire-Figuren zur Belebung der Schauplätze, z.B. sind die Engel in F Wiederholungen aus den Fresken in Pähl ({{Abk|CBD}}, Bd 1, S. 448 f.) und Jedelstetten ({{Abk|loc. cit.}}, S. 115), die Christus-Engel-Gruppe in D ist der Martyriumsszene in Issing ({{Abk|loc. cit.}}, S. 110) entlehnt, der Tertulin in Fresko C ist eine Variation des Sebastian in Perchting ({{Abk|loc. cit.}}, S. 339), die Martyrergruppe in D weicht nur geringfügig von der in Issing ({{Abk|loc. cit.}}, S. 110) ab, Kaiser- und Staffagefiguren in D sowie der hl. Tertulin in F sind aus den Pähler Fresken übernommen.
+
+Die Farbigkeit der Fresken wird weitgehend von dem Graubraun der Architekturen beherrscht, daneben bilden das Himmelsblau und das lichte Ocker der Glorien die Hintergrundsfolie für gedämpfte Buntfarben wie Rosa, Karmin, Violett und Gelb. Auf Blau und Grün ist fast ganz verzichtet.
+
+Einansichtige Darstellungen mit nur geringen Verkürzungen; Blickrichtung von A und B gegen W, von C, D und F gegen O.
+
+{{Entität|A|rolle=Deckenbild|titel=Bestattung römischer Martyrer durch Tertulin|bild=Band02_chunk005_p021_img001.jpg|id=ussioovd}} '''BESTATTUNG RÖMISCHER MARTYRER DURCH TERTULIN''' Schauplatz ist eine karge Graslandschaft, die, als ein Relikt panoramenartiger Bildanlagen, nach links der Rahmenkrümmung folgt und sich zu einem von Gräbern unterhöhlten Hügel erhebt. Im Hintergrund die Kulisse der Stadt Rom. Der jugendliche Tertulin, als vornehmer Römer gekleidet, ist dabei, den Leichnam eines Enthaupteten in eine der Grabhöhlen zu schaffen. Am Boden die Köpfe und Körper weiterer Enthaupteter, betrauert von zwei Frauen. In den Wolken Engel mit den Symbolen des Martyriums.
+
+[[File:Band02_chunk005_p021_img001.jpg|thumb|A Bestattung römischer Martyrer durch Tertulin; B Taufe und Priesterweihe Tertulins; 1, 2, 11, 12 Apostel]]
+
+{{Entität|B|rolle=Deckenbild|titel=Taufe und Priesterweihe Tertulins|bild=Band02_chunk005_p021_img001.jpg|id=qv27ezsc}} '''TAUFE UND PRIESTERWEIHE TERTULINS''' Ein weiter, überkuppelter runder Innenraum, von dem eine in die Kuppelschale einschneidende Toröffnung ins Freie führt, soll St. Peter in Rom vorstellen. Papst Stephanus I. auf baldachinbekröntem Thron weiht den vor ihm knienden Tertulin zum Priester. Das Taufbecken, das von einem Meßdiener gerade geschlossen wird, deutet auf die gleichzeitig vollzogene Taufe Tertulins. Engel in Wolken dringen in die Kuppel ein.
+
+{{Entität|C|rolle=Deckenbild|titel=Folterung Tertulins|bild=Band02_chunk005_p021_img002.jpg|id=h0yvsygs}} '''FOLTERUNG TERTULINS''' Vor dem Palast des Präfekten Sapricius hängt Tertulin an einem Foltergerüst. Er wird an einem um die Hände geknüpften Seil von zwei Schergen hochgezogen, während eine an den Füßen befestigte Eisenkugel, unter der ein Feuer geschürt wird, den Martyrer nach unten zerrt. Zwei Folterknechte peitschen mit Geißel und Rute den entblößten Körper; ein heidnischer Priester versucht mit einem Götzenbild Tertulin zur Umkehr vom Christentum zu bewegen, doch dieser blickt zur Geistestaube auf, deren Strahlen ihn treffen.
+
+[[File:Band02_chunk005_p021_img002.jpg|thumb|C Folterung Tertulins; D Enthauptung Tertulins; 3, 4, 9, 10 Apostel]]
+
+{{Entität|D|rolle=Deckenbild|titel=Enthauptung Tertulins|bild=Band02_chunk005_p021_img002.jpg|id=vaj7mi3y}} '''ENTHAUPTUNG TERTULINS''' Durch Triumphbogen-Architektur rechts (Aufschrift {{Inschrift|S.P.Q.R.|sprache=la|typ=Beischrift}}) ist der historische Schauplatz Rom angedeutet, bevölkert von Zuschauern und zahlreichen Soldaten mit Feldzeichen und Faszien. Links der Baldachin-Thron Kaiser Valerians. Im Vordergrund in der Mittelachse kniet Tertulin betend auf einem Stein. Er beachtet weder den Kaiser noch den heidnischen Priester bei der Jupiterstatue, noch den ihn ergreifenden Schergen oder den zum Schlag ausholenden Henker. Seine Gestalt ist aus dem ihn umgebenden Volk isoliert und durch Komposition, Farbe und Gebärde in Beziehung zu Christus gesetzt, der ihm mit dem Kreuz vom Himmel her auf Wolken entgegenschwebt.
+
+{{Entität|F|rolle=Deckenbild|titel=Glorie des hl. Tertulin|bild=Band02_chunk005_p022_img001.jpg|id=untgeo2m}} '''GLORIE DES HL. TERTULIN''' Tertulin kniet auf einer Wolke am östlichen Bildrand, darüber thronen Christus und Gottvater von Engeln umgeben, am westlichen Bildrand die Himmelsglorie mit der Geistestaube. Die Darstellung ist sichtlich von der Himmelskuppel Zitters (E) angeregt, der das System der zentralen Himmelsdarstellung in der Spätzeit der barocken Deckenmalerei nochmals aufgegriffen hat; Baader jedoch reduziert es auf die Bildmöglichkeiten des späten 18. Jh. Die Himmelszone hat keine illusionistische Wirkung mehr.
+
+[[File:Band02_chunk005_p022_img001.jpg|thumb|F Glorie des hl. Tertulin; 6, 7 Apostel]]
+
+{{Entität|E|rolle=Deckenbild|titel=Anbetung des Lammes|bild=Band02_chunk005_p022_img002.jpg|id=dys0265m}} '''ANBETUNG DES LAMMES''' (Apoc 4 und 5) Rundumlaufende Wolkenszenerie mit zentraler Glorie, aus der geometrischen Mitte des Bildes etwas nach W verschoben (Aufnahmestandpunkt am Eingang der Vierung). Relativ starke Untersicht, teilweise beträchtliche Verkürzungen (W-Seite). Die Darstellung steht in der Tradition der barocken Illusions- und Allerheiligenkuppel. Die Wolken ziehen sich in Form einer Spirale zum ideellen Mittelpunkt der Kuppel empor, wo in lichter Glorie, gesäumt von zahlreichen anbetenden Putto-Engeln, das Lamm auf dem Buch mit den sieben Siegeln liegt ({{Abk|Apoc}} 5, 1 u. 6). Die vierundzwanzig Ältesten knien oder sitzen auf der Wolkenspirale. Sie sind meist in Gruppen in rhythmischer Folge so angeordnet, daß im O und W Schwerpunkte der Komposition entstehen, welche in intensiven Farben gehalten sind. Im Gegensatz dazu sind die Ältesten zunächst der Glorie vom Licht nahezu aufgesogen und in die Helligkeit eingebunden. Die vierundzwanzig Ältesten haben ihre Kronen niedergelegt ({{Abk|Apoc}} 4, 10) und halten Harfen und »goldene Schalen voll Räucherwerk« ({{Abk|Apoc}} 5, 8).
+
+Die Figuren der Ältesten erinnern an Figurentypen C. D. Asams, dessen Schüler Zitter u.a. war. Die eigenartige präzis ausgeführte Wolkenspirale hat Zitter in ähnlicher Form in St. Georgen ({{Abk|CBD}}, Bd 1, S. 213, 215) angewendet. Die Wolkenfärbung stuft sich vom Rötlich-Braun und Grau-Braun über verschiedene Weißbrechungen bis zum lichten Ocker in der Glorie ab. Die Farben sind in Licht- und Schattenpartien zeichnerisch klar voneinander geschieden. Als Buntfarben der Gewänder sind Gelb, Orange, Kobaltblau, Karmin, kühles helles Grün und Violett undifferenziert gegeneinandergesetzt.
+
+[[File:Band02_chunk005_p022_img002.jpg|thumb|E Anbetung des Lammes; 5, 8 Apostel]]
+
+{{Entität|1–12|rolle=Deckenbild|titel=Zwölf Apostel|id=zlf6ddm6}} '''ZWÖLF APOSTEL''' In den die Hauptfresken flankierenden Ovalmedaillons sind die Apostel mit ihren Attributen dargestellt. Die vier östlichen, E und F flankierenden, unterscheiden sich von den {{Abk|LHs}}-Medaillons durch vergleichsweise sorgfältige, detailreiche Ausführung. Die Apostel sind in Halb- bis Dreiviertelfigur vor indifferentem Hintergrund wiedergegeben und füllen nahezu die Bildfläche. Die vier westlichen, Baldauf zugeschriebenen Apostelmedaillons sind gekennzeichnet durch überlängte Gewandfiguren mit kleinem Kopf in einem angedeuteten Raum.
+
+{{Entität|1|rolle=Deckenbild|titel=Judas Thaddäus|bild=Band02_chunk005_p023_img005.jpg|id=eg9wkiui}} Judas Thaddäus mit Keule
+
+{{Entität|2|rolle=Deckenbild|titel=Matthias|bild=Band02_chunk005_p023_img001.jpg|id=u7xujvl7}} Matthias mit Beil
+
+{{Entität|3|rolle=Deckenbild|titel=Jakobus Minor|bild=Band02_chunk005_p023_img002.jpg|id=mzgmxl28}} Jakobus Minor mit Walkerstange
+
+{{Entität|4|rolle=Deckenbild|titel=Philippus|bild=Band02_chunk005_p023_img003.jpg|id=r4z99zk3}} Philippus mit Stabkreuz und Steinen
+
+{{Entität|5|rolle=Deckenbild|titel=Andreas|bild=Band02_chunk005_p023_img010.jpg|id=qdipcr4q}} Andreas mit Querbalkenkreuz
+
+{{Entität|6|rolle=Deckenbild|titel=Petrus|bild=Band02_chunk005_p023_img004.jpg|id=ai7n7i18}} Petrus mit Schlüsseln und umgekehrtem Kreuz
+
+{{Entität|7|rolle=Deckenbild|titel=Jakobus Major|bild=Band02_chunk005_p023_img006.jpg|id=my95dlab}} Jakobus Maior mit Pilgerumhang und Gurde als Pilger, gleichzeitig mit Helm und Fahne als Miles christianus, als der Patron der spanischen Kreuzzüge dargestellt, das Buch hält er als allgemeines Apostelattribut
+
+{{Entität|8|rolle=Deckenbild|titel=Johannes Ev|bild=Band02_chunk005_p023_img011.jpg|id=l2dwj1sm}} Johannes mit Giftbecher, dem eine Schlange entweicht
+
+{{Entität|9|rolle=Deckenbild|titel=Bartholomäus|bild=Band02_chunk005_p023_img007.jpg|id=v9oxkyuy}} Bartholomäus mit Messer und Buch
+
+{{Entität|10|rolle=Deckenbild|titel=Simon|bild=Band02_chunk005_p023_img008.jpg|id=pfkffmdg}} Simon mit Säge
+
+{{Entität|11|rolle=Deckenbild|titel=Thomas|bild=Band02_chunk005_p023_img009.jpg|id=ms615pd4}} Thomas mit Lanze und Wundenherz Christi
+
+{{Entität|12|rolle=Deckenbild|titel=Matthäus|bild=Band02_chunk005_p023_img101.jpg|id=gxyy2g2j}} Matthäus mit Hellebarde
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk005_p023_img005.jpg|1 Judas Thaddäus
+File:Band02_chunk005_p023_img001.jpg|2 Matthias
+File:Band02_chunk005_p023_img002.jpg|3 Jakobus Minor
+File:Band02_chunk005_p023_img003.jpg|4 Philippus
+File:Band02_chunk005_p023_img010.jpg|5 Andreas
+File:Band02_chunk005_p023_img004.jpg|6 Petrus
+File:Band02_chunk005_p023_img006.jpg|7 Jakobus Major
+File:Band02_chunk005_p023_img011.jpg|8 Johannes Ev
+File:Band02_chunk005_p023_img007.jpg|9 Bartholomäus
+File:Band02_chunk005_p023_img008.jpg|10 Simon
+File:Band02_chunk005_p023_img009.jpg|11 Thomas
+File:Band02_chunk005_p023_img101.jpg|12 Matthäus
+</gallery>
+
+== Ikonographie ==
+
+=== Tertulin-Szenen ===
+
+Die Vita des hl. Tertulin ist aus den Acta über Papst Stephanus I. überliefert ({{Abk|AASS}} Aug., Tom 1, 2. 8., S. 142 f. und 4. 8., S. 317 f.). Tertulin war Bediensteter des Olympius, durch dessen Bekehrung er mit dem Christentum in Berührung kam. In der Via Latina bestattete er die Leichname von zwölf Klerikern, Gefährten des Papstes Stephanus I., die auf Befehl Kaiser Valerians enthauptet worden waren (Fresko A; in den {{Abk|AASS}} Aug., Tom 1, 1. 8., S. 19 werden ihre Namen mit Bonus, Faustus, Maurus, Primitivus, Calumniosus, Joannes, Exuperius, Cyrillus, Theodorus, Basilius, Castulus, Honoratus aufgeführt). Als Papst Stephanus von Tertulins Glauben hörte, ließ er ihn zu sich kommen, unterrichtete und taufte ihn und spendete ihm die Priesterweihe (Fresko B).
+
+Bei seiner zweiten Ordination wurde er vom Präfekten Markus ergriffen und nach seiner Weigerung, den olympischen Göttern zu opfern, dem Präfekten Sapricius zur Folter übergeben. An einem Foltergerüst wurde er gestreckt und gebrannt (C), und, auf seine abermalige Weigerung hin, zu Kaiser Valerian gebracht. Dieser befahl, ihn in der Via Latina, am zweiten Meilenstein, zu enthaupten (D), wo er von Papst Stephanus im Morgengrauen in der Crypta Arenaria bestattet wurde.
+
+Der Überlieferung nach ruhen die Gebeine des hl. Tertulin seit dem 8. Jh. in Schlehdorf. Bischof Arbeo von Freising, zuvor Abt von Scharnitz-Schlehdorf, hatte die Reliquien dem damaligen Benediktinerkloster als Geschenk des Papstes Hadrian I. abgegeben. Da der hl. Tertulin außerhalb von Schlehdorf wenig verehrt wird, ist der Freskenzyklus in Schlehdorf der einzige bekannte dieses Heiligen (vgl. {{Abk|LCI}}, Bd 8, Sp. 423).
+
+E '''ANBETUNG DES LAMMES''' Die Darstellung der Anbetung des Lammes durch die vierundzwanzig Ältesten ist schon seit dem frühen Christentum in Zusammenhang von himmlischem und irdischem Presbyterium gebracht worden. Im Bereich der barocken Deckenmalerei ist der Darstellungsort in der Regel der {{Abk|AR}} (vgl. Amorbach, {{Abk|UFr}}., Fresko von M. Günther 1745/47; Würzburg, Neumünster, Fresko von J. B. Zimmermann 1732).
+
+== Quellen und Literatur ==
+
+* Meidinger, Franz Sebastian, Historische Beschreibung der kurfürstlichen Haupt- und Regierungsstädte in Niederbayern, Landshut und Straubing . . ., Landshut 1787, S. 372.
+* Lipowsky, Felix Joseph, Baierisches Künstler-Lexikon, München 1810, Bd 2, S. 172, 275 f. und S. 187 f., 280.
+* Heindl, Michael, Die heil. drei Jungfrauen Einbetha, Wolbetha und Vielbetha im ehemaligen Kloster regulirter Chorherren Schlehdorf am Kochelsee, in: Kalender für katholische Christen 21, 1861, S. 41 f.
+* Mayer-Westermayer, Bd 3, S. 598 f.
+* KDB I OB (1), S. 723
+* Nagler, Georg Kaspar, Neues allgemeines Künstlerlexikon, Leipzig 1835–52, 3. unveränderte Auflage, Leipzig [1924], Bd 24, S. 447 f. und Bd 25, S. 301.
+* Geschichtliche Reminiszenzen zum Schlehdorfer Kirchenbau (o. V.), in: Weilheimer Sonntagsblatt 5, 1928, S. 30.
+* Hartig, Michael, Die Oberbayerischen Stifte, München 1936, Bd 1, S. 230–37
+* Thieme-Becker, Bd 36 [1947], S. 77 f. und S. 530.
+* Fuchs, Adolf, Johann Baptist Baader, der Lechhansl, Kaufbeuren 1959, S. 6, 40.
+* Schlehdorf (o. V.), Kirchenführer, Neuburg/Donau (o. J.)
+* Dehio-Gall OB, S. 200 f.
+* Mauthe, Willi, Der Pfaffenwinkel, Weilheim 1964, S. 44.
+* Biron von Curland, Kristin, Ignaz Baldauf, ein schwäbisch-bayerischer Maler des 18. Jh., Diss. München 1975, S. 95–98.

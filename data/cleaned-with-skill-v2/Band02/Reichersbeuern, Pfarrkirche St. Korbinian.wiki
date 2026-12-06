@@ -1,0 +1,118 @@
+{{Artikel
+|Band=2
+|Chunk=5
+|Chunkseite=11
+|Originalseitenvon=219
+|Originalseitenbis=222
+|Lemma=Reichersbeuern, Pfarrkirche St. Korbinian
+|Meta=
+|Typ=Sakral
+|Ort=Reichersbeuern
+|davor=Maria Elend, Wallfahrtskirche Zum Leidenden Erlöser und zur schmerzhaften Muttergottes
+|danach=Reutberg, Klosterkirche Mariä Verkündigung
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=flaee3sk}}, Erzdiözese München und Freising; z. Z. der Ausmalung Filialkirche der Pfarrei Oberwarngau, auf die Kloster Tegernsee das Präsentationsrecht hatte, Hofmark Reichersbeuern (Inhaber Grafen Preysing)
+
+'''Patrozinium:''' St. Korbinian
+
+'''Zum Bauwerk:''' Die spätgotische, 1663 erweiterte Kirche wurde 1748 barockisiert (Datum am Chorbogen). Saal zu vier Jochen, eingezogener {{Entität|{{Abk|AR}}|rolle=Raum|id=ad8ajc2w}} zu zwei Jochen mit dreiseitigem Schluß. Belichtung im {{Entität|{{Abk|LHs}}|rolle=Raum|id=hsi840q8}} von N und S, im {{Abk|AR}} von O und S. Pilastergliederung. Im W Doppelempore (neu)
+
+'''Auftraggeber:''' Die Wappen zu beiden Seiten des {{Abk|AR}}-Freskos D bezeichnen {{Entität|Johann Max IV. Emanuel Graf Preysing|rolle=Auftraggeber|id=p003dy2t}} (*1687 †1764) und seine Gemahlin {{Entität|Maria Theresia Anna Gräfin Fugger-Nordendorf|rolle=Auftraggeber|id=w6h70eij}} als Stifter. Reichersbeuern war 1627 durch Kauf in Preysingschen Besitz gekommen. Die gestiftete Ausgestaltung der Kirche ist auch als Schenkung an das Kloster Tegernsee anzusehen, das mit dem Patronatsrecht auch die Baupflicht hatte. Amtierender Pfarrer von Oberwarngau war Dekan {{Entität|Kaspar Neumüller|rolle=Person|id=r7r3wcob}} (1718–50)
+
+'''Autor und Entstehungszeit:''' Für die Fresken A, B, C im {{Abk|LHs}} findet sich in B auf der untersten Stufe die Signatur {{Inschrift|Jul: Breymeyer / 1748|typ=Signatur|jahr=1748}}. Die Deckenbilder gelten als die frühesten gesicherten des Tölzer Malers {{Entität|Julian Breymeyer|rolle=Maler|id=a5qloyl3}}. Julian Breymeyer stammt aus Andelfingen bei Riedlingen/ Bad.-Württ., und wurde dort als viertes Kind des Zimmermeisters {{Entität|Franz Breymeyer|rolle=Person|id=in5xehja}} am 23. 3. 1716 getauft. Am 26. 11. 1737 erwarb er durch die Heirat mit der Malerswitwe {{Entität|Maria Magdalena Paul|rolle=Person|id=nxt2f7rk}} deren Malerwerkstatt und das Bürgerrecht der Stadt Tölz. (Anton Bauer, Die Heimat des Tölzer Malers Julian Breymeyer, in: Lechisarland 1972, S. 133 f.) Von 1762 an bis zu seinem Tod am 9. 2. 1795 war Breymeyer mit kurzen Unterbrechungen Bürgermeister in Tölz (Georg Westermayer, Chronik der Burg und des Marktes Tölz, Tölz <sup>2</sup>1893, S. 302; Julius Schöttl, Julian Breumayer, ein Tölzer Maler des 18. Jahrhunderts, in: Heimatbote vom Isarwinkel, Heimatgeschichtliche Beilage zum Tölzer Kurier, 10, 1936).
+
+Laut Hoffmann befand sich im Chorfresko D bei der 1924 erfolgten Freilegung die Signatur »{{Inschrift|1749, Jul. Breymizer|typ=Signatur|jahr=1749}}«. Diese Angabe muß auf einer Verwechslung mit der Signatur in B beruhen, denn das Fresko im Chor unterscheidet sich in wesentlichen stilistischen Merkmalen von denen des {{Abk|LHs}} und fügt sich nicht in das Œuvre Breymeyers ein. Es zeigt vielmehr weitreichende Übereinstimmungen mit Fresken {{Entität|Wilhelm Anton Fetts|rolle=Maler|id=rypzjnkh}} (*1735 Tölz †1800 Tölz), am besten vergleichbar mit dem Kuppelbild A in der Allgaukapelle (1772, S. 451–53). Dort zeigt sich eine ähnliche, mehr dekorative denn konsequent illusionistische Raumauffassung mit der Vorliebe, Treppen und Balustraden unmittelbar über dem Bildrand aufragen zu lassen, ebenso wie in der Ausführung von architektonischen Details (Sockel mit Ziervasen, Stuckprofile). Der Figuralstil ist in beiden Fresken eng verwandt, am augenfälligsten in den zeitgenössischen Personen, den Engeln und Putti.
+
+Die im Vergleich zum {{Abk|LHs}} fortschrittlichere Gewölbeform deutet darauf hin, daß der Chor später eingewölbt und ausgestattet wurde als das {{Abk|LHs}}. Den gemalten Ornamentformen nach zu schließen ist das Fresko in Reichersbeuern aber auch früher entstanden als das der Allgaukapelle. Es ist wohl etwa gleichzeitig mit dem Chorfresko von Greiling (1761, S. 185) zu datieren, mit dem es in der Farbgebung, der fast ausschließlichen Verwendung einer Gelb-Rot-Braun-Skala übereinstimmt, und das ebenfalls im Auftrag des Grafen Preysing (†1764) gemalt wurde.
+
+In der Darstellung von Fresko D zeigt sich Fett, wie auch in der Allgaukapelle, vom Chorfresko {{Entität|Matthäus Günthers|rolle=Person|id=o06ptjcj}} in der Mariahilfkirche zu Tölz (1733, S. 27) beeinflußt.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, B, C) Segmentbogentonne mit Gurtenteilung, {{Abk|AR}} (D) Segmentbogentonne
+
+'''Rahmen:''' A, B, C Stuckprofil, D gemalter Stuckprofilrahmen
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,50 m || 2,00 × 2,00
+|-
+| B || 8,50 m || 2,40 × 2,00
+|-
+| C || 8,50 m || 2,00 × 2,00
+|-
+| D || 8,20 m || 6,10 × 4,30
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Das {{Abk|AR}}-Fresko D war übermalt und wurde 1924 unter »mehreren Tünchschichten« von Joseph Albrecht, München, freigelegt (Hoffmann, S. 112). 1963 Restaurierung durch Joseph Keilhacker, 1976/77 durch Norbert Fischer, Egling an der Paar. Bei der letzten Restaurierung wurden Übermalungen in Fresko D abgenommen, das Gewölbe weiß getüncht und die Stichkappen im {{Abk|LHs}} nach alten Fassungen rosa und hellgrün getönt. Die Fresken A, B, C sind in gutem Zustand, in D hat die Farbsubstanz durch Übermalung und Freilegung gelitten.
+
+[[File:Band02_chunk005_p010_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Die Darstellungen A, B und C sind einfache Kompositionen, die kaum Untersicht oder Verkürzungen zeigen. Nur beim architektonischen Schauplatz in B ist der Versuch einer perspektivischen Konstruktion unternommen (Aufnahmestandpunkt jeweils unter der Bildmitte). Räumliche Tiefe deuten in A und C sich überschneidende Bodenschichten an, deren vorderste, charakteristisch für Breymeyer, repoussoirartig dunkel absticht. Blau- und Rot- Werte in verschiedenen Abstufungen bestimmen mit Weiß und Gold die farbliche Gesamtwirkung.
+
+{{Entität|A|rolle=Deckenbild|titel=Bärenwunder des hl. Korbinian|bild=Band02_chunk005_p011_img001.jpg|id=xdhhg209}} '''BÄRENWUNDER DES HL. KORBINIAN''' Auf einem Wiesenplatz mit wenigen Bäumen beobachten Korbinian und seine Begleiter einen Bären, der über das Saumpferd des Heiligen hergefallen ist. Korbinian befiehlt dem Bären, das Gepäck an Stelle des Pferdes zu tragen; ein Gefolgsmann ist dabei, es dem Bären aufzuladen.
+
+[[File:Band02_chunk005_p011_img001.jpg|thumb|A Bärenwunder des hl. Korbinian]]
+
+{{Entität|B|rolle=Deckenbild|titel=Grimoald und Piltrudis vor Korbinian|bild=Band02_chunk005_p011_img002.jpg|id=y0g7kr5f}} '''GRIMOALD UND PILTRUDIS VOR KORBINIAN''' Stufen führen in einen überkuppelten, festlichen Innenraum, wo Korbinian in Bischofskleidung rechts erhöht unter einem Baldachin thront. Zu seinen Füßen knien der Herzog Grimoald von Bayern und seine Gemahlin Piltrudis in reumütiger Haltung; ein Page, der hinter ihnen steht, trägt auf einem Kissen den Herzogshut.
+
+Herzog Grimoald hatte unmittelbar nach dem Tod seines Bruders Theodibald dessen Witwe Piltrudis zur Frau genommen und dadurch den Zorn des Bischofs erregt. Erst als beide in seiner Gegenwart ihren Fehler bereuten, vergab er ihnen mit dem Zeichen des Kreuzes.
+
+[[File:Band02_chunk005_p011_img002.jpg|thumb|B Grimoald und Piltrudis vor Korbinian]]
+
+{{Entität|C|rolle=Deckenbild|titel=Quellwunder in Weihenstephan|bild=Band02_chunk005_p011_img003.jpg|id=cyoyffr5}} '''QUELLWUNDER IN WEIHENSTEPHAN''' Der Heilige mit seinen Begleitern ist in einer einfachen Wiesenlandschaft dargestellt. Korbinian berührt mit seinem Abtsstab den Boden; dort beginnt eine Quelle zu sprudeln. Rechts im Hintergrund sind Bauarbeiter an einem großen Kirchenneubau zu sehen.
+
+Während der Arbeit am Kirchenbau in Weihenstephan mußte das Wasser aus der Ebene geholt werden. Korbinian war voller Mitleid wegen dieser Mühe. Er betete und grub »ein wenig mit dem Stab... in die Erden, sihe, da entspringt ein so reichlicher Brunnen, daß Wasser zu aller Notdurft überflüssig vorhanden, und noch als ein Bächlein den Berg hinab rauschet« ({{Abk|Ribadeneira-Hornig}}, Bd 2, S. 1022).
+
+[[File:Band02_chunk005_p011_img003.jpg|thumb|C Quellwunder in Weihenstephan]]
+
+'''{{Entität|HL.-GEIST-TAUBE|rolle=Deckenbild|titel=Hl.-Geist-Taube|id=m5vpyckb}}''' Auf den hölzernen Deckel ist die Hl.-Geist-Taube im Strahlenkranz gemalt (keine Abb.)
+
+{{Entität|D|rolle=Deckenbild|titel=Die Gemeinde Reichersbeuern begibt sich unter den Schutz der Gottesmutter|bild=Band02_chunk005_p012_img001.jpg|id=z1tzq7ea}} '''DIE GEMEINDE REICHERSBEUERN BEGIBT SICH UNTER DEN SCHUTZ DER GOTTESMUTTER''' Schauplatz ist ein monumentaler, säulenbesetzter Hochaltar über einer großen Treppenanlage, die sich hinter einer geschwungenen Balustrade im Bildvordergrund erhebt. Zu beiden Seiten des Altars sieht man anschließende geschwungene Mauern eines angedeuteten Kirchen-Innenraums, von oben dringen Wolken ein, in deren heller Mitte, von Engeln umgeben, Maria mit dem Kind erscheint. Mariens Haupt ist vom Sternenkranz umgeben und ihr Fuß ruht auf der Mondsichel.
+
+Am Altar wird ein Pontifikalamt zelebriert, wiedergegeben ist der Augenblick der Elevation der Hostie bei der Wandlung. Auf den Altarstufen knien Priester, Diakone und Meßdiener mit den Abtsinsignien. Links hinter der Balustrade sind vornehm gekleidete weltliche Personen kniend dargestellt, die Inhaber der Hofmark, Graf Preysing und seine Gemahlin mit zwei Kindern und Begleitern. Im Bildvordergrund, in illusionistischen Effekten zum Teil den unteren Rahmen übergreifend, sieht man Männer, Frauen und Kinder aus dem Volk mit Rosenkränzen in Händen. Steile Untersicht, gedrängtes Übereinander auf den Stufen und die vertikal aufragende Architektur sind wie auch das Motiv des Rahmen-Übergreifens als illusionistische Bildmittel eingesetzt, doch ist das Konstruktionssystem an keiner Stelle schlüssig.
+
+Die farbliche Gesamtwirkung beruht auf der vorwiegenden Verwendung von Rötlichbraun als Schauplatzfarbe, in die Blau- und Rotwerte eingebettet sind.
+
+[[File:Band02_chunk005_p012_img001.jpg|thumb|D Die Gemeinde Reichersbeuern begibt sich unter den Schutz der Gottesmutter]]
+
+== Ergänzungen zur Ikonographie ==
+
+A-C KORBINIAN-SZENEN Die {{Abk|LHs}}-Fresken zeigen Szenen aus dem Leben des Kirchenpatrons St. Korbinian ({{Abk|Ribadeneira-Hornig}}, 7. 9., Bd 2, S. 1019–24). Der aus Frankreich stammende Bischof unternahm zwei Romreisen, deren zweite ihn über den Hof des Bayernherzogs Grimoald in Freising führte. Dieser hätte ihn gern als Bischof eingesetzt, doch Korbinian bestand auf seiner Reise, auf der dann, am Brenner, das Bärenwunder geschah (Fresko A). Auf der Rückreise von Rom ließ sich Korbinian in Mais bei Meran nieder, wurde aber von Grimoald nach Bayern gerufen. Korbinian betrat dessen Burg nur unter der Bedingung, daß die ungültige Ehe zwischen Grimoald und seiner Schwägerin Piltrudis aufgelöst werde. In Fresko B erbittet das Paar Korbinians Vergebung. Als Sühne kaufte Grimoald das Land in Mais und ließ zu Ehren der hll. Valentin und Zeno eine Kirche bauen, in der Korbinian begraben werden wollte. Bei Freising wählte der Heilige sich den Berg Weihenstephan als Wohnsitz; hier hatte er eines Tages wunderbare Choräle und Düfte aus dem Stefanskirchlein vernommen. Um der Dienerschaft das mühselige Wasserholen zu ersparen, erlangte er durch sein Gebet eine Wasserquelle (Fresko C). Das sog. Korbiniansbrünnlein versiegte, als die Gebeine des Heiligen nach Mais überführt wurden, und sprudelte erst wieder, als diese fünfzig Jahre später nach Freising zurückgebracht wurden.
+
+D '''DIE GEMEINDE REICHERSBEUERN BEGIBT SICH UNTER DEN SCHUTZ DER GOTTESMUTTER''' Hoffmann (S. 112) schlägt für dieses Fresko folgende Deutung vor: Abt Gregor Plaichshirn von Tegernsee zelebriert ein Pontifikalamt. – Von einem solchen historischen Ereignis ist allerdings nichts bekannt. Pfarrer Josef Zimmermann von Reichersbeuern weist hingegen auf ein Pontifikalamt hin, das am 13. 8. 1752 anläßlich der Übertragung der Reliquien des hl. Honorat stattfand, und das Johann Christian Graf von Königsfeld, seit 24. 4. 1746 Bischof des St. Georgs-Ritterordens, zelebrierte. Da der Inhaber der Hofmark, Johann Maximilian IV., Graf von Preysing, seit 1729 (also seit der Gründung des Ordens) Ordenskanzler war, selbst mit seiner Familie im Bild erscheint und um sein Wappen in auffälliger Weise das Ordensband dargestellt ist, ist diese Deutung wahrscheinlich.
+
+Daß ein so kurz zurückliegendes historisches Ereignis Thema eines Deckenbildes an so hervorragender Stelle (Chor) werden konnte, hat seinen Grund wohl darin, daß im historischen Bewußtsein des Auftraggebers durch dieses Ereignis Hofmark und Kirche eine Aufwertung erfahren hatten, auch gegenüber dem mächtigen Tegernsee, das das Präsentationsrecht auf die Pfarrei hatte und dieses auch gelegentlich ohne Rücksicht auf den Hofmarksbesitzer ausübte.
+
+Ferner ist über die Darstellung eines einmaligen Ereignisses hinaus in einer weiteren Bedeutungsschicht auch eine dauernde Situation gemeint: die Gemeinde von Reichersbeuern, ihr voran der Hofmarksinhaber, stellt sich unter den Schutz der Immaculata, die auch Patronin des St. Georgs-Ritterordens ist.
+
+== Quellen und Literatur ==
+
+* Mayer-Westermayer, Bd 3, S. 319–22
+* KDB I OB (1), S. 670.
+
+* Seidl, Oskar, Die Kirchen und Kapellen des Dekanates Tegernsee, Dießen 1913, S. 117–22.
+
+* Hoffmann, Richard, Zwei aufgedeckte und restaurierte barocke Deckenmalereien von Hans Georg Asam und Julius Breymizer, in: Die christliche Kunst 21, 1925, S. 112.
+* Bauer, Anton, Regesten zur Tölzer Kunstgeschichte, in: Altheimatland 5, 1928/29, Nr. 9.
+
+* Eismann, Josef, Kirchenmaler und Bürgermeister von Tölz, in: Tölzer Kurier, 24./25. 8. 1957
+
+* Mathäser, Hans, Pfarrkirche Reichersbeuern, in: Tölzer Kurier, September 1957.
+
+* Dehio-Gall OB, S. 217 f.
+
+* Bauer, Anton, Allgaukapelle und Allgauklause bei Piesenkam, in: Beiträge zur altbayerischen Kirchengeschichte 25, 1967. S. 119–44.

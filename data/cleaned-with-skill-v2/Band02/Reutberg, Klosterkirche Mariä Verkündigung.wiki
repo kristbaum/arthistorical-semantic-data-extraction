@@ -1,0 +1,164 @@
+{{Artikel
+|Band=2
+|Chunk=5
+|Chunkseite=13
+|Originalseitenvon=223
+|Originalseitenbis=228
+|Lemma=Reutberg, Klosterkirche Mariä Verkündigung
+|Meta=
+|Typ=Sakral
+|Ort=Reutberg
+|davor=Reichersbeuern, Pfarrkirche St. Korbinian
+|danach=Sachsenkam, Pfarrkirche St. Andreas
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Klosterkirche der Franziskanerinnen|rolle=Bauwerk|id=t1gxpyx1}}, Gemeinde und Pfarrei Sachsenkam, Erzdiözese München und Freising; z. Z. der Ausmalung Pfarrei Hartpenning, Hofmarksgericht Reichersbeuern und Sachsenkam
+
+'''Patrozinium:''' Mariä Verkündigung
+
+'''Zum Bauwerk:''' Die 1606 von der Hofmarksherrin von Reichersbeuern und Sachsenkam, Gräfin {{Entität|Anna Papafava, geb. von Pienzenau|rolle=Person|id=h40uokr4}}, gestiftete Loreto-Kapelle (mit dem 1618 gestifteten Frauenkloster) wird 1733 nach Abbruch und Wiedererrichtung als {{Entität|{{Abk|AR}}|rolle=Raum|id=d56rh329}} in einen Kirchen- und Klosterneubau einbezogen; Bauleitung hat der Franziskanerbruder {{Entität|Gebhard Westermeier|rolle=Baumeister|id=v5jhrdha}} aus Tölz; Weihe 16. 9. 1735.
+
+{{Entität|Saalbau|rolle=Raum|id=wc9bh7gb}} zu fünf Jochen, von S durch hohe Fenster belichtet, im W {{Entität|Empore|rolle=Raum|id=aawdewow}} über zwei Joche hinaus vorgezogen mit {{Entität|Schwesternchor|rolle=Raum|id=ejw84rdi}}, stark eingezogener {{Abk|AR}} mit geradem Schluß nach den Maßen des »Heiligen Hauses«.
+
+'''Auftraggeber:''' {{Entität|Maria Regina Perchtoldin|rolle=Auftraggeber|id=ighj54wo}} (1737–42) Oberin von Reutberg; möglicherweise schon {{Entität|Maria Anna Dietenhauser|rolle=Auftraggeber|id=ie2652t1}} (1724–37).
+
+Archivalisch ist die Stiftung des Ölgemäldes A aus der ehem. Kapelle belegt: »Der wol ehrwürdige Herr Walthasar Aumiller Vicarius zue Raicherspeyrn hat das ut gemahlne blat den Englischen gruess in der oben Dekhen oder Däfel in den Chor bezahlt« (unter dem Jahr 1688 in der Chronik von Refflin und Strohueber, Archiv des Klosters eingetragen, {{Entität|Balthasar Aumüller|rolle=Auftraggeber|id=njy96mpk}}, von 1684–95 Pfarrvikar von Reichersbeuern).
+
+Die Ausstattung der Kirche von 1735 wurde durch Stiftungen des kurfürstlichen Hofkammerrats {{Entität|Christian Raßveldt|rolle=Person|id=r0qxusax}} aus München (†16. 2. 1746) ermöglicht (Wappen an den Seitenaltären und am Schalldeckel der Kanzel, Grabplatte vor dem Hochaltar); ob seine Stiftungen sich auch auf die Ausmalung der Kirche bezogen, ist nicht belegt.
+
+'''Autor und Entstehungszeit:''' Das Ölgemälde A und die Fresken sind nicht signiert. Die Entstehungszeit von A archivalisch um 1688 belegt, es ist aus der Vorgängerkapelle übernommen. Die differenzierte Ölmalerei läßt die Vermutung zu, die Tafel stamme von einem Künstler des Münchener kurfürstlichen Hofes. Zu dieser Zeit waren tätig, besonders als Altarbild-Maler, {{Entität|Johann Andreas Wolff|rolle=Person|id=pwxj70uk}} (*1652 †1716) und eine Zahl von Schülern des {{Entität|Johann Karl Loth|rolle=Person|id=jwl8nisr}}, deren Bildanlage durch großfigurige Gestalten und ein eher düsteres Hell-Dunkel charakterisiert ist, wie es die Reutberger Tafel zeigt.
+
+Der Autor der Deckenfresken (A<sub>1–8</sub>, B, a–k) ist ebenfalls nicht überliefert. Es ist naheliegend, daß für sie ein Maler des franziskanischen Ordens herangezogen wurde. Die in der gleichzeitig ausgestatteten Franziskanerkirche in Tölz als Maler tätigen Brüder P. {{Entität|Aventin|rolle=Person|id=xmfo1hut}} und P. {{Entität|Simon Maisthuber|rolle=Person|id=ua2gfk39}} (Franziskanerkirche Bad Tölz, {{Abk|KKF}} 762, München 1962, S. 4) sind in Werken zu wenig faßbar. P. Nicephorus Vischer, der Maler der Wandbilder W 1-2 (s. u.), kommt aus stilistischen Gründen als Autor für die Deckenbilder nicht in Frage.
+
+Ornament und Rahmenform der Deckenbilder weisen auf eine Entstehungszeit in den dreißiger Jahren hin.
+
+Der in Kloster Reutberg für das Wandfresko an der W- Wand des Schwesternchores (W<sub>2</sub>) überlieferte Maler ist der Franziskaner P. {{Entität|Nicephorus Vischer|rolle=Maler|id=crounj12}} (*um 1695 Landshut †24. 12. 1764 Dingolfing). Er war 1731/38 und 1744 in Kloster Reutberg als Kaplan und Wallfahrtsseelsorger und zugleich auch als Maler tätig (frdl. Mitt. Schwester M. Petra Dilger, Archiv Kloster Reutberg). Die Initialen {{Inschrift|M. R. P.|typ=Monogramm}} und {{Inschrift|N. V.|typ=Monogramm}} um das gemalte Wappen in W<sub>2</sub> sind als die der Oberin Maria Regina Perchtoldin (1737–42) und des Nicephorus Vischer aufzulösen; das Fresko läßt sich demnach zeitlich auf die Jahre 1737/38 eingrenzen.
+
+Dem Wandfresko W<sub>2</sub> ist stilistisch das Wandfresko am Chorbogen W<sub>1</sub> eng verwandt; es ist wohl gleichfalls von Nicephorus Vischer.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A, A<sub>1–8</sub>, B Stichkappentonne; a–k Stichkappen
+
+'''Rahmen:''' A Stuckprofil; A<sub>1–8</sub>, B, a–k imitierte Stuckprofile bei A<sub>1–8</sub> mit Rocailleformen
+
+'''Technik:''' A Öl auf {{Abk|Lw.}}; polychrom; A<sub>1–8</sub>, B, a–k, W<sub>1–2</sub> Fresko; polychrom, a–k monochrom purpurviolett
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße !! Bemerkung
+|-
+| A || 10,90 m || 2,50 × 1,30 || Höhe von der Empore zur Decke 5,90 m
+|-
+| B || 10,90 m || 3,20 × 3,60 ||
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Die Renovierung von 1881 wurde 1961 durch Alban und Antonie Wolf, München, überarbeitet, wobei nach Freilegung großer Partien der Fresken (besonders der Wandbilder W<sub>1–2</sub>) auch starke Ergänzungen stattfanden: bei allen Fresken zu deckende, gesättigte Ocker- und Blautöne, B stark übermalt; originale Substanz der monochromen Kartuschen am besten erhalten, mit leichten Haarrissen. Das Ölgemälde A ist gut erhalten, etwas nachgedunkelt.
+
+Sechs Tierdarstellungen an der Unterseite der Empore, Pfau, Pelikan, Lamm über den vier Paradiesesflüssen, Fisch mit Brotkorb auf dem Rücken, zwei trinkende Hirsche an einer Quelle, entstammen einer frühchristlichen Symbolsprache, die für die Barockzeit ungewöhnlich ist. Auch im Hinblick auf die rahmende Ornamentik ist anzunehmen, daß die Bilder erst bei der Restaurierung von 1881 entstanden sind (keine Abbildungen).
+
+[[File:Band02_chunk005_p012_img002.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Mariä Verkündigung|bild=Band02_chunk005_p013_img001.jpg|id=lcy39nmv}} '''MARIÄ VERKÜNDIGUNG''' Einansichtiges Mittelfeld der Gewölbedekoration über der Empore des Schwesternchores. Der Betrachterstandort befindet sich auf der Empore etwas östlich der Bildmitte, da die Darstellung leicht untersichtig angelegt ist und sich der Fluchtpunkt außerhalb der Tafel befindet. Die hochrechteckige Tafel, an den Schmalseiten um Kreissegmente erweitert, wird ganz ausgefüllt von den Figuren der Jungfrau und des Verkündigungsengels mit der Lilie, darüber die Hl.-Geist-Taube. Die Figurenanordnung in der Mittelachse des Bildes und den Kompositionslinien der Diagonalen folgend, wird auch durch den Hell-Dunkel-Einsatz hervorgehoben.
+
+Stark schattenhaltige Partien schaffen ein Kontinuum von Gewandfiguren und Raum, aus dem nur das fast grauweiß aufgehellte Inkarnat und einige Gewandteile Mariens heraustreten (in der rechten oberen Bildhälfte wohl Putti). Die Glorie des Hl. Geistes wirkt vergleichsweise blaß, wobei die Farbtrias von Blau, Rot und Gelb mit der Inkarnatfarbe sehr unbunt zurücktritt. Trotz der schon (für den Vorgängerbau) als Deckenbild angelegten Malerei hat die Tafel mit ihrem großfigurigen und eng komponierten Bildausschnitt ohne betonte Himmelssphäre wenig illusionistische Eigenschaften, insbesondere inmitten der Fresken A<sub>1–8</sub>, unter denen das Ölgemälde den dunkelsten Farbwert ausmacht.
+
+[[File:Band02_chunk005_p013_img001.jpg|thumb|A Mariä Verkündigung; A<sub>1–8</sub> Lauretanische Litanei – Anrufungen Mariens als Königin]]
+
+{{Entität|A<sub>1–8</sub>|rolle=Deckenbild|titel=Lauretanische Litanei – Anrufungen Mariens als Königin|bild=Band02_chunk005_p013_img001.jpg|id=qjnufi2s}} '''LAURETANISCHE LITANEI – ANRUFUNGEN MARIENS ALS KÖNIGIN''' In acht Rocaille-Kartuschen, vier größeren und vier kleineren, sind Darstellungen zur Lauretanischen Litanei (Vers 47–54) in zwei Halbkreisen westlich und östlich um die Mitteltafel A angeordnet. Sie zeigen bis auf eine Szene mit terrestrischem Schauplatz (A<sub>1</sub>) an der Bildbasis vielfigurige Gruppen auf Wolken und im Scheitel die Himmelskönigin auf einer Wolkenbank. Der Betrachterstandort liegt auf der Empore, unmittelbar unter jeder Kartusche, die ohne Untersicht, aber mit leichter Verkürzung der Marienfigur angelegt sind. Dabei bewirkt die klare Trennung der jeweils unteren Gruppe von der kleineren Marienfigur deren räumliche Entrückung, veranschaulicht durch das ausgedehnte sehr lichte Himmelsblau gegenüber den mehr gesättigten Farben der Gewandfiguren. Der Kranz der Kartuschen reiht sich so um die Mitteltafel, daß die gesättigten, schweren Farbtöne der Bildbasen mehr an der Peripherie der Wölbung liegen und die lichten Himmelspartien sich zur Mitte hin, kaum unterbrochen durch die weiß-gelbe Rocaille-Rahmung, fast zusammenschließen. Die illusionierte Öffnung der Decke wird nur durch das dunkle Zentrum beeinträchtigt (vgl. A). Die Kartuschen haben als Unterschriften je eine Anrufung der Lauretanischen Litanei. (Die Freskozählung folgt der Verszählung der heute gültigen Litanei.)
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Regina Angelorum|bild=Band02_chunk005_p013_img001.jpg|id=n9tju70r}} '''{{Inschrift|REGINA ANGELORUM|sprache=la|typ=Beischrift}}''' Maria läßt einer Franziskaner-Nonne durch Engel ein Schriftstück überreichen, im Hintergrund das Kloster Reutberg.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Regina Patriarcharum|bild=Band02_chunk005_p013_img001.jpg|id=v8t80inw}} '''{{Inschrift|REGINA PATRIARCHARUM|sprache=la|typ=Beischrift}}''' Unter der Himmelskönigin sind die Patriarchen, darunter Noe (Arche), Moses (Gesetzestafeln) und Abraham (Schwert und Holzstoß), in der Mitte ein Weihrauchfaß.
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Regina Prophetarum|bild=Band02_chunk005_p013_img001.jpg|id=ffxwqijb}} '''{{Inschrift|REGINA PROPHETARUM|sprache=la|typ=Beischrift}}''' Die Himmelskönigin mit Propheten; durch die Harfe ist König David ausgezeichnet.
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Regina Apostolorum|bild=Band02_chunk005_p013_img001.jpg|id=jq6j0twx}} '''{{Inschrift|REGINA APOSTOLORUM|sprache=la|typ=Beischrift}}''' Unter Maria die Apostel, mit Attributen charakterisiert Petrus (Schlüssel), Andreas (Schrägbalkenkreuz) und Philippus (Kreuzstab), links gegenüber Johannes (Kelch mit Schlange) und Paulus (Schwert).
+
+{{Entität|A<sub>5</sub>|rolle=Deckenbild|titel=Regina Martirium|bild=Band02_chunk005_p013_img001.jpg|id=dg1xj0uo}} '''{{Inschrift|REGINA MARTIRIUM|sprache=la|typ=Beischrift}}''' Unter der Jungfrau die Martyrer, von links: Laurentius (Dalmatik und Rost), Veit (Kessel und Palmzweig), eine weibliche, nicht näher zu identifizierende Martyrerin, Sebastian (Pfeile), Georg (Rüstung, Lanze und Drachen).
+
+{{Entität|A<sub>6</sub>|rolle=Deckenbild|titel=Regina Confessorum|bild=Band02_chunk005_p013_img001.jpg|id=et3hxrs4}} '''{{Inschrift|REGINA CONFESSORUM|sprache=la|typ=Beischrift}}''' Unter Maria mit dem Passionskreuz als Bekenner verschiedene Ordensgründer: links Franziskus (braune Kutte, Hand-Stigmata), Bernhard von Clairvaux (weiße Zisterziensertracht, Kreuz, Leidenswerkzeuge). Die Gruppe gegenüber wird angeführt vom hl. Augustinus (Bischofsornat und -insignien, flammendes Herz), anschließend zwei Klosterfrauen, eine davon eine Franziskanerin.
+
+{{Entität|A<sub>7</sub>|rolle=Deckenbild|titel=Regina Virginum|bild=Band02_chunk005_p013_img001.jpg|id=ulosu15l}} '''{{Inschrift|REGINA VIRGINUM|sprache=la|typ=Beischrift}}''' Unter der Himmelskönigin hll. Jungfrauen: Katharina (Krone, Rad, Schwert), Barbara (Krone, Turm, Hostienkelch), rechts eine Gruppe von Franziskanerinnen in der braunen Ordenstracht, angeführt von der hl. Klara von Assisi (OSCI; Monstranz); die Ordensschwester mit dem Kreuz Christi stellt wohl die sel. Elisabeth von Reute (OFM Tertiarin), die große Verehrerin des Leidens Christi dar.
+
+{{Entität|A<sub>8</sub>|rolle=Deckenbild|titel=Regina Sanctorum Omnium|bild=Band02_chunk005_p013_img001.jpg|id=qhzfdbff}} '''{{Inschrift|REGINA SANCTORUM OMNIUM|sprache=la|typ=Beischrift}}''' Oben die Marienkönigin, unten im großen Kreis Heilige, die Alle Heilige repräsentieren. Hervorgehoben im Vordergrund links die Apostel (Petrus und Johannes), gegenüber Bischof Nikolaus (Buch mit drei Kugeln), ein Franziskaner (wohl Franziskus) und ein Benediktiner (wohl Benedikt von Nursia).
+
+{{Entität|B|rolle=Deckenbild|titel=Engelsgloriole|bild=Band02_chunk005_p014_img001.jpg|id=wc9fqsve}} '''ENGELSGLORIOLE''' Vierpaßförmiges Bildfeld mit Hl.-Geist-Öffnung in der Mitte, Betrachterstandort im Kirchenschiff etwas westlich darunter. Leicht untersichtig gegebene Engels- und Puttiszene; zwei Putti im westlichen Teil tragen Zepter und Krone für die Himmelskönigin, im östlichen Bildteil lagern drei große Engel auf Wolken mit Blumen und einem Blumenkranz. Das Fresko ist stark übermalt.
+
+[[File:Band02_chunk005_p014_img001.jpg|thumb|B Engelsgloriole]]
+
+{{Entität|a–k|rolle=Deckenbild|titel=Lauretanische Litanei – Anrufungen Mariens als Mutter|id=tk89fckh}} '''LAURETANISCHE LITANEI – ANRUFUNGEN MARIENS ALS MUTTER''' Die monochromen Kartuschen in den Stichkappen illustrieren, teils in emblematischer Form, die Elogien der Litanei, Vers 13–22. Tafelbildmäßige Kompositionen mit Unterschrift der jeweiligen Anrufung.
+
+{{Entität|a|rolle=Deckenbild|titel=Mater Christi|bild=Band02_chunk005_p014_img002.jpg|id=bkl1jn83}} {{Inschrift|Mater Christi|sprache=la|typ=Beischrift}} Szene der Geburt Christi ({{Abk|Lc}} 2, 7)
+
+{{Entität|b|rolle=Deckenbild|titel=Mater divinae gratiae|bild=Band02_chunk005_p014_img003.jpg|id=wljxzyau}} {{Inschrift|Mater Divinae Gratiae|sprache=la|typ=Beischrift}} Gnadenbrunnen, als Brunnenfigur die Jungfrau und der Jesusknabe; ähnlich wie beim Blut-Christi-Brunnen speisen fünf Wasserstrahlen, von der Brust, den Händen und Füßen des Jesuskindes ausgehend, den Brunnen, woraus zwei Franziskanerinnen schöpfen (vgl. {{Abk|Ps}} 35, 10; {{Abk|Cant}} 4, 12 und 4, 15).
+
+{{Entität|c|rolle=Deckenbild|titel=Mater purissima|bild=Band02_chunk005_p014_img004.jpg|id=gyo4kjxf}} {{Inschrift|Mater Purissima|sprache=la|typ=Beischrift}} Darstellung im Tempel ({{Abk|Lc}} 2, 22). Diese Szene bezieht sich auf das Fest der Darbringung unter dem Namen Purificatio S. Mariae (später Mariae Lichtmeß) und soll hier die Reinheit Mariens veranschaulichen.
+
+{{Entität|d|rolle=Deckenbild|titel=Mater castissima|bild=Band02_chunk005_p014_img005.jpg|id=mowtm1yd}} {{Inschrift|Mater Castissima|sprache=la|typ=Beischrift}} Symbolisch-emblematische Darstellung: die Jungfrau über einem brennenden Dornbusch, dem traditionellen Symbol ihrer Jungfräulichkeit – »rubus incombustus« nach {{Abk|Ex}} 3, 1–4 (vgl. {{Abk|Picinelli}}, s. v. rubus, Liber 9, Nr. 438). Der Spiegel leitet das Spiegelbild Jesu in der Sonne auf Mariens Brust. Der Spiegel ist ebenfalls Symbol der Jungfrau Maria »speculum sine macula«, {{Abk|Sap}} 7, 26 (vgl. {{Abk|Picinelli}}, s. v. speculum, Liber 15, Nr. 201 und 202).
+
+{{Entität|e|rolle=Deckenbild|titel=Mater inviolata|bild=Band02_chunk005_p014_img101.jpg|id=mtzr6rrl}} {{Inschrift|Mater Inviolata|sprache=la|typ=Beischrift}} Maria betet das am Boden gebettete Kind in einem eingefriedeten Garten, dem »hortus conclusus« ({{Abk|Cant}} 4, 12) an. Vor dem Garten die »porta clausa« ({{Abk|Ez}} 44, 1). Im Garten der Namenszug {{Inschrift|MARIA|sprache=la|typ=Beischrift}}.
+
+{{Entität|f|rolle=Deckenbild|titel=Mater intemerata|bild=Band02_chunk005_p014_img008.jpg|id=zfx45mar}} {{Inschrift|Mater Intemerata|sprache=la|typ=Beischrift}} Maria auf Wolken mit ausgebreiteten Armen. Vor ihrer Brust erscheint in einer Strahlenmandorla der Jesusknabe mit dem Kreuz, ähnlich wie bei Darstellungen Mariens in Erwartung.
+
+{{Entität|g|rolle=Deckenbild|titel=Mater amabilis|bild=Band02_chunk005_p014_img011.jpg|id=i6sadzb2}} {{Inschrift|Mater Amabilis|sprache=la|typ=Beischrift}} Aufnahme Mariens in den Himmel; Christus empfängt auf Wolken die gekrönte Muttergottes. Unter dieser himmlischen Szene, im irdischen Bereich, eine Frauengestalt, die mit einer Kette am Schlund eines Drachenkopfes – Sinnbild für Teufel und Hölle – festgebunden ist. Die Darstellung ist antithetisch in zwei Szenen aufgebaut: Die gekrönte Jungfrau mit Christus im Himmel steht gegen den an den Teufel geketteten Menschen auf Erden.
+
+{{Entität|h|rolle=Deckenbild|titel=Mater admirabilis|bild=Band02_chunk005_p014_img012.jpg|id=sgdf6an1}} {{Inschrift|Mater Admirabilis|sprache=la|typ=Beischrift}} Szene der Heimsuchung ({{Abk|Lc}} 1, 39–56)
+
+{{Entität|i|rolle=Deckenbild|titel=Mater Creatoris|bild=Band02_chunk005_p014_img009.jpg|id=tkfxcdsz}} {{Inschrift|Mater Creatoris|sprache=la|typ=Beischrift}} Die Muttergottes mit dem Jesusknaben auf Wolken thronend, ihr rechter Fuß ruht auf dem Kopf eines geflügelten Drachens, eine Anspielung auf Maria als Weib des Protoevangeliums, der Schlangentöterin ({{Abk|Gen}} 3, 15). Gottvater oben im Bild, die Heiliggeisttaube darunter und der Jesusknabe auf dem Schoß Mariens stellen zugleich die Hl. Dreifaltigkeit dar.
+
+{{Entität|k|rolle=Deckenbild|titel=Mater Salvatoris|bild=Band02_chunk005_p014_img010.jpg|id=d6hfd5yo}} {{Inschrift|Mater Salvatoris|sprache=la|typ=Beischrift}} Christus im Himmel mit Kreuz und Reichsapfel, vor ihm kniet die fürbittende Maria als Mittlerin und deutet auf die Weltkugel unten.
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk005_p014_img002.jpg|a Mater Christi
+File:Band02_chunk005_p014_img003.jpg|b Mater divinae gratiae
+File:Band02_chunk005_p014_img004.jpg|c Mater purissima
+File:Band02_chunk005_p014_img005.jpg|d Mater castissima
+File:Band02_chunk005_p014_img101.jpg|e Mater inviolata
+File:Band02_chunk005_p014_img008.jpg|f Mater intemerata
+File:Band02_chunk005_p014_img011.jpg|g Mater amabilis
+File:Band02_chunk005_p014_img012.jpg|h Mater admirabilis
+File:Band02_chunk005_p014_img009.jpg|i Mater Creatoris
+File:Band02_chunk005_p014_img010.jpg|k Mater Salvatoris
+</gallery>
+
+[[File:Band02_chunk005_p014_img006.jpg|thumb]]
+
+[[File:Band02_chunk005_p014_img007.jpg|thumb]]
+
+Die Szenen g und k können sinngemäß nach Karl Stengel, Erklerung der Lauretanischen Letaney, München 1637, gedeutet werden, wonach die Auslegung zur Anrufung »Mater inviolata« (S. 77) der Darstellung g entspricht: »errette uns . . . damit das Loch der Gruben dieser höllischen Sünde seinen Mund nicht ober uns schließ, welcher gleich wie die Höll niemahlen spricht es ist genug«. Die Darstellung Mariens mit Krone in g und neben Christus mit dem Reichsapfel in k wird zur Anrufung »Mater Creatoris« (S. 86) beschrieben: ». . . wie die Königin Mutter ober das Land und Reich des Königs Ihres Sohnes . . .«.
+
+Am umlaufenden Gesims des Chores befindet sich die skulpturale Darstellung (Schnitzerei) der Lauretanischen Anrufungen mit jeweils einem Symbol zwischen zwei Putti, darunter auf einer Kartusche der Text der Litanei, vgl. a–k, die das Symbol in die jeweilige Marienszene einbeziehen.
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Übertragung des Hl. Hauses nach Loreto|bild=Band02_chunk005_p015_img001.jpg|id=mwggw8y6}} '''ÜBERTRAGUNG DES HL. HAUSES NACH LORETO''' Dieses Fresko bezieht sich auf den Bericht des Propstes Teramus von Loreto von 1291 (vgl. {{Abk|LCI}}, Bd 3, Sp. 544). Engel tragen das Hl. Haus über wildbewegtes Meer. Rechts zwei große Segelschiffe. Über dem Loreto-Haus hält ein Engel ein Spruchband mit der Anrufung »{{Inschrift|HAEC DOMUS AUREA|sprache=la|typ=Beischrift}}«. Rechts daneben in den Wolken Maria mit Jesus, der Zepter und Reichsapfel hält, von Putti umgeben. Unter ihrem weit nach rechts ausschwingenden Mantel sucht ein Mann Schutz. Während das Haupt Mariens von zwölf Sternen gekrönt wird, ruht ihr linker Fuß auf der Mondsichel; die Gottesmutter ist als Synthese von Schutzmantelmadonna und Maria Immaculata zu verstehen. Rechts im Bild, neben Maria, musizierende Engel. Die über dem Chorbogen angebrachte und in das Fresko einschneidende Uhr wird von zwei Putti gehalten, wobei der linke ein Stundenglas, der rechte eine welke Rose hält, beides Vanitas-Symbole.
+
+[[File:Band02_chunk005_p015_img001.jpg|thumb|W<sub>1</sub> Übertragung des Hl. Hauses nach Loreto]]
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Die klugen und die törichten Jungfrauen|bild=Band02_chunk005_p015_img002.jpg|id=ezg7x8vi}} '''DIE KLUGEN UND TÖRICHTEN JUNGFRAUEN''' ({{Abk|Mt}} 25, 1–13) Rechts im Bild vor der verschlossenen Pforte die Törichten Jungfrauen, die sich verzweifelt und heftig gestikulierend nach rechts entfernen. Die hohe, unüberwindliche Mauer rechts im Hintergrund und die Säule in der Bildmitte verstärken den Eindruck des Ausgesperrtseins und der Trennung von den Klugen Jungfrauen. Diese ziehen blumenbekränzt mit ihren unübersehbaren brennenden Öllampen auf einem sanft ansteigenden Hügel Christus entgegen. Die ersten drei, in der Bildmitte und Christus am nächsten befindlich, sind Franziskanerinnen. Hier nimmt das Fresko unmittelbar Bezug auf das Kloster: Die Klugen Jungfrauen werden unter anderen durch drei Franziskanerinnen vertreten, die unter dem Schutz Mariens in den Himmel einziehen dürfen. Links neben der auf Wolken thronenden und bekrönten Maria in adorierender Stellung Franziskus und rechts von Maria, mit Krug und Brot, Elisabeth von Thüringen, eine Tertiarin und neben Clara eine der besonders verehrten Ordensheiligen der Franziskanerinnen. Christus, von einer Gloriole umgeben, empfängt die Klugen Jungfrauen mit ausgebreiteten Armen. Er trägt eine Krone und ist mit einem weiten roten Mantel mit Hermelinkragen fürstlich gekleidet. Dahinter Engel mit Blumenkranz und Palmzweigen. Der erste von ihnen trägt den zu einer Schleppe auslaufenden Mantel Christi.
+
+Unterhalb der Säulenbasis ein von zwei Putti in Form einer dreiteiligen Kartusche gehaltenes Wappen. Es zeigt links das Franziskanerwappen, rechts eine zweitürmige Marienkirche und im kleineren Feld darunter einen orientalisch gekleideten Mann mit Krone.
+
+[[File:Band02_chunk005_p015_img002.jpg|thumb|W<sub>2</sub> Die klugen und die törichten Jungfrauen]]
+
+An der Emporenbrüstung zeigen zwölf Tafeln (Öl auf Holz) einen marianischen Festbildzyklus. Vor einem großen Stern erscheint Maria, das jeweils entsprechende Fest symbolisierend, links und rechts oben die dazugehörigen Tierkreiszeichen, unten zwei hll. Marienverehrer. Die Inschrift darüber bezieht sich auf das Fest, darunter stehen die Namen der hll. Marienverehrer (Dilger, S. 12).
+
+== Quellen und Literatur ==
+
+* Refflin, Eleutherius, Archivium oder Jahrs=Merckhung aller Denckhwürdigen sachen, so sich auff den Reittberg- ... zuegetragen, 1700/03 (Hs. in Kloster Reutberg).
+* Mayer-Westermayer, Bd 3, S. 323–26
+
+* KDB OB I (1), S. 672
+
+* Seidl, Oskar, Die Kirchen und Kapellen des Dekanates Tegernsee, Dießen 1913, S. 91–94.
+
+* Bavaria Franciscana Antiqua, Bd 4, München 1958, S. 443–64.
+
+* Dilger, M. Petra, M. Angela Mayer, Josef Zimmermann, Kloster Reutberg (= KKF, Nr. 116), München <sup>6</sup>1977.

@@ -1,0 +1,74 @@
+{{Artikel
+|Band=2
+|Chunk=6
+|Chunkseite=4
+|Originalseitenvon=255
+|Originalseitenbis=255
+|Lemma=Siegertshofen, Kapelle St. Elisabeth
+|Meta=
+|Typ=Sakral
+|Ort=Siegertshofen
+|davor=Schlehdorf, Friedhofskirche Schmerzhafte Mutter Maria
+|danach=Thankirchen, Pfarrkirche St. Katharina
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Kapelle|rolle=Bauwerk|id=pt30qr3d}}, Gemeinde Egling, Pfarrei Thanning, Erzdiözese München und Freising; z. Z. der Ausmalung Pfarrei Thankirchen, die Kloster Dietramszell inkorporiert war, Landgericht Wolfratshausen
+
+'''Patrozinium:''' St. Elisabeth
+
+'''Zum Bauwerk:''' Spätgotischer Bau. – {{Entität|Saal|rolle=Raum|id=yeq8hhn7}} zu drei Jochen, eingezogener {{Entität|{{Abk|AR}}|rolle=Raum|id=sye63r28}} mit 3/8-Schluß
+
+'''Autor und Entstehungszeit:''' Laut Inschrift an der W-Wand links vom Eingang ein lokaler Künstler {{Inschrift|Joseph Ströbl Mahler in Sachsenkam pinxit 1797|sprache=de|typ=Signatur|jahr=1797}} (Lebensdaten und weitere Werke sind nicht bekannt); es handelt sich um kleinformatige Bilder minderer Qualität.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A–C, 1–4) und {{Abk|AR}} (D) Korbbogentonne mit kleinen Stichkappen
+
+'''Rahmen:''' A–D, 1–4 gemalte Lorbeerblattkränze von vier Bändern umwunden
+
+'''Technik:''' Secco; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A, B, C || 5,10 m || Ø 1,85
+|-
+| D || 4,60 m || Ø 1,85
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Vor der Restaurierung 1978 durch Firma Wiegerling, Bad Tölz, waren die Bilder durch Übermalungen verdorben. Die späteren Malschichten wurden entfernt, die Deckenbilder neu eingestimmt und teilweise verändert (Inschriften)
+
+[[File:Band02_chunk006_p003_img002.jpg|thumb]]
+
+== Bildabfolge ==
+
+Die fünf runden Bildfelder im Scheitel der Tonne von {{Abk|LHs}} und {{Abk|AR}} (A–D) sowie vier kleinere seitliche ovale Felder (1–4) zeigen emblemähnlich dargestellte religiöse Symbole. In A–D sind diese innerhalb eines breiten Strahlenkranzes dargestellt. Freie Zitate nach der Bibel sind als erläuternde Bildunterschriften hinzugefügt.
+
+{{Entität|A|rolle=Deckenbild|titel=Eine Hand aus Wolken reicht ein Brot herab|id=kveuei8k}} Eine Hand aus Wolken reicht ein Brot herab, darunter ein Tisch mit zwei weiteren Broten. – {{Inschrift|Komt her zu mir alle die ihr mit Hunger beladen, ich will euch erquicken. Math. 22, V. 24|sprache=de|typ=Bibelzitat}}. (frei nach {{Abk|Mt}} 11, 28). – Das Bildmotiv Brot und die Änderung der Schriftstelle weisen auf die Kirchenpatronin, die hl. Elisabeth von Thüringen, hin.
+
+{{Entität|B|rolle=Deckenbild|titel=Eine Hand deutet auf ein Tor in Wolken|id=w07dx61y}} Eine Hand deutet auf ein Tor in Wolken. – {{Inschrift|Gehet zu Elisabeth. Gen. 41, V. 55|sprache=de|typ=Bibelzitat}}. (frei zitiert). – Anstelle des Namens von Joseph von Ägypten ist hier der Name der Heiligen eingesetzt.
+
+{{Entität|C|rolle=Deckenbild|titel=Betende Hände in Wolken|id=m74i1xsv}} Betende Hände in Wolken. – {{Inschrift|woher nemmen wir Brod. Mac. 8, V. 1|sprache=de|typ=Bibelzitat}} (frei nach {{Abk|Mc}} 8, 4)
+
+{{Entität|D|rolle=Deckenbild|titel=Krone und Zepter auf einem Buch|id=v4uzml6o}} Krone und Zepter auf einem Buch (= Hl. Schrift). – {{Inschrift|TE DEUM LAUDAMUS|sprache=la|typ=Beischrift}}. (Ambrosianischer Hymnus) Symbol des himmlischen Lohnes und Insignien des fürstlichen Standes der hl. Elisabeth.
+
+{{Entität|1|rolle=Deckenbild|titel=Eine Hand wirft Münzen in eine Schale|id=ozh2wju5}} Eine Hand wirft Münzen in eine Schale. – {{Inschrift|Gib du Almosen und / Freywillig, Math: / 5, PS 13|sprache=de|typ=Bibelzitat}}. (frei nach {{Abk|Mt}} 6, 2–4). – Die Almosenspende verweist auf die Mildtätigkeit Elisabeths.
+
+{{Entität|2|rolle=Deckenbild|titel=Lorbeerkranz und Palmzweig|id=ltw9rsmc}} Lorbeerkranz und Palmzweig. – {{Inschrift|Dan wird Jeder seine Cron / von Gott haben. / 1 Kor, 4. 5|sprache=de|typ=Bibelzitat}}. (frei zitiert)
+
+{{Entität|3|rolle=Deckenbild|titel=Gebetbuch und Rosenkranz|id=tr9ktsqp}} Gebetbuch und Rosenkranz. – {{Inschrift|Das Gebett versöhnet Gott. Grad: 12|sprache=de|typ=Bibelzitat}}.
+
+{{Entität|4|rolle=Deckenbild|titel=Wasserglas und Bußgürtel|id=e0pdf4cx}} Wasserglas und Bußgürtel. – {{Inschrift|Faste und say nicht / Traurig. Math: 6, V. 16|sprache=de|typ=Bibelzitat}}. (frei zitiert)
+
+Inschrift am Chorbogen <i>{{Inschrift|Lobet den Herrn in Seinen Heiligen 1.50|sprache=de|typ=Bibelzitat}}</i> psal: (= {{Abk|Ps}} 150,1)
+
+== Quellen und Literatur ==
+
+* KDB I OB (1), S. 903.

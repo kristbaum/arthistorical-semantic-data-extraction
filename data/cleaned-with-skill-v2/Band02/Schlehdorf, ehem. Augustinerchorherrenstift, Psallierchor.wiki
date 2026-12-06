@@ -1,0 +1,87 @@
+{{Artikel
+|Band=2
+|Chunk=5
+|Chunkseite=25
+|Originalseitenvon=246
+|Originalseitenbis=247
+|Lemma=Schlehdorf, ehem. Augustinerchorherrenstift, Psallierchor
+|Meta=
+|Typ=Sakral
+|Ort=Schlehdorf
+|davor=Schlehdorf, ehem. Augustinerchorherrenstift, Stiftskirche
+|danach=Schlehdorf, ehem. Augustinerchorherrenstift, Bibliothek
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Psallierchor im ehem. Stiftsgebäude|rolle=Bauwerk|id=zs2xblx8}}, z. Z. bayerischer Staatsbesitz
+
+'''Zum Bauwerk:''' Das östlich an die ehem. Stiftskirche anschließende Gebäude mit Psallierchor, Bibliothek und östlich angrenzendem Treppenhaus wurde im Anschluß an den S-Flügel des Klosters zusammen mit der Stiftskirche 1720/35 nach Plänen {{Entität|Johann Michael Fischers|rolle=Baumeister|id=hjc6jm69}} errichtet. Rechteckiger Saalbau (5,70 × 15,50 m) im ersten Stock. Eingang von O (Treppenhaus); Belichtung durch breite Rundbogenfenster im S und N, nach W Türen und Fenster auf den Chor der ehem. Stiftskirche; nach W gerichtet. (Planskizze S. 239)
+
+'''Auftraggeber:''' Propst {{Entität|Constantius Schröller|rolle=Auftraggeber|id=s03g42uc}} von Schlehdorf (1726–35; s. Wappenkartuschen a–b)
+
+'''Autor und Entstehungszeit:''' Bei Sebastian Meidinger ist der Autor der Deckenbilder überliefert (1787, S. 373): »Den Psalierchor hat in Fresco gemalt Joseph Zwick . . . Endlich, ist die Bibliothek und das Refectorium in Fresco gemalt, von obigen Zwick.« Durch die Signatur in der Bibliothek S. 248) steht fest, daß es sich dabei um {{Entität|Johann Joseph Zwinck|rolle=Maler|id=zwdrop7t}} aus Oberammergau handelt. Die Datierung der Deckenbilder fällt mit der Regierungszeit des jüngsten der in den Wappenkartuschen a–d dokumentierten Pröpste, mit Constantius Schröller (1726–35), zusammen; der plastische, aus Akanthusranken, Muschelornamentik und Puttoköpfchen gebildete Stuck ist hingegen in eine frühere Stilphase, um 1720/25 zu datieren.
+
+Die Schaffenszeit Johann Joseph Zwincks (Lebensdaten unbekannt) ist nach dem jetzigen Forschungsstand zwischen 1725/26 (Ölgemälde in der Sakristei des Klosters Ettal) und 1753 (Deckenbilder in St. Nikolaus bei Huglfing, {{Abk|CBD}}, Bd 1, S. 513–16) anzusetzen. Die Schlehdorfer Gemälde sind demnach seine frühest bekannten Deckenbilder, wobei die im Psallierchor gleichzeitig als die besterhaltenen gelten können.
+
+Von {{Entität|Franz Seraph Zwinck|rolle=Person|id=rnw0qgs9}} (*1748 †1792), vermutlich einem Sohn des Johann Joseph Zwinck, befindet sich im Kloster ein 1791 datiertes Porträt des Propstes {{Entität|Tertulin Salcher|rolle=Person|id=esjonriq}}.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flachdecke mit Hohlkehle
+
+'''Rahmen:''' A–C, a–d Stuckprofil
+
+'''Technik:''' Öltempera; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 4,50 m || 2,10 × 2,10
+|-
+| B || 4,50 m || 2,10 × 4,50
+|-
+| C || 4,50 m || 2,10 × 2,10
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Eine Restaurierung ist nicht bekannt, dem Augenschein nach sind die Deckenbilder nicht restauriert. Risse und Sprünge in allen Bildern, Feuchtigkeitsschäden an der W-Seite (Basis) von A, B und C. Die Schwarz-Grau-Grün-Farbwerte (Erd- und Laubzonen) sind weitgehend verdorben, dagegen sind Inkarnat und Gewandkolorit in gutem Zustand. Abblätterungen in B (linkes Bein Abrahams) und C (N-Rand)
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Moses vor dem brennenden Dornbusch|bild=Band02_chunk005_p024_img002.jpg|id=hemifhym}} '''MOSES VOR DEM BRENNENDEN DORNBUSCH''' ({{Abk|Ex}} 3) Vierpaßförmiges Feld, einansichtige Komposition in Tafelbildperspektive, Betrachterstandort unter dem O-Rand des Bildes. Sparsam repoussoirartig angedeutete Landschaft durch einen Erdstreifen und durch einen Baum am rechten Bildrand. Moses kniet vor dem brennenden Dornbusch, über dem das hebräische Zeichen Jahwes erscheint. Moses ist durch Hirtentracht gekennzeichnet, Mütze, Hirtenschippe und Sandalen liegen vor ihm am Boden.
+
+[[File:Band02_chunk005_p024_img002.jpg|thumb|A Moses vor dem brennenden Dornbusch]]
+
+{{Entität|B|rolle=Deckenbild|titel=Opferung Isaaks|bild=Band02_chunk005_p024_img001.jpg|id=zlt32nhj}} '''OPFERUNG ISAAKS''' ({{Abk|Gen}} 22, 9–13) Mit ähnlichen Kompositionsmitteln wie in A ist der Schauplatz gebildet: schmale terrestrische Zone, am rechten Bildrand Bäume, im Hintergrund Felsen. Den verbleibenden Freiraum füllt die Figurengruppe von Abraham, Isaak und dem Engel, eine kompositionelle Einheit. Isaak kauert auf dem Opferaltar, Abraham hat bereits das Messer erhoben, während der Engel ihm Einhalt gebietet. Im Dornengestrüpp liegt der Widder, der an Isaaks Statt geopfert werden soll.
+
+[[File:Band02_chunk005_p024_img001.jpg|thumb|B Opferung Isaaks]]
+
+{{Entität|C|rolle=Deckenbild|titel=Dankopfer Noes|bild=Band02_chunk005_p024_img003.jpg|id=c3h4o7sc}} '''DANKOPFER NOES''' ({{Abk|Gen}} 8, 20) Wie sein Pendant A so beschränkt sich auch diese Szene auf die nötigsten Angaben: ein Opferaltar aus Quadersteinen, auf dem das Opfertier, ein Widder, verbrennt, davor Noe in dankbar-demütiger Haltung; im Hintergrund rechts die Arche auf einem Felsen.
+
+[[File:Band02_chunk005_p024_img003.jpg|thumb|C Dankopfer Noes]]
+
+Alle drei Szenen sind als typologische Vorbilder für die Eucharistie zu deuten, die an gewöhnlichen Werktagen für die Chorherren im Psallierchor gefeiert wurde.
+
+{{Entität|a–d|rolle=Deckenbild|titel=Wappen|id=vhl1jx5m}} '''WAPPEN''' In Dreipässen sind zwischen den Hauptbildern das Klosterwappen und die Wappen der am Klosterbau beteiligten Schlehdorfer Pröpste wiedergegeben
+
+{{Entität|a|rolle=Deckenbild|titel=Klosterwappen von Schlehdorf|bild=Band02_chunk005_p024_img004.jpg|id=lhdnj606}} Klosterwappen von Schlehdorf
+
+{{Entität|b|rolle=Deckenbild|titel=Wappen des Propstes Constantius Schröller|bild=Band02_chunk005_p024_img005.jpg|id=nxwzmeh5}} Wappen des Propstes Constantius Schröller (1726–35)
+
+{{Entität|c|rolle=Deckenbild|titel=Wappen des Propstes Augustin Schlechten|bild=Band02_chunk005_p024_img006.jpg|id=yp0gr9ys}} Wappen des Propstes Augustin Schlechten (1724–26)
+
+{{Entität|d|rolle=Deckenbild|titel=Wappen des Propstes Bernhard Bogner|bild=Band02_chunk005_p024_img007.jpg|id=jjbwm3wx}} Wappen des Propstes Bernhard Bogner (1674–1724)
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk005_p024_img004.jpg|a
+File:Band02_chunk005_p024_img005.jpg|b
+File:Band02_chunk005_p024_img006.jpg|c
+File:Band02_chunk005_p024_img007.jpg|d
+</gallery>
+
+Literatur siehe S. 245

@@ -1,0 +1,95 @@
+{{Artikel
+|Band=2
+|Chunk=4
+|Chunkseite=15
+|Originalseitenvon=176
+|Originalseitenbis=180
+|Lemma=Gaissach, Pfarrkirche St. Michael
+|Meta=
+|Typ=Sakral
+|Ort=Gaissach
+|davor=Eurasburg, Schloss
+|danach=Gelting, Filialkirche St. Benedikt
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=y4il3bir}}, Erzdiözese München und Freising, z. Z. der Ausmalung Filialkirche der Pfarrei Mariä Himmelfahrt, Tölz, Landgericht Tölz
+
+'''Patrozinium:''' St. Michael
+
+'''Zum Bauwerk:''' Der spätgotische Saalbau mit eingezogenem Chor wurde um die Mitte des 18. Jh. barockisiert; amtierende Vikare der fraglichen Zeit waren {{Entität|Simon Thaddäus Schmid|rolle=Person|id=jjjwcbqj}} (1735–47) und {{Entität|Franz Martin Jäger|rolle=Person|id=efcban8v}} (1747–71). Austattung des {{Abk|LHs}} im 19. Jh.
+
+Der zweijochige {{Entität|Chorraum|rolle=Raum|id=z3471y91}} schließt dreiseitig und wird von NO und SO durch vier Fenster belichtet.
+
+'''Auftraggeber:''' Das Rautenwappen und der Kurfürstenhut der Bavaria in Fresko A verweisen auf den Wittelsbacher Hof in München (Kurfürst {{Entität|Max III. Joseph|rolle=Person|id=cbz38jmz}} 1745–77). Auch kann die von München ausgehende Michaelsbruderschaft bedeutsam sein, die heute noch in Gaißach besteht.
+
+'''Autor und Entstehungszeit:''' Das Fresko ist weder datiert noch signiert, sämtliche Archivalien wurden bei einem Pfarrhausbrand im 19. Jh. vernichtet. Nach Art des imitierten Stucks ist die Entstehungszeit in die 60er Jahre des 18. Jh. zu setzen. Die qualitätvolle Malerei zeigt stilistische Beziehungen zum Günther-Umkreis, z. B. die Figur Gottvaters wird bei {{Entität|Günther|rolle=Person|id=afapmb0a}} schon 1748 in Hohenpeißenberg so gestaltet (s. {{Abk|CBD}}, Bd 1, S. 411); enge kompositorische Übereinstimmung weist das etwa gleichzeitig mit Gaißach entstandene {{Abk|LHs}}-Fresko mit der Marienkrönung in Schongau auf (dat. 1761, vgl. {{Abk|CBD}}, Bd 1, S. 517–19), das in ähnlicher Weise illusionistische Architekturrahmung und Großfiguren um die entrückte himmlische Szene anordnet und Farbe und Lichtführung für die Höhenillusion vergleichbar einsetzt.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A, A<sub>1–8</sub> verschliffenes Kreuzgratgewölbe mit unebener Scheitelhöhe, Stichkappen und Gewölbezwickeln
+
+'''Rahmen:''' A gemalter Profilrahmen mit Rocaillestuck, A<sub>1–8</sub> imitierte Rocaille-Kartuschen
+
+'''Technik:''' A Fresko, polychrom; A<sub>1–8</sub> Kartuschen, alternierend monochrom ocker und grün
+
+'''Maße:''' A Höhe 7,70 m; 5,30 × 3,60
+
+'''Erhaltungszustand und Restaurierungen:''' 1910, 1939 und 1940 fanden Restaurierungen statt, bei denen die originale Farbsubstanz – wenn auch stellenweise etwas verblaßt – erhalten blieb; nur in den Kartuschfeldern ist eine stärkere Übermalung zu erkennen. Bis auf Scheitelrisse und Haarrisse ist der Zustand gut.
+
+[[File:Band02_chunk004_p014_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Maria Königin der Engel|bild=Band02_chunk004_p014_img002.jpg|id=x0tux52e}} '''MARIA, DIE KÖNIGIN DER ENGEL''' Einansichtiges hochovales Bildfeld mit geschwungener imitierter Rahmenleiste, die von Stuckmalerei überspielt wird. In der illusionierten Deckenöffnung bildet eine ringsumlaufende Säulenarchitektur eine Rahmenzone und inferioren Raum für die allegorische Figur der Bavaria an der östlichen Bildbasis und für die herabschwebenden himmlischen Personen, die in Beziehung zur Marienkrönung durch die Hl. Dreifaltigkeit in einer entrückten Sphäre gesetzt sind. Die stark untersichtige Architekturmalerei und die Verkleinerung der Figuren, die auf den Höhenfluchtpunkt über der Dreifaltigkeit angelegt sind, verlangen einen Betrachterstandpunkt unter dem Chorbogen. Eine leicht vorgewölbte Deckenpartie zwischen den Stichkappen, die das Bildfeld quer durchzieht, wird durch die Malerei anschaulich als vordere Ebene gedeutet: Der Architekturrahmen ist an dieser Stelle mit je zwei Säulen und vorschwingendem Gebälk betont und wird am ehesten als tektonisches Gebilde faßbar, dazwischen kniet auf einer in die Säulenhalle herabhängenden Wolke die dominierende große Gestalt des Erzengels Michael. Dagegen erscheinen die Engelchöre über dem südlichen Gebälk weiter in die Höhe entrückt, und die allegorische Bavaria-Gruppe im gleichen Maße in die Bildtiefe entfernt. Letzteres wird noch durch einen Ausblick durch die Arkaden hinter der Gruppe verstärkt. Äußerste Höhenillusion wird durch die diffus erhellte, lichtfarbig gestaltete Marienkrönung erzielt, die von einem fast weiß aufgehellten Dreiecksnimbus überstrahlt wird. Kräftiges Rot und Goldgelb zeichnen die Gewänder der Engel und Michaels aus, lichtes Blau im Gewand Mariens wird beim Erzengel und in Beimischung von Violett bei Bavaria aufgenommen. Die goldene Rahmung wird sowohl farblich im Bild mit den Kapitellen wiederholt, als auch von den goldockerfarbigen Kartuschen außerhalb des Hauptbildes umgeben. Das Graugrün der Stichkappen-Kartuschen sowie die gebrochen weiße Stuckimitation kehren in der illusionistischen Architekturmalerei wieder. Diese Farbigkeit bewirkt einen homogenen Eindruck von imitiertem Dekor der Decke und illusionistischer Raumerweiterung, über deren Öffnung sich die Himmelsszene in mehreren Ebenen auftut.
+
+Im Bild ist die Krönung Mariens dem Patronat der Kirche entsprechend eng mit einer Engelsthematik verbunden, in der dem Erzengel Michael als Patron der Kirche ein hervorragender Platz eingeräumt ist. Maria im Typus der Immaculata mit weiß-blauem Gewand und Sternengloriole steht betend auf der Mondsichel, um die Krone aus den Händen Christi zu empfangen. Vier Engel assistieren der Krönung; einer von ihnen links unterstützt den Kreuzbalken Christi und hält in der linken Hand ein Apothekergefäß, das wohl als Hinweis auf das Wirken des Engelchores der Virtutes (Kräfte), hier besonders für die Heilung der Kranken, anzusehen ist. (Für die Zuordnung Christus-Virtutes vgl. {{Abk|RDK}}, s. v. Engelchöre, Artikel von K.-A. Wirth, Bd 5, Sp. 555–601).
+
+Besonders hervorgehoben durch farbliche Akzentuierung ist die Dreiergruppe der Engel im rechten Mittelgrund des Bildes, die mit ihren Attributen als Engelchöre differenziert sind: Die vordere Rückenfigur mit Küraß und Umhang trägt eine Kaiserkrone auf dem Kopf und reicht als Vertreterin der Dominationes (Herrschaften) auf einem Kissen Maria eine Krone dar. Die Halbfigur links mit Kurhut, Hermelin und Zepter trägt die Attribute des Chores der Principatus (Fürsten). Die dritte, fast ganz verdeckte Engelsfigur vertritt mit Helm und Marschallstab die Potestates (Gewalten). Der Kirchenpatron, St. Michael, im fürbittenden Gestus, repräsentiert den Chor der Erzengel. Er ist charakteristisch im Harnisch mit Kreuzstab dargestellt, Putti halten den Schild mit seinem (latinisierten) Namen {{Inschrift|QUIS/ UT/ DEUS|sprache=la|typ=Beischrift}} mit Ruhmeslorbeer bekränzt, sowie das Flammenschwert und die Waagschalen, Symbole des Gerichts. Die allegorische Figur der Bavaria, bezeichnet durch den weiß-blauen Rautenschild und den Kurhut, stützt sich auf den Hoffnungsanker und hat die Linke demütig an die Brust geführt. Sie wendet sich hier an Maria als die Patrona Bavariae (zum Gestus und den Flammen auf der Brust vgl. Ripa, s. v. desiderio vers’Iddio). Der Engel an der Seite der Bavaria hält ein Räucherfaß, Sinnbild der Gebete (Ripa, s. v. oratione) empor. Die Neunzahl der großen Engelsgestalten kann als Hinweis auf die Anzahl der Engelchöre aufgefaßt werden. Grundlage für die thematische Konzeption der Freskos sind die Abhandlungen zum Fest Mariä Himmelfahrt, welche die Erhebung Mariens zur Königin aller Engelchöre und die Huldigung aller Engel ausführlich erörtern (vgl. {{Abk|Ribadeneira-Hornig}}, Bd 2, 15. Aug., S. 222; {{Abk|LA-Benz}}, S. 639 f.). Im Deckenbild von Gaißach ist die Ausweitung des Themas der Marienkrönung unter dem angelologischen Aspekt der Engelchöre in seltener Gewichtung dargestellt.
+
+[[File:Band02_chunk004_p014_img002.jpg|thumb|A Maria Königin der Engel]]
+
+{{Entität|A<sub>1–8</sub>|rolle=Deckenbild|titel=Michael-Szenen|id=lb7ox4e2}} '''MICHAEL-SZENEN''' Die monochrom ocker und grün gemalten Kartuschen sind nach Bildform und Themenstellung paarweise um das Hauptfresko geordnet. In sechs historischen – vier biblischen und zwei hagiographischen – Szenen sowie zwei angelologischen Darstellungen ist das Wirken des Erzengels Michael in der Heilsgeschichte behandelt.
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=St. Michael vor Josue|bild=Band02_chunk004_p016_img001.jpg|id=lis12m91}} '''ST. MICHAEL VOR JOSUE''' Der Erzengel erscheint im Harnisch dem gerüsteten Josue und verkündet ihm den Befehl des Herrn, der in der angegebenen Schriftstelle {{Inschrift|Josue C:5 V:13|sprache=la|typ=Bibelzitat}} lautet: »Cum autem esset Iosue in agro urbis Iericho, levavit oculos et vidit virum stantem contra se, evaginatum tenentem gladium, perrexitque ad eum, et ait: Noster es, an adversariorum?« Der Erzengel antwortet: »Nequaquam: sed sum princeps exercitus Domini, et nunc venio.« Damit wird ihm die Eroberung Jerichos verkündet.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Der schreckliche Reiter|bild=Band02_chunk004_p016_img002.jpg|id=wrf793lv}} '''DER SCHRECKLICHE REITER''' Vor einer Gruppe von drei Soldaten erscheint der berittene Erzengel, eine Lanze in Händen. In {{Abk|2 Mach}} 3, 25 (nicht an der angegebenen Stelle {{Inschrift|2 Macha: C 6 V 8|sprache=la|typ=Bibelzitat}}), wird von dem wunderbaren Eingreifen eines himmlischen Reiters zur Errettung des Tempelschatzes berichtet: »Apparuit enim illis quidam equus terribilem habens sessorem, optimis operimentis adornatus: isque cum impetu Heliodoro priores calces elisit: qui autem ei sedebat, videbatur arma habere aurea«. Einzelheiten des biblischen Berichts sind hier vernachlässigt; A<sub>1</sub> und A<sub>2</sub> beziehen die beiden im Alten Testament berichteten Erscheinungen eines himmlischen Kriegers auf den Erzengel Michael als Anführer der himmlischen Heerscharen.
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Michael Fürst des Alten und Neuen Bundes|bild=Band02_chunk004_p015_img001.jpg|id=ahpwc899}} '''MICHAEL FÜRST DES ALTEN UND NEUEN BUNDES''' Der Erzengel schwebt zwischen einem Papst mit Tiara und Papstkreuz und einem Hohenpriester mit siebenarmigem Leuchter und Gesetzestafeln. »Ipse olim princeps fuit synagogae, sed nunc constitutus est a domino in principem ecclesiae« ({{Abk|LA-Graesse}}, S. 642).
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Der Engel des Gerichts|bild=Band02_chunk004_p015_img002.jpg|id=apagnkm0}} '''DER ENGEL DES GERICHTS''' Am Lager eines Sterbenden, dem ein Priester beisteht, erscheint Michael als Seelenwäger, zu seinen Füßen der überwundene Drachen ({{Abk|Apoc}} 12, 7), hier als Bezeichnung des Satans und der Hölle. Im Himmel thront auf Wolken der Christus des Jüngsten Gerichts, gekennzeichnet durch das Kreuz und die Seitenwunde als Leidensmerkmale und die Gerichtssymbole Schwert und Lilie, die von seinem Mund ausgehen.
+
+Die angelologischen Szenen A<sub>3</sub> und A<sub>4</sub> stellen wesentliche Funktionen des Engels in der Heilsgeschichte dar (Quellenangaben in {{Abk|LCI}}, Bd 3, Sp. 255 f.).
+
+{{Entität|A<sub>5</sub>|rolle=Deckenbild|titel=Streit um Moses|bild=Band02_chunk004_p016_img003.jpg|id=p8jdwt4s}} '''DER STREIT UM DEN LEICHNAM DES MOSES''' Der geharnischte Erzengel vertreibt den Teufel vom Leichnam des Moses. {{Inschrift|Epist: Jud: V:9|sprache=la|typ=Bibelzitat}} »Cum Michael Archangelus cum diabolo disputans altercaretur de Moysi corpore, non est ausus judicium inferre blasphemiae: sed dixit: Imperet tibi Dominus.« ({{Abk|Iudae}} 9).
+
+{{Entität|A<sub>6</sub>|rolle=Deckenbild|titel=Daniel in der Löwengrube|bild=Band02_chunk004_p016_img004.jpg|id=xqfznci3}} '''DANIEL IN DER LÖWENGRUBE''' In einem gewölbten Raum sitzt Daniel zwischen vier Löwen, der Erzengel schwebt zu ihm herab. {{Inschrift|Dan: 6 V:22|sprache=la|typ=Bibelzitat}} »Deus meus misit Angelum suum, et conclusit ora leonum« ({{Abk|Dan}} 6, 22). Wie bei A<sub>1–2</sub> ist hier die biblische Engelserscheinung auf Michael bezogen worden.
+
+{{Entität|A<sub>7</sub>|rolle=Deckenbild|titel=Wunder am Monte Gargano|bild=Band02_chunk004_p015_img003.jpg|id=es9x28hr}} '''DAS WUNDER AM MONTE GARGANO''' Der Erzengel schwebt vor einer Höhle und erhebt schützend seinen Schild über einen Stier im Höhleneingang, während er seine Rechte gegen einen vom Pfeil getroffenen Mann ausstreckt. (vgl. A<sub>8</sub>)
+
+{{Entität|A<sub>8</sub>|rolle=Deckenbild|titel=Michael erscheint dem Bischof von Sipont|bild=Band02_chunk004_p015_img004.jpg|id=lbcqhyff}} '''ST. MICHAEL ERSCHEINT DEM BISCHOF VON SIPONT''' Michael bezeichnet dem am Betstuhl knienden Bischof die Höhle vom Monte Gargano als sein Heiligtum (vgl. die vorangehende Szene A<sub>7</sub>).
+
+Die Legende vom Monte Gargano berichtet vom wunderbaren Eingreifen Michaels, der nicht duldet, daß ein Stier in seinem Heiligtum getötet wird, und den vergifteten Pfeil auf den Schützen zurücklenkt. Darauf erscheint der Engel dem Bischof von Sipont, erklärt ihm den rätselhaften Vorgang und gebietet ihm, die Höhle als sein Heiligtum zu schützen ({{Abk|LA-Graesse}}, S. 642–43; {{Abk|AASS}}, Sept., {{Abk|Tom.}} 8, 29. 9., S. 61–63).
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk004_p016_img001.jpg|A<sub>1</sub> St. Michael vor Josue
+File:Band02_chunk004_p016_img002.jpg|A<sub>2</sub> Der schreckliche Reiter
+File:Band02_chunk004_p015_img001.jpg|A<sub>3</sub> Michael Fürst des Alten und Neuen Bundes
+File:Band02_chunk004_p015_img002.jpg|A<sub>4</sub> Der Engel des Gerichts
+File:Band02_chunk004_p016_img003.jpg|A<sub>5</sub> Streit um Moses
+File:Band02_chunk004_p016_img004.jpg|A<sub>6</sub> Daniel in der Löwengrube
+File:Band02_chunk004_p015_img003.jpg|A<sub>7</sub> Wunder am Monte Gargano
+File:Band02_chunk004_p015_img004.jpg|A<sub>8</sub> Michael erscheint dem Bischof von Sipont
+</gallery>
+
+== Quellen und Literatur ==
+
+* KDB OB I (1), S. 665.
+
+* Mayer-Westermayer, Bd 3, S. 431–34.
+
+* Dehio-Gall OB, S. 218.

@@ -1,0 +1,64 @@
+{{Artikel
+|Band=2
+|Chunk=8
+|Chunkseite=1
+|Originalseitenvon=348
+|Originalseitenbis=349
+|Lemma=Grainau, Pfarrkirche Johann Baptist
+|Meta=
+|Typ=Sakral
+|Ort=Grainau
+|davor=Garmisch, Pfarrkirche St. Martin
+|danach=Kappel, Filial- u. Wallfahrtskirche Hl. Blut u. hl. Magdalena
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=kx45m1oe}}, Erzdiözese München und Freising; z. Z. der Ausmalung Filialkirche der Pfarrei St. Martin Garmisch, Fürstbischöflich-Freisingische Grafschaft Werdenfels, Niedergericht Garmisch
+
+'''Patrozinium:''' St. Johann Baptist
+
+'''Zum Bauwerk:''' Die 1697 begonnene, 1738 erweiterte und 1749 geweihte Kirche wurde am 12. März 1779 durch Feuer bis auf den N-Teil zerstört; Wiederaufbau 1782. 1926–28 Erweiterung im neobarocken Stil durch {{Entität|Carl Sattler|rolle=Baumeister|id=tkxqdhjc}}.
+
+Der barocke Kirchenbau bildet jetzt den rückwärtigen Teil der Kirche, an den gegen S ein Oktogon mit eingezogenem, halbrund geschlossenem {{Abk|AR}} anschließt. Der alte Bauteil ist ein {{Entität|Saalbau|rolle=Raum|id=wa3hqpn4}} zu zwei Jochen, dem durch den Einbau einer wuchtigen Doppelempore (1928), die etwa die Hälfte des Raumes einnimmt, eine eigene Raum- und Lichtwirkung genommen ist. Nach S gerichtet.
+
+'''Autor und Entstehungszeit:''' Die Deckenbilder stammen aus der Zeit des Wiederaufbaues von 1782. Trotz des schlechten Erhaltungszustandes deuten alle stilistischen Merkmale auf {{Entität|Franz Seraph Zwinck|rolle=Maler|id=opcz3r91}} aus Oberammergau als Autor (vgl. Wurmannsau, S. 444, Bayersoien, S. 273 f.). Das Fassadenfresko in Oberammergau, Kleppergasse 5, mit der Enthauptung der hl. Katharina (Margarete Baur-Heinhold, Bemalte Fassaden, München 1975, S. 100, Abb. 146) zeigt weitgehende stilistische Übereinstimmungen mit der Enthauptung des Johannes in Grainau. (Zu Franz Seraph Zwinck, *1748 †1792, s. Kappel, S. 350.)
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Tonne mit Gurtbogen
+
+'''Rahmen:''' Gemalte Rahmung mit Rocailledekoration, nicht original
+
+'''Technik:''' Fresko; A, W polychrom, A<sub>1–4</sub> monochrom violett auf ockerfarbenem Grund
+
+'''Maße:''' Höhe 6,70 m; 1,40 × 1,20
+
+'''Erhaltungszustand und Restaurierungen:''' Die Deckenbilder wurden 1949 und 1964 renoviert. Ihre originale Substanz ist stark beeinträchtigt. In A Farbabreibungen, in W starke Übermalungen, A<sub>1–4</sub> weitgehend erneuert. Das Gewölbe ist mit rosa- und ockerfarbenen, von gemalten Rocaillen eingefaßten Feldern dekoriert, die aus dem 20. Jh. stammen und die das nördliche Joch, das im gleichen Dekorationssystem moderne Bilder (Heimsuchung, seitlich zwei Heilige) zeigt, miteinschließt. Die Deckenbilder in der Kuppel des Oktogons und im {{Abk|AR}} mit Szenen aus dem Leben des hl. Johann Baptist stammen von Johann Michael Schmitt (1929).
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Enthauptung Johannes des Täufers|bild=Band02_chunk007_p025_img003.jpg|id=h78qeod4}} '''ENTHAUPTUNG JOHANNES DES TÄUFERS''' ({{Abk|Mt}} 14, 6–11) Einansichtige Szene mit geringer Untersicht. Schauplatz ist ein Kellergewölbe. Links erwartet Johannes auf einer Steinplatte kniend den tödlichen Hieb des Henkers, rechts verfolgen hinter einer Brüstung König Herodes, Salome und ein Begleiter die Hinrichtung. Graubraun-violette, stumpfe Farbigkeit.
+
+[[File:Band02_chunk007_p025_img003.jpg|thumb|A Enthauptung Johannes des Täufers]]
+
+{{Entität|W|rolle=Deckenbild|titel=Predigt des Johannes|bild=Band02_chunk007_p025_img006.jpg|id=aummt6ja}} '''PREDIGT DES JOHANNES''' ({{Abk|Mt}} 3, 1–12) Das kartuschförmig gerahmte Fresko befindet sich an der Stirn eines Bogens, des ehemaligen Chorbogens. In einer von Bäumen begrenzten Landschaft stützt sich Johannes auf einen Baumstumpf und spricht zu einer Gruppe von Frauen, Soldaten und einem Hohenpriester. Zu Füßen des Johannes das Gotteslamm und der Kreuzstab mit dem Inschriftband {{Inschrift|Ecce Agnus De[i]|sprache=la|typ=Beischrift}}.
+
+[[File:Band02_chunk007_p025_img006.jpg|thumb|W Predigt des Johannes]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Kirchenväter|id=flq6hb6j}} '''KIRCHENVÄTER''' {{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Hieronymus|bild=Band02_chunk007_p025_img001.jpg|id=m3nn8r4r}} Hieronymus, {{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Augustinus|bild=Band02_chunk007_p025_img002.jpg|id=fe32v89s}} Augustinus, {{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Ambrosius|bild=Band02_chunk007_p025_img004.jpg|id=ilcqb4ks}} Ambrosius, {{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Gregor|bild=Band02_chunk007_p025_img005.jpg|id=ml5szhgi}} Gregor
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk007_p025_img001.jpg|A<sub>1</sub> Hieronymus
+File:Band02_chunk007_p025_img002.jpg|A<sub>2</sub> Augustinus
+File:Band02_chunk007_p025_img004.jpg|A<sub>3</sub> Ambrosius
+File:Band02_chunk007_p025_img005.jpg|A<sub>4</sub> Gregor
+</gallery>
+
+== Quellen und Literatur ==
+
+* Mayer-Westermayer, Bd 3, S. 579, 583.
+* Pfarrkirche Grainau (o. V.), Kirchenführer (o. J.)
