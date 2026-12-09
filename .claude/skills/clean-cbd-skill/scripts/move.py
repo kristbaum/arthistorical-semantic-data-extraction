@@ -95,11 +95,20 @@ def _grams(words: list[str], n: int = 4) -> set[tuple]:
     return {tuple(words[i:i + n]) for i in range(max(0, len(words) - n + 1))}
 
 
+def _image_only(block: str) -> bool:
+    """A block of only [[File:…]] lines: placed once its images are there —
+    their captions are corrected on placing (Thalham → Tegernsee)."""
+    return bool(files_of(block)) and not re.sub(
+        r"(?m)^\s*\[\[(?:File|Datei):[^\n]*\]\]\s*$", "", block).strip()
+
+
 def contains(body: str, block: str) -> float:
     """Share of the block found in body: images all present, and the share of
     the block's word 4-grams that occur in the body (1.0 for an image-only block)."""
     if any(f not in files_of(body) for f in files_of(block)):
         return 0.0
+    if _image_only(block):
+        return 1.0
     bw = words_of(block)
     if len(bw) < 4:
         return 1.0 if not bw or all(w in words_of(body) for w in bw) else 0.0
@@ -113,6 +122,8 @@ def bag_contains(body: str, block: str) -> float:
     Only used for »placed«; images must all be present."""
     if any(f not in files_of(body) for f in files_of(block)):
         return 0.0
+    if _image_only(block):
+        return 1.0
     bw = Counter(words_of(block))
     if not bw:
         return 1.0

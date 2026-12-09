@@ -1,0 +1,204 @@
+{{Artikel
+|Band=2
+|Chunk=13
+|Chunkseite=5
+|Originalseitenvon=604
+|Originalseitenbis=610
+|Lemma=Wall, Pfarrkirche St. Margareta
+|Meta=
+|Typ=Sakral
+|Ort=Wall
+|davor=Thalham, Kapelle St. Florian
+|danach=Westenhofen, Filialkirche St. Martin
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Pfarrkirche Gemeinde Warngau|rolle=Bauwerk|id=txo06713}}, Erzdiözese München und Freising; z. Z. der Ausmalung der Benediktinerabtei Tegernsee inkorporiert, Klostergericht Tegernsee
+
+'''Patrozinium:''' St. Margareta
+
+'''Zum Bauwerk:''' Die Pfarrkirche wurde zu Beginn des 16. Jh. von Maurermeister {{Entität|Alex Gugler|rolle=Baumeister|id=s07un8a4}} von Tegernsee erbaut (L. Gernhardt) und im 18. Jh. barockisiert. Die Ausstattung mit Deckenfresken fand unter Pfarrvikar {{Entität|Andreas Lochner|rolle=Auftraggeber|id=c36glimu}} (1750–63) statt und wurde unter {{Entität|Sebastian Katzmayr|rolle=Auftraggeber|id=vkavq4xl}} (1763–94) noch ergänzt. – Saalbau zu vier Jochen, eingezogener, zweijochiger {{Entität|{{Abk|AR}}|rolle=Raum|id=r4gd1d7b}} mit dreiseitigem Schluß. Pilastergliederung und umlaufendes Stuckgesims; im W Doppelempore. Das {{Entität|{{Abk|LHs}}|rolle=Raum|id=xuf2dtp4}} wird einseitig rechts durch drei Fenster beleuchtet, der {{Abk|AR}} rechts durch ein Fenster und drei weitere mit dreiseitigem Schluß.
+
+'''Autor und Entstehungszeit:''' Fresko E ist am östlichen Bildrand signiert {{Inschrift|J. M. Breymayer. 1755|typ=Signatur|jahr=1755}}. Die Hauptfresken A–E gehören stilistisch zusammen und sind daher als Werk des Tölzer Malers {{Entität|Julian Breymeyer|rolle=Maler|id=j23cmkzu}} (Lebensdaten s. Reichersbeuern, S. 219) anzusehen. Das dreieckige Bildfeld E<sub>4</sub> trägt die Jahreszahl {{Inschrift|M/DCC/LV|jahr=1755}}; im gleichformatigen Feld C<sub>1</sub> findet sich die Signatur {{Inschrift|Jos. Waß|typ=Signatur}}. In einer Inschriftkartusche innerhalb der gemalten Rocaillen um den Stuckrahmen von E<sub>4</sub> findet sich die Signatur {{Inschrift|J. Pöham pinx / et Georg Faustner / 1784|sprache=la|typ=Signatur|jahr=1784}}. Diese Angaben beziehen sich offensichtlich auf die vom Dreiecksformat und geradlinigen Profilform der Stuckrahmen unabhängig gestaltete, den 13 Begleitszenen hinzugefügte Ornamentmalerei ebenso wie auf die vier Rocaillekartuschen mit allegorischen Figuren C<sub>a–b</sub> und D<sub>a–b</sub>. Die stereotype und schwunglos gemalte Rocailleornamentik ist stilistisch in die 80/90er Jahre des 18. Jh. zu datieren (Lebensdaten zu {{Entität|Johann Baptist Pöheim|rolle=Maler|id=ahi31dsp}} s. Bayrischzell, Seelenkapelle, S. 460–62, zu {{Entität|Georg Faustner|rolle=Maler|id=ewh7ay8b}} und {{Entität|Jos. Waß.|rolle=Maler|id=a0nz26gc}} = Waßmann, Waßermann??, nichts bekannt).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|AR}} und {{Abk|LHs}} flache Segmenttonnen ohne Stichkappen, im {{Abk|AR}} gegen O abgemuldet
+
+'''Rahmen:''' A–E Stuckprofil, A1–2, B<sub>1–2</sub>, C<sub>1–2</sub>, D<sub>1–2</sub>, E<sub>1–7</sub> Stuckprofil, von gemalten Rocaillen und Rosengirlanden umgeben, C<sub>a–b</sub>, D<sub>a–b</sub> gemalte Rocaillekartuschen
+
+'''Technik:''' Fresko; A–E polychrom, B<sub>1–2</sub>, E<sub>1–2</sub>, E<sub>5–6</sub>, monochrom ocker, C<sub>1–2</sub>, E<sub>3–4</sub>, E<sub>7</sub> monochrom braunrot, C<sub>a–d</sub>, D<sub>a–d</sub> Grisaillen auf blaßgelbem Grund, D<sub>1–2</sub> monochrom graugrün
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 9,30 m || Ø 2,50
+|-
+| B || 9,30 m || 2,60 × 2,50
+|-
+| C || 9,30 m || 2,40 × 2,70
+|-
+| D || 9,30 m || 2,50 × 2,50
+|-
+| E || 9,00 m || 4,20 × 3,20
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Renovierung Ende 19. Jh., bei der die {{Abk|LHs}}-Decke mit einem Sternenhimmel und mit 12 Apostelbildern übermalt wurde. Durchgreifende Innenrenovierung 1956 durch Firma Karl Eixenberger, München, mit Freilegung der barocken Deckenbilder im {{Abk|LHs}}. Die Fresken wurden von Sebastian Hausinger, München, restauriert. In A mehrere Längsrisse, z. T. verkittet, in C Scheitelriß, Sprünge, kleinere, ausgebesserte Stellen, in B Haarrisse, ausgebesserte Stellen, in D Parallelrisse, z. T. verkittet, in E deutlich sichtbare, ausgebesserte Diagonalrisse, starke Farbausblühungen im östlichen Bilddrittel.
+
+Die Farben wirken leicht verwaschen, scheinen jedoch weitgehend original zu sein.
+
+E<sub>1–7</sub> stark nachgedunkelt (E<sub>7</sub> keine Abbildung)
+
+[[File:Band02_chunk013_p003_img002.jpg|thumb]]
+
+== Beschreibung ==
+
+Das Deckendekorationssystem gliedert die Tonnengewölbe in einer von der einfachen Jochreihung des Innenraumes ausgehenden Weise. Gurtbänder unterteilen die {{Abk|LHs}}- Tonne in vier gleichwertige Abschnitte, in deren Mitte jeweils ein in Längen- und Breitenmaß etwa gleich großes Freskofeld in variierender Umrißform medaillonartig eingesetzt ist. Die acht seitlichen Felder am Ort der baulich nicht vorhandenen Stichkappen imitieren deren Form: sie haben den Umriß eines gleichschenkligen, spitzwinkligen Dreiecks, dessen Basis durch ein Kreissegment ersetzt ist. Die Felder im westlichen {{Abk|LHs}}-Joch sind ornamentiert, die übrigen haben bildliche Darstellungen.
+
+Die schlichten Profilformen der Freskorahmen stimmen mit dem umlaufenden Stuckgesims überein. Die {{Abk|AR}}-Tonne ist ebenfalls durch Stuckbänder und stichkappenförmige Freskofelder gegliedert; das mittlere Fresko in Längsform erstreckt sich jedoch über beide Joche. Um die in zurückhaltenden Farben gemalten Fresken Breymeyers (von 1755) – die seitlichen Felder sind alle monochrom – waren weite Flächen des Gewölbes freigelassen. Die ornamentale Malerei von 1784 diente dazu, diese Flächen zu füllen. Die strengen Dreiecksfelder wurden mit lang ausgezogenen Rocaillebögen umgeben, und im {{Abk|LHs}} wurden daneben teigig ausgewalzte Rocaillekartuschen – stilistisch gesehen Spätformen – gesetzt. Zum Weiß des Grundes bzw. zu den Grau-, Ocker- und Braunrot-Werten der Malerei kam goldtoniges Gelb in den Rocaillen und fahles Gelb oder Rosa in den Kartuschenflächen hinzu. Die polychromen Fresken Breymeyers zeigen matte, milchig trüb wirkende Farben (wohl mitverursacht durch die frühere Übermalung) in hellen auf Grau oder Braunkarmin basierenden Mischtönen. Die Figuren heben sich von dieser Schauplatzfarbigkeit in etwas kräftigeren Buntwerten ab; es kommen vor allem ein leuchtendes Blau zusammen mit Weiß und – bei den Vordergrundfiguren – dunkle Braun- und Grau-Werte hinzu. Die Farbgebung erreicht wohl eine zeichnerisch klare Trennung von hellen und schattigen Partien, eine lichthafte Wirkung fehlt jedoch. Allein durch die perspektivische Konstruktion der Schauplätze ist ein räumlicher Illusionismus im Sinne der Deckenmalerei erzielt, und zwar in übertrieben steiler Untersicht bei den Architekturen – Fresko B und C – oder durch die Staffelung seichter, abrupt abfallender terrestrischer Zonen – Fresko A –, und E. Breymeyer versteht es dabei nicht, eine perspektivisch überzeugende Bildordnung zu schaffen. Am augenfälligsten sind die widersprüchlichen Größenverhältnisse von Schauplatz und Figuren sowie die gewaltsame Zusammenfügung der Bildfiguren und Bildpartien, wie es besonders Fresko D in dem wirren Gedränge der menschlichen Figuren wie auch in dem unvermittelten Zusammenstoßen der beiden terrestrischen und der himmlischen Zone zeigt. Anmutig wirken in Breymeyers Bildern einzelne Figuren – besonders die Gestalt Margaretas – oder auch kleine Gruppen, z. B. in Fresko A die Gegenüberstellung der beiden Reiter und Margaretas.
+
+{{Entität|A|rolle=Deckenbild|titel=Olibrius wirbt um Margareta|bild=Band02_chunk013_p003_img001.jpg|id=gtes1fpx}} '''OLIBRIUS WIRBT UM MARGARETA''' Einansichtige Darstellung, Basis im W; teilweise von der Orgel verdeckt. Vor einer italianisierenden Landschaft mit kahlen Bergen und kubusförmigen Häusern kniet Margareta auf einem seichten, rampenartigen Bodenstreifen im Vordergrund des Bildes. Der Präfekt Olibrius zu Pferde, begleitet von Soldaten, streckt werbend und fordernd zugleich seinen Befehlsstab nach ihr aus. Sein Begleiter zu Pferd zeigt dagegen in die Ferne auf das Reiseziel. Als Erwiderung auf die Werbung weist Margareta zum Himmel empor. Ein Lichtstrahl fällt aus den Wolken auf die Heilige.
+
+[[File:Band02_chunk013_p003_img001.jpg|thumb|A Olibrius wirbt um Margareta]]
+
+{{Entität|B|rolle=Deckenbild|titel=Margareta wird Olibrius vorgeführt|bild=Band02_chunk013_p003_img003.jpg|id=pq65egna}} '''MARGARETA WIRD OLIBRIUS VORGEFÜHRT''' Einansichtige Darstellung in extremer Untersicht, Basis im O. Schauplatz ist die Thronnische eines palastartigen Innenraumes, beherrscht von steilen Treppenaufbauten. Auf dem baldachingeschmückten Thron sitzt Olibrius, Margareta wird ihm gefesselt vorgeführt. Auf den Stufen kniet ein heidnischer Priester neben einem Räucherbecken und hält Margareta eine Jupiterstatue für den Götzendienst entgegen. Ein zweiter zeigt ihr als Alternative die offenstehende Kerkertür. – Die beiden Rückenfiguren der Priester sind farblich als dunkle Repoussoirs behandelt.
+
+[[File:Band02_chunk013_p003_img003.jpg|thumb|B Margareta wird Olibrius vorgeführt]]
+
+{{Entität|B<sub>1–2</sub>|rolle=Deckenbild|titel=Embleme|id=hmempkfl}} '''EMBLEME'''
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk013_p005_img001.jpg|B<sub>1</sub>
+File:Band02_chunk013_p005_img002.jpg|B<sub>2</sub>
+</gallery>
+
+{{Entität|C|rolle=Deckenbild|titel=Margareta bezwingt den Drachen|bild=Band02_chunk013_p004_img001.jpg|id=bhkmv7sk}} '''MARGARETA BEZWINGT DEN DRACHEN''' Der Schauplatz ist wie bei der vorangehenden Szene annähernd achsensymmetrisch erstellt. Drei wuchtig gemauerte Arkaden deuten ein Kerkergewölbe an. Links im Bild ist die Kerkertür, die zum Thronsaal (der Szene B) führt, verschlossen wiedergegeben. Rechts öffnet sich der Bogen zu einer Berglandschaft hinaus. Die Mittelachse des Bildes beherrscht die hohe Gestalt Margaretas; an einen Pfeiler gekettet, erhebt sie unerschrocken ein Kreuz und bezwingt den feuerspeienden Drachen zu ihren Füßen.
+
+[[File:Band02_chunk013_p004_img001.jpg|thumb|C Margareta bezwingt den Drachen]]
+
+{{Entität|C<sub>1–2</sub>|rolle=Deckenbild|titel=Folterung Margaretas|id=gls74l3h}} '''FOLTERUNG MARGARETAS''' In den beiden seitlichen Freskofeldern wird durch zwei völlig gleichartig gemalte Folterszenen die Passio-Schilderung detailliert: Die Martyrin ist bis auf einen Lendenschurz entblößt und mit ausgestreckten Armen an ein Foltergerüst gefesselt. Sie wird mit Rute und Eisenhaken geschunden ({{Entität|C<sub>1</sub>|rolle=Deckenbild|titel=Folterung Margaretas|bild=Band02_chunk013_p005_img003.jpg|id=nijfebgs}}) und mit zwei Fackeln am Oberkörper gesengt ({{Entität|C<sub>2</sub>|rolle=Deckenbild|titel=Folterung Margaretas|bild=Band02_chunk013_p005_img101.jpg|id=ynahb8dx}}).
+
+{{Entität|C<sub>a–d</sub>|rolle=Deckenbild|titel=Jahreszeiten|id=gae6kk2z}} '''JAHRESZEITEN''' Putti mit Attributen in Rocaillekartuschen
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk013_p005_img003.jpg|C<sub>1</sub> Folterung Margaretas; C<sub>a–b</sub> Frühling und Sommer
+File:Band02_chunk013_p005_img101.jpg|C<sub>2</sub> Folterung Margaretas; C<sub>c–d</sub> Herbst und Winter
+</gallery>
+
+[[File:Band02_chunk013_p005_img004.jpg|thumb]]
+
+{{Entität|D|rolle=Deckenbild|titel=IHS|bild=Band02_chunk013_p004_img002.jpg|id=s7b6af8t}} '''IHS''' Das vierpaßförmige, der Größe nach von den Fresken A–E nicht unterschiedene Freskofeld D, in dessen Mitte sich die Hl.-Geist-Öffnung befindet, ist nur mit Wolkenringen und Engelsköpfchen darin bemalt. Der Dekkel der Öffnung trägt den Namen Jesu {{Inschrift|IHS|typ=Monogramm}} im Strahlenkranz.
+
+[[File:Band02_chunk013_p004_img002.jpg|thumb|D IHS]]
+
+{{Entität|D<sub>1–2</sub>|rolle=Deckenbild|titel=Tugenden|id=de739pjz}} '''TUGENDEN''' In den Seitenfeldern sind weibliche Personifikationen als Ganzfigur in einem landschaftlichen Schauplatz dargestellt
+
+{{Entität|D<sub>a–d</sub>|rolle=Deckenbild|titel=Erdteile|id=y12icqu6}} '''ERDTEILE''' Putti mit Attributen in Rocaillekartuschen
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk013_p005_img005.jpg|D<sub>1</sub> Fides; D<sub>a–b</sub> Asia und America
+File:Band02_chunk013_p005_img006.jpg|D<sub>2</sub> Spes; D<sub>c–d</sub> Africa und Europa
+</gallery>
+
+{{Entität|E|rolle=Deckenbild|titel=Enthauptung Margaretas|bild=Band02_chunk013_p004_img003.jpg|id=wk6oii03}} '''ENTHAUPTUNG MARGARETAS''' Auf der Hinrichtungsstätte im Mittelgrund des Bildes – links durch einen Tempelbau, rechts im Hintergrund durch einen Obelisken begrenzt – kniet Margareta. Soldaten, heidnische Götzendiener und Zuschauer umringen sie. Margareta wendet sich von dem Räucherbecken und dem Jupiterbild ab und erwartet den Schwertstreich des Henkers. Im Himmel erwarten sie Engel und Putti mit Blumen, Lorbeerkranz und Palmwedel, den Symbolen des Martyriums.
+
+[[File:Band02_chunk013_p004_img003.jpg|thumb|E Enthauptung Margaretas]]
+
+{{Entität|E<sub>1–4</sub>|rolle=Deckenbild|titel=Tugenden|id=vzxngosn}} '''TUGENDEN''' und E<sub>5–6</sub> '''EMBLEME'''
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk013_p006_img001.jpg|E<sub>1</sub> Caritas
+File:Band02_chunk013_p006_img002.jpg|E<sub>2</sub> Fortitudo
+File:Band02_chunk013_p006_img003.jpg|E<sub>3</sub> Virginitas
+File:Band02_chunk013_p006_img004.jpg|E<sub>4</sub> Constantia
+File:Band02_chunk013_p006_img005.jpg|E<sub>5</sub>
+File:Band02_chunk013_p006_img006.jpg|E<sub>6</sub>
+</gallery>
+
+{{Entität|E<sub>7</sub>|rolle=Deckenbild|titel=-|id=l10ux02c}} Das vom Hochaltar verdeckte Bildfeld ist inhaltlich nicht in das Bildprogramm einbezogen, es zeigt in dem kartuschenförmigen Schild eines Engels die Jahreszahl der Ausmalung <i>{{Inschrift|M/DCC/LV|jahr=1755}}</i> (keine Abbildung).
+
+== Ikonographie ==
+
+A, B, C, E und C<sub>1–2</sub> '''MARGARETA-ZYKLUS''' Der Zyklus der legendären Passio der Kirchenpatronin Margareta von Antiochien (vgl. {{Abk|Ribadeneira-Hornig}}, Bd 2, 20. 7., S. 72 f.) beginnt über der Orgelempore:
+
+A '''OLIBRIUS WIRBT UM MARGARETA''' Die junge Margareta, von ihrer Amme heimlich dem Christentum zugeführt, hat sich vor dem Zorn ihres heidnischen Vaters Aedesius auf ein Landgut zurückgezogen, wo der Stadtpräfekt Olibrius sie auf einer Durchreise erblickt und, von ihrer Schönheit angetan, um sie wirbt.
+
+B '''MARGARETA WIRD OLIBRIUS VORGEFÜHRT''' Auf ihre Weigerung hin läßt Olibrius sie vorführen und will sie unter Strafandrohung zum Götzendienst bekehren. – Feldherrnstab, Helm und Brustpanzer bezeichnen Olibrius als römischen Präfekten, während die geschnürten Gewänder bzw. der Turban auf seine orientalische Herkunft hinweisen.
+
+C<sub>1–2</sub> '''FOLTERUNG MARGARETAS''' Olibrius läßt Margareta geißeln und mit Haken reißen (C<sub>1</sub>) und ihr am Foltergerüst die Brüste brennen (C<sub>2</sub>).
+
+C '''MARGARETA BEZWINGT DEN DRACHEN''' Im Kerker erscheint der Teufel in Drachengestalt und wird durch das Kreuzzeichen besiegt.
+
+E '''ENTHAUPTUNG MARGARETAS''' Nach der Legende hat Margareta im 4. Jh. unter Diokletian das Martyrium erlitten. Die wehklagenden Zuschauer stellen die durch ihr Martyrium Bekehrten dar. Der Legende entsprechend ist die Heilige in allen Marterszenen unversehrt dargestellt.
+
+Abschluß dieses Zyklus bildet das Hochaltargemälde, ein Glorien- und Devotionsbild der Heiligen, das stilistisch Julian Breymeyer zuzuschreiben ist.
+
+D<sub>1–2</sub> und E<sub>1–4</sub> '''TUGENDEN''' In D<sub>1–2</sub> und E<sub>1</sub> sind die generellen Tugenden des Christen, die sog. drei göttlichen oder theologischen Tugenden, vorgestellt:
+
+{{Entität|D<sub>1</sub>|rolle=Deckenbild|titel=Fides|bild=Band02_chunk013_p005_img005.jpg|id=q4inzlyx}} '''FIDES''' mit Hostienkelch. Im Hintergrund der Rundbau der Kirche auf dem Fels ({{Abk|Mt}} 16, 18) – Anspielung auf die Lehre der römisch-katholischen Kirche.
+
+{{Entität|D<sub>2</sub>|rolle=Deckenbild|titel=Spes|bild=Band02_chunk013_p005_img006.jpg|id=a7ay81x1}} '''SPES''' mit Anker, den Blick zum Himmel gerichtet
+
+{{Entität|E<sub>1</sub>|rolle=Deckenbild|titel=Caritas|bild=Band02_chunk013_p006_img001.jpg|id=nxfz7533}} '''CARITAS''' hält eine Opferschale mit brennenden Herzen. Die Modifizierung des üblichen Herzsymbols betont die Liebe als Aufopferung und Weihe des Menschen an Gott.
+
+In E<sub>2–4</sub> sind spezielle Tugenden Margaretas wiedergegeben:
+
+{{Entität|E<sub>2</sub>|rolle=Deckenbild|titel=Fortitudo|bild=Band02_chunk013_p006_img002.jpg|id=c8pe6um6}} '''FORTITUDO''' Die Figur ist mit den Attributen der Kardinaltugend, Brustpanzer, Helm und Säule, versehen. Der Palmwedel ist Hinweis auf das Martyrium.
+
+{{Entität|E<sub>3</sub>|rolle=Deckenbild|titel=Virginitas|bild=Band02_chunk013_p006_img003.jpg|id=xpqmpgcc}} '''VIRGINITAS''' Das Lamm, Sinnbild der Keuschheit (vgl. Ripa, s. v. virginità), und die Geste der demütigen Hinwendung zum Himmel weisen auf die Jungfrau Margareta hin, die der Ehe entsagt und sich dem Himmel verlobt hat (Fresko A).
+
+{{Entität|E<sub>4</sub>|rolle=Deckenbild|titel=Constantia|bild=Band02_chunk013_p006_img004.jpg|id=yc0f16sv}} '''CONSTANTIA''' wird durch die Martyrin Margareta verkörpert. Sie blickt zum Himmel auf und setzt die Füße auf das Schwert ihres Martyriums, daneben die weiteren Folterinstrumente, Fessel, Kerkerschloß, Eisenhaken und Fackel, im Hintergrund das Kerkergewölbe (genau der Szene C entsprechend). Der Palmzweig in ihrer Hand, die aufgehende Sonne (vgl. die Embleme B<sub>1–2</sub>) und der Licht-Gnaden-Strahl vom Himmel bezeichnen die glorreiche Vollendung des Martyriums. –
+
+Die sinnverwandten Tugenden Fortitudo und Constantia verdeutlichen beide das standhafte Ausharrungsvermögen während der körperlichen und geistigen Bedrängnisse der verschiedenen Martern (Szenen C, C<sub>1–2</sub> und E).
+
+B<sub>1–2</sub> und E<sub>5–6</sub> '''EMBLEME''' Das Tugendthema wird in vier Seitenfeldern emblematisch fortgeführt. Die Emblem-Icones sind formal ähnlich wie die Folterszenen (C<sub>1–2</sub>) und die Tugendpersonifikationen (D<sub>1–2</sub>, E<sub>1–4</sub>) als Landschaftsszenerien konzipiert; sie haben keine Lemmata.
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|bild=Band02_chunk013_p005_img001.jpg|id=v30pmcbe}} Die Icon stellt die von Wolken verdunkelte Sonne über einer gebirgigen Landschaft dar. – {{Abk|Picinelli}}, s. v. sol, Liber 1, Nr. 72 und 78 deutet dieses Bild als ein Motiv der verfolgten und bedrängten Tugend. So, wie die Wolken die Sonne für einige Zeit verfinstern können, ohne ihr zu schaden, so ist auch die strahlende Tugend der hl. Margareta durch die Zudringlichkeit des Präfekten in Bedrängnis geraten, ohne daran zugrunde zu gehen.
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|bild=Band02_chunk013_p005_img002.jpg|id=jx80jy84}} Auch dieses Emblem zeigt die Sonne über dem Horizont einer Landschaft. Im Vordergrund steht ein Wanderer, der von einem Hund angebellt wird. Da das Motiv der Sonne ebenso häufig wie vieldeutig ist, ist eine eindeutige Interpretation dieses Emblems, noch dazu ohne inscriptio, nicht möglich. Im Hinblick auf das Mittelfresko B ist nach dem Interpretationsangebot der Emblemliteratur am ehesten an eine untergehende Sonne zu denken. Dieses Bild symbolisiert nach {{Abk|Picinelli}}, s. v. sol, Liber 1, Nr. 86-89 Tod und Auferstehung. So hat die hl. Margareta in der Beharrlichkeit des Glaubens sich dem Präfekten Olibrius verweigert und damit den Tod auf sich genommen, aber die Hoffnung auf die Auferstehung gewonnen.
+
+{{Entität|E<sub>5</sub>|rolle=Deckenbild|bild=Band02_chunk013_p006_img005.jpg|id=jtjaw78t}} Im Vordergrund eine geöffnete Muschel, in der eine Perle ruht. Dahinter eine Wasserfläche, aus der ein Fels mit einem runden, zinnenbekrönten Turm aufragt, links ankern zwei Schiffe mit gerefften Segeln.
+
+In dem Motiv der Perle, lateinisch auch margarita, liegt eine etymologische Anspielung auf die Patronin der Kirche, die metaphorische Qualität, die auf die Heilige verweist. So schreibt schon Johannes de Voragine in der Legenda aurea: »Margareta hat ihren Namen von einem gar köstlichen Edelstein, der Margarita genannt ist; dieser Stein ist weiß und klein und voll Kräfte. Also war Sanct Margareta weiß durch ihre jungfräulichen Kräfte; klein durch ihre Demut; voll Kräfte durch die Wunder die sie wirkte« ({{Abk|LA-Benz}}, S. 500). {{Abk|Picinelli}} vergleicht emblematisch die Reinheit der aus Himmelstau entstandenen Perle (s.v. margaritha, Liber 12, concha margarithifera, Nr. 212) mit der »Virginitas« ({{Abk|loc. cit.}}, Nr. 219, 235) oder mit der »Puritas virginalis« (s. v. conchylium, Nr. 63).
+
+Der Turm auf dem Felsen im Wasser ist ein bekanntes Constantia-Motiv. Damit wird die Aussage des Emblems noch erweitert, indem auf die Standhaftigkeit der Heiligen im Glauben angespielt wird (vgl. E<sub>4</sub>).
+
+{{Entität|E<sub>6</sub>|rolle=Deckenbild|bild=Band02_chunk013_p006_img006.jpg|id=zjuip0tp}} Es zeigt ein geflügeltes Kind, das mit dem linken Bein auf einer Kugel steht, während das rechte wie im Lauf zurückgenommen ist. Der nackte Körper wird nur von einem Tuch bedeckt. Die Arme sind emporgereckt und die Augen auf das Dreieck mit dem Auge Gottes im Himmel gerichtet. Vom Auge Gottes fällt ein Strahlenkegel auf das Kind herab. Im Hintergrund eine Flußlandschaft mit einer Stadt.
+
+Eine Erklärung für dieses, in der angewandten Emblematik im süddeutschen, katholischen Raum einmalige Motiv liefert das 9. Emblem des dritten Buches der Pia desideria des Jesuiten Herman Hugo (Antwerpen 1632, S. 334). Der Stich von Boetius à Bolswert zeigt die Figur der anima in Gestalt eines geflügelten Mädchens in langem Gewand, das über einer Kugel schwebt, an die es mit einer Kette am Fuß gefesselt ist. Das Mädchen hat die Arme zu dem Christusknaben im Himmel emporgereckt. Im Hintergrund wird das Thema des Emblems wiederholt mit der Darstellung eines Knaben, der einen auffliegenden Vogel an einer Schnur gefangenhält. Der Text unter der pictura gibt eine Stelle des Paulusbriefes an die Philipper, die die Gottessehnsucht ausdrückt: »Coarctor autem duobus; desiderium habens dissolvi et esse cum Christo. Ad Philip. 1.« ({{Abk|Phil}} 1).
+
+Trotz der bemerkenswerten Unterschiede stimmt die Icon von Wall in zwei wesentlichen Motiven – Kinderfigur (= anima) über einer rollenden Kugel und Hinwendung zum göttlichen Himmel – mit dem genannten Stich überein und ist entsprechend zu deuten als Bild der zu Gott strebenden Seele Margaretas. Das Fehlen der Fessel ist wohl nicht als formale Auslassung anzusehen, vielmehr inhaltlich zu deuten: Die Kinderfigur von Wall stellt wohl die bereits von irdischem Leid befreite Seele dar.
+
+C<sub>a–d</sub> und D<sub>a–d</sub> '''JAHRESZEITEN UND ERDTEILE''' Geläufige Attribute kennzeichnen die Putti als die Vier Jahreszeiten
+
+{{Entität|C<sub>a</sub>|rolle=Deckenbild|titel=Frühling|bild=Band02_chunk013_p005_img003.jpg|id=p2mqqqhy}} Frühling – Blumen und Windköpfchen
+
+{{Entität|C<sub>b</sub>|rolle=Deckenbild|titel=Sommer|bild=Band02_chunk013_p005_img003.jpg|id=rmwqhjwf}} Sommer – Korngarbe und Sichel
+
+{{Entität|C<sub>c</sub>|rolle=Deckenbild|titel=Herbst|bild=Band02_chunk013_p005_img101.jpg|id=pnzfmu7y}} Herbst – Weintrauben und Trinkglas
+
+{{Entität|C<sub>d</sub>|rolle=Deckenbild|titel=Winter|bild=Band02_chunk013_p005_img101.jpg|id=keaikytb}} Winter – Kohlenbecken und Schlüssel
+
+und als die Vier Erdteile
+
+{{Entität|D<sub>a</sub>|rolle=Deckenbild|titel=Asia|bild=Band02_chunk013_p005_img005.jpg|id=o97bp2nk}} Asia – Turban mit Halbmond, Säbel und Kamel
+
+{{Entität|D<sub>b</sub>|rolle=Deckenbild|titel=America|bild=Band02_chunk013_p005_img005.jpg|id=jo18s2e2}} America – Schurz und Kopfputz aus Federn und Papagei
+
+{{Entität|D<sub>c</sub>|rolle=Deckenbild|titel=Africa|bild=Band02_chunk013_p005_img006.jpg|id=i78e9pqt}} Africa – Armaringe, Kopfputz und Krokodil
+
+{{Entität|D<sub>d</sub>|rolle=Deckenbild|titel=Europa|bild=Band02_chunk013_p005_img006.jpg|id=uf7y8qj4}} Europa – Krone, Zepter und Pferd
+
+== Quellen und Literatur ==
+
+* Mayer-Westermayer, Bd 2, S. 66–68
+* KDB I OB (2), S. 1519
+* Gernhardt, Ludwig, Wall bei Miesbach, in: Altheimatland. Zeitschrift für Heimatkunde, Heimat- und Naturschutz 7, 1930, Nr. 6, S. 43 f.
+* Gasteiger, Michael, Der Landkreis Miesbach, Miesbach 1953, S. 48.
+* Kemp, Cornelia, Angewandte Emblematik in Bildprogrammen süddeutscher Barockkirchen, München 1981.

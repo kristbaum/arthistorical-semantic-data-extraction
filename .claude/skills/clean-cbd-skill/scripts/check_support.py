@@ -91,7 +91,22 @@ def unsupported(art: list[str], grams: set[tuple[str, ...]], minimum: int):
 _CAPTION_RE = re.compile(r"^(?:\[\[(?:File|Datei):[^|\]]*(?:\|thumb)?\|([^\]]*)\]\]|(?:File|Datei):[^|\n]*\|(.*))$", re.M)
 
 
-def missing(path: Path, fields: dict, body: str, minimum: int) -> list[tuple[str, str]]:
+def _raw(texts: list[str], spans: list[tuple[int, int, int]], i: int, j: int) -> str:
+    """The readable OCR text of words i … j-1 (across a page break joined by a space)."""
+    if j <= i:
+        return ""
+    parts, k = [], i
+    while k < j:
+        pg = spans[k][0]
+        e = k
+        while e + 1 < j and spans[e + 1][0] == pg:
+            e += 1
+        parts.append(texts[pg][spans[k][1]:spans[e][2]])
+        k = e + 1
+    return " ".join(parts)
+
+
+def missing(path: Path, fields: dict, body: str, minimum: int) -> list[tuple[str, str, str, str]]:
     """Stretches of >= minimum words that the OCR has but the article lacks.
 
     Walks each OCR stream (Surya, Transkribus) page by page, marks the words
@@ -108,11 +123,21 @@ def missing(path: Path, fields: dict, body: str, minimum: int) -> list[tuple[str
     von = int(fields["Originalseitenvon"])
     bis = int(fields.get("Originalseitenbis") or von)
     streams: dict[str, list[str]] = {"surya": [], "trkb": []}
+    # the readable text of each word (case, punctuation, hyphens rejoined), to
+    # print a stretch ready to paste: per stream the normalised pages and the
+    # (page, start, end) span of each word
+    texts: dict[str, list[str]] = {"surya": [], "trkb": []}
+    spans: dict[str, list[tuple[int, int, int]]] = {"surya": [], "trkb": []}
     for cdir, stem, _p in find_pages(band, chunk, von, bis):
         for key in streams:
             src = source_paths(cdir, stem)[key]
             if src and src.exists():
-                streams[key] += words(src.read_text(encoding="utf-8"))
+                norm = normalise(re.sub(r"(?m)^\s*<!--.*?-->\s*$", "", src.read_text(encoding="utf-8")))
+                pg = len(texts[key])
+                texts[key].append(norm)
+                for m in _WORD_RE.finditer(norm):
+                    streams[key].append(fold(m.group(0)))
+                    spans[key].append((pg, m.start(), m.end()))
     # text of the neighbouring articles (template davor/danach), formatted or cleaned
     ngrams: set[tuple[str, ...]] = set()
     for key in ("davor", "danach"):
@@ -155,7 +180,8 @@ def missing(path: Path, fields: dict, body: str, minimum: int) -> list[tuple[str
                     i = j
                     continue  # Transkribus garbage (captions, page furniture)
                 if key == "surya" and conf >= 0.5 or key == "trkb" and conf < 0.5:
-                    out.append((key, " ".join(seg)))
+                    out.append((key, " ".join(seg), _raw(texts[key], spans[key], i, j),
+                                _raw(texts[key], spans[key], max(first, i - 6), i)))
             i = j
     return out
 
@@ -168,6 +194,9 @@ def main() -> None:
     ap.add_argument("--missing", action="store_true",
                     help="reverse check: OCR text inside the article's part of the pages "
                          "that the article lacks (dropped passages)")
+    ap.add_argument("--text", action="store_true",
+                    help="with --missing: print each stretch in full as readable OCR text "
+                         "(hyphens rejoined), with the words before it — ready to paste")
     args = ap.parse_args()
 
     found = False
@@ -180,8 +209,11 @@ def main() -> None:
                 continue
             found = True
             print(f"[MISSING] {path}: {len(hits)} OCR stretch(es) not in the article")
-            for key, text in hits:
-                print(f"  {key:5s} {len(text.split()):4d} w  »{text[:200]}{' …' if len(text) > 200 else ''}«")
+            for key, text, raw, before in hits:
+                if args.text:
+                    print(f"  {key:5s} {len(text.split()):4d} w  after »…{before}«:\n    {raw}")
+                else:
+                    print(f"  {key:5s} {len(text.split()):4d} w  »{text[:200]}{' …' if len(text) > 200 else ''}«")
             continue
         band = path.parent.name
         chunk = int(fields["Chunk"])

@@ -1,0 +1,76 @@
+{{Artikel
+|Band=31
+|Chunk=2
+|Chunkseite=5
+|Originalseitenvon=57
+|Originalseitenbis=59
+|Lemma=München, Theatinerkirche St. Kajetan
+|Meta=
+|Typ=Sakral
+|Ort=München
+|davor=München, ehem. Karmeliterkloster
+|danach=München-Aubing, Pfarrkirche St. Quirin
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Ehem. Hofkirche und Klosterkirche St. Kajetan der Theatiner|rolle=Bauwerk|id=pejtfvpo}}, Erzdiözese München und Freising
+
+'''Patrozinium:''' St. Kajetan von Thiene und St. Adelheid
+
+'''Zum Bauwerk:''' Bau 1663/88 durch {{Entität|Agostino Barelli|rolle=Baumeister|id=pogbv5nn}}, ab 1674 Bau der Kuppel unter {{Entität|Enrico Zuccalli|rolle=Baumeister|id=qrlj0b41}}. Kuppeldekoration mit vollplastischen Stuckfiguren durch {{Entität|Wolfgang Leuthner|rolle=Stuckateur|id=bchudobr}}. Weihe am 11. 7. 1675. 1718–20 Reparatur- und Dacharbeiten an der baufälligen Kuppel (Koegel, S. 21), 1789 Erneuerung der Stuckdekoration in der Kuppel. – Wandpfeilerkirche mit Tambourkuppel und {{Entität|Laterne|rolle=Raum|id=jgztk30d}} über der Vierung; im Scheitel der Laterne befindet sich ein Deckenbild.
+
+'''Autor und Entstehungszeit:''' {{Entität|Joseph Ignaz Schilling|rolle=Maler|id=vx3gl9di}} 1764 nach {{Entität|Jacopo Amigoni|rolle=Maler|id=ntw7k58b}} 1720.
+
+Ursprünglich zeigte die Decke der Laterne eine Stuckdekoration, die aber bereits 1720 wegen Bauschäden durch ein Gemälde ersetzt wurde: »mitten in der Khirch eine weite hochannembliche und hell durchscheinendte Cupl mit feinsten Gipsfiguren ausgeziehrt so aber wegen allzugrosser schwere, da ober der Cupl mit Khuppfer bedeckht wurde, herabgethan und stat des obrist ausgemalt worder ao 1720« (Beschreibung 1750, S. 73). Reisach (1789, S. 24 f.) nennt als Autor Jacopo Amigoni und berichtet zusätzlich, daß 1764 Joseph Ignaz Schilling das durch Feuchtigkeit inzwischen verdorbene Gemälde neu malte, den Bildgegenstand jedoch übernahm: »In der obersten Kirchenkuppel, oder in der Kuppellaterne (eine Höhe von 218 Schuhe) sieht man Gott Vatter, welchen ehemals Jakob Amigoni gemalet; weil aber das Gemälde durch das Einregnen vollkommen verdorben war, hat es Ignatz Schilling hiesiger Maler im Jahr 1764 ganz neu gemalt, Amigonis Zeichnung aber beybehalten« (eine gleichlautende Nachricht auch bei {{Abk|Halm}}, Bd 6, {{Abk|fol.}} 50, s. v. Schilling). Die Stuckdekoration der Laterne war ursprünglich gelb und rot getönt, und wurde bei der Restaurierung vor 1789 (Reisach) geweißt.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Laterne über der Vierungskuppel
+
+'''Rahmen:''' Das Gemälde ist ohne Rahmung in die Laternendecke eingelassen
+
+'''Technik:''' Öl auf Leinwand; polychrom
+
+'''Maße (circa):''' Höhe 64 m; Ø 2,80
+
+'''Erhaltungszustand und Restaurierungen:''' Dem jetzigen Deckenbild ging ein Gemälde Amigonis voraus, das 1764 so beschädigt war, daß es von Ignaz Schilling »neugemalt« wurde (s. oben). Restaurierung vor 1789 (Reisach). Letzte Restaurierung nach Kriegsbeschädigungen durch Brand 1946/54, das Deckenbild wurde 1955 wieder an der Laternendecke angebracht (Auskunft des Bayer. Landbauamts, das die Restaurierung leitete).
+
+== Darstellung ==
+
+'''{{Entität|GOTTVATER|rolle=Deckenbild|titel=Gottvater|bild=Band03-1_chunk002_p004_img001.jpg|id=ooptza8p}}''' Das kreisrunde Gemälde ist als ein Deckenbild in Untersicht konzipiert und von einem gemalten Ornamentrahmen eingefaßt. Es zeigt die Darstellung Gottvaters auf Wolken, mit Dreiecksnimbus, die Rechte im Segensgestus erhoben, die Linke auf der Weltkugel ruhend, in Begleitung von Putti.
+
+[[File:Band03-1_chunk002_p004_img001.jpg|thumb|Deckenbild in der Kuppellaterne: Gottvater]]
+
+Nicht erhaltene, durch Quellen überlieferte Gewölbemalereien in Kirche und Kloster
+
+=== Seitenschiffe ===
+
+Die Kuppeln der Seitenschiffe waren mit Grisaillemalerei von {{Entität|Martin Zendralli|rolle=Maler|id=h86kfu2m}} dekoriert, er erhielt 1695 für jede Kuppel 4 {{Abk|fl.}} 30 {{Abk|kr.}} ({{Abk|BHStA}} I, Kl 475)
+
+=== Loretokapelle (1820 abgebrochen) ===
+
+1686 wurde der Maler {{Entität|Dominikus Faistenberger|rolle=Maler|id=l373n8tk}} für Deckenmalerei und zwei Wandbilder in der Loretokapelle mit 18 {{Abk|fl.}} bezahlt ({{Abk|KL}} 475): »Malt den Himmel plau und mit Sternen, darin eine Glori mit dem Namen Jesu«.
+
+=== Gruft ===
+
+1685 wurde {{Entität|Johann Caspar Sing|rolle=Maler|id=eenfix54}} für Altar- und Gewölbemalereien in der Gruft unterhalb des Chors abgerechnet »in den Grufft altar die armen Söllen im Feckhfeur und an der atopendiumb Totenkopf yber sich an gewölb veldungen und Zieraten darin 5 fl. 15 kr.« ({{Abk|KL}} 475)
+
+=== Ehem. Sommersakristei (an der S-Seite des Chors) ===
+
+Nach Reisach (S. 40) war an der Decke die Vision einer Nonne von Hieronymus Miani dargestellt: »Zuletzt giebt man noch einen Blick auf die Decke, daran zwar im Ganzen nichts schönes zu sehen, in dem es von einem unbedeutenden Maller Hieronymus Miani mit Namen, gemalet worden, dennoch loben Kenner einen oder den anderen größeren Engel. Das Gemälde stellet vor eine fromme Klosterfrau, welche den heil. Andreas Avellinus nach seinem Tode in der Glory soll gesehen haben«.
+
+== Quellen und Literatur ==
+
+* BHStA I, Kl 475.
+
+* Beschreibung 1750, S. 73.
+
+* Merkwürdigkeiten der Kurfürstlichen Hofkirche der P.P. Theatiner in München (Cajetan Maria von Reisach), München 1789, S. 24 f.
+
+* Halm, Bd 6, fol. 49ff.
+
+* Rittershausen, S. 131.
+
+* Koegel, Joseph, Geschichte der St. Kajetan-Hofkirche, München 1899.
+
+* Lieb/Sauermost, S. 113–26 (Dorith Riedl).

@@ -1,0 +1,155 @@
+{{Artikel
+|Band=31
+|Chunk=3
+|Chunkseite=8
+|Originalseitenvon=112
+|Originalseitenbis=116
+|Lemma=Garching bei München, Alte Pfarrkirche St. Katharina
+|Meta=
+|Typ=Sakral
+|Ort=Garching bei München
+|davor=Arget, Kath. Pfarrkirche St. Michael
+|danach=Großhesselohe, Dreifaltigkeitskapelle
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Alte Pfarrkirche|rolle=Bauwerk|id=ngpukhg2}}, von der Pfarrei St. Severin in Garching vikariert, Erzdiözese München und Freising; z.Z. der Ausmalung hatte Kloster Weihenstephan das Präsentationsrecht auf die Pfarrei, Kurfürstliche Hofmark Garching, Landgericht Kranzberg
+
+'''Patrozinium:''' St. Katharina
+
+'''Zum Bauwerk:''' Barocker Umbau um 1735 unter Verwendung gotischer Bauteile. In der Schmidtschen Matrikel wird die Kirche 1738 als »nunc eleganter reparata et ornata melioris inter rurales est notae« beschrieben. – Amtierender Pfarrer von Garching {{Entität|Georg Gambeck|rolle=Person|id=gexkw3o5}} (1719–56)
+
+{{Entität|{{Abk|LHs}}|rolle=Raum|id=hfiz2iyi}} zu fünf Jochen mit Empore im W, eingezogener zweijochiger {{Entität|{{Abk|AR}}|rolle=Raum|id=a1e4r968}}, dreiseitig geschlossen. Im {{Abk|LHs}} Pilaster, die in Fensterhöhe in Konsolen enden, im {{Abk|AR}} pilastergeschmückte Wandpfeiler. Belichtung durch hohe geschweifte Fenster.
+
+'''Autor und Entstehungszeit:''' Fresko B trägt am Sockel die Jahreszahl 1736. Die Datierung entspricht dem stilistischen Befund der Deckenbilder und der Stuckdekoration. Der Autor der derben, naiven, sehr schlecht erhaltenen Deckenbilder dürfte im lokalen Bereich zu suchen sein. Das Wandfresko auf der S-Seite des {{Abk|LHs}}, über der Eingangstür, eine biblisch-symbolische Erlösungsdarstellung, stammt aus der zweiten Hälfte des 16. Jh. (keine Abbildung).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} flaches Tonnengewölbe mit Stichkappen, {{Abk|AR}} verschliffenes Kreuzgratgewölbe mit Stichkappen
+
+'''Rahmen:''' A–D Stuckprofil, 1–9, C<sub>1–2</sub>, D<sub>1–4</sub> Stuckkartuschen, C<sub>1–2</sub> Stuckmedaillons
+
+'''Technik:''' Fresko mit Secco; A–D, C<sub>1–2</sub>. D<sub>1–4</sub> polychrom, 1,2,5,6,9 ocker mit rostrot, 3,4,7,8 graugrün mit karmin
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 7,40 m (von der Empore 4,00 m) || 2,90 × 2,00
+|-
+| B || 7,40 m || 1,80 × 2,60
+|-
+| C || 7,40 m || 3,40 × 3,40
+|-
+| D || 7,50 m || 2,90 × 2,10
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Restaurierung 1894 (übertünchte Jahreszahl in B), 1947 durch Fa. Hans Schellinger und Konrad Schmer, 1962 durch Fa. Böck, Freising. Die Deckenbilder sind stark übermalt, die barocke Substanz ist z. T. kaum noch zu erkennen (Fresko D). Verschmutzung, Nachdunklungen, Risse in den Hauptfresken A–D, besonders in D und in den Nebenfresken sind vielfach Konturen nachgezeichnet.
+
+[[File:Band03-1_chunk003_p007_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Soldaten holen Katharina aus dem Gefängnis|bild=Band03-1_chunk003_p008_img001.jpg|id=ukfema3q}} '''SOLDATEN HOLEN KATHARINA AUS DEM GEFÄNGNIS''' Die ganz an den Bildrand gerückte szenische Handlung ist in ungeschickten Verkürzungen und Untersichten wiedergegeben (Blickrichtung gegen W). Vor zwei überdimensional hohen Quaderbauten, links als eine Stadtmauer, rechts als ein Gefängnisturm gekennzeichnet, wird Katharina gefesselt von drei Soldaten fortgeführt, vorweg reitet ein römischer Feldherr. Gewand und Krone bezeichnen die hl. Katharina von Alexandrien als Königstochter, nach der Legende des Königs Costus (vgl. {{Abk|LA-Benz}}, S. 991).
+
+[[File:Band03-1_chunk003_p008_img001.jpg|thumb|A Soldaten holen Katharina aus dem Gefängnis]]
+
+{{Entität|B|rolle=Deckenbild|titel=Katharina disputiert mit den heidnischen Philosophen|bild=Band03-1_chunk003_p008_img003.jpg|id=n7btkoj5}} '''KATHARINAS DISPUT MIT DEN HEIDNISCHEN PHILOSOPHEN''' Schauplatz ist eine Palasthalle, die dem Inneren der Garchinger Kirche gleicht (die Fensterform wiederholt diejenige der Kirche). Links sitzt auf einem Thron erhöht der Kaiser, Maximinus bzw. Maxentius, zu seinen Füßen die »fünfzig« vom Kaiser herbeigerufenen »Weltweisen«, die wie Priester und Schriftgelehrte dargestellt sind. Katharina steht ihren Fragen Rede und Antwort. Der Soldat dahinter deutet auf die folgende Gefangennahme hin.
+
+[[File:Band03-1_chunk003_p008_img003.jpg|thumb|B Katharina disputiert mit den heidnischen Philosophen]]
+
+{{Entität|C|rolle=Deckenbild|titel=Enthauptung Katharinas|bild=Band03-1_chunk003_p007_img002.jpg|id=dq04j9tb}} '''ENTHAUPTUNG KATHARINAS''' Das Deckenbild erstreckt sich über zwei Joche. Einansichtige Komposition mit den traditionellen, erzählfreudigen Bildmotiven einer Gerichts- und Marterszene. Im Vordergrund eine Quadermauer mit dem zerborstenen, in Flammen aufgehenden Rad, dem kennzeichnenden Marterinstrument Katharinas unmittelbar unter dem Richtplatz. Dort kniet Katharina, umringt von Schergen und heidnischen Priestern. Links architektonische Requisiten: ein Palastbau im Hintergrund, davor der Thron des Kaisers und eine Jupiterstatue. Katharina wird im letzten Augenblick vor der Enthauptung von den Priestern beschworen, der Götterstatue zu opfern.
+
+In den Wolken zeigt ihr ein Engel den himmlischen Lohn für das Martyrium, den Palmzweig und den Blumenkranz der Braut Christi.
+
+Der Himmel ist dunkel verhangen, farblich im gleichen Grüngrau wie die Mauern gehalten. Als Buntwerte sind dagegen Rostrot, Karmin, Orange (am Thron) sowie Ocker und wenig Blau gesetzt. Strahlend hell herausgehoben ist Katharina im weißen Kleid und hermelingefütterten Purpurmantel.
+
+[[File:Band03-1_chunk003_p007_img002.jpg|thumb|C Enthauptung Katharinas]]
+
+{{Entität|D|rolle=Deckenbild|titel=Bestattung auf dem Berg Sinai|bild=Band03-1_chunk003_p008_img002.jpg|id=rk66segi}} '''BESTATTUNG AUF DEM BERG SINAI''' Zwei Engel legen den Leib der Enthaupteten behutsam auf die Bergkuppe; den Halsadern entströmt Milch statt Blut. Putti in den Wolken darüber schmücken das abgeschlagene Haupt mit Lorbeerkranz und Lilie. Daneben liegen auf einer Wolke die Martyrer-Attribute: zerbrochenes Rad, Schwert und Palmzweig. – Wie in A, B und C dominieren die Farben Rostrot, Ockergelb und ein Grünblau vor graublauem Himmelsgrund.
+
+Die hl. Katharina von Alexandrien soll im Jahr 307 das Martyrium unter Maximinus (oder 315 unter Maxentius) erlitten haben (vgl. die Passio bei {{Abk|Ribadeneira-Hornig}}, Bd 2, 25. 11., S. 861–67).
+
+[[File:Band03-1_chunk003_p008_img002.jpg|thumb|D Bestattung auf dem Berg Sinai]]
+
+{{Entität|1–9|rolle=Deckenbild|titel=Tugenden|id=fsx5nz3j}} '''TUGENDEN''' In den Stichkappen des {{Abk|LHs}} sind Putti als Tugend-Personifikationen (2–9) dargestellt, die auf die hl. Katharina zu beziehen sind. Im ersten Bildfeld (1) ist ihr Martyrium sinnbildlich wiedergegeben.
+
+{{Entität|1|rolle=Deckenbild|titel=Glorreiches Martyrium|bild=Band03-1_chunk003_p008_img004.jpg|id=ktym1ami}} Glorreiches Martyrium. Ein Putto hält einen Palmzweig, das Symbol des Martyriums. Von der Hl.-Geist-Taube darüber fallen Strahlen auf den Putto. Er weist auf den Phönix, der sich aus dem Feuer erhebt. Dieses in der Emblematik für den Feuertod christlicher Martyrer angewendete Sinnbild spielt bei der hl. Katharina wohl auf die vom Feuer zerstörten Marterräder an.
+
+{{Entität|2|rolle=Deckenbild|titel=Temperantia|bild=Band03-1_chunk003_p008_img005.jpg|id=nomxod0h}} Temperantia(?) Ein Putto schüttet aus einer Muschelhälfte Wasser in eine Schale. Offenbar ist die Mäßigkeit, die zwei Mischgefäße als Attribut hat, gemeint.
+
+{{Entität|3|rolle=Deckenbild|titel=Fortitudo|bild=Band03-1_chunk003_p008_img006.jpg|id=h4cuc974}} Fortitudo. Ein Putto trägt eine Säule.
+
+{{Entität|4|rolle=Deckenbild|titel=Prudentia|bild=Band03-1_chunk003_p008_img007.jpg|id=hsjttpb4}} Prudentia. Ein Putto hält in einer Hand eine Schlange und schaut in einen Konvexspiegel. Ein zweiter Putto blättert in einem Buch.
+
+{{Entität|5|rolle=Deckenbild|titel=Caritas|bild=Band03-1_chunk003_p008_img008.jpg|id=ql2stlv0}} Caritas. Zwei Putti mit flammenden Herzen, darüber das Dreieck der Dreifaltigkeit
+
+{{Entität|6|rolle=Deckenbild|titel=Fides|bild=Band03-1_chunk003_p008_img009.jpg|id=v6jrywe0}} Fides. Ein Putto mit Hostienkelch und Kreuz, der zweite in Gebetshaltung
+
+{{Entität|7|rolle=Deckenbild|titel=Spes|bild=Band03-1_chunk003_p008_img010.jpg|id=xnnm966u}} Spes. Zwei Putti mit einem Anker, der von einem Kruzifix bekrönt ist
+
+{{Entität|8|rolle=Deckenbild|titel=Iustitia|bild=Band03-1_chunk003_p008_img011.jpg|id=q6cbxe1a}} Iustitia. Zwei Putti mit Schwert und Waagschalen
+
+{{Entität|9|rolle=Deckenbild|titel=Vigilantia|bild=Band03-1_chunk003_p008_img012.jpg|id=ee3esn1m}} Vigilantia. Die Wachsamkeit des Geistes ist wiedergegeben durch einen Putto, der auf ein aufgeschlagenes Buch weist. Rechts hält ein Kranich einen Stein in den Klauen. Anstelle der bei Ripa (s. v. vigilanza) vorgesehenen Lampe ist hier die Hl.-Geist-Taube gemalt, deren Strahlen auf Putto und Buch (= Hl. Schrift) fallen. Auf diese Weise ist der religiöse Sinnbezug hervorgehoben.
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk003_p008_img004.jpg|1 Glorreiches Martyrium
+File:Band03-1_chunk003_p008_img005.jpg|2 Temperantia
+File:Band03-1_chunk003_p008_img006.jpg|3 Fortitudo
+File:Band03-1_chunk003_p008_img007.jpg|4 Prudentia
+File:Band03-1_chunk003_p008_img008.jpg|5 Caritas
+File:Band03-1_chunk003_p008_img009.jpg|6 Fides
+File:Band03-1_chunk003_p008_img010.jpg|7 Spes
+File:Band03-1_chunk003_p008_img011.jpg|8 Iustitia
+File:Band03-1_chunk003_p008_img012.jpg|9 Vigilantia
+</gallery>
+
+{{Entität|C<sub>1–2</sub>|rolle=Deckenbild|titel=Heilige|id=xkggqst3}} '''HEILIGE''' Die beiden ovalen, dem letzten {{Abk|LHs}}-Fresko C zugeordneten Medaillonbildfelder zeigen Darstellungen der Heiligen, denen die daruntergelegenen Seitenaltäre geweiht sind.
+
+{{Entität|C<sub>1</sub>|rolle=Deckenbild|titel=Anna und Maria|bild=Band03-1_chunk003_p009_img002.jpg|id=ccthua3f}} '''ANNA LEHRT MARIA''' (nördlicher Seitenaltar) Die Mutter Anna sitzt unter einem Bogen an einem Tisch. Vor ihr kniet Maria, auf dem Haupt einen Blütenkranz, und neigt sich über das von der Mutter gehaltene Buch
+
+{{Entität|C<sub>2</sub>|rolle=Deckenbild|titel=Johannes der Täufer|bild=Band03-1_chunk003_p009_img103.jpg|id=sjt1qtjp}} '''JOHANNES DER TÄUFER''' (südlicher Seitenaltar) Der Knabe Johannes sitzt unter einem Baum; er hält den Kreuzstab mit dem Inschriftband {{Inschrift|ECCE AGNUS DE(I) QUI|sprache=la|typ=Bibelzitat}} und sein Attribut, das Lamm
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk003_p009_img002.jpg|C<sub>1</sub> Anna und Maria
+File:Band03-1_chunk003_p009_img103.jpg|C<sub>2</sub> Johannes der Täufer
+</gallery>
+
+{{Entität|D<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|id=tppskd1o}} '''EVANGELISTEN''' Die Evangelisten sind in Brustbildern – wie auch die anderen Heiligen – in den fischblasenförmigen Bildfeldern dargestellt.
+
+{{Entität|D<sub>1</sub>|rolle=Deckenbild|titel=Matthäus mit Engel|bild=Band03-1_chunk003_p009_img001.jpg|id=iltgsouy}} Matthäus mit Engel
+
+{{Entität|D<sub>2</sub>|rolle=Deckenbild|titel=Johannes mit Adler und Kelch|bild=Band03-1_chunk003_p009_img101.jpg|id=vhbz3umc}} Johannes mit Adler und Kelch
+
+{{Entität|D<sub>3</sub>|rolle=Deckenbild|titel=Lukas an der Staffelei malend|bild=Band03-1_chunk003_p009_img005.jpg|id=a5qsvud7}} Lukas an der Staffelei malend; ihm erscheint in der Sonnenscheibe die Madonna
+
+{{Entität|D<sub>4</sub>|rolle=Deckenbild|titel=Markus mit dem Löwen|bild=Band03-1_chunk003_p009_img102.jpg|id=zkjricwm}} Markus mit dem Löwen
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk003_p009_img001.jpg|D<sub>1</sub> Mt
+File:Band03-1_chunk003_p009_img101.jpg|D<sub>2</sub> Jo
+File:Band03-1_chunk003_p009_img005.jpg|D<sub>3</sub> Lc
+File:Band03-1_chunk003_p009_img102.jpg|D<sub>4</sub> Mc
+</gallery>
+
+[[File:Band03-1_chunk003_p009_img006.jpg|thumb]]
+
+{{Entität|D<sub>a–b</sub>|rolle=Deckenbild|titel=-|id=wf2l5q5u}} Zwei Bildfelder in Kartuschen begleiten das Hauptbild: Sie zeigen in Halbfigur die Patrone des Bistums Freising
+
+{{Entität|D<sub>a</sub>|rolle=Deckenbild|titel=Hl. Korbinian|bild=Band03-1_chunk003_p009_img003.jpg|id=gumc4fuq}} '''HL. KORBINIAN''' Der Heilige, dem das Bistum Freising sein Entstehen verdankt, ist in Bischofstracht mit dem erzbischöflichen Pallium dargestellt. Bei ihm sein Attribut, der Bär
+
+{{Entität|D<sub>b</sub>|rolle=Deckenbild|titel=Hl. Sigismund|bild=Band03-1_chunk003_p009_img004.jpg|id=dq7uqz1g}} '''HL. SIGISMUND''' Sigismund, König der Burgunder, †523, mit Krone und Zepter. Die Reliquien des hl. Sigismund kamen durch Karl IV. nach Freising, das bis ins 18. Jh. Zentrum der Verehrung des hl. Sigismund blieb
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk003_p009_img003.jpg|D<sub>a</sub> Hl. Korbinian
+File:Band03-1_chunk003_p009_img004.jpg|D<sub>b</sub> Hl. Sigismund
+</gallery>
+
+== Quellen und Literatur ==
+
+* Schmidtsche Matrikel, Bd 1, S. 406.
+* Mayer-Westermayer, Bd 2, S. 502–07.
+* KDB I OB (1), S. 777.
+* Fried, Pankraz, Die Landgerichte Dachau und Kranzberg, (= Historischer Atlas von Bayern, Teil Altbayern, H. 11/ 12), München 1958, S. 246.
+* Dehio-Gall OB, S. 45.

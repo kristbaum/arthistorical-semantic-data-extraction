@@ -1,0 +1,92 @@
+{{Artikel
+|Band=31
+|Chunk=3
+|Chunkseite=23
+|Originalseitenvon=142
+|Originalseitenbis=143
+|Lemma=Lanzenhaar, Filialkirche St. Ulrich
+|Meta=
+|Typ=Sakral
+|Ort=Lanzenhaar
+|davor=Kreuzpullach, Filial- und Wallfahrtskirche Heilig Kreuz
+|danach=Ottendichl, Pfarrkirche St. Martin
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=ljslftqr}}, Gemeinde und Pfarrei Sauerlach, Erzdiözese München und Freising; z. Z. der Ausmalung Pfarrei Oberhaching, Landgericht Wolfratshausen
+
+'''Patrozinium:''' St. Ulrich und Nebenpatrone St. Johannes und Paulus
+
+'''Zum Bauwerk:''' Die Kirche ist 1315 genannt; jetziger Bau aus dem 15./16. Jh. – {{Entität|Saalbau|rolle=Raum|id=mnndxlp6}} mit zwei Fensterachsen; eingezogener einjochiger {{Abk|AR}}, dreiseitig geschlossen, im W hölzerne Empore.
+
+'''Autor und Entstehungszeit:''' Die Einfachheit der Bilder weist auf einen lokalen Maler im ehem. Gerichtskreis. Entstehungszeit wohl mittleres 18. Jh. Archivalisch bekannte, aber nicht identifizierte Maler in Wolfratshausen waren im fraglichen Zeitraum {{Entität|Joseph Heigl|rolle=Person|id=nw18r6vq}} und {{Entität|Philipp Guglhör|rolle=Person|id=xhwra3h2}} (vgl. Sigfrid Hofmann, Maler und Bildhauer des 18. Jh. im {{Abk|LKr.}} Starnberg, in: Lech-Isar-Land 1966, S 102 f., 109, 114, 123).
+
+Die Ausmalung im {{Abk|AR}} und an den Wänden stammt aus dem 19. Jh. (s. Erhaltungszustand und Restaurierungen).
+
+Das Wandfresko über der {{Abk|AR}}-Tür, die hll. Martin und Ulrich, ist in die Spätgotik zu datieren.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Flachdecke
+
+'''Rahmen:''' A, B, a–c Stuckprofil
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 4,50 m || 1,20 × 1,20
+|-
+| B || 4,50 m || 2,60 × 1,80
+|-
+| a || 4,50 m || 1,00 × 1,00
+|-
+| b || 4,50 m || 1,20 × 1,00
+|-
+| c || 4,50 m || 1,40 × 1,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Restaurierung 1982 durch Norbert Fischer, Egling, und Fa. Wiegerling, Bad Tölz. In a und c wurden größere Fehlstellen eingestimmt, in A–B und a–c der zum Teil kaum mehr lesbare Bildinhalt und die betreffenden Bildinschriften kenntlich gemacht.
+
+Bei der Restaurierung 1982 wurden auch Fresken im {{Abk|AR}} und an den Wänden freigelegt. Nach dem Restaurierungsbefund (frdl. Mitt. Wiegerling) wurde die Kapelle im 19. Jh. in bäuerlich-barocker Manier ausgemalt: Freigelegt sind an den {{Abk|LHs}}- und {{Abk|AR}}-Wänden Jesus, Maria und die 12 Apostel, an der {{Abk|AR}}-Decke drei Kirchenväter (das vierte Feld ist leer), Ornamentfelder in der Chorbogen- und den Fensterlaibungen, ausgemalte Nischen für plastische Heiligenfiguren, ein Baldachinvorhang an der N-Wand und Freilegungsproben einer gemalten Quadermauer an der O-Wand des {{Abk|LHs}} (keine Abbildungen)
+
+[[File:Band03-1_chunk003_p022_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Die Deckenbilder sind ohne räumlichen und inhaltlichen Zusammenhang wie einzelne Votivbilder über die Decke verstreut. Tafelbildmäßige Anlage, geringfügig Untersichten.
+
+{{Entität|A|rolle=Deckenbild|titel=Die hll. Johannes und Paulus|bild=Band03-1_chunk003_p022_img005.jpg|id=fxjsw7cg}} '''JOHANNES UND PAULUS''' Die beiden Wetterheiligen in Soldatenkleidung als Fürbitter vor dem Trinitätsdreieck mit Auge Gottes. Links die Pfarrkirche von Oberhaching (?), rechts die Kapelle von Lanzenhaar, ein Hof und Wiesen, im Hintergrund die Alpenkette.
+
+Inschriftband am östlichen Bildrand {{Inschrift|S: S: IOANNES, et. PAULE / wider Krieg, Donner. Blitz und Ungewitter, bittet für uns|sprache=de|typ=Beischrift}}.
+
+[[File:Band03-1_chunk003_p022_img005.jpg|thumb|A Die hll. Johannes und Paulus]]
+
+{{Entität|B|rolle=Deckenbild|titel=Schlacht auf dem Lechfeld|bild=Band03-1_chunk003_p022_img006.jpg|id=w46yxicw}} '''SCHLACHT AUF DEM LECHFELD''' Vor der Silhouette der Stadt Augsburg ein Schlachtengetümmel zwischen Christen und Ungarn. Darüber, in Wolken, der hl. Ulrich; Engel tragen seine Bischofsinsignien. Im Glorienrund reicht eine Hand aus Wolken das sog. Ulrichskreuz, das Siegeszeichen, an einer Kette herab, gegenüber eine segnende Hand (Inschriftband am O-Rand zerstört).
+
+Zur Ikonographie vgl. {{Abk|AASS}} Julii, {{Abk|Tom.}} 2, 4. 7., S. 88 f. und Grafing, {{Abk|LKr.}} Bad-Tölz – Wolfratshausen, {{Abk|CBD}}, Bd 2, S. 182–84.
+
+[[File:Band03-1_chunk003_p022_img006.jpg|thumb|B Schlacht auf dem Lechfeld]]
+
+{{Entität|a–c|rolle=Deckenbild|titel=Heilige|id=u4u6f1bm}} '''HEILIGE''' An der südlichen Deckenseite sind drei kleine rechteckige Bildfelder hintereinander gereiht.
+
+{{Entität|a|rolle=Deckenbild|titel=Matthäus (?)|bild=Band03-1_chunk003_p022_img002.jpg|id=fbgstehh}} Heiliger (Matthäus? – vor der Restaurierung war ein Engel bei ihm erkennbar)
+
+{{Entität|b|rolle=Deckenbild|titel=Lukas|bild=Band03-1_chunk003_p022_img003.jpg|id=q6oks5qh}} '''{{Inschrift|S. LUCAS EV|sprache=la|typ=Beischrift}}''' – Evangelist Lukas mit dem Bildnis der Muttergottes
+
+{{Entität|c|rolle=Deckenbild|titel=Hl. Georg|bild=Band03-1_chunk003_p022_img004.jpg|id=tcpu3bsw}} '''{{Inschrift|S. GEORGIUS|sprache=la|typ=Beischrift}}''' Hl. Georg mit dem Drachen
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk003_p022_img002.jpg|a Matthäus (?)
+File:Band03-1_chunk003_p022_img003.jpg|b Lukas
+File:Band03-1_chunk003_p022_img004.jpg|c Hl. Georg
+</gallery>
+
+== Quellen und Literatur ==
+
+* Schmidtsche Matrikel, Bd 2, S. 458.
+
+* Hobmair, Karl, Hachinger Heimatbuch, Oberhaching 1979, S. 318.

@@ -19,6 +19,19 @@ The {{Artikel …}} template cannot be edited. An `old` of just `@@L97-105@@`
 stands for lines 97–105 of SRC exactly as prepare.py numbers them (use it
 only in the first edits, before earlier edits shift the text it names).
 
+Image tokens save typing [[File:…]] lines (moving images is most of an edit
+list). The key is the end of the file name (`p017_img003`) or the full name; a
+crop not in SRC (restored UNUSED-CROP) by `chunk013_p013_img003` (or
+`p013_img003` when SRC has one chunk), with a caption (`|` alone: none):
+  old `@@IMG p017_img003@@`            that image's line in SRC (empty new
+                                       deletes it with its blank-line gap;
+                                       inside a longer old: the line itself)
+  new `@@IMG p017_img003@@`            the line as SRC has it (a move)
+  new `@@IMG p017_img003|A<sub>1</sub> Petrus@@`
+                                       [[File:…|thumb|A<sub>1</sub> Petrus]]
+  new `@@GAL p017_img003|A<sub>1</sub> Petrus@@`
+                                       File:…|A<sub>1</sub> Petrus (gallery line)
+
 Usage:
     uv run python .claude/skills/clean-cbd-skill/scripts/apply_edits.py \\
         SRC.wiki TARGET.wiki EDITS.txt      # EDITS.txt may be - for stdin
@@ -73,14 +86,62 @@ def main() -> None:
     # listed by prepare.py (exact, trailing spaces included)
     src_lines = text.split("\n")
 
+    # image tokens: »@@IMG p017_img003@@« as the whole old text = that image's
+    # [[File:…]] line of SRC (delete or replace it without typing it out); in
+    # a new text, »@@IMG p017_img003@@« = the line as SRC has it,
+    # »@@IMG p017_img003|A<sub>1</sub> Petrus@@« = [[File:…|thumb|A<sub>1</sub> Petrus]],
+    # »@@GAL p017_img003|A<sub>1</sub> Petrus@@« = a gallery line File:…|caption
+    file_lines = {m[2]: m[1] for m in re.finditer(
+        r"(?m)^(\[\[(?:File|Datei):([^|\]\n]+)[^\n]*?\]\])[ \t]*[.,;]?[ \t]*$", body)}
+    names = set(file_lines) | {m.strip() for m in re.findall(
+        r"(?m)^(?:File|Datei):([^|\n]+)", body)}
+
+    def img_name(key: str) -> str:
+        if key.endswith((".jpg", ".png")):
+            return key
+        hits = [n for n in names if n.rsplit(".", 1)[0].endswith(key)]
+        if not hits:
+            # a crop not in SRC (an UNUSED-CROP restored): its chunk from the
+            # key (»chunk013_p013_img003«) or from SRC's only chunk
+            chunks = {n.split("_p", 1)[0] for n in names}
+            m = re.fullmatch(r"(chunk\d+)_(p\d+_img\d+)", key)
+            if m:
+                hits = [f"{src.parent.name}_{key}.jpg"]
+            elif re.fullmatch(r"p\d+_img\d+", key) and len(chunks) == 1:
+                hits = [f"{chunks.pop()}_{key}.jpg"]
+        if len(hits) != 1:
+            sys.exit(f"nothing written: @@IMG {key}@@ names {len(hits)} images of SRC")
+        return hits[0]
+
+    def img_token(m: re.Match) -> str:
+        name = img_name(m[2])
+        if m[1] == "GAL":
+            return f"File:{name}|{m[3] or ''}".rstrip("|")
+        if m[3] is not None:
+            return f"[[File:{name}|thumb|{m[3]}]]" if m[3].strip() else f"[[File:{name}|thumb]]"
+        if name not in file_lines:
+            sys.exit(f"nothing written: @@IMG {m[2]}@@ has no [[File:…]] line in SRC "
+                     "— give a caption: @@IMG key|caption@@")
+        return file_lines[name]
+
+    _IMG_TOKEN = re.compile(r"@@(IMG|GAL) ([^|@\s]+)(?:\|(.*?))?@@")
+
     def expand(old: str) -> str:
+        m = re.fullmatch(r"@@IMG ([^|@\s]+)@@", old.strip())
+        if m:
+            name = img_name(m[1])
+            if name not in file_lines:
+                sys.exit(f"nothing written: @@IMG {m[1]}@@ has no [[File:…]] line in SRC")
+            return file_lines[name]
         m = re.fullmatch(r"@@L(\d+)(?:-(\d+))?@@", old.strip())
         if not m:
-            return old
+            # image tokens inside a longer old text: the image's SRC line
+            return re.sub(r"@@IMG ([^|@\s]+)@@", lambda t: file_lines.get(img_name(t[1])) or sys.exit(
+                f"nothing written: @@IMG {t[1]}@@ has no [[File:…]] line in SRC"), old)
         a, b = int(m[1]), int(m[2] or m[1])
         return "\n".join(src_lines[a - 1:b])
     raw = _BLOCK_RE.findall(edits_text)
-    edits = [(expand(o), n) for o, n in raw]
+    edits = [(expand(o), _IMG_TOKEN.sub(img_token, n)) for o, n in raw]
     # an @@L…@@ range is a position, not just text: when its text occurs more
     # than once (a repeated one-line paragraph), pin it with markers at its
     # own lines so it still matches exactly once
@@ -117,6 +178,14 @@ def main() -> None:
                 if kept < 0.3:
                     warnings.append(f"edit {i}: @@L{m[1]}-{m[2] or m[1]}@@ keeps only {kept:.0%} of "
                                     f"source line {ln} — range overshot? {line[:70]!r}")
+        # the range's last line lost its ending: the new text stops mid-paragraph
+        last = src_lines[int(m[2] or m[1]) - 1] if int(m[2] or m[1]) <= len(src_lines) else ""
+        tail = re.findall(r"\w{4,}", last)[-3:]
+        if len(tail) == 3 and len(last) >= 80 and not any(
+                w.casefold() in new_words for w in tail):
+            warnings.append(f"edit {i}: @@L{m[1]}-{m[2] or m[1]}@@ — the end of source line "
+                            f"{m[2] or m[1]} (»…{last[-50:]}«) is not in the new text: "
+                            "range ends mid-paragraph?")
     for i, (old, new) in enumerate(edits, 1):
         n = body.count(old)
         if n == 0:
@@ -140,7 +209,7 @@ def main() -> None:
             errors.append(f"edit {i}: old text found {n}× — {old[:70]!r}"
                           + (_closest(template, body, old) if n == 0 else ""))
             continue
-        if not new.strip() and re.fullmatch(r"@@L\d+(?:-\d+)?@@", raw[i - 1][0].strip()):
+        if not new.strip() and re.fullmatch(r"@@(?:L\d+(?:-\d+)?|IMG \S+)@@", raw[i - 1][0].strip()):
             # a deleted line range takes its blank-line gap with it, so the
             # text around it reads as one gap (later edits spanning it match)
             body = body.replace(old, "\x01")
@@ -157,6 +226,13 @@ def main() -> None:
     print(f"  [{len(edits) - len(skipped)} edits] {target}")
     for line in skipped:
         print(f"  SKIPPED {line}")
+    # the same caption on two images: an @@IMG token re-inserted a caption
+    # that moved to another image
+    caps = [c.strip() for c in re.findall(r"(?m)^\[\[(?:File|Datei):[^|\]]*\|thumb\|([^\]]+)\]\]", body)]
+    caps += [c.strip() for c in re.findall(r"(?m)^(?:File|Datei):[^|\n]*\|(.+)$", body)]
+    dup = sorted({c for c in caps if c and caps.count(c) > 1})
+    if dup:
+        warnings.append("same caption on several images: " + "; ".join(f"»{c[:50]}«" for c in dup))
     for line in warnings:
         print(f"  WARN {line}")
 

@@ -7,4 +7,5 @@
 - SLIP p001 (chunk013): »dargelegt« → »dargestellt« (both OCRs »darge-stellt«).
 - OCR p025: »Melchion« → »Melchior«, »der umfangreichen Freskenzyklus« → »den«, »(Kontrakt bei Thon S 354 f) der« → »(Kontrakt bei Thon, S. 354 f.), der« (Transkribus).
 - OCR p001 (chunk013): »vier Musen.« → »vier Musen:«, »rechts, tänzerisch«, »Abten« → »Äbten« (capital umlaut lost in both OCRs), »Literatur siehe S. 59« → »S. 597« (Transkribus).
+- MOVED ← Thalham, Kapelle St. Florian: 1 image(s) + 5 words »|Maria die Braut des Hohenliedes]]…« — Tegernsee photo (caption printed p001: »Allegorische Verherrlichung …«) embedded here with Thalham's caption; Tegernsee already holds it
 <!-- done: 2026-12-09T13:04:58+01:00 -->

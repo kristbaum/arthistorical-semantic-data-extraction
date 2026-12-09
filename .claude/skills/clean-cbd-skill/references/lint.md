@@ -23,6 +23,8 @@ column is what to do; the § points at the full rule.
 | `MASSE-TABLE?` | several measurements after `Maße:` but no table | §3.3 |
 | `DITTO-DASH` | a Literatur line starting with »,«: the ditto dash »–,« was lost | restore it |
 | `REPEATED-IDENT` | an identifier opens entries in two description sections (Nymphenburg Steinerner Saal: `A` of 1701 and `A` of 1755) — `finalize.py` makes one template per section | check each section's `titel`/`bild` after `finalize.py`; if one occurrence is really a room label (`I Vorzimmer`), make it a heading (§3.13) |
+| `BAD-FILENAME` | an image name without `_pNNN_imgNNN` (pass 1 made up a whole-page name, Ettal Stadthaus) | replace it with the page's real crop (an `UNUSED-CROP` in `page_images.py`), log it; the preservation FAIL »images lost« for the made-up name is then expected |
+| `SURYA-FAILED` | Surya read almost nothing on that page: the article's text there is raw Transkribus, its two columns often interleaved line by line (Paulaner p012) | rebuild the stretch in reading order from Transkribus (columns on the overview); `ocr_diff` cannot help there |
 
 For a page without images (no overview), use
 `scan_crop.py PAGE --box 0,0,1,1 --out …` to see the layout.

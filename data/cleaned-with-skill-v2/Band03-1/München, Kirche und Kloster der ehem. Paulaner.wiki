@@ -1,0 +1,347 @@
+{{Artikel
+|Band=31
+|Chunk=6
+|Chunkseite=11
+|Originalseitenvon=269
+|Originalseitenbis=275
+|Lemma=München, Kirche und Kloster der ehem. Paulaner
+|Meta=
+|Typ=Sakral
+|Ort=München
+|davor=München, Alte Mariahilfkirche
+|danach=Ortsregister (Band 3-I)
+|AutorIn1=Baur, Eva-Gesine
+}}
+
+{{Entität|Kirche und Kloster der ehem. Paulaner|rolle=Bauwerk|id=p6ylebyb}}, im Areal Am Neudeck gelegen, 1799 säkularisiert, ab 1807 Strafarbeiterhaus, im Zweiten Weltkrieg zerstört; ein baufälliger Teil des Klosters steht noch. Deckenbilder in Kirche (I), Refektorium (II) und Klostergang (III) überliefert
+
+'''Zum Bauwerk:''' 1621–23 wurde die Kirche zum hl. Karl Borromäus mit einem – in der Literatur überall hervorgehobenen – farbig gefaßten Palmbaum aus Marmor in der Mitte, als Stiftung für 16 Ordensgeistliche aus dem Orden des hl. Franziskus de Paula errichtet. Neubau des Paulanerklosters 1660/65 durch Baumeister {{Entität|Wenzel Gebhard|rolle=Baumeister|id=mr3zdwrt}} »in kurzer Zeit vom Grunde an mit 2 Quadraturen gebauet, und mit einem schönen Garten versehen worden« (Crammer, S. 148, Ansichten 23 und 27 bei {{Entität|Wening|rolle=Stecher|id=ksuxrayy}}). Der Konventbau schloß sich im S an die Kirche in zwei Gevierten an. Über die Lage des {{Entität|Refektoriums|rolle=Raum|id=oelnulny}} innerhalb der Klosteranlage ist nichts bekannt, der {{Entität|Gang|rolle=Raum|id=grbj4sfk}} ist vermutlich mit dem Kreuzgang identisch, der im westlichen Geviert lag.
+
+== I Klosterkirche ==
+
+Die ehem. Klosterkirche bestand aus einem fünfjochigen {{Abk|LHs}}, einem zweijochigen Querhaus und einem nach O gerichteten Chor. Eine nach N gerichtete kleine {{Entität|Seitenkapelle|rolle=Raum|id=y69g1lfn}} (Ansicht Nr. 27 bei Wening) war nach einer handschriftlichen Beschreibung von 1750 im Jahr 1737 erweitert und ausgemalt worden: »Das khleine gegen der Strasse heraus erbaute Capellerl S. Francisci de Paula ist ao 1737 umb mehr Fenster ganz erweitert, auch von Stugador, und mallerey herrlich ausgeziehrt worden, ... hernach ist 1748 die ganz Khirch herrlich renovieret, auch mit einem neu Vorm PalmBaum aufgerichten Schmerzhafften Altar vermehrt...«
+
+Von der Ausmalung hat sich nichts erhalten, das Thema der Darstellung ist nicht bekannt.
+
+== II Refektorium ==
+
+'''Autor und Entstehungszeit:''' {{Entität|Joseph Schwaiger|rolle=Maler|id=vysc6kht}} (*München-Au, Conventuale im Paulanerkloster), 1686; an der Ausmalung beteiligt war {{Entität|Ignatius Depas|rolle=Maler|id=vvb0atko}} (auch Depar; Lebensdaten unbekannt, ebenfalls Conventuale im Paulanerkloster), der nach Lipowsky (Künstlerlexikon, S. 86) der Lehrer Schwaigers war und während der Ausmalung gestorben zu sein scheint (s. unten).
+
+'''Verbleib:''' Die malerische Ausstattung war bei Westenrieder (Beschreibung 1783) noch vorhanden, bei Lipowsky (Künstlerlexikon 1810) bereits verloren; die Vermutung liegt nahe, daß sie nach der Säkularisation 1799 übermalt wurde.
+
+=== Rekonstruierte Bildabfolge ===
+
+In einem handschriftlichen Verzeichnis der Kirchen Münchens von 1760 sind die Decken- und Wandbilder einzeln aufgeführt (BSGS, {{Abk|Inv.}} Mü A/760/1; weniger ausführlich auch bei Crammer und Westenrieder):
+
+»Der Plafond welcher in dreyen großen und 2 kleinen Rundellen bestehet. enthaltet den Patriarchen Abraham, mit dem Engel. Die Agar mit ihrem Sohn Ismael und den Propheten Daniel in der Löwen Grube, wie ein Engel den Habakuk bey den Haaren zu ihmo samt der Speiß in die Grube traget. Durch Joseph Schwaiger, aus der Au gebürtig ord: S. Francisci de Paula Ao. 1686 gemahlen. An der hintern Wand des Refectorii ist in einen großen Stuck die sich bekehrenden Magdalena zu sehen, wie sie Christo Jesu die Füße mit ihren Bußzähren wascht, wobei sich viele figuren befünden, welche veritable Portrait fürstellen; wie dan rechter Hand die erste figur den Verfaßer dießes Gemähldes und die letzte figur lincker Hand den gewesten Mahler Ignatium depas in ganzer Statur praesentiert. Durch den nemlichen Joseph Schwaiger gemahlen.
+
+Sonsten sind auch von eben dießen Schwaiger an der einen wand dießes Refectorii noch vier Stuck zu besehen, worinnen Er in lebens großen figuren fürgestellt hat: 1° den durstigen Samson. 2<sup>ndo</sup> den Esau und Jacob mit dem linßen muß, 3<sup>tio</sup> den heiligen Antonium und Paulum, und 4<sup>to</sup> den Isac wie er den Jacob für den Esau segnet.
+
+Andere zwey Stuck in gleicher Größe hat obiger Ignatius Depas gemahlen.«
+
+==== Deckenbilder ====
+
+{{Entität|A|rolle=Deckenbild|titel=Die Bewirtung des Engels bei Abraham|id=ougxvr7d}} Die Bewirtung des Engels bei Abraham ({{Abk|Gen}} 18, 1–8)
+
+{{Entität|B|rolle=Deckenbild|titel=Hagar und Ismael in der Wüste|id=j1wp4ppe}} Hagar und Ismael in der Wüste ({{Abk|Gen}} 21, 15–19); Gott zeigt Hagar einen Wasserbrunnen, so daß sie ihrem verdurstenden Sohn zu trinken geben kann.
+
+{{Entität|C|rolle=Deckenbild|titel=Die Speisung Daniels in der Löwengrube|id=g27w8qai}} Die Speisung Daniels in der Löwengrube ({{Abk|Dan}} 14, 33–39); ein Engel bringt den Propheten Habakuk mit seinem soeben gekochten Mahl zu Daniel.
+
+==== Wandbilder ====
+
+{{Entität|1|rolle=Deckenbild|titel=Magdalena wäscht Christus die Füße|id=ucpj48e5}} Magdalena wäscht Christus die Füße, die sie mit ihren Tränen netzt ({{Abk|Lc}} 7, 36–39); die Fußwaschung im Haus des Pharisäers Simon, bei dem Christus zum Mahl geladen war, ist in diesem Sinnzusammenhang als Geste der Gastfreundschaft zu verstehen.
+
+{{Entität|2|rolle=Deckenbild|titel=Der durstige Samson|id=vj384uhs}} Der durstige Samson (Ri 15, 18–20); Gott spaltet die Grube in Lechi, aus der Wasser kommt, um Samson vor dem Verdursten zu retten.
+
+{{Entität|3|rolle=Deckenbild|titel=Esau verkauft sein Erstgeburtsrecht|id=awt9vtek}} Esau verkauft sein Erstgeburtsrecht ({{Abk|Gen}} 25, 29–34); Jakob erkauft sich von seinem Bruder das Erstgeburtsrecht durch ein Linsengericht und Brot.
+
+{{Entität|4|rolle=Deckenbild|titel=Die Speisung der hll. Paulus von Theben und Antonius Abbas (der Große)|id=gyyhmf0m}} Die Speisung der hll. Paulus von Theben und Antonius Abbas (der Große); ein Rabe bringt den beiden Eremiten Brot. Dies ist die einzige nicht alttestamentarische Szene.
+
+{{Entität|5|rolle=Deckenbild|titel=Der Jakobssegen|id=d808n0ej}} Der Jakobssegen ({{Abk|Gen}} 27, 18–27); Jakob bringt seinem Vater Wildbret und Wein, um an Esaus Stelle den Segen zu erhalten.
+
+Der Bestimmung des Raumes als Refektorium entsprechend waren verschiedene Szenen dargestellt, die sich thematisch auf Gastfreundschaft, Bewirtung, Speisung und Tränkung bezogen; mit einer Ausnahme (4) alle aus dem Alten Testament.
+
+== III Klostergang ==
+
+'''Autor und Entstehungszeit:''' Joseph Schwaiger 1686. Im Verzeichnis von 1760 heißt es: »In dem Clostercurrent seind 35 Stuck halbrunde Gemählde al fresco an die Mauer gemahlen, welche die wunderthaten des heiligen Francisci de Paula gar schön repräsentieren, durch 2 Brüder nahmens...« bricht ab; gemeint waren wohl Joseph Schwaiger und Ignaz Depas, die beide Paulaner-Fratres waren. Westenrieder (1783, S. 197) und Lipowsky (Künstlerlexikon, S. 86) bringen übereinstimmende Angaben im Zusammenhang mit Joseph Schwaiger: »Im Klostercurrent sind Frescogemähle mit halbrunden Einfassungen, welche die Wunderthaten des heiligen Franciscus de Paula vorstellen« und »In den Gängen des Klosters sah (!) man auch nicht übel ausgeführte Freskogemälde von ihm, die er 1686 gemalt hatte, als: Christus am Oelberge; Christus am Kreuze; der heil. Franz von Paul, wie er auf ausgebreitetem Mantel über das Meer fährt usw.«
+
+'''Verbleib:''' Die Ausmalung ging offenbar im Zusammenhang mit der Säkularisierung des Klosters verloren (s. Refektorium)
+
+=== Rekonstruierte Bildabfolge (nach einer Kupferstichserie) ===
+
+Der gesamte Freskenzyklus ist in einer Kupferstichfolge von Michael Wening (1707) überliefert. Das Titelkupfer lautet: »Geburt, Leben, und über grosse Wunderwerch deß Heiligen Vatters Francisci de Paula Ordens=Stiffter der Mindesten Brüder. Wie solches in dem Hochlöbl Closter R. R. P. P. Paulaner zu Neudeck ob der Au, nechst München, kunstreich gemahlet zu sehen ist. Verlegt, in Kupfer gestochen und zu finden, in München, bey Michael Wening, Portier und Kupferstecher, A° 1707.« Obgleich in den literarischen Quellen (s. Autor) nicht ausdrücklich von Deckenbildern die Rede ist, weisen die Kupferstiche auf Deckenbildkompositionen als Vorlagen hin: Sie sind im Format durchweg queroval (möglicherweise ist mit der Bezeichnung »halbrund« im Verzeichnis 1760 und bei Westenrieder dieses Format gemeint), die Darstellungen sind jeweils in Untersicht auf einer Erdrampe bzw. auf einem Treppenpodest angesiedelt. In das üppige Rahmenwerk sind Schriftbänder geschlungen, deren Inschriften teilweise auf dem Kopf stehen.
+
+[[File:Band03-1_chunk006_p011_img001.jpg|thumb|Michael Wening, Titelkupfer zu einer Serie über den hl. Franz von Paula]]
+
+Die Inschriften geben oben bzw. seitlich auf die jeweilige Darstellung bezogene bzw. adaptierte Bibelzitate wieder, auf dem Band unten jeweils eine Erläuterung der Szene in lateinischer Sprache. Alle Darstellungen geben Szenen aus der Legende des hl. Franz von Paula (*1416 Calabrien †1507 Plessis-les-Tours) wieder.
+
+==== Szenen aus dem Leben des heiligen Franciscus de Paula ====
+
+{{Entität|1|rolle=Deckenbild|titel=Geburt des Franz von Paula|bild=Band03-1_chunk006_p011_img002.jpg|id=vq5adpnu}} '''GEBURT''' Im Vordergrund das Kind im Arm seiner Mutter und Begleitfiguren, im Hintergrund das Wochenbett mit der Geburtsszene. Eine Lichterscheinung trifft das Kind
+
+»{{Inschrift|Oravi et dedit mihi dominus petitionem meam quam postulavi eum 1. Reg. 1|sprache=la|typ=Bibelzitat}}« (1 Reg 1, 27)
+
+»{{Inschrift|A° 1416 B. Franciscus Paulae in Calabria Jacobo et Vienna parentibus prolem a Deo postulantibus nascitur, in cuius futurae sanctitatis praesagium hora puerperii de caelo luminaria conspecta sunt.|sprache=la|typ=Beischrift|jahr=1416}}«
+
+{{Entität|2|rolle=Deckenbild|titel=Taufe|bild=Band03-1_chunk006_p011_img003.jpg|id=yyhy8t85}} '''TAUFE''' Am Taufbecken stehen die Eltern mit dem Kind und ein Geistlicher, der die Taufe vollzieht.
+
+»{{Inschrift|Oportet vos nasci denuo Ioan. C. 3|sprache=la|typ=Bibelzitat}}« ({{Abk|Jo}} 3, 7)
+
+»{{Inschrift|Ad baptismi sacrum fontem admoto Francisci nomen a parentibus ex voto imponitur et a celebri oppido cosentinensis diaece sis de Paula nuncupatur.|sprache=la|typ=Beischrift}}«
+
+{{Entität|3|rolle=Deckenbild|titel=Aufnahme ins Kloster|bild=Band03-1_chunk006_p011_img004.jpg|id=tqw71rej}} '''AUFNAHME INS KLOSTER''' Die Eltern bringen den Knaben ins Kloster der Franziskaner von San Marco bei seiner Geburtsstadt Paola; zwei Mönche empfangen den Knaben auf den Stufen vor der Kirche.
+
+»{{Inschrift|Tulerunt Iesum in Jerusalem ut sisterunt eum domino Luc. C. 2|sprache=la|typ=Bibelzitat}}« ({{Abk|Lc}} 2, 22; »Tulerunt illum...«).
+
+»{{Inschrift|Ut votum parentum de puero adimpleretur ab illis sistitur in ecclesia ord. minorum civitatis S. Marci, quorum habitum (nulla professione emissa) per annum integrum humiliter gestat.|sprache=la|typ=Beischrift}}«
+
+{{Entität|4|rolle=Deckenbild|titel=Entscheidung für das Eremitenleben|bild=Band03-1_chunk006_p011_img005.jpg|id=vmsfm2l1}} '''ENTSCHEIDUNG FÜR DAS EREMITENLEBEN''' Links eine Säulenhalle, wo weltliche und kriegerische Requisiten (Brustpanzer, Helm, Krone etc.) aufgebaut sind, auf den Stufen der vierzehnjährige Knabe, der diesem Leben entsagt. Im Hintergrund ist eine Landschaft mit einer Höhle zu sehen, in der ein Einsiedler beim Studium sitzt, von seinen Lippen geht ein Strahl mit dem Wort »{{Inschrift|Charitas|sprache=la|typ=Beischrift}}« aus.
+
+»{{Inschrift|Ecce elongavi fugiens et mansi in solitudine Ps. 53|sprache=la|typ=Bibelzitat}}« ({{Abk|Ps}} 54, 8).
+
+»{{Inschrift|Anno aetatis suae 15. divinae inspirationi obtemperans vastam eremum petit corpus suum castigat cibis agrestibus vescitur, deoque soli vacat.|sprache=la|typ=Beischrift}}«
+
+{{Entität|5|rolle=Deckenbild|titel=Klostergründung|bild=Band03-1_chunk006_p011_img006.jpg|id=s5t6le6c}} '''KLOSTERGRÜNDUNG''' Im Vordergrund zwei Franziskaner in Kutte; rechts in der Glorie der hl. Franziskus von Assisi, einen Kirchengrundriß in der Linken, in der Rechten einen Stab, mit dem er auf die Erde weist. Dieser Stab ist in der Folge Requisit des hl. Franziskus von Paula, der hier neben ihm steht. Im Hintergrund das im Bau befindliche Kloster, Handwerker sind über die gesamte Szene verteilt. – Franziskus von Paula gründete für die Anhänger seiner Aszese auf Weisung des hl. Franziskus von Assisi ein Kloster und den Orden der Minimen.
+
+»{{Inschrift|Cogito aedificare templum nomini dei mei 3. Reg. 5|sprache=la|typ=Bibelzitat}}« (3. Reg 5, 5).
+
+»{{Inschrift|Post sexenium dei monitu eremo regressus Paulae ecclesiam aedificat apparente S. Fran: asistate qui de divinis, et humanis praesidiis, non de futuris illi fidem facit.|sprache=la|typ=Beischrift}}«
+
+{{Entität|6|rolle=Deckenbild|titel=Entgegennahme einer Spende|bild=Band03-1_chunk006_p011_img007.jpg|id=xaq0f7iy}} '''ENTGEGENNAHME EINER SPENDE''' Rechts das Kloster, noch nicht fertiggestellt, davor auf den Stufen Franziskus de Paula mit einem Begleiter; er empfängt einen adligen Wohltäter, der von links herantritt, im Gefolge drei Begleiter mit prallgefüllten Geldsäcken. – Die Spende wurde zur Fertigstellung der Kirche verwendet.
+
+»{{Inschrift|Date elemosinam: et omnia munda sunt vobis Luc. 11|sprache=la|typ=Bibelzitat}}« ({{Abk|Lc}} 11, 41;).
+
+»{{Inschrift|Nobilis quidam cosentin. spiritu dei motus ultro ad B. Franc: venit eique ingentem numeratae pecuniae vim suppeditat, quam in sumptus fabricandae ecclesiae impendat.|sprache=la|typ=Beischrift}}«
+
+{{Entität|7|rolle=Deckenbild|titel=Quellwunder|bild=Band03-1_chunk006_p011_img008.jpg|id=sa22am80}} '''QUELLWUNDER''' Der Heilige, umgeben von Bauern, berührt mit seinem Stab den Fels, dem eine Quelle entspringt, Wasser fließt in einem kleinen Bach über die Erde, an dem ein Bauer niederkniet. Im Hintergrund eine Landschaft mit Zisternentürmen.
+
+»{{Inschrift|Quoniam percussit petram et fluxerunt aquae Ps. 77|sprache=la|typ=Bibelzitat}}« ({{Abk|Ps}} 77).
+
+»{{Inschrift|Beat. Franciscus de Paula ad sublevandam necesitatem rusticorum e petra fontem scaturire fecit.|sprache=la|typ=Beischrift}}«
+
+{{Entität|8|rolle=Deckenbild|titel=Brotvermehrung|bild=Band03-1_chunk006_p011_img009.jpg|id=kixrweu6}} '''BROTVERMEHRUNG''' Inmitten einer großen Volksmenge steht Franziskus de Paula mit seinem Begleiter, der einen Korb mit Brot trägt, Franziskus hält seine Hand darüber und bewirkt, daß es sich wunderbar vermehrt.
+
+»{{Inschrift|Manducaverunt omnes et saturati sunt Marc. 6|sprache=la|typ=Bibelzitat}}« ({{Abk|Mc}} 6, 42).
+
+»{{Inschrift|Beatus Francisc. paucis et sporta panibus ad 300 hominum reficit pane ipso haud quamquam imminutio.|sprache=la|typ=Beischrift}}«
+
+{{Entität|9|rolle=Deckenbild|titel=Feuerwunder|bild=Band03-1_chunk006_p011_img010.jpg|id=bvb3s04b}} '''FEUERWUNDER''' Franziskus von Paula vor einem Brandofen, der in Brand geraten und dem Zusammenbruch nah war; der Heilige, gewappnet durch das Kreuzeszeichen, kam, nachdem er alle Schäden behoben hatte, zum Staunen der Umstehenden, unversehrt wieder daraus hervor.
+
+»{{Inschrift|Cum ambulaveris in igne, non combueris et flamma non ardebit in te Esa. 43|sprache=la|typ=Bibelzitat}}« ({{Abk|Is}} 43, 2).
+
+»{{Inschrift|In fornacem ubi calx coquebatur flagrantem et ruinae proximam cum se prius signo crucis armasset ea munita, et refecta omnium, qui tunc aderant, ingenti admiratione illaessus egreditur.|sprache=la|typ=Beischrift}}«
+
+{{Entität|10|rolle=Deckenbild|titel=Kohlenprobe|bild=Band03-1_chunk006_p011_img011.jpg|id=sdbysikf}} '''KOHLENPROBE''' Franziskus de Paula steht in einer Zelle vor einem offenen Kamin und hält glühende Kohlen in der Hand. Durch eine offene Tür werden im Hintergrund Geistliche sichtbar, die das Wunder beobachten. Der Heilige wollte damit beweisen, wie leicht es sei, seine aszetische Ordensregel zu befolgen.
+
+»{{Inschrift|Numquid potest homo abscondere ignem in sinu suo Prov. C. 6|sprache=la|typ=Bibelzitat}}« ({{Abk|Prov}} 6, 27).
+
+»{{Inschrift|S. Franciscus de Paula coram apostolico comissario carbones ardentes in manibus gestabat ad comprabandam facilitatem observantiae regulae suae.|sprache=la|typ=Beischrift}}«
+
+{{Entität|11|rolle=Deckenbild|titel=Teufelsaustreibung|bild=Band03-1_chunk006_p011_img012.jpg|id=jtd2ixj2}} '''TEUFELSAUSTREIBUNG''' Links steht mit seinem Begleiter Franziskus de Paula, der vor den Augen des Volkes durch die Kraft seines Wortes einem Mann und einer Frau die bösen Geister austrieb.
+
+»{{Inschrift|Hoc genus in nullo potest exire nisi in oratione et ieiunio Marc. C. 9|sprache=la|typ=Bibelzitat}}« ({{Abk|Mc}} 9, 28).
+
+»{{Inschrift|S. Francisci paulani solo verbo et iussu daemones ab energum enorum corporibus excutiuntur et abiguntur.|sprache=la|typ=Beischrift}}«
+
+{{Entität|12|rolle=Deckenbild|titel=Felswunder|bild=Band03-1_chunk006_p011_img013.jpg|id=s9unrgwb}} '''FELSWUNDER''' Rechts im Bild berührt der Heilige den Felsen, links stehen, Pickel in den Händen, Arbeiter und Zuschauer. – Franziskus de Paula gelang es, einen herabstürzenden Felsen aufzuhalten und wieder zu festigen.
+
+»{{Inschrift|Si habueritis fidem sicut granum sinapis dicetis montis huic: transi hinc illuc, et transibit Matth. C. 17|sprache=la|typ=Bibelzitat}}« ({{Abk|Mt}} 17, 19).
+
+»{{Inschrift|Rupes quae iam ruere coeperat, multosque opifices sub ea operi suo intentos opressura erat, iussu B. viri ne dedicat, prohibetur et constitit.|sprache=la|typ=Beischrift}}«
+
+{{Entität|13|rolle=Deckenbild|titel=Blindenheilung|bild=Band03-1_chunk006_p011_img014.jpg|id=su5l39ml}} '''BLINDENHEILUNG''' Vor dem Kloster rechts erscheint der Heilige mit einem Begleiter, von links kommen Kranke und Sieche, voran eine Frau, die vor ihm niederkniet. Franziskus de Paula schenkte der von Geburt an blinden Julia, Tochter des Antonius Catelanus, das Augenlicht.
+
+»{{Inschrift|Illumina oculos meos, ne umquam obdormiam in morte Ps. 12|sprache=la|typ=Bibelzitat}}« ({{Abk|Ps}} 12, 4).
+
+»{{Inschrift|Iuliam Antonii Catelani filiam, a nativitate caecam, herbis oculo admotis orans illuminat.|sprache=la|typ=Beischrift}}«
+
+{{Entität|14|rolle=Deckenbild|titel=Verteilung geweihter Kerzen|bild=Band03-1_chunk006_p011_img015.jpg|id=nhwhlejm}} '''VERTEILUNG GEWEIHTER KERZEN''' Inmitten von Soldaten steht Franziskus von Paula mit einer Kerze, neben ihm sein Begleiter mit zahlreichen Kerzen im Arm. – Der Heilige hatte in Otranto durch den Grafen von Arena geweihte Kerzen an die Soldaten verteilen lassen und jenem so zum Sieg verholfen. Nur ein Soldat, der die Kerze weggeworfen hatte, fiel bei dem Kampf.
+
+»{{Inschrift|Tenuerunt sinistris manibus lampades, et dextris sonantes tubas Iudic. 7|sprache=la|typ=Bibelzitat}}« ({{Abk|Iud}} 7, 20).
+
+»{{Inschrift|Comiti de Arena as Hidruntum cum turis proelium comissuro candelas benedictas militib. dispertiendas tribuit, victoriam pollicit. quam comes retulit uno tantum milite qui candelam spreverat desiderato.|sprache=la|typ=Beischrift}}«
+
+{{Entität|15|rolle=Deckenbild|titel=Errettung der Handwerker|bild=Band03-1_chunk006_p011_img016.jpg|id=llkdpger}} '''ERRETTUNG DER HANDWERKER''' Zwischen den Trümmern eines eingestürzten Gebäudes liegen leblose Gestalten, in der Mitte der Szene steht segnend der Heilige, daneben sein Begleiter. – Franziskus de Paula hatte die Handwerker, die von der Last des einstürzenden Gebäudes erdrückt und bereits für tot gehalten worden waren, unversehrt errettet.
+
+»{{Inschrift|Super aegros manus imponent, et bene habebunt Marc. ult.|sprache=la|typ=Bibelzitat}}« ({{Abk|Mc}} 16, 18).
+
+»{{Inschrift|B. pater opifices paterni fabricae operam dantes (quos magna fabricae moles repente collapsa ita obruerat, ut ab omnibus mortui haberentur) integros et illaesos servat.|sprache=la|typ=Beischrift}}«
+
+{{Entität|16|rolle=Deckenbild|titel=Franz de Paula vor dem König von Neapel|bild=Band03-1_chunk006_p011_img017.jpg|id=jmjdl58h}} '''FRANZISKUS VON PAULA VOR DEM KÖNIG VON NEAPEL''' Links auf einem Thron Ferdinand, der König von Neapel, und seine Gemahlin samt Gefolge. Von rechts tritt der Heilige mit seinem Begleiter hinzu. Er hält in jeder Hand eine blutende Münze. – Franziskus von Paula brach das Geld entzwei, vorauf Blut daraus hervortrat. Durch dieses Wunder wies er auf die gewaltsamen Ungerechtigkeiten hin, mit denen es der König dem Volk abgenötigt hatte.
+
+»{{Inschrift|Non exasperes pauperem in inopia sua Eccle, C. 4|sprache=la|typ=Bibelzitat}}« ({{Abk|Eccli}} 4, 2).
+
+»{{Inschrift|S. Franciscus de Paula monetam frangens sanguinem elicit, coram Ferdinando rege Neapolitano ad ostendas iniustas exactiones a populo.|sprache=la|typ=Beischrift}}«
+
+{{Entität|17|rolle=Deckenbild|titel=Wunderbare Baumteilung|bild=Band03-1_chunk006_p011_img018.jpg|id=ui4o31el}} '''WUNDERBARE BAUMTEILUNG''' An einem Baum stehen Holzfäller mit ihren Äxten, rechts das Kloster des Heiligen, davor steht er selbst mit seinem Begleiter. Auf eine Distanz von 12 Fuß hatte Franziskus de Paula allein durch das Kreuzeszeichen den Baumstamm in zwei Teile gespalten und aufgeteilt.
+
+»{{Inschrift|Faciebat prodigia et signa magna in populo Act. Cap. 6|sprache=la|typ=Bibelzitat}}« ({{Abk|Act}} 6, 8).
+
+»{{Inschrift|S. Franciscus de Paula efformando signum crucis arborem in duas partes dividit, seperatque ad XII passuum distantiam.|sprache=la|typ=Beischrift}}«
+
+{{Entität|18|rolle=Deckenbild|titel=Heilung des gesichtslosen Kindes|bild=Band03-1_chunk006_p012_img001.jpg|id=r1ilpg6h}} '''HEILUNG DES GESICHTSLOSEN KINDES''' Rechts steht auf den Stufen vor dem Kloster der Heilige, von links nähert sich Volk, voran ein Ehepaar mit einem Kind auf dem Arm, das keine Gesichtszüge hat. Franziskus de Paula hatte diesem, indem er es mit seinem Speichel bestrich, Augen und Mund gegeben.
+
+»{{Inschrift|A saeculo non est auditum quia aperuit quis oculos caeci nati Ioan. 11|sprache=la|typ=Bibelzitat}}« ({{Abk|Io}} 11, 37).
+
+»{{Inschrift|Puero sine ore et oculis nato, dum vultum sputo illivit, os oculosque effingit.|sprache=la|typ=Beischrift}}«
+
+{{Entität|19|rolle=Deckenbild|titel=Auferweckung eines Jünglings|bild=Band03-1_chunk006_p012_img002.jpg|id=tvpaws22}} '''AUFERWECKUNG EINES JÜNGLINGS''' Im Innern eines Gebäudes steht inmitten einer Menschenansammlung ein Bett, auf dem sich gerade ein junger Mann aufsetzt, am Kopfende staunend die Familie, am Fußende der Heilige, in der Linken die Bibel, mit der Rechten segnend. Franziskus de Paula hatte den Jüngling, der vor seiner Bestattung ins Kloster zu ihm gebracht worden war, wieder zum Leben erweckt und nach drei Tagen seinen Eltern zurückgegeben.
+
+»{{Inschrift|Resdit qui erat mortu. et coepit loqui et dedit illum matri suae Luc. 7|sprache=la|typ=Bibelzitat}}« ({{Abk|Lc}} 7, 15).
+
+»{{Inschrift|Adolescenti mortuo, et ad Paulae monasterium, antequam sepeliretur, delato vitam reddidit, eumque post triduum parentibus restituit.|sprache=la|typ=Beischrift}}«
+
+{{Entität|20|rolle=Deckenbild|titel=Wunderbare Meerfahrt|bild=Band03-1_chunk006_p012_img003.jpg|id=myopj95p}} '''WUNDERBARE MEERFAHRT''' Auf einem wildbewegten Meer steht links im Vordergrund der Heilige auf seinem Mantel, darauf kniet neben ihm sein Begleiter. Rechts wird ein großes Segelschiff sichtbar, das mit losgerissenen Segeln dem Sturm preisgegeben ist. – Der Kapitän des Schiffes hatte Franziskus de Paula wegen seiner äußerlichen Dürftigkeit nicht aufgenommen. Dieser jedoch fuhr auf seinem Mantel über die sizilianische Meerenge bei Scylla und Charybdis.
+
+»{{Inschrift|Videntes eum super mare ambulantem turbati sunt Matth. 14|sprache=la|typ=Bibelzitat}}« ({{Abk|Mt}} 14, 26).
+
+»{{Inschrift|Siculum fretum, qua Scylla et Charibidis furit, pallio porprio unacum socio insidens traiicit dum ab improbo nauarcho ob pauperiem non excipitur navi.|sprache=la|typ=Beischrift}}«
+
+{{Entität|21|rolle=Deckenbild|titel=Bestätigung der Ordensregel|bild=Band03-1_chunk006_p012_img004.jpg|id=mbzj44au}} '''BESTÄTIGUNG DER ORDENSREGEL''' Rechts sitzt auf seinem Thron der Papst und hält die Hände des Heiligen, der als bejahrter Mann vor ihm kniet, umgeben von zahlreichen Geistlichen und dem Begleiter des Franziskus de Paula. – 1474 bestätigte Papst Sixtus IV. die Ordensregel des Minimen-Ordens. 1482 berief der französische König Ludwig XI. Franziskus de Paula an sein Krankenbett, damit er ihm in der letzten Lebensphase beistehe.
+
+»{{Inschrift|In conspectu potentium admirabilis ero, et facies principium mirabuntur me Sap. 8|sprache=la|typ=Bibelzitat}}« ({{Abk|Sap}} 8, 11).
+
+»{{Inschrift|Sixti quarti pontifices maximi Romae suspecto mandato ad Ludovicum mum. christianissimum Gallae regem obnixe rogatus accedit.|sprache=la|typ=Beischrift}}«
+
+{{Entität|22|rolle=Deckenbild|titel=Ludwig XI. empfängt Franz de Paula|bild=Band03-1_chunk006_p012_img005.jpg|id=z6qq5r3l}} '''EMPFANG DURCH LUDWIG XI.''' Von rechts neigt sich der König dem Heiligen entgegen, der vor ihm niederknien will, im Gefolge Soldaten, im Hintergrund Schloßgebäude. – Der französische König empfing in Plessis-les-Tours Franziskus de Paula, den er um seelischen Beistand ersucht hatte, mit großer Ehrfurcht (vgl. 21).
+
+»{{Inschrift|Pater mi, pater mi, currus Israel et auriga eius 4. Reg. 2. C.|sprache=la|typ=Bibelzitat}}« ({{Abk|4 Reg}} 2, 12).
+
+»{{Inschrift|Turones accedit, atque a christianissimo rege ad Plessiacum magna cum pietate excipitur.|sprache=la|typ=Beischrift}}«
+
+{{Entität|23|rolle=Deckenbild|titel=Heilung der Pestkranken|bild=Band03-1_chunk006_p012_img006.jpg|id=pcvrywn9}} '''HEILUNG DER PESTKRANKEN''' In einem ruinösen Gebäude liegen sieche Männer, Frauen und ein Kind, andere stehen ihnen bei. Rechts der Heilige mit seinem Begleiter. – Franziskus de Paula hatte in Bormio alle Pestkranken geheilt.
+
+»{{Inschrift|Virt. de illo exibat et sanabat omnes Lucae 6.|sprache=la|typ=Bibelzitat}}« ({{Abk|Lc}} 6, 19).
+
+»{{Inschrift|S. Franciscus de Paula transiens per civitatem Bormensem visitat, et sanat omnes peste infectos.|sprache=la|typ=Beischrift}}«
+
+{{Entität|24|rolle=Deckenbild|titel=Wiederbelebung eines Erfrorenen|bild=Band03-1_chunk006_p012_img007.jpg|id=qm8p5e66}} '''WIEDERBELEBUNG EINES ERFRORENEN''' Vor dem Kloster auf einer Erdrampe rechts zwei Männer, die den völlig steifen Körper eines dritten stützen, der Heilige und sein Begleiter treten von links hinzu. – Franziskus de Paula stellte die Gesundheit eines Mannes, der ohne Lebenszeichen vom Schnee erdrückt aufgefunden und zum Begräbnis ins Kloster gebracht worden war, wieder her.
+
+»{{Inschrift|Dedit illis potestatem, ut crarent omnem infirmitatem Matth. 10|sprache=la|typ=Bibelzitat}}« ({{Abk|Mt}} 10, 1; »Dedit illis potestatem spirituum immundorum, ut eiicerent eos, languorem, et omnem infirmitatem«).
+
+»{{Inschrift|Hominem a venatorib. hirmali nive oppressum, nullum vitae signum praeseferentem, et ad monasterium oppidi paterni delatum, ut sepeliretur, in columitati restituit.|sprache=la|typ=Beischrift}}«
+
+{{Entität|25|rolle=Deckenbild|titel=Heilung eines stummen Knaben|bild=Band03-1_chunk006_p012_img008.jpg|id=l2gvdjf1}} '''HEILUNG EINES STUMMEN KNABEN''' Rechts auf den Stufen stehen der Heilige und sein Begleiter, vor ihm Eltern mit ihrem Sohn, aus dessen Mund die Worte »{{Inschrift|Iesus Iesus Iesus|sprache=la|typ=Beischrift}}« entweichen. Über der rechten erhobenen Hand des Heiligen erscheint in der Glorie ein Kruzifix. Franziskus de Paula löste einem von Geburt an stummen Knaben die Zunge, worauf dieser dreimal den Namen Jesu sprach und fortan reden konnte.
+
+»{{Inschrift|Labia mea aperies, et os meum annuntiabit nomen tuum Ps. 5|sprache=la|typ=Bibelzitat}}« (Ps 50 bzw. 51, 17; dort »laudem tuam«).
+
+»{{Inschrift|Muto a nativitate linguae vinculum solvit, et expedite ter Iesus conclamaret, ac de caetero loqueretur iussit.|sprache=la|typ=Beischrift}}«
+
+{{Entität|26|rolle=Deckenbild|titel=Entrückung|bild=Band03-1_chunk006_p012_img009.jpg|id=iu826ln1}} '''ENTRÜCKUNG''' In einem Garten naht von rechts ein Zug mit dem König und Adligen, angeführt von der Königin, die ihr Gesicht zu der Erscheinung des Heiligen erhebt, der in einer Glorie in den Himmel entrückt wird. – Im Garten des französischen Königs Ludwig XI. ging Franziskus de Paula seinen religiösen Übungen nach. Damit er in seiner Meditation nicht durch den König, die Königin und andere gestört werde, wurde er vor deren Augen geistig und körperlich in den Himmel entrückt.
+
+»{{Inschrift|Glorificavit eum in conspectu regum. Et induxit illum in nubem Eccl. 45|sprache=la|typ=Bibelzitat}}« (zusammenstellt aus {{Abk|Eccli}} 45, 3 »Glorificavit illum in conspect regum, et iussit illi coram populo suo« und {{Abk|Eccli}} 45, 5 »Audivit enim eum, et vocem ipsius, et induxit illum in nubem«).
+
+»{{Inschrift|Dum inter fruteta nemoris regis abditus contemplationi dei vacat, a rege Ludovico XI. et regina, et caeteris non solo mente, sed etiam corpore a terra visus, et elevatus est.|sprache=la|typ=Beischrift}}«
+
+{{Entität|27|rolle=Deckenbild|titel=Papst-Prophezeiung|bild=Band03-1_chunk006_p012_img010.jpg|id=c4o5n7dz}} '''PAPST-PROPHEZEIUNG''' Links vor dem Thron steht ein Kardinal, von rechts naht der Heilige, umgeben von Zuschauern. – Franziskus de Paula hatte Giulio della Rovere, Kardinal von S. Pietro a vinculo, vorhergesagt, daß er als Julius II. Papst werden würde.
+
+»{{Inschrift|Non faciebat deus verbum, nisi revelaverit ad servos suos prophetas Amos. 2|sprache=la|typ=Bibelzitat}}« (Amos 3, 7: »Quia non facit Dominus Deus verbum, nisi revelaverit secretum suum ad servos suos prophetas«).
+
+»{{Inschrift|Iulianum de Ruvere S. R. E. Cardin. S. Petri ad vincula prophetico spiritu ad ecclesiae regimen assumendum praedixit, quod et accidit Iulius eius nominis secundus.|sprache=la|typ=Beischrift}}«
+
+{{Entität|28|rolle=Deckenbild|titel=Vorhersage der Geburt Franz I.|bild=Band03-1_chunk006_p012_img011.jpg|id=l0611enw}} '''VORHERSAGE DER GEBURT FRANZ I.''' Links steht der Heilige mit seinem Begleiter, auf den von rechts mehrere Frauen zugehen, und ein Knabe, der im Arm ein völlig verhülltes Kind trägt. – Franziskus de Paula sagte der Herzogin Luise von Savoyen, die lange unfruchtbar gewesen war, die Geburt eines Sohnes voraus, der später als Franz I. König von Frankreich werden sollte.
+
+»{{Inschrift|In tempora longa iste prophetat Ezech. C. 12 v. 27|sprache=la|typ=Bibelzitat}}« (Ezech 12, 27).
+
+»{{Inschrift|Aloysiae ducissiae Sabaudiae diu sterili praenuntiat filium, et regem Franciae futurum, is fuit ex nomine ipsius Franciscus I. Rex Galliae.|sprache=la|typ=Beischrift}}«
+
+{{Entität|29|rolle=Deckenbild|titel=Predigertätigkeit in Sizilien|bild=Band03-1_chunk006_p012_img012.jpg|id=k46vg7ka}} '''PREDIGERTÄTIGKEIT IN SIZILIEN''' Inmitten einer großen Volksmenge steht vor einem ruinösen antiken Tempel der Heilige mit seinem Begleiter – Franziskus de Paula hatte mit flammenden Worten die Herzen der Zuhörer entzündet, als er in Sizilien predigend durchs Land reiste.
+
+»{{Inschrift|Euntes in mundum universum praedicate Evangelium omni creaturae Marci 16|sprache=la|typ=Bibelzitat}}« ({{Abk|Mc}} 16, 15).
+
+»{{Inschrift|S. Franciscus de Paula Siciliam peregrat, omnes. incolas huius insolae ardentibus suis exhortationibus ad viam salutis reducit.|sprache=la|typ=Beischrift}}«
+
+{{Entität|30|rolle=Deckenbild|titel=Wiedererweckung des Thomas von Yvre|bild=Band03-1_chunk006_p013_img001.jpg|id=uyypw2qz}} '''WIEDERERWECKUNG DES THOMAS VON YVRE''' Umgeben von vielen anderen liegt ein Mann am Boden, der unter einem Baum eingeklemmt ist. Der Heilige faßt ihn am Handgelenk. – Franziskus de Paula hatte Thomas von Yvre, den ein Baum erschlagen hatte, wieder zum Leben erweckt.
+
+»{{Inschrift|Vitae et mortes habes potestatem Sap. 16 C. 13|sprache=la|typ=Bibelzitat}}« ({{Abk|Sap}} 16, 13).
+
+»{{Inschrift|S. Franciscus de Paula bina vice a mortuis revocat Thomam de Yvre lapsu arboris in sylva extinctum.|sprache=la|typ=Beischrift}}«
+
+{{Entität|31|rolle=Deckenbild|titel=Wunderbare Errettung eines Zickleins|bild=Band03-1_chunk006_p013_img002.jpg|id=rfbnkdoy}} '''WUNDERBARE ERRETTUNG EINES ZICKLEINS''' Mehrere Leute sitzen um einen Tisch beim Essen, rechts ein brennender Ofen, aus dem ein Zicklein herausspringt, davor der Heilige. – Franziskus de Paula hatte eine kleine Ziege, die bereits zum Braten im Ofen gelegen war, wieder daraus hervorgerufen.
+
+»{{Inschrift|Et maiora horum faciet Jan. C. 14 v. 12|sprache=la|typ=Bibelzitat}}« ({{Abk|Io}} 14, 12).
+
+»{{Inschrift|Capreolum sibi familiarem ab operariis partim comestum partim in fornacem ardentem iniectum vivum inde evocat.|sprache=la|typ=Beischrift}}«
+
+{{Entität|32|rolle=Deckenbild|titel=Engelserscheinung|bild=Band03-1_chunk006_p013_img003.jpg|id=wfgx5a9o}} '''ENGELSERSCHEINUNG''' In einer Zelle kniet der Heilige, zu seinen Häupten erscheinen drei musizierende Engel in Wolken. Rechts lauscht der König an der Tür. – Franziskus de Paula befand sich in seiner Zelle eingeschlossen, als König Karl VIII. von Frankreich vernahm, wie er dort mit Engeln musizierte.
+
+»{{Inschrift|In conspectu angelorum psallam tibi Ps. 137|sprache=la|typ=Bibelzitat}}« ({{Abk|Ps}} 137,1).
+
+»{{Inschrift|Clausum cellula Carolus octavus Galliae rex dum adit angelos cum illo modulantes audit.|sprache=la|typ=Beischrift}}«
+
+{{Entität|33|rolle=Deckenbild|titel=Letztes Abendmahl Franz de Paulas|bild=Band03-1_chunk006_p013_img004.jpg|id=k108dhml}} '''LETZTES ABENDMAHL''' In einer Kirche nimmt der greise Heilige, gefolgt von seinen Mitbrüdern, vom Priester die Hostie entgegen. – Am Gründonnerstag 1507 nahm Franziskus de Paula sein letztes Abendmahl im Kreise der Mönche.
+
+»{{Inschrift|In fortitudine cibi illius ambulavit usque ad montem Dei Horeb 5. Reg. C. 19|sprache=la|typ=Bibelzitat}}« (3. Reg. 19,8).
+
+»{{Inschrift|Moriturus B. vir sacrum viaticum unacum fratribus feria V. in coena domini vim magnam lachrymarum effundens suscipit.|sprache=la|typ=Beischrift}}«
+
+{{Entität|34|rolle=Deckenbild|titel=Tod|bild=Band03-1_chunk006_p013_img005.jpg|id=i6fj379j}} '''TOD''' Auf seinem Bett liegt der Heilige, eine Kerze in der Hand, sein Begleiter hält ein Kruzifix, Mitbrüder umgeben ihn. Zwei Engel in Wolken entführen die Seele des Franziskus de Paula in Gestalt eines barhäuptigen betenden Mannes. – Franziskus verstarb am Karfreitag des Jahres 1507 in Plessis-les-Tours.
+
+»{{Inschrift|Mortuus est in senectute bona provectaeque aetatis et plenus dierum Gen. 25|sprache=la|typ=Bibelzitat}}« ({{Abk|Gen}} 25, 8).
+
+»{{Inschrift|Feria VI. parasceves animam collachrimantibus fratribus placidissime deo redidit ad thrones 2. April Ao. 1507.|sprache=la|typ=Beischrift|jahr=1507}}«
+
+{{Entität|35|rolle=Deckenbild|titel=Leichenwunder|bild=Band03-1_chunk006_p013_img006.jpg|id=wox2hiju}} '''LEICHENWUNDER''' Um die aufgebahrte Leiche des Heiligen staunendes Volk; aus dem Mund eines Jünglings entflieht der Teufel. – Elf Tage lang ging von der aufgebahrten Leiche des Franziskus de Paula ein wunderbarer Geruch und ein gleißendes Licht aus, wofür viele Menschen Zeugen waren. Offenbar sind dabei auch Wunder wie die abgebildete Teufelsaustreibung geschehen.
+
+»{{Inschrift|Corpora sanctorum pace sepulta sunt et vivent nomina eorum Eccl. 44|sprache=la|typ=Bibelzitat}}« ({{Abk|Eccli}} 44, 14).
+
+»{{Inschrift|S. Franciscus de Paula per undecim dies insepultus mirum odorem spargens ac miraculus coruscans ab ingenti nominum multitudine invisitur.|sprache=la|typ=Beischrift}}«
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk006_p011_img002.jpg|1 Geburt des Franz von Paula
+File:Band03-1_chunk006_p011_img003.jpg|2 Taufe
+File:Band03-1_chunk006_p011_img004.jpg|3 Aufnahme ins Kloster
+File:Band03-1_chunk006_p011_img005.jpg|4 Entscheidung für das Eremitenleben
+File:Band03-1_chunk006_p011_img006.jpg|5 Klostergründung
+File:Band03-1_chunk006_p011_img007.jpg|6 Entgegennahme einer Spende
+File:Band03-1_chunk006_p011_img008.jpg|7 Quellwunder
+File:Band03-1_chunk006_p011_img009.jpg|8 Brotvermehrung
+File:Band03-1_chunk006_p011_img010.jpg|9 Feuerwunder
+File:Band03-1_chunk006_p011_img011.jpg|10 Kohlenprobe
+File:Band03-1_chunk006_p011_img012.jpg|11 Teufelsaustreibung
+File:Band03-1_chunk006_p011_img013.jpg|12 Felswunder
+File:Band03-1_chunk006_p011_img014.jpg|13 Blindenheilung
+File:Band03-1_chunk006_p011_img015.jpg|14 Verteilung geweihter Kerzen
+File:Band03-1_chunk006_p011_img016.jpg|15 Errettung der Handwerker
+File:Band03-1_chunk006_p011_img017.jpg|16 Franz de Paula vor dem König von Neapel
+File:Band03-1_chunk006_p011_img018.jpg|17 Wunderbare Baumteilung
+File:Band03-1_chunk006_p012_img001.jpg|18 Heilung des gesichtslosen Kindes
+File:Band03-1_chunk006_p012_img002.jpg|19 Auferweckung eines Jünglings
+File:Band03-1_chunk006_p012_img003.jpg|20 Wunderbare Meerfahrt
+File:Band03-1_chunk006_p012_img004.jpg|21 Bestätigung der Ordensregel
+File:Band03-1_chunk006_p012_img005.jpg|22 Ludwig XI. empfängt Franz de Paula
+File:Band03-1_chunk006_p012_img006.jpg|23 Heilung der Pestkranken
+File:Band03-1_chunk006_p012_img007.jpg|24 Wiederbelebung eines Erfrorenen
+File:Band03-1_chunk006_p012_img008.jpg|25 Heilung eines stummen Knaben
+File:Band03-1_chunk006_p012_img009.jpg|26 Entrückung
+File:Band03-1_chunk006_p012_img010.jpg|27 Papst-Prophezeiung
+File:Band03-1_chunk006_p012_img011.jpg|28 Vorhersage der Geburt Franz I.
+File:Band03-1_chunk006_p012_img012.jpg|29 Predigertätigkeit in Sizilien
+File:Band03-1_chunk006_p013_img001.jpg|30 Wiedererweckung des Thomas von Yvre
+File:Band03-1_chunk006_p013_img002.jpg|31 Wunderbare Errettung eines Zickleins
+File:Band03-1_chunk006_p013_img003.jpg|32 Engelserscheinung
+File:Band03-1_chunk006_p013_img004.jpg|33 Letztes Abendmahl Franz de Paulas
+File:Band03-1_chunk006_p013_img005.jpg|34 Tod
+File:Band03-1_chunk006_p013_img006.jpg|35 Leichenwunder
+</gallery>
+
+Die bei Lipowsky (s. oben) angeführten Darstellungen »Christus am Ölberg« und »Christus am Kreuz« befanden sich, vielleicht zusammen mit anderen Szenen aus der Passion Christi, an der Wand.
+
+== Quellen und Literatur ==
+
+* Wening 1701, S. 24.
+* Wening, Michael, Geburt, Leben, ... Francisci de Paula..., München 1707.
+* Verzeichnis 1760.
+* Beschreibung 1750, S. 87.
+* Schmidtsche Matrikel, Bd 1, S. 234.
+* Crammer 1781, S. 168–170.
+* Westenrieder 1783, S. 197.
+* Meidinger, S. 274.
+* Westenrieder, Beyträge zur vaterländischen Historie, Geographie, Statistik, Bd 6, München, 1800, S. 339–352.
+* Hübner 1803, S. 416–419.
+* Lipowsky, Künstlerlexikon, Bd 2, S. 86 (s. v. Schwaiger, Joseph)
+* Lipowsky, Felix Joseph von, Geschichten der Vorstadt Au, München 1816, S. 63–70, 136.
+* Freudenberger, Joseph, Aus der Geschichte der Au. Hauptsächlich die Geschichte der Au vom Beginn des 19. Jahrhunderts bis zur Einverleibung in München. Festschrift zur Feier des 25jährigen Jubiläums der freien Vereinigung für den 16. und 17. Stadtbezirk, München 1913, S. 95 ff.
+* –, Aus der Geschichte der Au (München). Die alte Au nach amtlichen Quellen dargestellt, München 1927, S. 112 ff.
+* Mayer-Westermayer, Bd 2, S. 461–63.
+* Backmund, Norbert, Die kleineren Orden in Bayern und ihre Klöster bis zur Säkularisation, Kloster Windberg 1974, S. 81/82.

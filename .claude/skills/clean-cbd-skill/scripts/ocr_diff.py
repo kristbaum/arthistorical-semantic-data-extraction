@@ -121,6 +121,42 @@ def _moved(a: list[str], b: list[str], s_grams, t_grams) -> bool:
     return ok_a and ok_b
 
 
+_VOCAB: dict[str, int] | None = None
+
+
+def _vocab() -> dict[str, int]:
+    """Word frequencies over every formatted article (cached), to tell a
+    Transkribus non-word (»Ostem«, »Füß«) from a real alternative reading."""
+    global _VOCAB
+    if _VOCAB is None:
+        import collections
+        import json
+        cache = REPO_ROOT / "data" / "cache" / "ocr_diff_vocab.json"
+        src = sorted((REPO_ROOT / "data" / "formatted").glob("*/*.wiki"))
+        stamp = max((f.stat().st_mtime for f in src), default=0)
+        if cache.exists() and cache.stat().st_mtime >= stamp:
+            _VOCAB = json.loads(cache.read_text(encoding="utf-8"))
+        else:
+            c = collections.Counter()
+            for f in src:
+                c.update(w.casefold() for w in re.findall(r"[^\W\d_]{3,}", f.read_text(encoding="utf-8")))
+            _VOCAB = {w: n for w, n in c.items() if n >= 2}
+            cache.parent.mkdir(parents=True, exist_ok=True)
+            cache.write_text(json.dumps(_VOCAB, ensure_ascii=False), encoding="utf-8")
+    return _VOCAB
+
+
+def _trkb_nonword(a: list[str], b: list[str]) -> bool:
+    """Surya (= the article) reads common words, Transkribus reads words the
+    corpus never uses: Transkribus misread, nothing to check."""
+    v = _vocab()
+    wa = [t for t in a if t.isalpha()]
+    wb = [t for t in b if t.isalpha()]
+    return (bool(wa) and bool(wb) and len(wa) == len(a) and len(wb) == len(b)
+            and all(len(t) >= 3 and v.get(t.casefold(), 0) >= 3 for t in wa)
+            and any(len(t) >= 3 and v.get(t.casefold(), 0) <= 1 for t in wb))
+
+
 def _phrase(toks: list[str]) -> str:
     return " " + " ".join(toks) + " "
 
@@ -131,13 +167,14 @@ def diff_page(
     article: set[tuple[str, ...]],
     art_text: str,
     show_all: bool,
-) -> tuple[list[str], int]:
-    """Report lines and the number of WORD disagreements the article has
-    already settled in Transkribus' favour (hidden unless --all)."""
+) -> tuple[list[str], int, int]:
+    """Report lines, the number of WORD disagreements the article has
+    already settled in Transkribus' favour, and those where Transkribus reads
+    a non-word against the article's Surya reading (both hidden unless --all)."""
     out = []
     s_grams = {tuple(surya[k : k + 2]) for k in range(len(surya) - 1)}
     t_grams = {tuple(trkb[k : k + 2]) for k in range(len(trkb) - 1)}
-    moved = settled = 0
+    moved = settled = nonword = 0
     sm = difflib.SequenceMatcher(None, surya, trkb, autojunk=False)
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         if op == "equal":
@@ -156,11 +193,11 @@ def diff_page(
             if _phrase(l2 + b + r2) in art_text and not show_all:
                 settled += 1  # article already reads as Transkribus
                 continue
-            tag = (
-                "article = surya"
-                if _phrase(l2 + a + r2) in art_text
-                else "article: other"
-            )
+            follows_surya = _phrase(l2 + a + r2) in art_text
+            if follows_surya and not show_all and _trkb_nonword(a, b):
+                nonword += 1  # Transkribus misread (non-word), Surya and article agree
+                continue
+            tag = "article = surya" if follows_surya else "article: other"
             if _umlaut_dropped(a, b):
                 tag += "; Surya dropped the umlaut — take Transkribus, no scan needed"
             out.append(
@@ -181,7 +218,7 @@ def diff_page(
             f"  ORDER {moved} stretch(es) read in a different order by Transkribus "
             f"(text present in both) — ignore unless the article's order is in doubt"
         )
-    return out, settled
+    return out, settled, nonword
 
 
 def main() -> None:
@@ -200,13 +237,13 @@ def main() -> None:
     von = int(fields["Originalseitenvon"])
     bis = int(fields.get("Originalseitenbis") or von)
 
-    total_w = total_b = total_s = 0
+    total_w = total_b = total_s = total_n = 0
     for cdir, stem, printed in find_pages(band, chunk, von, bis):
         src = source_paths(cdir, stem)
         if not (src["surya"].exists() and src["trkb"].exists()):
             print(f"\n{cdir.name}/{stem}: only one OCR source — nothing to compare")
             continue
-        lines, settled = diff_page(
+        lines, settled, nonword = diff_page(
             tokens(src["surya"].read_text(encoding="utf-8")),
             tokens(src["trkb"].read_text(encoding="utf-8")),
             article,
@@ -214,6 +251,7 @@ def main() -> None:
             args.all,
         )
         total_s += settled
+        total_n += nonword
         w = sum(l.startswith("  WORD") for l in lines)
         b = sum(l.startswith("  BLOCK") for l in lines)
         total_w, total_b = total_w + w, total_b + b
@@ -225,6 +263,7 @@ def main() -> None:
     print(
         f"\nTOTAL {total_w} word / {total_b} block disagreements"
         f" ({total_s} more already settled in the article as Transkribus reads them;"
+        f" {total_n} more where Transkribus reads a non-word and the article follows Surya;"
         f" --all shows them)"
     )
 

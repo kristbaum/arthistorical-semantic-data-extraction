@@ -98,7 +98,10 @@ rekonstruierbar«), and text of the neighbouring article.
 `check_support.py --missing`, which lists every OCR stretch inside the
 article's part of its pages that the article lacks (`trkb`: only
 Transkribus has it, typically lines Surya dropped next to an image and
-pass 1 inherited; `surya`: confirmed by Transkribus). Restore each from
+pass 1 inherited; `surya`: confirmed by Transkribus). Each stretch is
+printed in full as readable OCR text (hyphens rejoined) after the words
+that precede it — copy it into the edit from there instead of reading the
+Transkribus page; fix its OCR slips. Restore each from
 Transkribus (checked on the scan when the reading is doubtful), log it
 `RESTORED`; a caption, page furniture or the neighbour's text is not
 restored. The cleaned article should print `[OK]` here too.

@@ -1,0 +1,90 @@
+{{Artikel
+|Band=2
+|Chunk=9
+|Chunkseite=17
+|Originalseitenvon=430
+|Originalseitenbis=432
+|Lemma=Uffing, Pfarrkirche St. Agatha
+|Meta=
+|Typ=Sakral
+|Ort=Uffing
+|davor=Seehausen, Pfarrkirche St. Michael
+|danach=Unterammergau, Pfarrkirche St. Nikolaus
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=dw38o8bb}}, Diözese Augsburg; z. Z. der Ausmalung hatte Kloster Benediktbeuern das Präsentationsrecht auf die Pfarrei, Gericht Weilheim
+
+'''Patrozinium:''' St. Agatha
+
+'''Zum Bauwerk:''' Die 1480 erbaute und 1483 geweihte Kirche wurde im 17./18. Jh. barockisiert.
+
+Saalbau zu drei Fensterachsen, im W Empore; gleich breiter einjochiger {{Entität|{{Abk|AR}}|rolle=Raum|id=bjlhdg8e}} mit dreiseitigem Schluß, durch vier Fenster beleuchtet.
+
+'''Autor und Entstehungszeit:''' Signatur in C {{Inschrift|joh: Seb: Troger Pinx: 1786|sprache=la|typ=Signatur|jahr=1786}}. ({{Entität|Johann Sebastian Troger|rolle=Maler|id=quf24gv9}} ab 1760 in Elbach nachweisbar †1792 Weilheim). Stilistisch ist die Ausmalung in Uffing eng mit der in Weilheim St. Pölten verwandt, die 1782 entstanden ist ({{Abk|CBD}}, Bd 1, S. 564 f.). Die 1784 entstandenen Deckenbilder in der Filialkirche Piesenkam (S. 546–48) zeigen ebenfalls weitreichende Ähnlichkeiten.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Entität|{{Abk|LHs}}|rolle=Raum|id=i6gf3be5}} (A) Stichkappentonne und {{Abk|AR}} (B) verschliffenes Kreuzgratgewölbe
+
+'''Rahmen:''' A und B gemalte Rahmung in Girlandenform (neu)
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 9,40 m || 9,10 × 5,20
+|-
+| B || 9,20 m || 4,60 × 4,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Die Inschriften in B geben an: {{Inschrift|RENOV. 1898|sprache=la|typ=Bauinschrift|jahr=1898}} und {{Inschrift|Andr. Bauer/ Renov. 1957|sprache=la|typ=Signatur|jahr=1957}}. Das Freskofeld über der Orgel wurde 1923 von A. Wittmann mit einer Darstellung der hl. Cäcilia ausgemalt. Darunter befand sich ursprünglich ein Fresko Trogers mit der Darstellung der hl. Agatha im Freudenhaus der Aphrodisia, das 1898 übertüncht wurde.
+
+In A zahlreiche Parallelrisse (Holzlattenwölbung?), z. T. schlecht gekittet; Feuchtigkeitsschäden und Übermalungen. Deutlich sichtbare Grenzen der Tagwerke in A und B um die einzelnen Bildteile.
+
+[[File:Band02_chunk009_p016_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Martyrium der hl. Agatha|bild=Band02_chunk009_p016_img002.jpg|id=s2g6r2cr}} '''MARTYRIUM DER HL. AGATHA''' Das Bildfeld erstreckt sich über zwei Joche des {{Abk|LHs}}; drei Ansichten. Betrachterstandort etwa unterhalb der Bildmitte. In mäßiger Untersicht sind drei Szenen aus der Vita der Martyrerin gegeben, in der Bildmitte und im W Himmelsszenerie. Die Bildanlage erinnert formal an die rundumlaufenden terrestrischen Schauplätze, die einen Schrägblick in eine Himmelsdarstellung andeuten. Hier zerfällt die Bodenzone in drei selbständig konstruierte Ansichten mit differierenden Fluchtpunkten; es besteht kein logischer räumlicher Zusammenhang zwischen der breitgelagerten Hauptszene über einem Treppenpodest an der östlichen »Bildbasis« und den beiden flacher und pyramidenförmig aufgebauten Szenen an der N- bzw. S-Seite des Freskos. Eine gewisse Höhenillusion kommt nur bei der Betrachtung der Hauptansicht gegen O zustande.
+
+Hier ist Agatha vor dem Landpfleger Quintian dargestellt. Der Schauplatz, die Richtstätte mit einem erhöhten Thronsitz, ist durch eine geschwungene Mauer hinterfangen, die seitlich in zwei Pfeilern mit Zierobelisken endet, im Hintergrund historisierende Gebäude. Agatha wird ihrem Richter vorgeführt und zum Opfer an die heidnischen Götter aufgefordert. Priester weisen auf Räucherpfanne und Götzenbild, auf dem Platz drängen sich Soldaten und Volk. In Himmelszentrum sind anstelle der Glorie Putti mit den Symbolen der Göttlichen Tugenden (flammendes Herz, Hostienkelch und Anker) dargestellt, Strahlen fallen auf die Heilige herab.
+
+Vorbereitung des Martyriums (S-Seite) Die schmale Bodenzone wird nach rechts von zwei Palmen begrenzt. Vor einer Jupiterbüste schüren Schergen unter Aufsicht heidnischer Priester ein Kohlefeuer, das mit Scherben gemischt ist. Seitlich und im Hintergrund Zuschauer, von denen z. T. nur die Köpfe sichtbar sind.
+
+Erdbeben (N-Seite) Über einem niedrigen Grasstreifen erhebt sich eine mächtige Stadtmauer, deren Türme in Trümmer zerbersten und zu Boden stürzen. In einer Nische zwei entsetzte Männer am Schreibpult. Ein Laubbaum bildet das Pendant zu den Palmen der Szene an der S-Seite.
+
+[[File:Band02_chunk009_p016_img002.jpg|thumb|A Martyrium der hl. Agatha]]
+
+{{Entität|B|rolle=Deckenbild|titel=Grab der hl. Agatha|bild=Band02_chunk009_p017_img002.jpg|id=damoz1m1}} '''GRAB DER HL. AGATHA''' Das nahezu runde Bildfeld zeigt den Schrägblick in das Innere eines Rundbaus, der eine große Deckenöffnung aufweist. Seitlich führen rechteckige Maueröffnungen in angedeutete Nebenräume, im Vordergrund setzt hinter einer fragmentarischen Einfassungsmauer der hohe, sich nach oben verjüngende Treppenpodest an, der den Sarkophag mit dem Leichnam der hl. Agatha trägt. Rechts und links davon auf den Stufen flehende Männer und Frauen, einer von ihnen als repoussoirhaft eingesetzte Rückenfigur. Über das Gesims der runden Deckenöffnung schweben Engel und Putti in den Grabbau herab, bringen eine Tafel mit Inschrift und spannen eine rote Draperie. Um das Dreifaltigkeitssymbol in der Glorie im höchsten Punkt des Freskos sind Figuren des Alten Testamentes gruppiert, von denen David, Noe und Johannes der Täufer zu erkennen sind (schlecht erhalten).
+
+Auffallend die stilistische Nähe zu den Engeln des Matthäus Günther (z. B. Rottenbuch, {{Abk|CBD}}, Bd 1, S. 438–86; vgl. dazu auch Piesenkam, S. 546–48).
+
+[[File:Band02_chunk009_p017_img002.jpg|thumb|B Grab der hl. Agatha]]
+
+Die Farbigkeit beider Bilder wirkt sehr einheitlich durch den grau- bis ockerfarbenen Grund. Himmel und Architekturen unterscheiden sich farblich kaum voneinander. Davor sind gedämpfte Buntwerte, Rosa, Grün, Gelb und das für Trogers Farbskala charakteristische kräftige Ultramarin mit Weißbeimischung gesetzt.
+
+'''Ergänzungen zur Ikonographie:''' Die hl. Agatha, eine reiche Christin adeliger Herkunft aus der Stadt Catania, wird von Quintian, dem Landpfleger von Sizilien, mehrfachen Folterungen unterworfen, da sie dessen Hand ablehnt und sich weigert, den heidnischen Göttern zu opfern (Fresko A, O-Seite). Während sie in Scherben und glühenden Kohlen gewälzt wird (S-Seite), erschüttert ein Erdbeben die Stadt, bei dem zwei Ratsherren des Quintian umkommen (N-Seite). Agatha stirbt im Gefängnis; bei ihrem Begräbnis erscheinen »hundert Engel und Sänger«, einer von ihnen, ein »pulcherrimus adolescens«, bringt eine Marmortafel am Sarg der Heiligen an mit der Inschrift »Mens sancta spontanea Honor Deo et Patriae Liberatio«. Die Freskoinschrift (in B) ist offenbar fehlerhaft restauriert {{Inschrift|Mens Sancta/ Spart meus Deo Honor / et Patriae Liberatio|sprache=la|typ=Beischrift}} ({{Abk|AASS}} Febr., Tom 1 [Antwerpen 1658], 5. 2., S. 628, Oratio in S. Agatham des hl. Erzbischofs Methodius).
+
+[[File:Band02_chunk009_p017_img001.jpg|thumb]]
+
+== Quellen und Literatur ==
+
+* Gailler, Franciscus, Vindeliciae Sacrae... Capitulum Weilheimense, Augsburg 1756, Cap. 41.
+* KDB I OB (1), S. 727.
+
+* Gernhardt, Ludwig, Uffing, in: Weilheimer Sonntagsblatt 1926, Nr. 6, S. 3–5.
+
+* Gebhart, Hansjakob, Staffelseechronik, Murnau [1931], S. 127.
+
+* Damrich, Johann, Johann Sebastian Troger und seine Sippe, in: Weilheimer Sonntagsblatt 1935, Nr. 12, S. 35.
+* Thieme-Becker, Bd 33, (1939), S. 419 f.
+
+* Mauthe, Willi, Der Pfaffenwinkel, Weilheim 1964, S. 46.

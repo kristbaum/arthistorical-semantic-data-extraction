@@ -67,7 +67,7 @@ def show(path: Path, target: Path | None = None, out: Path | None = None) -> Non
     print("##### ocr_diff");  run("ocr_diff.py", path, drop="ORDER")
     print("##### support (article text in neither OCR)"); run("check_support.py", path)
     print("##### missing (OCR text on the article's pages that the article lacks)")
-    run("check_support.py", path, extra=("--missing",))
+    run("check_support.py", path, extra=("--missing", "--text"))
     print("##### consensus (article differs where both OCRs agree)"); run("consensus.py", path)
     print("##### lint"); lint(path, text, target)
     if target:
@@ -254,6 +254,32 @@ def lint(path: Path, text: str, target: Path | None = None) -> None:
               "(finalize.py gives each its own template: check every one's titel/bild); "
               "a room label line (»I Vorzimmer«) must become a heading instead")
         found = True
+    # an image name that names no crop (Ettal Stadthaus: »Band03-1_chunk006_p001.jpg«,
+    # a whole-page name pass 1 made up) — the real crop is an UNUSED-CROP of the page
+    for name in sorted(set(re.findall(r"(?:File|Datei):([^|\]\n]+)", body))):
+        if not re.search(r"_p\d{3}_img\d{3}\.\w+$", name.strip()):
+            print(f"  BAD-FILENAME  {name.strip()}: names no crop — find the real one "
+                  "among the page's UNUSED-CROP images (page_images.py)")
+            found = True
+    # a page Surya failed on: pass 1 then kept raw (often interleaved) Transkribus
+    # lines — rebuild that stretch from Transkribus in reading order
+    try:
+        from find_sources import find_pages, source_paths
+        von = int(fields["Originalseitenvon"])
+        for cdir, stem, _pr in find_pages(path.parent.name, int(fields["Chunk"]), von,
+                                          int(fields.get("Originalseitenbis") or von)):
+            src = source_paths(cdir, stem)
+            sw = len(re.findall(r"\w{3,}", src["surya"].read_text(encoding="utf-8"))) \
+                if src["surya"].exists() else 0
+            tw = len(re.findall(r"\w{3,}", src["trkb"].read_text(encoding="utf-8"))) \
+                if src["trkb"] and src["trkb"].exists() else 0
+            if tw >= 300 and sw < 0.3 * tw:
+                print(f"  SURYA-FAILED  {cdir.name}/{stem}: Surya {sw} words, Transkribus {tw} — "
+                      "the article's text of this page comes from Transkribus alone (columns "
+                      "may be interleaved line by line): check its reading order on the overview")
+                found = True
+    except (KeyError, ValueError, OSError):
+        pass
     if markdown:
         print(f"  MARKDOWN  L{', '.join(map(str, markdown[:12]))}"
               f"{' …' if len(markdown) > 12 else ''}: Markdown from pass 1 (**bold**, »- « "

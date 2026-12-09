@@ -1,0 +1,50 @@
+{{Artikel
+|Band=31
+|Chunk=6
+|Chunkseite=9
+|Originalseitenvon=266
+|Originalseitenbis=267
+|Lemma=München, Kirche und Kloster des ehem. Pütrich-Regel-Hauses
+|Meta=
+|Typ=Sakral
+|Ort=München
+|davor=München, Peterskapelle, sog. Wieskapelle
+|danach=München, Kapelle im ehem. Kloster am Lilienberg
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Kirche und Kloster des ehem. Pütrich-Regel-Hauses|rolle=Bauwerk|id=acfd2rkc}}, im Bereich der heutigen Perusastraße, Residenz- und Theatinerstraße gelegen, die Fassade der Kirche war auf die Theatinerstraße gerichtet. Ehem. Frauenkloster des dritten Ordens des hl. Franziskus, 1802 säkularisiert, in der Folge abgebrochen
+
+'''Patrozinium:''' St. Christophorus
+
+'''Zum Bauwerk:''' Anstelle einer Christophorus-Kapelle, die fortan als Sakristei diente, ließ das Geschlecht der Pütrich ab 1365 den Seelschwestern vom hl. Christophorus eine neue Kirche erbauen. Erweiterung 1559, nach Brand Umbau 1660 mit Stuckierung durch {{Entität|Konstantin Pader|rolle=Stuckateur|id=aiti7z09}}. Neuausstattung 1739/40.
+
+'''Auftraggeber:''' Oberin {{Entität|Klara Hortulana von Wilhelm|rolle=Auftraggeber|id=gi49zd09}} (1737–53)
+
+'''Autor und Entstehungszeit:''' Vertrag über die Austattung der Kirche mit Stuck und Fresken mit {{Entität|Johann Baptist Zimmermann|rolle=Maler|id=kvlsmzg4}} 1739 ({{Abk|BHStA}} I, {{Abk|KL}} 424/9): »Contract So zwischen dem alhiesigen Lobl. Closter Bittrich Röglhaus. Dann mit Johann Zimermann Churfürstl. Hof Stucator wegen dero Gottshaus Ausziehrungen, der Stuccator arbeith und fresco Gemell daselbst abgeredtermassen Pactiert: und bedderseits zuhalten versprochen worden, den 5<sup>ten</sup> März anno 1739, Nemblich für hernachstehente arbeith zu bezahlen 1000 fl. Dann Leykauf 25 fl... Erstlich sint in fordern und Inneren Chor oder Langhaus, zway grosse feltungen, auch neben denen Sechs Schildereyen, in Fresco zumahlen. Dann das Gewölb, und ober denen fensteren auch sovil als drey Thüren oder Porten, ingleichen die Prustwand, warauf das Gatter am Frauen Chor, diss alles dem vorgezeigten Ris gemess mit ornament zu decorieren...« Zimmermann erhielt am 25. 7. 1739 200 {{Abk|fl.}}, am 2. September 300 {{Abk|fl.}} und wurde am 7. Dezember 1739 nach vollendeter Arbeit mit den restlichen 500 {{Abk|fl.}} ausbezahlt.
+
+Nach Oefele wurde für die Ausmalung des Klosters der Sohn Johann Baptist Zimmermanns, {{Entität|Franz Michael|rolle=Maler|id=ran0hvr0}}, verpflichtet: »Franciscus ... mahlt itzo S: Bonaventura und ander füllungen in öhl in das Closter büttrich. sein Vatter hat das fresco in dasiger Kürch gemahlt.«
+
+Für den Maler {{Entität|Joseph Ignaz Schilling|rolle=Maler|id=rd3mls8g}} ist 1740 eine Darstellung des David und der hl. Cäcilia an der Orgelwand in der Kirche belegt, für das er in Zusammenhang mit einem Altarblatt für den Frauenchor und mit Dekorations- und Faßarbeiten mit 144 {{Abk|fl.}} bezahlt wurde ({{Abk|KL}} 424).
+
+'''Verbleib:''' Die Ausmalung von Kirche und Kloster ging mit dem Abbruch nach der Säkularisation zugrunde.
+
+== Darstellungen ==
+
+Dem Vertrag mit J. B. Zimmermann nach zu schließen, umfaßte die Ausmalung der Kirche »zwey große Felder« und »sechs Schildereyen«, vermutlich Nebenbilder. In einem Hauptfeld war die {{Entität|hl. Anna|rolle=Deckenbild|titel=Hl. Anna|id=m0b142ld}} dargestellt: »Der Plafond worinnen die hl. Anna zu sehen ist, hat ... Zimmermann der ältere gemahlen« (Verzeichnis 1760, S. 99). In der Beschreibung von 1750 wird die Ausstattung nur allgemein gerühmt: »Tota Ecclesia ist mit stugador, schönen Gemähl herrlichen oberen Chor Gättern versehen.«
+
+== Quellen und Literatur ==
+
+* BHStA I, KL 424, 426
+
+* Oefeleana 5, V, S. 426
+
+* Schmidtsche Matrikel, Bd 1, S. 256f
+
+* Beschreibung 1750, S. 97f., 99
+
+* Verzeichnis 1760
+
+* Hufnagl, Max Joseph, Franziskanerinnenkloster der Pütrich-Schwestern z. Hl. Christophorus, in: Bavaria Franciscana Antiqua, Bd 3, S. 273–307.
+
+* Lieb/Sauermost, S. 31.

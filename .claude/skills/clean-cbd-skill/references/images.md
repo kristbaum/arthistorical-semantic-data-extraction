@@ -18,8 +18,13 @@ the caption the article currently has. It writes per page into
   the printed line(s) directly under it at full resolution — the caption as
   the book prints it. Small and cheap.
 - `{chunk}_{pNNN}_overview.jpg` — the spread downscaled with every image boxed
-  and labelled `img001`, `img002` … Read it when an image's position in the
-  text is unclear (§3.11) or for a layout question (§2.1).
+  and labelled `img001`, `img002` … (~1.5k tokens each — the costliest part
+  of an image-heavy article). `page_images.py` prints a verdict behind each
+  overview path: `[READ — reason]` (low match, overlap, EMPTY-ZONE, region or
+  crop hints, UNUSED-CROP): read it; `[only if …]` / `[skip unless …]`: read
+  it only when the captions sheet leaves a caption or an image's position
+  unsettled (§3.11) or for a layout question (§2.1). Images printed in a row
+  are listed as `ROW img003 img004` — no overview needed to spot a series.
 
 Reading the sheet:
 - `page_images.py` prints two hints for captions on the wrong image:

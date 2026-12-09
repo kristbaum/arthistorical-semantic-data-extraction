@@ -154,6 +154,10 @@ _GERMAN_MARKERS = {"der", "die", "das", "des", "dem", "den", "und", "mit", "zum"
                    "vom", "über", "für", "eine", "einer", "eines"}
 
 
+# short caps words kept as they are in a longer title (monograms, acronyms)
+_MONOGRAMS = frozenset({"ihs", "jhs", "inri", "am", "mra", "spqr", "dom", "omg", "amdg"})
+
+
 def decaps(titel: str | None, body: str) -> str | None:
     """»VERHERRLICHUNG MARIENS« -> »Verherrlichung Mariens«.
 
@@ -177,7 +181,8 @@ def decaps(titel: str | None, body: str) -> str | None:
         # short caps words that never occur in lower case are monograms or
         # acronyms: »IHS«, »AM« (Ave Maria) — keep them (not ST., HL., function words)
         if (len(core) <= 3 and key not in seen and key not in _LOWER_WORDS
-                and key not in _KEEP_LOWER_SHORT and not latin and w == core):
+                and key not in _KEEP_LOWER_SHORT and not latin and w == core
+                and (key in _MONOGRAMS or len(words) <= 2 or (i == 0 and len(core) <= 2))):
             return core
         if latin or key in _LOWER_WORDS:
             new = key  # sentence case: »Vis nvlla tenebit«; »der«, not »Der«
@@ -208,7 +213,9 @@ def decaps(titel: str | None, body: str) -> str | None:
     out, i = [], 0
     for part in _SEP_RE.split(titel):
         if part and not _SEP_RE.fullmatch(part):
-            part = fix(i, part)
+            # »ABSCONDI/TUS«: a word broken by the line-break slash goes on in lower case
+            part = (part.lower() if len(out) >= 2 and out[-1] == "/" and i
+                    and out[-2][-1:].isalpha() else fix(i, part))
             i += 1
         out.append(part)
     return "".join(out)
@@ -237,7 +244,9 @@ def _captioned_files(body: str):
 
 
 _CAPTION_SPLIT_RE = re.compile(
-    rf"(?:;|\s+und|\s+mit)\s+(?={_HEAD_IDENT}(?:\s|;|$))|;\s+(?={_LC}(?:\s|;|$))")
+    rf"(?:;|\s+und|\s+mit)\s+(?={_HEAD_IDENT}(?:\s|;|$))|;\s+(?={_LC}(?:\s|;|$))"
+    # »C Schlacht bei Sipont, D Weihe …«; »E Enthauptung Pauli E<sub>1–2</sub> Paulus-Szenen«
+    rf"|,\s+(?={_CAP}(?:<sub>{_SUBS}</sub>)?\s+[A-ZÄÖÜ])|\s+(?={_CAP}<sub>{_SUBS}</sub>\s+[A-ZÄÖÜ])")
 
 
 def _split_caption(full: str, heads: frozenset | None) -> list[str]:
@@ -249,6 +258,11 @@ def _split_caption(full: str, heads: frozenset | None) -> list[str]:
         if heads is not None and not m.group(0).startswith(";"):
             nxt = re.match(_HEAD_IDENT, full[m.end():])[0]
             if re.fullmatch(r"[A-Z]{2}|" + _ROMAN3, nxt) and nxt not in heads:
+                continue
+            # after a comma or a bare space only a field the article opens an
+            # entry with (»Hl. Familie, S Heiligkreuz« is no field S)
+            if not m.group(0).strip(" ") in ("und", "mit") and not m.group(0).lstrip().startswith(("und", "mit")) \
+                    and re.sub(r"<sub>.*", "", nxt) not in {re.sub(r"<sub>.*", "", h) for h in heads}:
                 continue
         parts.append(full[pos:m.start()])
         pos = m.end()
@@ -288,6 +302,7 @@ def image_map(body: str, heads: frozenset | None = None) -> dict[str, tuple[str,
         for caption in parts:
             # a room prefix before the field: »Kapitelsaal: A<sub>1</sub> Oboedientia«,
             # »Sommersakristei: B Abels und Kains Opfer« (Ettal)
+            caption = caption.lstrip("∇▽△▲▼↑ ")  # orientation mark before the field (Hofolding C)
             caption = re.sub(rf"^[A-ZÄÖÜ][\w.\- ]{{2,40}}:\s+(?=(?:{_HEAD_IDENT}|{_LC})(?:\s|$))", "", caption)
             # lower-case fields too: »a Porträt«
             # (»1; 1–8 Brunnen-Zyklus«: the field 1, then the group's caption)
@@ -303,7 +318,7 @@ def image_map(body: str, heads: frozenset | None = None) -> dict[str, tuple[str,
             # a second printed caption without identifier on the same crop:
             # »A Patron St. Valentin; Hofmarkswappen« -> »Patron St. Valentin«
             own = re.split(r";\s+", own, maxsplit=1)[0].strip()
-            if re.fullmatch(rf"(?:[\s,;]*{_HEAD_IDENT})*[\s,;]*", own):
+            if re.fullmatch(rf"[\s,;]*(?:{_HEAD_IDENT}(?:[\s,;]+|$))*", own):
                 # »B<sub>2</sub> B<sub>4</sub>«: identifiers only, no title
                 idents += re.findall(_HEAD_IDENT, own)
                 own = ""
@@ -460,7 +475,7 @@ def _tidy_titel(titel: str) -> str:
                flags=re.IGNORECASE)
     # a state or location note at the end: »… (verschollen)«, »… (Kriegsverlust; …)«,
     # »…, BSGS« (Residenz: the painting's present collection)
-    t = re.sub(r"\s*\([^()]*\b(?:verschollen|Kriegsverlust|nicht erhalten|zerstört|BSGS)\b[^()]*\)\s*$",
+    t = re.sub(r"\s*\([^()]*\b(?:verschollen|Kriegsverlust|nicht erhalten|zerstört|vor der Zerstörung|BSGS)\b[^()]*\)\s*$",
                "", t)
     t = re.sub(r",\s*(?:BSGS|BSV)\b[^,;()]*$", "", t)
     return t.strip() or titel

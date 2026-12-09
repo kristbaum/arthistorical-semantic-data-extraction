@@ -222,6 +222,42 @@ def write_captions(scan: Image.Image, boxes: dict[str, tuple], path: Path) -> No
     sheet.save(path)
 
 
+def side_by_side(boxes: dict[str, tuple], mid: float | None) -> list[list[str]]:
+    """Groups of images on the same printed page whose vertical extents overlap
+    by more than half: the book prints them in a row (series → gallery)."""
+    items = sorted(boxes.items(), key=lambda kv: (kv[1][1], kv[1][0]))
+    rows: list[list[str]] = []
+    used: set[str] = set()
+    for i, (a, (ax1, ay1, ax2, ay2)) in enumerate(items):
+        if a in used:
+            continue
+        row = [a]
+        for b, (bx1, by1, bx2, by2) in items[i + 1:]:
+            if b in used or (mid and ((ax1 + ax2) / 2 < mid) != ((bx1 + bx2) / 2 < mid)):
+                continue
+            ov = min(ay2, by2) - max(ay1, by1)
+            if ov > 0.5 * min(ay2 - ay1, by2 - by1) and (bx1 >= ax2 - 20 or bx2 <= ax1 + 20):
+                row.append(b)
+        if len(row) > 1:
+            used |= set(row)
+            rows.append(sorted(row))
+    return rows
+
+
+def overview_reasons(lines: list[str]) -> list[str]:
+    """Why the page's overview must be looked at; empty = the text output and
+    the captions sheet settle everything (saves ~1.5k tokens per page)."""
+    why = []
+    text = "\n".join(lines)
+    for key, label in (("LOW MATCH", "low match"), ("OVERLAP", "overlapping crops"),
+                       ("EMPTY-ZONE", "EMPTY-ZONE"),
+                       ("REGION R", "photo region hint"), ("CROP img", "crop hint"),
+                       ("UNUSED-CROP", "UNUSED-CROP"), ("not on the wiki", "image not on wiki")):
+        if key in text and "not this article's to-do" not in text.split(key, 1)[1].split("\n", 1)[0]:
+            why.append(label)
+    return why
+
+
 # ── main ──────────────────────────────────────────────────────────────────────
 
 OVERLAP_MIN = 0.5  # share of the smaller box covered by the other
@@ -478,9 +514,14 @@ def main() -> None:
         out += overlaps(boxes)
         page_caps = {n.rsplit("_", 1)[-1].split(".")[0]: captions[n] for n in names
                      if not captions[n].startswith("UNUSED-CROP")}
-        out += caption_hints(scan, boxes, page_caps,
-                             printed_captions(source_paths(REPO_ROOT / "data" / "extracted"
-                                                           / chunk_name, stem)["trkb"]), body,
+        printed = printed_captions(source_paths(REPO_ROOT / "data" / "extracted"
+                                                / chunk_name, stem)["trkb"])
+        if printed and boxes:
+            # the caption lines as text: match them to the strips on the
+            # captions sheet instead of transcribing the strips
+            out.append("  printed captions (Transkribus, page order; check against the sheet): "
+                       + " | ".join(line for _p, line in printed))
+        out += caption_hints(scan, boxes, page_caps, printed, body,
                              [c for c in captions.values() if not c.startswith("UNUSED-CROP")],
                              _recut_labels(chunk_name, stem))
         # photos without a crop, crops that miss their photo (hints, §2.2);
@@ -506,6 +547,9 @@ def main() -> None:
                         hints[k] = h + (f" — on S. {pg}, outside this article's S. {von}–{bis}: "
                                         "the neighbour's, not this article's to-do")
         out += hints
+        rows = side_by_side(boxes, scan.width / 2 if spread else None)
+        out += [f"  ROW {' '.join(r)}  printed side by side (gallery candidates, §3.11)" for r in rows]
+        need = overview_reasons(out)
         if not names and not hints:
             continue  # a page without images of this article and nothing missing
         print(f"\n{chunk_name}/{stem}  scan: {scan_path.relative_to(REPO_ROOT)}")
@@ -513,7 +557,13 @@ def main() -> None:
         base = OUT_DIR / f"{chunk_name}_{stem}"
         write_overview(scan, boxes, base.with_name(base.name + "_overview.jpg"),
                        regions if hints else None)
-        print(f"  overview: {_shown(base)}_overview.jpg")
+        if need:
+            verdict = "READ — " + "; ".join(need)
+        elif any("UNPLACED" in o for o in out):
+            verdict = "only if the captions sheet does not show the UNPLACED caption(s)"
+        else:
+            verdict = "skip unless a caption strip is empty or a position is in doubt"
+        print(f"  overview: {_shown(base)}_overview.jpg  [{verdict}]")
         if boxes:
             write_captions(scan, boxes, base.with_name(base.name + "_captions.png"))
             print(f"  captions: {_shown(base)}_captions.png")

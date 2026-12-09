@@ -1,0 +1,54 @@
+{{Artikel
+|Band=2
+|Chunk=13
+|Chunkseite=14
+|Originalseitenvon=625
+|Originalseitenbis=625
+|Lemma=Weyarn, ehem. Augustiner-Chorherrenstift, Sitzungssaal
+|Meta=
+|Typ=Sakral
+|Ort=Weyarn
+|davor=Weyarn, ehem. Augustiner-Chorherrenstift, Sakristei
+|danach=Weyarn, ehem. Augustiner-Chorherrenstift, Bürgermeisterzimmer
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Sitzungssaal im Rathaus der Gemeinde Weyarn|rolle=Bauwerk|id=fjry0d1e}}, ehem. Stiftsgebäude
+
+'''Zum Bauwerk:''' (vgl. S. 626): Im ersten Obergeschoß an der SO-Ecke des Gebäudes befindet sich ein rechteckiger Saal (8,90 × 6,30 m) mit drei Fensterachsen im S, der ursprünglich als Gerichtssaal diente.
+
+'''Autor und Entstehungszeit:''' Die undatierten und unsignierten Deckenbilder stammen ebenso wie der Stuck wohl aus der Zeit der Wiedererrichtung des Gebäudes (1708). Der schlechte Erhaltungszustand erübrigt die Autorenanalyse.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flachdecke mit Hohlkehle über Akanthuskonsole
+
+'''Rahmen:''' Stuckprofile, A Lorbeerkranz, A<sub>1–4</sub> Kartuschen aus Blattwerk und Fruchtgehängen
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße !! Bemerkung
+|-
+| A || 4,00 m || 4,50 × 3,00 || (nicht erhalten)
+|-
+| A<sub>1–4</sub> || || 1,00 × 1,60 || Kartuschen in der Hohlkehle
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Die Deckenbilder wurden 1973 anläßlich der Restaurierung des gesamten Gebäudes durch die Fa. Richard Kunze, München, freigelegt. Die originale Farbsubstanz ist kaum erhalten, starke Abblätterungen und Übermalungen sind zu erkennen in A<sub>2–4</sub>, wogegen A<sub>1</sub> keine figürliche Darstellung mehr ausmachen läßt. Das ovale Mittelfeld A ist nicht erhalten, das Bildfeld wurde bei der Restaurierung monochrom blau mit einem {{Inschrift|IHS|typ=Monogramm}} gestaltet (Erwin Schleich). Keine Abbildungen.
+
+== Bildabfolge ==
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Petrus heilt einen Siechen|id=oenb2upk}} Petrus heilt einen Siechen. (Schattenheilung? {{Abk|Act}} 5,14–16).
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Petrus empfängt die Schlüssel von Christus|id=eiu066m9}} Petrus empfängt die Schlüssel von Christus ({{Abk|Mt}} 16,19).
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Petri Befreiung aus dem Kerker des Herodes|id=s97rvvde}} Petri Befreiung aus dem Kerker des Herodes ({{Abk|Act}} 12,3–19).
+
+Literatur siehe S. 620
