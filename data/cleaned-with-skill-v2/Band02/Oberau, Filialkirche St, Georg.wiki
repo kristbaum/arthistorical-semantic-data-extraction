@@ -1,0 +1,103 @@
+{{Artikel
+|Band=2
+|Chunk=8
+|Chunkseite=24
+|Originalseitenvon=394
+|Originalseitenbis=396
+|Lemma=Oberau, Filialkirche St, Georg
+|Meta=
+|Typ=Sakral
+|Ort=Oberau
+|davor=Oberammergau, Pfarrkirche St. Peter u. Paul
+|danach=Ramsach, Filialkirche St. Georg
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=t4houbu1}}, Pfarrei Oberau, Erzdiözese München und Freising; z. Z. der Ausmalung Pfarrei St. Martin Garmisch, Kloster-Ettalisches-Kammergericht Ettal
+
+'''Patrozinium:''' St. Georg
+
+'''Zum Bauwerk:''' Der im O noch erhaltene gotische Bau wurde 1664 nach W erweitert. Inschrift über dem Eingang: {{Inschrift|Denn 22. Juni 1664|sprache=de|typ=Bauinschrift|jahr=1664}} (Weihedatum?)
+
+Saalbau zu drei Fensterachsen, im W Empore, eingezogener einachsiger {{Entität|{{Abk|AR}}|rolle=Raum|id=hp5tgn3c}} mit dreiseitigem Schluß
+
+'''Autor und Entstehungszeit:''' Laut Akten des B.L.f.D. stammen Dekoration und Deckenbilder aus der Zeit um 1730 und wurden bei einer Restaurierung 1788 in Öltechnik übergangen (Akten Oberau, Gutachten H. Graf vom 22. 3. 1898). Den jetzigen Eindruck bestimmt im wesentlichen die Ausmalung von 1788. Das Deckenbild A zeigt große Ähnlichkeit mit Werken {{Entität|Franz Seraph Zwincks|rolle=Maler|id=kpltx8ym}} aus Oberammergau (*1748 Oberammergau †1792 Oberammergau; s. Kappel, S. 350). Unverkennbar ist der Engeltypus mit den scharfgratigen, nach außen gewölbten Flügeln, besonders in Rückenansicht (vgl. Kappel, S. 351–53 und Kirchberg, {{Abk|CBD}}, Bd 1, S. 423 f.). Zwinck stellt Engel und Putti mit Vorliebe paarweise dar; auch die Gebäude, die terrestrische Bodenzone, die Bäume, die Leiter lassen sich mit Kappel und Kirchberg vergleichen.
+
+Die Begleitfresken A<sub>1–4</sub> und B zeigen nicht Zwincks Handschrift und sind stilistisch in die Zeit um 1730 zu datieren.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Entität|{{Abk|LHs}}|rolle=Raum|id=thny3k5g}} (A) und {{Abk|AR}} (B) Tonne mit Stichkappen
+
+'''Rahmen:''' A und B gemalte Leiste
+
+'''Technik:''' Öl (über Fresko?); alle Bilder polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 4,60 m || 5,30 × 2,80
+|-
+| B || 3,70 m || Ø 0,90
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1876 wurde das Gewölbe der Kirche wegen schadhafter Teile der Deckenbilder mit grauer Leimfarbe übermalt. 1896 wurden die Gemälde wieder freigelegt und mit Kaseinfarben renoviert, wobei die Stichkappenbilder A<sub>1–4</sub> erneuert, A<sub>a–b</sub> neu gemalt wurden. Ein Gemälde »allegorischen Inhalts« an der Chorbogenwand (B. L. f. D.), das bei der Restaurierung zum Vorschein kam, wurde wieder übertüncht, desgleichen Brustbilder der zwölf Apostel, Jesus und Mariens an den {{Abk|LHs}}-Wänden. Über der Orgelempore die Darstellung eines David psallens, signiert {{Inschrift|F. Kolomann/ Füssen 1898|sprache=de|typ=Signatur|jahr=1898}} über einem ursprünglich barocken Bild. (Keine Abbildung)
+
+In A Scheitelriß, z. T. verkittet; Übermalungen, hauptsächlich der Köpfe und Gesichter; teilweise Abblätterungen; alle Bilder nachgedunkelt, bzw. verschmutzt
+
+[[File:Band02_chunk008_p023_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Traum Jakobs|bild=Band02_chunk008_p023_img003.jpg|id=hheqbrlo}} '''TRAUM JAKOBS''' ({{Abk|Gen}} 28, 10–22) Langgestrecktes Bildformat in Baßgeigenform am schmucklosen Gewölbe. Die Bilddarstellung ist im Sinne des »quadro riportato« flächengebunden und weist kaum Untersicht auf (Aufnahmestandort unter dem westlichen Bilddrittel).
+
+Zentrales Bildmotiv ist die Himmelsleiter. Engel steigen die Sprossen hinab zu Jakob, der unter einem hohen Baum – rechts im Bild – am Boden liegend schläft. Gottvater schwebt auf einer Wolke Jakob entgegen, seine Gestalt ist in der Bildkomposition dem Schlafenden diagonal gegenübergestellt. Engel- und Puttigruppen in den Himmelswolken akzentuieren den bogenförmigen Umriß des Bildes. Der terrestrische Schauplatz ist durch ein ebenes Gelände mit Bäumen und Gras geschildert, am Horizont Mauern und Gebäude einer Stadt. Das Bild hat eine dunkle, brauntonige Grundfarbigkeit (Öltechnik). Die Buntwerte von gedämpftem Rot, weißgehöhtem, metallischem Blau und von Ocker ausgehendes, licht aufstrahlendes Weiß sind darin – in den Gewändern – effektvoll zur Geltung gebracht.
+
+Das Bild illustriert den Bericht der Genesis. Jakob hat sein Haupt an einen quaderförmigen Stein gelehnt ({{Abk|Gen}} 28, 11 und folgend die Aufrichtung und Salbung des Steines: Vers 18). Stab und Gurde deuten auf Wanderschaft hin, die Flucht Jakobs vor dem zürnenden Bruder Esau ({{Abk|Gen}} 27, 43, {{Abk|Sap}} 10, 10). Die Engel auf der Leiter der Traumvision steigen herab und hinauf ({{Abk|Gen}} 28, 12), im Bild ist das Aufwärtssteigen nur in einer Figur angedeutet. Jahwe verheißt Jakob reiche Nachkommenschaft und sagt ihm seinen Schutz zu (Vers 13–15), im Bild ist er in der Figur Gottvaters mit Dreiecksnimbus und Zepter wiedergegeben, die Linke im Redegestus zu Jakob ausgestreckt. Die Gebäude im Hintergrund des Bildes bezeichnen die Stadt Lus, die von Abraham umbenannte heilige Stätte Bethel (Vers 19).
+
+In den Worten des erwachten Jakob »Wahrlich, Jahwe ist an dieser Stätte...« und »... Hier ist nichts anderes als das Haus Gottes und hier die Pforte des Himmels« (Vers 16–17) ist wohl der Sinnbezug der Darstellung zu der Kirche von Oberau zu suchen.
+
+Die Bilddarstellung gibt keinen Hinweis auf die traditionelle allegorische Tugenddeutung der Himmelsleiter. Als Motiv der barocken Deckenmalerei ist die alttestamentarische Szene sehr selten (vgl. die Darstellung von {{Entität|Franz Georg Hermann|rolle=Person|id=dbrxatuo}}, um 1730, an der Decke des ehem. Schlafzimmers des Abtes in der Fürstäbtlichen Residenz Kempten im Allgäu).
+
+[[File:Band02_chunk008_p023_img003.jpg|thumb|A Traum Jakobs; A<sub>a</sub>; A<sub>b</sub>]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|id=qpgmi5dw}} '''EVANGELISTEN''' in Halbfigur
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Markus|bild=Band02_chunk008_p024_img001.jpg|id=si5boy3q}} Markus
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Johannes|bild=Band02_chunk008_p024_img002.jpg|id=b1h5njoh}} Johannes
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Lukas|bild=Band02_chunk008_p024_img003.jpg|id=jl7y2cy9}} Lukas
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band02_chunk008_p024_img004.jpg|id=liwub6t4}} Matthäus
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk008_p024_img001.jpg|A<sub>1</sub> Markus
+File:Band02_chunk008_p024_img002.jpg|A<sub>2</sub> Johannes
+File:Band02_chunk008_p024_img003.jpg|A<sub>3</sub> Lukas
+File:Band02_chunk008_p024_img004.jpg|A<sub>4</sub> Matthäus
+</gallery>
+
+{{Entität|A<sub>a</sub>|rolle=Deckenbild|titel=Osterlamm|bild=Band02_chunk008_p024_img005.jpg|id=iiiya5z5}} Osterlamm
+
+{{Entität|A<sub>b</sub>|rolle=Deckenbild|titel=Hl.-Geist-Taube|bild=Band02_chunk008_p024_img101.jpg|id=qpf7seuh}} Hl.-Geist-Taube
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk008_p024_img005.jpg|A<sub>a</sub> Osterlamm
+File:Band02_chunk008_p024_img101.jpg|A<sub>b</sub> Hl.-Geist-Taube
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Zwei Putti|bild=Band02_chunk008_p023_img002.jpg|id=xr2ng6ta}} '''ZWEI PUTTI''' mit Palmzweig und Lorbeerkranz, die sich auf den Patron, den Martyrer St. Georg beziehen, der im Altarbild wiedergegeben ist.
+
+[[File:Band02_chunk008_p023_img002.jpg|thumb|B Zwei Putti]]
+
+== Quellen und Literatur ==
+
+* Mayer-Westermayer, Bd 3, S. 579, 583.
+* Dehio-Gall OB, S. 205.

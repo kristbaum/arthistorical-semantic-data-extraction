@@ -1,0 +1,34 @@
+## Band02 / Fischbachau, Pfarrkirche St. Martin
+<!-- started: 2026-12-09T12:05:22+01:00 -->
+- RESTORED p014: group paragraph »1–9 MARTIN-SZENEN …« and entries 1 Taufe der Mutter Martins, 2 Martin begibt sich in die Zucht des Hilarius, 3 Verfolgung durch die Arianer, head of 4 Teufelsversuchung »(Deckel der Hl.-Geist-Öffnung …)« — dropped by Surya/pass 1, from Transkribus (checked on overview).
+- RESTORED p015: entry »6 PFERDE SCHEUEN VOR MARTIN …« — dropped, from Transkribus.
+- LAYOUT p015: column order mixed up by pass 1 — end of 4 is »(Sulpicius Severus, Vita 24, loc. cit., S. 49 f.).«; »… (weitere Tierszenen im 2. Dialog, loc. cit., S. 115 f.). Gleichzeitig … Attribut Martins.« belongs to 7 (pass 1 had attached it to 4 and closed 7 with an invented »im C Martin verteilt Almosen«); entries reordered 5, 6, 7, 8, 9 as printed (scan).
+- RESTORED p017: entry »Wd TOD MARTINS …« was only present as two garbled image captions; rebuilt as entry from Transkribus/scan.
+- SLIP p017: invented heading »== Tugenden (a-i) ==« and paraphrase »Die Tugenden des Martin-Zyklus finden …« replaced by the printed entry »a–i TUGENDEN Der Martin-Zyklus findet …«; Markdown list rebuilt as entries in printed order a–i.
+- SLIP p017: »Paulinus von Nola verdankt die Verbreitung …« → printed »Paulinus von Nola wird die Verbreitung … verdankt infolge …«.
+- RESTORED p018: line »W<sub>VIII</sub> S. / ANDREAS« and the »APOSTEL-ZYKLUS« group line (made »=== Apostel-Zyklus ===«); Roman/Arabic W identifiers rebuilt from Transkribus/scan.
+- RESTORED p021: »(s. S. 459).« at end of N<sub>9</sub> — lost at the page break.
+- SLIP p021: »S. 19 f)« → »S. 12 f.)« (Bauer, Himmel im Rokoko; both OCR/scan).
+- SLIP p022: pass-1 <blockquote> and closing »«« inside the Münsterschwarzach quotation in N<sub>12</sub> removed; quotation rejoined »… in höchsten Stand und Würde …«.
+- SLIP p024: Literatur »Kalender für Katholische Christen 1949« → »1842«; »Thieme-Recker Rd 5 S 190« → »Thieme-Becker, Bd 5, S. 180« (SCAN p024).
+- SCAN p019: »Öffic. (ium)« / »Öfficium« (both OCRs) → printed »Offic.(ium)« / »Officium«.
+- OCR p013–p023: many Surya letter losses fixed from Transkribus (Mante, Bescheidenhei, Mahlzei, Ölkesse, Olmarter, Order, dener, zehle, ir, berichte, Putter, Kupfersticher, Bildmittel punk, haste, Sulpici, »einer Lobpreis« → »einen Lobpreis«, »ep. 3.14« → »3,14«, »D 2« → »D, 2«, »eine vielbesuchte« → »einer vielbesuchten«).
+- MODERN: »dass« → »daß«, »beeinflusst« → »beeinflußt« (SLIP).
+- LAYOUT: running headers »FISCHBACHAU« and page number »480« removed; sentences split by images/page breaks rejoined (B, E, N<sub>1</sub>, N<sub>5</sub>, N<sub>6</sub>, N<sub>9</sub>, Rosenkranz intro); »Nördliches Seitenschiff« made a heading like the other aisles.
+- CAPTION: all p013–p024 captions restored from the sheets/legends; wrong captions fixed (p017 img008 »E Trishagion« → h Fides, p019 img001 »N5« → N<sub>2</sub>, p022 img001 »S5« → S<sub>2</sub>, p017 img010/img011 captions that held the Wd text removed/replaced by »E Trishagion« on img011).
+- GALLERY 1–9; W<sub>a–d</sub>; a–i; W<sub>1–14</sub>; N<sub>7–11</sub>; N<sub>12–16</sub>; S<sub>2–6</sub>; S<sub>7–11</sub>; S<sub>12–16</sub>.
+- CAPTION p021 img001: one crop holding the 2×2 grid N<sub>7</sub>, N<sub>8</sub>, N<sub>10</sub>, N<sub>11</sub> (book prints a legend beside the pictures; positions checked on the scan) — joint caption.
+- CHECK p022/p023: the book's captions of S<sub>5</sub> (»… im Tempel wiedergefunden hast«) and S<sub>6</sub> (»… im Tempel aufgeopfert hast«) have their texts swapped against the entries; captions left as printed, titel= set from the entries.
+- RECROPPED p023 img005: crop cut across S<sub>10</sub> and its frame — re-cut (R5).
+- ADDED p018 img101: »W<sub>12</sub> Simon« — cut from the scan (R11), in the W gallery.
+- ADDED p018 img102: »W<sub>13</sub> Matthias« — cut from the scan (R13), in the W gallery.
+- ADDED p018 img103: »W<sub>14</sub> Paulus« — cut from the scan (R14), in the W gallery.
+- BADCROP p018 img015: cuts across W<sub>11</sub> Bartholomäus and W<sub>12</sub> — W<sub>11</sub> has no usable crop; re-cut region R10 (recrop budget used up).
+- BADCROP p018 img003, img008, img010, img014: near-duplicate/sub-crops of W<sub>3</sub>, W<sub>4</sub>, W<sub>7</sub>, W<sub>10</sub> — kept caption-less, can be removed.
+- BADCROP p017 img003 (sub-crop of c Temperantia), img007 (cuts across g/h), img010 (text, no picture); p015 img002 (narrow slice between 8 and 7) — kept caption-less.
+- MISSING p017: photos »d Veritas« (region R2) and »e Iustitia« (R3) have no crop.
+- CHECK p017: overview photo »Übersicht über das Mittelschiffgewölbe mit den Fresken C–D, 7–9, f–i« (p012 img001) placed after the last listed entry (i Spes).
+- CHECK: consensus »Mittelschiff« is the section heading (kept as == Mittelschiff ==), not a lost word.
+- CHECK p018: finalize removes the space in the inscription »S. / IACOBUS : MAI.« (printed with a space before the colon).
+- ENTITY: rooms MSch., SSch., Apsis marked in Zum Bauwerk; Abt Joachim Herpfer von Herpfenburg as Person (abbot of the second stucco period), Cosmas Damian Asam as Person (comparison).
+<!-- done: 2026-12-09T12:20:23+01:00 -->

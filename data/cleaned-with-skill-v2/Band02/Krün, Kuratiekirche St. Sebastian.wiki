@@ -1,0 +1,112 @@
+{{Artikel
+|Band=2
+|Chunk=8
+|Chunkseite=4
+|Originalseitenvon=355
+|Originalseitenbis=357
+|Lemma=Krün, Kuratiekirche St. Sebastian
+|Meta=
+|Typ=Sakral
+|Ort=Krün
+|davor=Kappel, Filial- u. Wallfahrtskirche Hl. Blut u. hl. Magdalena
+|danach=Mittenwald, Pfarrkirche St. Peter u. Paul
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Kuratiekirche|rolle=Bauwerk|id=zhfkbfug}}, Pfarrei Mittenwald, Erzdiözese München und Freising; z. Z. der Ausmalung Filialkirche der Pfarrei Mittenwald, Fürstbischöflich-Freisingische Grafschaft Werdenfels, Niedergericht Mittenwald
+
+'''Patrozinium:''' St. Sebastian
+
+'''Zum Bauwerk:''' Anstelle einer Kapelle 1760–63 Neubau der Kirche, benediziert am 16. 10. 1763 durch Pfarrer {{Entität|Obl|rolle=Person|id=goijm5r1}} von Mittenwald, Weihe am 29. 9. 1791 durch den Fürstbischof von Freising, {{Entität|Joseph Conrad von Schroffenberg|rolle=Person|id=xjwp0obw}}
+
+Annähernd quadratischer Saalbau zu zwei Fensterachsen, im W Orgelempore; eingezogener quadratischer {{Entität|{{Abk|AR}}|rolle=Raum|id=vf4kkdhm}}, von N und S durch je ein Fenster beleuchtet
+
+'''Autor und Entstehungszeit:''' Bei Dehio-Gall sind die Deckenfresken dem Maler des Hochaltarbildes, das {{Inschrift|P. Guglhör 1761|sprache=de|typ=Signatur|jahr=1761}} signiert ist, zugewiesen. Die Identität des {{Entität|P. Guglhör|rolle=Maler|id=urawxrj1}} ist nicht geklärt. Eine Familie Guglhör ist im 17. Jh. in Mittenwald nachweisbar: 1741 heiratet der Maler {{Entität|Caspar Guglhör|rolle=Person|id=y5yd6bqr}}, Sohn des Malers {{Entität|Joseph Guglhör|rolle=Person|id=pdzlu1d7}} aus Kochel, in Mittenwald (Pfarrmatrikel Mittenwald). Ein {{Entität|Philip Guglhör|rolle=Person|id=v66z2j6k}} war bei seinem Tod am 22. 3. 1768 in Wolfratshausen als Maler ansässig und Mitglied des Rats (frdl. Mitt. Peter von Bomhard †; Erzbischöfliches Ordinariatsarchiv München). Letzterer ist wohl identisch mit dem Maler, der das Hochaltarblatt in Krün signiert und auch die Seitenaltarbilder in der Pfarrkirche von Lenggries und den Kreuzweg in der Pfarrkirche von Mittenwald geschaffen hat. Die genannten Tafelbilder bieten jedoch keine ausreichende Vergleichsgrundlage für die Deckenbilder in Krün, zumal diese seit der Restaurierung im Jahre 1909 in ihrer originalen Substanz schwer beeinträchtigt sind; allenfalls lassen sich Übereinstimmungen in den gedrungenen, grobknochigen Figuren feststellen.
+
+Als stilistische Voraussetzung für die Gemeinderaumkuppel A müssen {{Entität|Matthäus Günthers|rolle=Person|id=w6w5z3bi}} Fresken in Mittenwald, Garmisch und Oberammergau angesehen werden. Charakteristisch für die Krüner Fresken ist, daß das eigenartige Kompositionsschema der Panorama-Scheinkuppel wie auch Einzelmotive (Arkaden, Treppenpodeste etc.) nicht der Deckenmalerei adäquat eingesetzt sind. Die Fresken dürften gleichzeitig mit der Erbauung der Kirche 1760/63 entstanden sein, da die Innenausstattung der Kirche einheitlich aus diesen Jahren stammt.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, A<sub>1–4</sub>) und {{Abk|AR}} (B, B<sub>1–4</sub>) Flachkuppeln über Pendentifs
+
+'''Rahmen:''' A, B, a Stuckprofil, A<sub>1–4</sub> u. B<sub>1–4</sub> Rocaillekartuschen
+
+'''Technik:''' Fresko; A, B, a polychrom, A<sub>1–4</sub>, B<sub>1–4</sub> Grisaillen auf Goldgrund
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 9,60 m || Ø 7,50
+|-
+| B || 9,40 m || Ø 5,70
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1878 Restaurierung; vor einer erneuten Restaurierung 1909 werden die Deckenbilder als »teils reparaturbedürftig, teils mit häßlichem Blau überstrichen« beschrieben, die Zwickel im {{Abk|AR}} waren mit Monogrammen übermalt (Akten Krün des B. L. f. D.). Der mit der Renovierung beauftragte Anton Ranzinger, München, nahm umfangreiche Übermalungen vor, besonders auffällig im figürlichen Bereich (Fußwaschungsszene und Rochusszene in A; A<sub>1–4</sub>). B<sub>1–4</sub> sind ganz neu gemalt. Letzte Restaurierung 1967 durch Sebastian Hausinger, München. Die Deckenbilder weisen jetzt geringfügige Risse auf und sind leicht verschmutzt.
+
+[[File:Band02_chunk008_p003_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Fußwaschung der Apostel – Patron Rochus – Pfeilmarter Sebastians|bild=Band02_chunk008_p004_img001.jpg|id=o7qfl3rk}} '''FUSSWASCHUNG DER APOSTEL – PATRON ROCHUS – PFEILMARTER SEBASTIANS''' Himmelskuppel mit umlaufender Szenerie (zentraler Betrachterstandpunkt), dabei sehr unterschiedlich gehandhabte Verkürzungen. Höhenillusion ist durch kleine Repoussoirzonen am Bildrand und spiralförmige Anordnung der Wolkenringe angestrebt. In der Mitte ist die Glorie, von Puttoköpfchen gesäumt, als Bereich größter Helligkeit gegeben.
+
+Die terrestrische Zone zeigt in axialer Anordnung vier völlig verschiedene Bildabschnitte, die ohne jeden formalen oder motivischen Übergang nebeneinander gesetzt sind. Jeder Bildabschnitt hat einen eigenen, teils landschaftlichen, teils architektonischen bzw. ornamentalen Schauplatz, der sehr seicht und nach allen Seiten abgeschlossen ist.
+
+In der Hauptachse zum {{Abk|AR}} hin ist vor einer Arkadenwand die Fußwaschung der Apostel ({{Abk|Io}} 13, 1–11) auf einem Treppenpodest dargestellt, die Treppenwangen im Vordergrund sind formal überbetont. Die Szene ist gegenüber den drei anderen kaum hervorgehoben, allein die Glorie ist auf die Hauptansicht gegen O hin ausgerichtet.
+
+Südlich anschließend, in einer Landschaft mit den Alpen im Hintergrund und Quadermauern und italianisierenden Bauten als seitlichem Abschluß, ist der hl. Rochus als Patron der Kranken dargestellt.
+
+Gegenüber, auf der N-Seite des Freskos, ist die Pfeil-Marter des hl. Sebastian wiedergegeben, als Hintergrund die Stadtmauer von Rom. Über der Marterszene Putti mit Lorbeerkranz und Palmzweig. Der westliche Bildabschnitt zeigt keine figürliche Szene. Den Vordergrund nimmt ein überdimensioniertes quasiarchitektonisches Ornament ein, das in der Linienführung auf den Orgelprospekt Bezug nimmt; dahinter, ohne räumlichen Zusammenhang, eine konkav geschwungene kulissenartige Arkadenwand wie in der östlichen Szene.
+
+Die einheitliche Bildfarbigkeit überspielt die Ungleichartigkeit der Bildszenen. Werte von rötlichem Braun bzw. Grau und fahlem Hellblau sind gleichmäßig, fast musterartig im Bild verteilt. Es fehlen auszeichnende Akzente.
+
+[[File:Band02_chunk008_p004_img001.jpg|thumb|A Fußwaschung der Apostel – Patron Rochus – Pfeilmarter Sebastians; A<sub>1–4</sub> Kirchenväter]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Kirchenväter|bild=Band02_chunk008_p004_img001.jpg|id=ahonbx6f}} KIRCHENVÄTER Darstellung in Dreiviertelfigur mit Buch und Schreibfeder
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Gregor|bild=Band02_chunk008_p004_img001.jpg|id=wjijk4in}} Gregor mit Papstinsignien und Inspirations-Taube
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Ambrosius|bild=Band02_chunk008_p004_img001.jpg|id=bss0pjdl}} Ambrosius mit Rationale und Bischofsstab, ohne persönliches Attribut
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Hieronymus|bild=Band02_chunk008_p004_img001.jpg|id=gjfagj2f}} Hieronymus als Büßer mit Stein und Totenschädel, darüber Gerichtsposaune
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Augustinus|bild=Band02_chunk008_p004_img001.jpg|id=mxf2xjmo}} Augustinus mit Bischofsinsignien und flammendem Herzen
+
+{{Entität|a|rolle=Deckenbild|titel=Hl.-Geist-Öffnung|id=oj97j2ff}} In der Chorbogenlaibung Hl.-Geist-Öffnung mit hölzernem Deckel, auf den die Geist-Taube gemalt ist (keine Abbildung)
+
+{{Entität|B|rolle=Deckenbild|titel=Abendmahl|bild=Band02_chunk008_p004_img002.jpg|id=crf0y84y}} '''ABENDMAHL''' Schauplatz ist ein Kuppelraum, der in Schrägsicht gegeben ist (Betrachterstandpunkt unter dem Chorbogen). An der O-Seite ist unter einem weiten Korbbogen die Abendmahltafel (vgl. {{Abk|Mt}} 26, 17–30 u. {{Abk|Par.}}) direkt über dem Hochaltar dargestellt, zu den Seiten je ein bedienender Knabe.
+
+Dem ersten Anschein nach handelt es sich bei diesem Fresko um eine Scheinkuppel im Sinne Pozzos, doch fehlt dem Bild räumliche Einheit: Die einzelnen, untersichtig gegebenen Architekturglieder (Korbbogenarkaden, Apsiden, Kuppelschale und eine weitere Tambourkuppel) haben keinen perspektivisch-konstruktiven Zusammenhang, sondern sind flächig aneinandergefügt. Die großflächig disponierte Farbigkeit mit Grau, Marmorrot und Ockergelb wiederholt die Farbwerte des Hochaltaraufbaues.
+
+Thematisch gehören die Szenen der Fußwaschung (A) und des Abendmahls (B) unmittelbar zusammen. Sie sind beide durch ihre Anordnung sinngemäß auf den {{Abk|AR}} der Kirche bezogen. Das Hochaltarbild zeigt die beiden Pestpatrone Sebastian und Rochus als Fürbitter vor der Madonna mit dem Kind. Die hierzu gehörigen Darstellungen der Heiligen in der Kuppel des Gemeinderaums sind thematisch grundverschieden: Eine Marterszene der Passio und eine Patronatsszene des Heiligenkults.
+
+[[File:Band02_chunk008_p004_img002.jpg|thumb|B Abendmahl; B<sub>1–4</sub> Evangelisten]]
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|bild=Band02_chunk008_p004_img002.jpg|id=ktkb56p5}} EVANGELISTEN (1909 erneuert)
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band02_chunk008_p004_img002.jpg|id=e73kilph}} Matthäus
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Markus|bild=Band02_chunk008_p004_img002.jpg|id=z8xp0qph}} Markus
+
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Johannes|bild=Band02_chunk008_p004_img002.jpg|id=znbb4024}} Johannes
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Lukas|bild=Band02_chunk008_p004_img002.jpg|id=xjjxr6uy}} Lukas
+
+== Quellen und Literatur ==
+
+* Prechtl, Johann Baptist, Chronik der ehemals bischöflich freisingischen Grafschaft Werdenfels mit ihren drei Untergerichten und Pfarreien: Garmisch, Partenkirchen und Mittenwald, Augsburg <sup>1</sup>1850, S. 146, <sup>2</sup>[1906], S. 132.
+
+* Baader, J., Chronik des Marktes Mittenwald, Nördlingen 1880, S. 257.
+
+* Mayer-Westermayer, Bd 3, S. 585 f.
+
+* KDB I OB (1), S. 632.
+
+* Dehio-Gall OB, S. 206.
+
+* Brenner, Mathias und Hugo Schnell, Pfarrkirche Mittenwald (= KKF, Nr. 17), Mittenwald <sup>4</sup>1954, S. 4.

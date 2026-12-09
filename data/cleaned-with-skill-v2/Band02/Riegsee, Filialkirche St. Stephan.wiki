@@ -1,0 +1,117 @@
+{{Artikel
+|Band=2
+|Chunk=9
+|Chunkseite=2
+|Originalseitenvon=401
+|Originalseitenbis=404
+|Lemma=Riegsee, Filialkirche St. Stephan
+|Meta=
+|Typ=Sakral
+|Ort=Riegsee
+|davor=Ramsach, Filialkirche St. Georg
+|danach=Partenkirchen, Wallfahrts- u. Votivkirche St. Antonius
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=p2kpjsbu}}, Gemeindeverwaltung Seehausen, Pfarrei Aidling, Diözese Augsburg; z. Z. der Ausmalung eigene, dem Kurfürstlichen Kollegiatstift Habach inkorporierte Pfarrei, Gericht Weilheim
+
+'''Patrozinium:''' St. Stephan
+
+'''Zum Bauwerk:''' Der mittelalterliche Bau wurde um 1740 umgestaltet (vgl. Gebhard, 1926). Ungegliederter Saalbau zu drei Jochen, im W Empore, je drei Fenster an der N- und S-Seite; zweijochiger {{Entität|{{Abk|AR}}|rolle=Raum|id=izqv8nrh}} mit dreiseitigem Schluß, je ein Fenster an der N- und S-Seite sowie zwei im Chorschluß
+
+'''Auftraggeber:''' Propst {{Entität|Ignaz Frank|rolle=Auftraggeber|id=am7omoua}} von Habach (1789–92)
+
+'''Autor und Entstehungszeit:''' Signatur in A südöstlich auf einem Stein {{Inschrift|1=Franz Kir=/zinger pinxit. / 1792|sprache=la|typ=Signatur|jahr=1792}}. ({{Entität|Franz Seraph Kirzinger|rolle=Maler|id=phvcko3g}} *um 1728 †1811 München).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, A<sub>1–4</sub>) Spitztonne mit Stichkappen (= verschliffenes gotisches Rippengewölbe), {{Abk|AR}} (B) Tonne mit Stichkappen, im O abgemuldet
+
+'''Rahmen:''' A und A<sub>1–4</sub> gemalte goldfarbene Profilrahmung, B Stuckprofil in Vierpaßform
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,60 m || 8,00 × 3,50
+|-
+| B || 6,70 m || 3,10 × 2,10
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1965/66 Innenrenovierung, von der die Deckenbilder nicht betroffen waren. In A kleinere Risse und Ausbesserungen, Farbe und Zeichnung augenscheinlich noch original, in B seitlich Farbabreibungen durch Einwirkung von Feuchtigkeit, die Farben weniger kräftig und bunt als in A
+
+[[File:Band02_chunk009_p001_img004.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Die Gemeinde von Riegsee empfiehlt sich der Fürbitte der hll. Leonhard und Stephanus|bild=Band02_chunk009_p002_img006.jpg|id=c1lmu3vr}} '''DIE GEMEINDE VON RIEGSEE EMPFIEHLT SICH DER FÜRBITTE DER HLL. LEONHARD UND STEPHANUS''' Das langgestreckte, sehr schmale Bildfeld nimmt die ganze, sonst schmucklose Decke des {{Entität|{{Abk|LHs}}|rolle=Raum|id=ff8nideo}} ein. Bedingt durch die gotische Gewölbeform ist das Fresko ein ungleichmäßiges Rechteck mit einer größeren Breitenausdehnung an der O-Seite. Die einansichtige Darstellung einer Himmelsszenerie über schmaler terrestrischer Zone hat unterschiedliche Verkürzungsgrade und nur geringe Untersicht in vereinzelten Partien; der Betrachterstandort liegt etwas westlich unterhalb der Bildmitte.
+
+Die Anordnung der Bodenzone an der östlichen Schmalseite und die Komposition der himmlischen Figuren entlang den Diagonalen des Bildes mit der Gloriole der Geist-Taube an der äußersten westlichen Schmalseite des Freskos ist tafelbildmäßig gegeben und zeigt keinen Versuch mehr, mit illusionistischen Mitteln, hier etwa der Andeutung einer umlaufenden Bodenzone, die Himmelsdarstellung zu entrücken, ein Schema, das Kirzinger in den 50er und 60er Jahren noch geläufig war (vgl. Romenthal, {{Abk|CBD}}, Bd 1, S. 205 und Thaining, {{Abk|CBD}}, Bd 1, S. 234).
+
+In dem von großen Figuren auf Wolken gleichmäßig ausgefüllten Himmelsausschnitt dominieren die Gestalten Christi unter dem Passionskreuz, des hl. Stephanus in Diakonstracht und des hl. Leonhard im Ordenshabit mit Abtsstab und Ketten, in einer Diagonalen. Christus, der sich den Heiligen entgegenneigt, wendet sich mit diesem Gestus auch Gottvater in der obersten rechten Bildecke zu, zu der die Engelsgruppe auf der untersten linken Wolkenbank emporleitet. In der kleinen terrestrischen Szene empfiehlt sich die Gemeinde von Riegsee den himmlischen Personen: Der Pfarrer von Riegsee mit einer Gruppe von Männern und zwei Frauen mit einem Mädchen knien betend vor der detailgetreu wiedergegebenen Kirche von Riegsee vor der Alpenkette. Die Bittgebete der Gemeinde und ihre religiöse Weihe an Gott sind symbolisch dargestellt durch die Schale mit Herzen, die ein Engel Christus darbringt; von der Opferschale steigt weißer Rauch (Weihrauch) auf. Als Fürbitter verwenden sich der Kirchenpatron Stephanus und Leonhard, der Patron der zur Pfarrei Riegsee gehörigen Wallfahrt St. Leonhard in Froschhausen (S. 331–34).
+
+Dem Spätstil Kirzingers in der Bildkomposition entspricht ein fast manierierter, äußerst gelängter Figurentypus mit erstarrten Bewegungen. Die Gewänder, in reicher Fülle um die Körper geschlungen, sind unruhig gefältelt und gebauscht und füllen zusammen mit den kleinteilig zerklüfteten Wolkenmassen rein dekorativ die Bildfläche, jede fließende Bewegung verhindernd.
+
+Die Farbigkeit der Wolkenlandschaft ist reich nuanciert in verschiedenen Helligkeitsgraden von Gelb und Rosa. Buntfarben erscheinen in den Gewändern nahezu ausschließlich in kühlen Zweierkombinationen (Goldgelb-Hellgrün, Karmin-Hellgrün, Karmin-Gelb, Blau-Gelb).
+
+[[File:Band02_chunk009_p002_img006.jpg|thumb|A Die Gemeinde von Riegsee empfiehlt sich der Fürbitte der hll. Leonhard und Stephanus]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|id=azuzplib}} '''EVANGELISTEN''' in Dreiviertelfigur, Ovalmedaillons um Fresko A
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Markus|bild=Band02_chunk009_p002_img002.jpg|id=susttdbb}} Markus mit dem Löwen
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Johannes|bild=Band02_chunk009_p002_img003.jpg|id=dbcdwr58}} Johannes mit dem Adler
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Lukas|bild=Band02_chunk009_p002_img004.jpg|id=eitca2o2}} Lukas mit dem Stier
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band02_chunk009_p002_img005.jpg|id=lsa2wpqm}} Matthäus mit dem Engel
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk009_p002_img002.jpg|A<sub>1</sub> Markus
+File:Band02_chunk009_p002_img003.jpg|A<sub>2</sub> Johannes
+File:Band02_chunk009_p002_img004.jpg|A<sub>3</sub> Lukas
+File:Band02_chunk009_p002_img005.jpg|A<sub>4</sub> Matthäus
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Disput des Stephanus|bild=Band02_chunk009_p002_img001.jpg|id=c2n5lmag}} '''DISPUT DES STEPHANUS''' (Act 6 und 7) Einansichtige Szene mit geringen Verkürzungen in den Figuren. Bildschauplatz ist ein seichter, nach hinten konkav geschwungener Innenhof, zu dem einige Stufen hinaufführen. Stephanus wird von jüdischen Schriftgelehrten bedrängt, die durch ihren Kopfputz charakterisiert sind. Als Erwiderung zeigt der Diakon zum Himmel auf die Erscheinung der Hl. Dreifaltigkeit in Wolken.
+
+Das Bild zeigt Kirzingers Neigung zum Individualisieren, zu drastischer Betonung der agierenden Typen: Die Gesichter der Schriftgelehrten sind karikaturhaft gezeichnet. Starre Blicke und überbetonte Hand- und Fingergesten bezeichnen das Geschehen.
+
+Die Erscheinung der Dreifaltigkeit ist Illustrierung der Schriftstelle »Seht, ich sehe den Himmel offen und den Menschensohn zur Rechten Gottes stehen« ({{Abk|Act}} 7, 56); die Darstellung in der Lichtglorie ist ein Relikt der barocken Bildtradition, hier stark reduziert und, abgetrennt von der irdischen Szene, in starker Verkleinerung gegeben.
+
+[[File:Band02_chunk009_p002_img001.jpg|thumb|B Disput des Stephanus]]
+
+Im Unterschied zum Gemeinderaum zeigt der {{Abk|AR}} Stuckdekoration am Gewölbe, Blatt- und Akanthusranken mit Blüten und Fruchtfestons. Sechs hochovale Medaillons am Gewölbeansatz tragen Inschriften, die den hl. Stephanus als hilfreichen Patron verherrlichen, und zwar in paarweiser Zuordnung, östlich: {{Inschrift|1=Sanct Stephan/ Leib khaum ge=/funden/ alsbalt hat man khraft/ empfunden/ mit Zaichen und mit werkhen/ dort hat ihm gott gwalt gegeben/ wegen seiner Treÿ in Leben/ alhie uns auch zu/ stekhen. gleich gehen/ geradt die/ khrumen/ es reden eben/ die stumen./ Freÿ wirdt man von gbröchen/ die blinde sehen alles khlar/ suchen werden hail immerdar/ jeder erlangt was/ er wil|sprache=de}}.
+
+Die Verse benennen die am Grabe Stephans geschehenen, durch Augustinus überlieferten Wunderheilungen (Aurelius Augustinus, De civitate Dei, Liber 22, {{Abk|Cap.}} 8 in: {{Abk|PL}}, Bd 41, Sp. 766–70; vgl. dazu {{Abk|CBD}}, Bd 1, S. 396).
+
+In der Mitte zwei lateinische Inschriften mit Chronogrammen gleichen Inhalts:
+
+{{Inschrift|1=QVANDO/GLORIOSI PRO=/TO MARTYRIS/STEPHANI SACRA/ OSSA INVENTA ET / TO(=R)ANSLATA SVNT|sprache=la|typ=Chronogramm|jahr=1720}} (= 1720 bzw. bei Mitzählung des Y = 1725)
+
+{{Inschrift|EN / SVBITO MVLTA / PRODIGIA HIC / FACTA VARIIS / AEGROTIS A DEO|sprache=la|typ=Chronogramm}} (Zahlbuchstaben verfälscht?) dazu die Initialen {{Inschrift|N M L P H C|typ=Monogramm}} die nicht geklärt sind.
+
+Westlich findet sich eine Fortsetzung der deutschen Verse, die unmittelbar die Kirchenbesucher ansprechen: {{Inschrift|1=thuet Finger/ auf die Zung,/ Schwingen/ last euer Stim nit/ mehr erklingen/ ihr verlogne khör(=t)zer all/ heillige seint nit zuehren/ noch dero macht zu erklären/ hie in disem jamer=/thall= wür all/ auch in ellent/ schütt(=ff)en/ von trüebsaallen oft/ ergrüffen/ wandlen gänzlich unbedacht/ er ist aber uns ein compaß/ uns zu laithen zur himmelsstrass/ Füerht sücher in/ dunckhler nacht|sprache=de}}
+
+== Quellen und Literatur ==
+
+* Gailler, Franciscus, Vindeliciae sacrae... Capitulum Weilheimense, Augsburg 1756, Cap. 35.
+
+* KDB I OB (1), S. 720.
+
+* Gebhard, J., Ort Riegsee, Beiträge zur Ortschronik des Bezirkes Weilheim, in: Weilheimer Sonntagsblatt 2, 1925, Nr. 44.
+
+* –, Aus dem Pfaffenwinkel, Weilheim 1926, S. 141–45.
+
+* Gebhart, Hansjakob, Staffelseechronik, Murnau [1931], S. 125 f.
+
+* Mauthe, Willi, Der Pfaffenwinkel, Weilheim <sup>2</sup>1962, S. 45.
+
+* Dehio-Gall, OB, S. 199.

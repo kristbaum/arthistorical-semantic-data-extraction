@@ -79,6 +79,7 @@ def norm_ident(ident: str) -> str:
     """»A<sub>1</sub>-<sub>4</sub>« / »A<sub>1-4</sub>« -> »A<sub>1–4</sub>«."""
     ident = re.sub(r"</sub>\s*[–-]\s*<sub>", "–", ident)
     ident = re.sub(r"^(\d{1,2})-(\d{1,2})$", r"\1–\2", ident)  # »1-4 PUTTI …« group head
+    ident = re.sub(r"^([a-z])-([a-z])$", r"\1–\2", ident)  # »a-d EMBLEME« group head
     return re.sub(r"(<sub>[^<]*?)-([^<]*</sub>)", r"\1–\2", ident)
 _CAPS_RE = re.compile(r"^[^a-zäöüß]*[A-ZÄÖÜ]{3}[^a-zäöüß]*$")
 # an entry title: starts with a caps word (a lower-case tail like »(Act 1,9–11)« is fine)
@@ -166,7 +167,13 @@ def check_body(body: str, lemma: str = "") -> tuple[str, list[str]]:
                 re.fullmatch(r"[IVX]+", m.group(2)) and _ROOM_RE.match(m.group(3))):
             # entry heading -> paragraph; join the next text line onto it
             ident = norm_ident(m.group(2))
-            head = f"{ident} '''{m.group(3)}'''"
+            # bold only the caps title; a lower-case tail (»GEISTESTAUBE über
+            # dem Altar«) stays plain
+            title, rest = m.group(3), ""
+            cm = _CAPS_START_RE.match(title)
+            if cm and re.match(r"\s+[a-zäöüß]", title[cm.end():]):
+                title, rest = title[:cm.end()], title[cm.end():]
+            head = f"{ident} '''{title}'''{rest}"
             j = i + 1
             while j < len(lines) and not lines[j].strip():
                 j += 1

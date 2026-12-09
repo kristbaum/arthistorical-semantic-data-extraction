@@ -1,2 +1,32 @@
 ## Band02 / Oberammergau, Pfarrkirche St. Peter u. Paul
-<!-- started: 2026-12-06T10:11:26+01:00 -->
+<!-- started: 2026-12-09T12:13:58+01:00 -->
+- RESTORED p022: »Eherne Schlange (ED<sub>1</sub>) als Vorbild für das Kreuz Christi (plastische Darstellung darunter) und in seiner Nachfolge das Kreuz Petri, und Kampf und Sieg über die Amalekiter (ED<sub>2</sub>) als Vorbild für die kämpfende und siegende Kirche (C und Hochaltarblatt).« — sentence end dropped by Surya, from Transkribus; stray caption line »EBc Christus erscheint Paulus« removed.
+- RESTORED p018: entry lines »C<sub>1</sub> Matthäus mit dem Engel … C<sub>4</sub> Lukas mit dem Stier und dem Bild Mariens.« — dropped by Surya, from Transkribus/scan.
+- RESTORED p018 img004, p021 img002–004: crops dropped by pass 1 (C<sub>4</sub> Lukas; EB<sub>2</sub>/EB<sub>3</sub>; EB<sub>4</sub>/EB<sub>5</sub>; EB<sub>6</sub>), added in galleries.
+- SLIP p014: signature »Matth: Gündter / Pinxit. 1741« → »Gindter« (both OCRs; scan).
+- SLIP p016: »dass«, »zulässt« → »daß«, »zuläßt« (MODERN); p021 quotation »stünde«, »des Teuffels/Zauberers/leichtsinnigen« → »stunde«, »deß« (both OCRs).
+- SLIP p018: »(= Eccl 24, 18/19)« → »Eccli« (both OCRs).
+- SCAN p013: »geraden Schluß im C« → »im O«; Maße row »Höhe 16,70 m …« lacked its identifier C — restored from the scan.
+- SCAN p016/p017: Fides-Ecclesia field printed »B« with small-cap Roman »I« (distinct from B<sub>1</sub> Hieronymus) — written B<sub>I</sub> throughout, also in »siehe B<sub>I</sub>« and »(B<sub>I</sub>)« where the OCRs read »B1«.
+- OCR: Stadttor, Rocailleagraffen, wesentlichen, Dreifaltigkeitssymbol, Öl/Ölbaum/Ölzweig, »in den Randwolken«, »nec malleis«, »animus inter«, Vertreter/vertreten, »d. Ä.«, »in gutem Zustand«, commas (»entsprechen, durch«, »im O, der«, »Pendentifs, B<sub>1–4</sub>«, »Gefolge, Männern«, »Act 25, 1–32«, »Ba-b, EW«) and »Stuckprofil; W«.
+- LAYOUT p015: running header »== OBERAMMERGAU ==« between »sich« / »auf den Knien« removed, sentence rejoined.
+- LAYOUT p020: bare line »Ikonographie und Ikonologie« made a heading; »== C MARIA ALS ROSENKRANZKÖNIGIN ==« made an entry paragraph; »EW<sub>1</sub> SCHLÜSSELÜBERGABE« and »W<sub>1</sub> VATERUNSER« split from the group paragraphs.
+- CAPTION p013 img001: »Emporendecke und -brüstungen« added; both plans moved to the end of Befund.
+- CAPTION p015 img001: run-together caption joined with »; « (»B …; B<sub>1–4</sub> Kirchenväter«).
+- CAPTION p016: img001/img002 get A<sub>1</sub> Caritas / A<sub>2</sub> Spes; »Ausschnitt … Abschied Petri und Pauli« moved from img002 to img003.
+- CAPTION p017: img001 »Skizze Matthäus Günthers (untere Bildpartie erneuert)« (was »Maria als Rosenkranzkönigin«), img002 »B<sub>I</sub> Fides-Ecclesia«, img003 »C Maria als Rosenkranzkönigin«.
+- CAPTION p018 img001: »C<sub>4</sub> Luka« → »C<sub>1</sub> Matthäus«; C<sub>2</sub>–C<sub>4</sub> added.
+- CAPTION p019 img001 »C<sub>b</sub>«, img003 »C<sub>a</sub>«, img006 »W<sub>2</sub> Ave Maria« (was on img004 as »V<sub>2</sub> Ave Maria«).
+- CAPTION p020: img001 »ED<sub>1</sub> Die Eherne Schlange«, img002 »ED<sub>2</sub> Kampf gegen die Amalekiter«, img003 »ED<sub>3</sub> Die zehn Gebote« (was »W<sub>2</sub> Bekehrung Pauli«), img005 »EW<sub>2</sub> Bekehrung Pauli«.
+- CAPTION p021 img001: »EB6 David tanzt …« → »EB<sub>1</sub> Einsturz der Mauern von Jericho«.
+- CAPTION p022: img001 »EB<sub>a</sub> Petrus vor dem Hohenpriester« (was EB<sub>g</sub>), img003 »EB<sub>g</sub> Paulus vor Agrippa«, img004 »EB<sub>b</sub> Befreiung Petri; EB<sub>c</sub> Predigt Petri« (was EB<sub>e</sub>).
+- RECROPPED p019 img002: crop cut across B<sub>a</sub> and B<sub>b</sub> — re-cut to B<sub>a</sub> (R1).
+- ADDED p019 img102: »B<sub>b</sub>« — cut from the scan (R2), gallery after B<sub>b</sub>.
+- ADDED p019 img101: »W<sub>1</sub> Vaterunser« — cut from the scan (R4), gallery after W<sub>2</sub>.
+- ADDED p022 img101: »EB<sub>e</sub> Verbrennung der Bücher in Ephesus; EB<sub>f</sub> Christus erscheint Paulus« — cut from the scan (R4), gallery after EB<sub>g</sub>.
+- BADCROP p019 img004: crop cuts across the C<sub>a</sub> photo, the gutter and text — kept without caption after ED<sub>2</sub>, should be removed.
+- BADCROP p019 img005: crop holds only text (end of ED<sub>2</sub>) — kept without caption, should be removed.
+- GALLERY A<sub>1–2</sub>, B<sub>a–b</sub>, C<sub>1–4</sub>, C<sub>a–b</sub>, W<sub>1–2</sub>, EB<sub>1–6</sub>, EB<sub>a–g</sub>
+- ENTITY: EB<sub>g</sub> not marked by finalize.py (only member after the group head »EW<sub>1–2</sub>, EB<sub>a–g</sub>«) — set by hand; lemma titel set by hand for B<sub>a</sub>, B<sub>b</sub>, C<sub>a</sub>, C<sub>b</sub>; combined group head »EW<sub>1–2</sub>, EB<sub>a–g</sub> NT-SZENEN« left without template.
+- ENTITY: »Doppelempore« marked Raum (holds ED<sub>1–3</sub>); donors Pärtl, Plaicher, Daser, Benedikt marked Auftraggeber.
+<!-- done: 2026-12-09T12:22:15+01:00 -->

@@ -1,0 +1,158 @@
+{{Artikel
+|Band=2
+|Chunk=12
+|Chunkseite=1
+|Originalseitenvon=549
+|Originalseitenbis=554
+|Lemma=Reichersdorf, Filialkirche St. Leonhard
+|Meta=
+|Typ=Sakral
+|Ort=Reichersdorf
+|davor=Piesenkam, Filialkirche St. Jakobus Major
+|danach=Schliersee, Pfarrkirche St. Sixtus
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=tr7yf7l2}}, Gemeinde Irschenberg, Pfarrei Neukirchen, Erzdiözese München und Freising; z. Z. der Ausmalung war die Pfarrei Neukirchen dem Augustinerchorherrenstift Weyarn inkorporiert, Klosterhofmark Weyarn, Landgericht Aibling
+
+'''Patrozinium:''' St. Leonhard
+
+'''Zum Bauwerk:''' Der mittelalterliche Bau (Weihe 1496) wurde im 18. Jh. umgestaltet und neu ausgestattet ({{Entität|{{Abk|AR}}|rolle=Raum|id=h7aghymp}} 1760, {{Entität|{{Abk|LHs}}|rolle=Raum|id=ajr3jv5w}} 1772).
+
+Saal zu vier Jochen, im N Anbau mit Emporen. Gliederung durch flache Wandpfeiler mit vorgelegten Pilastern; im W Empore. Eingezogener {{Abk|AR}} zu zwei Jochen mit dreiseitigem Schluß; Pilastergliederung. – Belichtung im S und im Chorschluß, im N über belichtete Emporen.
+
+Die nahe gelegene Brunnenkapelle (benannt nach einem wundertätigen Brunnen), ein barocker Neubau über längs elliptischem Grundriß, ist mit Ornamentmotiven ganz ausgemalt (ca. 1730/40); im Mittelfeld des Stichkappengewölbes der Name Jesu, {{Inschrift|IHS|typ=Monogramm}}, mit Kreuz, Nägeln und Puttoköpfchen (keine Abbildung).
+
+'''Auftraggeber:''' Für die Ausmalung des {{Abk|AR}} Propst {{Entität|Augustin Hamel|rolle=Auftraggeber|id=d3nwyd5o}} von Weyarn (1753–65). Als Auftraggeber der {{Abk|LHs}}-Fresken ist neben Propst {{Entität|Rupert Sigl|rolle=Auftraggeber|id=lfy21c8j}} von Weyarn (1765–1803) wegen der Thematik auch die {{Entität|Gut-Tod-Bruderschaft|rolle=Auftraggeber|id=ypo7w4u7}} zu nennen, die seit 1503 an der Reichersdorfer Kirche bestand (1684 bestätigt).
+
+'''Autor und Entstehungszeit:''' B ist auf dem Erdhügel am östlichen Bildrand signiert (kaum mehr sichtbar) {{Inschrift|Joan georg/ Gaill pinx/ 1760|sprache=la|typ=Signatur|jahr=1760}}. A ist am östlichen Bildrand links am Sockel signiert {{Inschrift|Jo . . . georg / g. il . . . de ayb . . . .|sprache=la|typ=Signatur}} (KDB gibt noch die vollständige Signatur an »{{Inschrift|Joann georg Gaill de Ayb. 1772|sprache=la|typ=Signatur|jahr=1772}}« mit der Bemerkung, sie sei schon sehr undeutlich).
+
+{{Abk|AR}} und {{Abk|LHs}} wurden nicht gleichzeitig ausgestattet und freskiert.
+
+Das Chronogramm am Chorbogen bezieht sich auf die Ausstattung des Chors {{Inschrift|Deo:/DeI parae VIrgInI:/ sanCtIs / LeonarDo,/ aC/ barbarae|sprache=la|typ=Bauinschrift|jahr=1760}} (= 1760). Inschrift in B ebenfalls mit Chronogramm {{Inschrift|sanCte LeonarDe DefenDe, aC tVere tVos|sprache=la|typ=Chronogramm|jahr=1760}} (= 1760). 1772, gleichzeitig mit dem südlichen Wandfresko in Kleinpienzenau, freskierte Gaill das {{Abk|LHs}}. Zwei Chronogramme in A nennen das Datum {{Inschrift|s.Barbara ConfraternItatIs patrona prIMarIa – s./ eLIgIVs seCVnDarIVs|sprache=la|typ=Chronogramm|jahr=1772}}. Diese Inschrift steht im Spruchband über der Gruppe der beiden Heiligen. Von dem Kelch in der Hand des Engels geht ein Strahl mit einer weiteren Inschrift aus {{Inschrift|pro sVIatICo CLIentIbVs agonIzantIbVs IMpetranDo|sprache=la|typ=Chronogramm|jahr=1772}}:
+
+Die 1760 entstandenen Chorfresken sind das erste Werk des Aiblinger Malers {{Entität|Johann Georg Gaill|rolle=Maler|id=n2me43ff}} in der Pfarrei Neukirchen (vgl. auch Neukirchen, S. 529–34, Gotzing, S. 503–08, Kleinpienzenau, S. 523–28). Johann Georg Gaill wurde am 23. 4. 1721 als Sohn des Malers {{Entität|Johann Baptist Gaill|rolle=Person|id=trfgojc2}} in Friedberg geboren und starb als Bürger und Maler in Aibling am 8. 9. 1793. Er heiratete am 9. 10. 1753 {{Entität|Maria Ottilia Wäsl|rolle=Person|id=m3mi01mh}} in Aibling. Sein ältester Sohn {{Entität|Franz de Paula|rolle=Person|id=qx9chaxj}} (*1754) wurde Maler und Galeriediener in München, seine Tochter {{Entität|Maria Barbara|rolle=Person|id=u5al8z08}} (*1757 †1828) heiratete 1785 den Bürger und Maler {{Entität|Johann Baptist Pöheim|rolle=Person|id=l33oaqmk}} in Aibling, der Gaills Werkstattnachfolger wurde (frdl. Mitt. Peter von Bomhard †).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A und A<sub>1–8</sub>) Tonne mit Stichkappen, {{Abk|AR}} (B und B<sub>1–6</sub>) Spitzbogentonne mit Stichkappen, im O abgemuldet
+
+'''Rahmen:''' A Stuckprofilrahmen, die Rocailledekoration des {{Abk|LHs}}-Gewölbes und die Ornamentkartuschen A<sub>1–8</sub> sind gemalt; B Stuckprofilrahmen mit vergoldeter Innenleiste, von stuckierten Rocailleornamenten übergriffen, B<sub>1–6</sub> stukkierte Rocailleornament-Kartuschen
+
+'''Technik:''' Fresko; A, B polychrom, A<sub>1–2</sub>, A<sub>5–6</sub> monochrom grüngrau, A<sub>3–4</sub>, A<sub>7–8</sub> monochrom rotbraun, B<sub>1–2</sub>, B<sub>4–5</sub> monochrom grüngrau, B<sub>3</sub>, B<sub>6</sub> monochrom rotbraun
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,00 m || 8,90 × 4,60
+|-
+| B || 7,70 m || 5,30 × 3,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Die ornamentale Malerei im {{Abk|LHs}} war übertüncht; 1957 wurde sie wieder aufgedeckt und ausgebessert; zugleich Restaurierung der Fresken. – In A ausgebesserter Längsriß, in B ausgebesserter Scheitelriß. Die Farbsubstanz ist gut erhalten.
+
+[[File:Band02_chunk011_p025_img002.jpg|thumb]]
+
+== Beschreibung ==
+
+Der Aufnahmestandpunkt für A und B liegt jeweils unter dem westlichen Bilddrittel. Beide Bildfelder, die einansichtige Szenen zeigen, sind verhältnismäßig lang und schmal. Diese Formate bewältigt Gaill durch das Übereinanderordnen der Bildteile in mehreren Zonen, wobei besonders die himmlischen Darstellungen in der vordersten Bildebene zu liegen scheinen und untereinander und mit der irdischen Szenerie keinen räumlichen Zusammenhang im Sinne des barocken Illusionismus haben. Innerhalb des irdischen Schauplatzes erreicht er durch ins Bild einführende Vordergrundsbühnen und durch die Staffelung der agierenden Personen hintereinander eine gewisse Bildräumlichkeit, die aber in den darüber erscheinenden himmlischen Darstellungen wieder aufgehoben wird. In der Farbwahl und der Intensität der einzelnen Farben ist zwischen irdischer und himmlischer Szene kaum ein Unterschied zu beobachten. Auch findet man kaum eine Steigerung des Lichtes zur höchsten himmlischen Erscheinung hin. Der Kontrast zwischen dem oft drastischen, bäuerlichen Realismus der irdischen Szenen und den konventionellen himmlischen Figuren, die noch in der Tradition der barocken Deckenmalerei stehen, zeigt Gaill als Vertreter der volkstümlichen Malerei des späteren 18. Jh.
+
+{{Entität|A|rolle=Deckenbild|titel=St. Barbara und Eligius als Patrone der Sterbenden|bild=Band02_chunk012_p001_img001.jpg|id=kcdcd393}} '''ST. BARBARA UND ELIGIUS ALS PATRONE DER STERBENDEN''' Als Schauplatz der irdischen Szene ist ein Innenraum durch Podest, Draperie und ins Bild einführendes Bodenpflaster angedeutet; er ist mit wenigen Möbeln ausgestattet. Eine Frau liegt mit gefalteten Händen auf dem Sterbebett; neben ihr steht ein Priester, der auf einen Kruzifixus in seiner Hand weist. Auf einem Tischchen zur Linken der Sterbenden sieht man einen Teller, ein Medizinfläschchen und ein Rezept, von dessen Wortlaut nur noch zu erkennen ist {{Inschrift|5.3. Löfl von zu . . .|sprache=de|typ=Beischrift}} Am unteren Ende des Sterbebettes steht hochaufgerichtet ein Engel, der Teufel und Schlange zurückweist. Dahinter ist der Tod als Gerippe mit Pfeil und Stundenglas zu sehen. Der Teufel hat ein Buch in Händen, in dem Zahlen notiert sind ({{Inschrift|40000/ 6000/ 30/ 70000|typ=Beischrift}}), ein Schuldbuch, auf Grund dessen er die Seele der Frau beansprucht. Der Engel dagegen weist auf ihre gottselige Sterbestunde.
+
+Über dieser irdischen Szene erscheinen in Wolken die beiden Patrone der Gut-Tod-Bruderschaft, die hl. Barbara und der hl. Eligius. Eligius ist von zwei Putti begleitet, die seine Attribute, Mitra, Stab und den Goldschmiedehammer, tragen. Barbara ist in der Tracht einer vornehmen Dame dargestellt. Hinter ihr sieht man den Turm, ihr Attribut; ein Putto hält Schwert und Palmzweig als Hinweis auf ihr Martyrium, ein zweiter den Kelch, der sie als Patronin der Sterbenden bezeichnet. Die Hostie über dem Kelch ist von Strahlen umgeben: ein breiter Strahl geht von ihr aus und fällt auf die Sterbende. Die Inschrift »{{Inschrift|Pro viatico clientibus agonizantibus impetrando|sprache=la|typ=Beischrift}}« bezieht sich auf das Patronat der Heiligen, durch deren Fürbitte die Gläubigen eine glückliche Sterbestunde nach Empfang der Sterbesakramente erhoffen und erlangen.
+
+Diese Gruppe der Sterbepatrone ist durch die Wolken unten und das Schriftband darüber fast wie in einen Rahmen zusammengeschlossen. Maria und Joseph, diese im Sternenkranz, jener mit der Lilie, die darüber in Wolken dargestellt sind, scheinen auf diesem Rahmen zu knien. Der Engel zwischen ihnen, der die Wolke trägt, auf der oben im Bild die Dreifaltigkeit erscheint, stützt sich mit dem linken Fuß auf das Schriftband. Durch solche Details wird der Eindruck übereinandergelegter Bildzonen noch verstärkt.
+
+[[File:Band02_chunk012_p001_img001.jpg|thumb|A St. Barbara und Eligius als Patrone der Sterbenden; A<sub>2–3</sub>, A<sub>6–7</sub> Barbara-Szenen]]
+
+{{Entität|A<sub>1–8</sub>|rolle=Deckenbild|titel=Barbara-Szenen|id=h24l49jr}} '''BARBARA-SZENEN''' Das Hauptbild ist an den Gewölbezwickeln von acht Bildern in gemalten Ornamentkartuschen begleitet. Sie zeigen kleinfigurige Szenen in verhältnismäßig ausführlich geschilderten Schauplätzen.
+
+{{Entität|B|rolle=Deckenbild|titel=St. Leonhard als Fürbitter|bild=Band02_chunk012_p002_img006.jpg|id=g3zhhjr2}} '''ST. LEONHARD ALS FÜRBITTER''' Auf einer hügeligen Wiese haben sich Bittflehende versammelt: links der Propst und hinter ihm Chorherren aus Weyarn, rechts bäuerlich gekleidete Männer und Frauen. Zwischen den beiden Gruppen sind im Hintergrund vor einem Hügel mit Feldern und Wald die Kirche von Reichersdorf zu sehen und vor ihr, auf der Wiese, Pferde und Kühe.
+
+Die Bittflehenden wenden sich an den hl. Leonhard, der über ihnen in Wolken erscheint, als den Patron von Reichersdorf und den Beschützer des Viehs. Das Schriftband mit der Inschrift »{{Inschrift|sanCte LeonarDe DefenDe aC tVere tVos|sprache=la|typ=Chronogramm|jahr=1760}}« geht vom Propst aus und führt zu dem Heiligen, der als Abt gekleidet ist. Ein Putto hält Stab und Mitra und Leonhards persönliches Attribut, die Kette. Darüber in den Wolken erscheint, von Strahlen umgeben, Maria mit Krone, Zepter und Sternenkranz. Sie hält den Jesusknaben, der auf der Weltkugel thront. An sie wendet sich der hl. Leonhard als Fürbitter und Mittler.
+
+Im Bild finden sich kaum reine Buntfarben. Rot, Blau und Gelb sind zu Braun, Grau und Ocker hin gebrochen und haben kaum mehr Farbintensität als die Farben des Schauplatzes, Ocker, Braun und Grün. Durch das Gelb um das Haupt der Madonna wird das Glorienlicht mehr bezeichnet als dargestellt. Daß dasselbe Gelb als Hintergrundsfarbe am Horizont auftaucht, ist bezeichnend dafür, wie die Lichtfarbe ihren transzendentalen Charakter verloren hat.
+
+[[File:Band02_chunk012_p002_img006.jpg|thumb|B St. Leonhard als Fürbitter; B<sub>1–6</sub> Leonhard-Szenen]]
+
+{{Entität|B<sub>1–6</sub>|rolle=Deckenbild|titel=Leonhard-Szenen|bild=Band02_chunk012_p002_img006.jpg|id=eq8j5j38}} '''LEONHARD-SZENEN''' In den Gewölbezwickeln um das Hauptbild befinden sich mehrfigurige Szenen in stuckierten Ornamentkartuschen.
+
+== Ikonographie ==
+
+Die Bildinhalte der Kirche von Reichersdorf stammen aus zwei Themenkreisen. Barbara, die erste Patronin der Gut-Tod- oder Barbarabruderschaft, bestimmt den Bildzyklus im {{Abk|LHs}}, der Kirchenpatron Leonhard den des {{Abk|AR}}.
+
+A '''ST. BARBARA UND ELIGIUS ALS PATRONE DER STERBENDEN''' Die hl. Jungfrau und Martyrin Barbara ist hier mit dem zweiten Patron der Gut-Tod-Bruderschaft, dem hl. Bischof von Noyon, als Fürbitter einer Sterbenden dargestellt; die Sterbeszene steht in der Tradition der Ars moriendi-Ikonographie.
+
+A<sub>1–8</sub> BARBARA-SZENEN In den Kartuschen sind Szenen aus dem Leben und dem Martyrium der Heiligen dargestellt. Inschriftkartuschen unterhalb der Darstellungen bezeichnen die Szenen, die das Martyrium sehr ausführlich schildern (vgl. {{Abk|Ribadeneira-Hornig}}, Bd 2, 4.12., Vita und Passio S. 928–31); Zählung in der chronologischen Reihenfolge:
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Barbara als Braut Christi|bild=Band02_chunk012_p002_img002.jpg|id=zkyvp0sf}} BARBARA ALS BRAUT CHRISTI Die Heilige kniet in Kranz und Schleier unter Bäumen. Vor ihr erscheint auf Wolken Christus mit dem Kreuz und reicht ihr einen Schleier. – {{Inschrift|Barbara / mit Christus / vermeehlt|sprache=de|typ=Beischrift}}. – Nach der Legende hat Barbara im 3. Jh. in Nikomedien gelebt. Sie war wegen ihrer Schönheit sehr begehrt, lehnte jedoch alle Freier ab und bezeichnete sich als Braut Christi.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Barbaras Flucht|bild=Band02_chunk012_p002_img001.jpg|id=lzikda40}} '''BARBARAS FLUCHT''' In einer weiten, bergigen Landschaft flieht Barbara, die eine Krone trägt, welche ihre hohe Abkunft kennzeichnet, in eine Felsenspalte. Ihr Vater verfolgt sie mit dem Schwert in der Hand. Neben ihm steht ein Hirte und weist den Weg. – {{Inschrift|Unschuldig / von Heidnischen / Vatter verfolget|sprache=de|typ=Beischrift}}. – Barbara hatte ihren Vater Dioscorus dadurch erzürnt, daß sie Christin geworden war. Als er sie ergreifen und töten wollte, floh sie. Ein Felsen tat sich auf und verbarg sie. Ein Hirt verriet schließlich ihren Aufenthaltsort dem Vater.
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Mißhandlung durch den Vater|bild=Band02_chunk012_p002_img001.jpg|id=rvcqcqvi}} MISSHANDLUNG DURCH DEN VATER Barbara liegt am Boden, ihr Vater hält sie an den Haaren und schlägt sie mit einer Rute. – {{Inschrift|Grausam / von eignen vatter / beym haarn gezogen / und gegeislet|sprache=de|typ=Beischrift}}. – Durch Mißhandlungen versuchte der Vater, sie vom Christentum abzubringen.
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Barbara vor Marcianus|bild=Band02_chunk012_p002_img003.jpg|id=crv1uyu8}} '''BARBARA VOR MARCIANUS''' Ein Kriegsknecht führt die Jungfrau, die von ihrem Vater begleitet ist, vor den Statthalter Marcianus, der erhöht unter einem Baldachin thront. {{Inschrift|von vatter brüder / heidnischen Richter / Auch als eine Christin / verklagt|sprache=de|typ=Beischrift}}.
+
+{{Entität|A<sub>5</sub>|rolle=Deckenbild|titel=Geißelung|bild=Band02_chunk012_p002_img004.jpg|id=p5njxkgh}} '''GEISSELUNG''' Barbara steht halb entblößt und hat die Arme zum Himmel erhoben. Zwei Folterknechte mit Dolch, Schwert und Geißeln dringen auf sie ein. – {{Inschrift|Standhafft / in unbarmhertziger / geislung und / zerfleischung|sprache=de|typ=Beischrift}}. – Als die Heilige auch vor dem Statthalter ihrem Glauben nicht abschwor, wurde sie verschiedenen Martern unterworfen.
+
+{{Entität|A<sub>6</sub>|rolle=Deckenbild|titel=Folterung|bild=Band02_chunk012_p002_img101.jpg|id=k1wljbde}} '''FOLTERUNG''' Barbara steht an eine Geißelsäule gefesselt vor einer Säulenhalle. Der Statthalter Marcianus gibt den Befehl zu ihrer Folterung, die von drei Folterknechten vollzogen wird. – {{Inschrift|Starkmiethig / in Verbrenung ihrer seitten / Zerschmetterung ihres / Haubts und abschnei / -dung ihrer Brüsten|sprache=de|typ=Beischrift}}.
+
+{{Entität|A<sub>7</sub>|rolle=Deckenbild|titel=Barbara wird zur Richtstätte geschleift|bild=Band02_chunk012_p002_img102.jpg|id=eb1q74by}} '''BARBARA WIRD ZUR RICHTSTÄTTE GESCHLEIFT''' Der nackte Körper der Heiligen wird von einem Pferd zum Richtplatz geschleift. Engel schweben über ihr und hüllen sie in einen Schleier ein. – {{Inschrift|Unüberwindlich / in schmächlicher / auffiehrung / zur Richtstatt|sprache=de|typ=Beischrift}}. – Als die Heilige nackt zur Hinrichtung geführt werden sollte, bat sie Gott, sie zu bedecken. Darauf erschienen Engel und hüllten sie in strahlendes Licht und einen langen Leibrock ein.
+
+{{Entität|A<sub>8</sub>|rolle=Deckenbild|titel=Enthauptung|bild=Band02_chunk012_p002_img005.jpg|id=qem7yekt}} '''ENTHAUPTUNG''' Der Kopf der kniend Enthaupteten fällt vom Rumpf, das Beil liegt neben ihr. Direkt hinter Barbara steht eine junge Frau, sie hat die Arme ausgebreitet und blickt zum Himmel auf, wo das Trinitätszeichen (Dreieck mit Auge Gottes) in der Glorie erscheint. Von links eilt eine zweite Frau klagend herbei. Rechts, verläßt ein Mann mit nacktem Oberkörper, der Henker, die Richtstätte. – {{Inschrift|Glorwürdig / in ihrer / enthaubtung|sprache=de|typ=Beischrift}}.
+
+In der Passio wird berichtet, daß der Vater selbst das Amt des Scharfrichters übernommen und seine Tochter enthauptet hat. Vor ihrem Tod bat die Heilige Gott, er möge allen, die in der Todesstunde ihres Martyriums gedenken und ihren Namen anrufen, Verzeihung der Sünden gewähren. Eine Stimme aus dem Himmel gewährte ihr die Bitte (vgl. {{Abk|LA-Graesse}}, S. 901); aus diesem Grunde wurde Barbara Patronin der Sterbenden. Eine Zeugin namens Juliana zeigte sich daraufhin selbst bei Marcianus als Christin an und erlitt ebenfalls das Martyrium ({{Abk|Ribadeneira-Hornig}}, {{Abk|loc. cit.}}, S. 931).
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk012_p002_img002.jpg|A<sub>1</sub> Barbara als Braut Christi
+File:Band02_chunk012_p002_img001.jpg|A<sub>2</sub> Barbaras Flucht; A<sub>3</sub> Mißhandlung durch den Vater
+File:Band02_chunk012_p002_img003.jpg|A<sub>4</sub> Barbara vor Marcianus
+File:Band02_chunk012_p002_img004.jpg|A<sub>5</sub> Geißelung
+File:Band02_chunk012_p002_img101.jpg|A<sub>6</sub> Folterung
+File:Band02_chunk012_p002_img102.jpg|A<sub>7</sub> B. wird zur Richtstatt geschleift
+File:Band02_chunk012_p002_img005.jpg|A<sub>8</sub> Enthauptung
+</gallery>
+
+B '''ST. LEONHARD ALS FÜRBITTER''' Das Hauptbild im Chor zeigt den hl. Leonhard, Abt von Noblac, als Patron der Reichersdorfer Bauern, ihres Viehs und der ganzen Klosterhofmark, in der der hl. Leonhard in Bittgängen und Umritten viel verehrt wurde (vgl. Mayer, S. 133).
+
+B<sub>1–6</sub> '''LEONHARD-SZENEN''' Die Bildkartuschen zeigen zwei Vitaszenen und vier Patronatszenen, welche auch auf der legendären Vita basieren: Die Fürsorge für die Gefangenen am Hofe des Frankenkönigs Chlodwig (B<sub>3</sub>); die Hilfe des Heiligen, als die Königin im Wald von Geburtsnöten überrascht wurde (B<sub>4</sub>); die Heilung Besessener (B<sub>5</sub>) und die Fürsorge für die Armen (B<sub>6</sub>; vgl. {{Abk|LA-Benz}}, S. 922–24; {{Abk|Ribadeneira-Hornig}}, Bd 2, 6.11., S. 698 f.).
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Predigt Leonhards|bild=Band02_chunk012_p003_img001.jpg|id=s7cvhig2}} '''PREDIGT LEONHARDS''' Auf einer Wiese verkündet Leonhard einer großen Menschenmenge das Wort Gottes. – {{Inschrift|Eyfferer / der Ehr / Gottes|sprache=de|typ=Beischrift}}.
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Leonhard im Gebet|bild=Band02_chunk012_p003_img002.jpg|id=iwdqawkm}} '''LEONHARD IM GEBET''' In einer Kirche, in der im Hintergrund Mönche versammelt sind, kniet Leonhard betend vor einem Marienaltar. – {{Inschrift|Sohnlicher / Verehrer / Mariens|sprache=de|typ=Beischrift}}.
+
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Leonhard Patron der Gefangenen|bild=Band02_chunk012_p003_img003.jpg|id=dlyiv9zj}} '''LEONHARD ALS PATRON DER GEFANGENEN''' Vor Gefängnisarchitekturen steht der Heilige zwischen zwei Gefangenen, denen er die Ketten gelöst hat. – {{Inschrift|Ein Befreyer / der gefangnen|sprache=de|typ=Beischrift}}.
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Leonhard Patron der Gebärenden|bild=Band02_chunk012_p003_img005.jpg|id=de1v30y2}} '''LEONHARD ALS PATRON DER GEBÄRENDEN''' Eine junge Frau liegt im Kindbett. Eine andere zeigt das neugeborene Kind dem Heiligen, der auf Wolken erscheint. – {{Inschrift|1=patron / in Kind= / und / geburths / nöthen|sprache=de|typ=Beischrift}}.
+
+{{Entität|B<sub>5</sub>|rolle=Deckenbild|titel=Leonhard Patron der Besessenen|bild=Band02_chunk012_p003_img006.jpg|id=yd041m4c}} '''LEONHARD ALS PATRON DER BESESSENEN''' Der Heilige steht mit Buch und erhobener Hand vor einem Besessenen und treibt ihm den Teufel aus. – {{Inschrift|Helffer / der betrüebt-/ und / presthafften|sprache=de|typ=Beischrift}}.
+
+{{Entität|B<sub>6</sub>|rolle=Deckenbild|titel=Leonhard Patron der Armen|bild=Band02_chunk012_p003_img004.jpg|id=t3pwijw2}} '''LEONHARD ALS PATRON DER ARMEN''' Von Bittstellern umringt steht der Heilige vor einem Tor. – {{Inschrift|Ein Vatter / der Armen|sprache=de|typ=Beischrift}}.
+
+<gallery mode="packed" heights="160">
+File:Band02_chunk012_p003_img001.jpg|B<sub>1</sub> Predigt Leonhards
+File:Band02_chunk012_p003_img002.jpg|B<sub>2</sub> Leonhard im Gebet
+File:Band02_chunk012_p003_img003.jpg|B<sub>3</sub> Leonhard Patron der Gefangenen
+File:Band02_chunk012_p003_img005.jpg|B<sub>4</sub> Leonhard Patron der Gebärenden
+File:Band02_chunk012_p003_img006.jpg|B<sub>5</sub> Leonhard Patron der Besessenen
+File:Band02_chunk012_p003_img004.jpg|B<sub>6</sub> Leonhard Patron der Armen
+</gallery>
+
+== Quellen und Literatur ==
+
+* Schrems, Johann Bapt., Die Kirche zu Reichersdorf, in: Kalender für katholische Christen, 1860, S. 114 f.
+* Mayer-Westermayer, Bd 2, S. 45.
+
+* KDB I OB (2), S. 1479.
+
+* Von der Kirche und Leonhardifahrt in Reichersdorf (o. V.), in: Blätter für Heimatkunde, Beilage zum Miesbacher Anzeiger, 1911, Nr. 17, S. 3.
+
+* Gasteiger, Michael, Der Landkreis Miesbach, Miesbach 1953, S. 39 f.
+
+* Mayer, Matthias, Die Seelsorge der Weyarner Chorherrn im ausgehenden 18. Jahrhundert nach den Tagebüchern des Chorherrn L. J. Ott, in: Beiträge zur altbayerischen Kirchengeschichte, Bd 30, 1976, S. 115–212.

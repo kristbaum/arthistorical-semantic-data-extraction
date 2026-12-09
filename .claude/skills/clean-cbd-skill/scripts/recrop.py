@@ -151,7 +151,12 @@ def _cut_locked(a, scan, chunk: str, box) -> int:
     pdir.mkdir(parents=True, exist_ok=True)
     ppath = pdir / f"{Path(name).stem}_preview.jpg"
     prev.save(ppath, quality=80)
-    entries = [e for e in load() if e["file"] != name]
+    old = load()
+    # re-cutting a crop made with --new keeps it recorded as new (it still
+    # has to be inserted/uploaded as an additional file, not as a replacement)
+    if any(e["file"] == name and e["mode"] == "new" for e in old):
+        mode = "new"
+    entries = [e for e in old if e["file"] != name]
     entries.append({"file": name, "mode": mode, "chunk": chunk, "page": a.page,
                     "box": list(box), "article": f"{a.article.parent.name}/{a.article.stem}",
                     "time": datetime.now().astimezone().isoformat(timespec="seconds"),

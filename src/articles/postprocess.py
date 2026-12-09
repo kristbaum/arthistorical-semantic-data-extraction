@@ -154,7 +154,8 @@ def postprocess(text: str) -> str:
         kept.append(m.group(0))
         return f"\x00{len(kept) - 1}\x00"
 
-    text = re.sub(r"[ \t]?\.(?: \.)+|[ \t]\.\.\.", keep, text)
+    # … and an inscription as printed (»IACOBUS : MAI«, »gerechtigkheit :6. 14.«)
+    text = re.sub(r"\{\{Inschrift\|[^{}]*\}\}|[ \t]?\.(?: \.)+|[ \t]\.\.\.", keep, text)
     text = _SPACE_BEFORE_PUNCT_RE.sub(r"\1", text)
     text = re.sub(r"\x00(\d+)\x00", lambda m: kept[int(m.group(1))], text)
     # dashes (pass-2 rule 2): ranges inside <sub> and between identifiers use an

@@ -1,0 +1,64 @@
+{{Artikel
+|Band=2
+|Chunk=11
+|Chunkseite=6
+|Originalseitenvon=509
+|Originalseitenbis=510
+|Lemma=Grund, Kapelle zum Grundnerhof gehörig
+|Meta=
+|Typ=Sakral
+|Ort=Grund
+|davor=Gotzing, Filialkirche St. Jakobus Major
+|danach=Hagnberg, Kapelle
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Kapelle zum Grundnerhof gehörig|rolle=Bauwerk|id=hbxie4ek}}, Gemeinde Gmund, Pfarrei Miesbach, Erzdiözese München und Freising
+
+'''Zum Bauwerk:''' Die kleine Kapelle in der Nähe des Grundnerhofes wurde wohl um die Mitte des 18. Jh. erbaut. – {{Entität|Saal|rolle=Raum|id=rxyj5h6o}} auf quadratischem Grundriß mit Pilasteranordnung, {{Entität|Altarnische|rolle=Raum|id=y7wcvlp0}} mit segmentförmigem Schluß (Kapelleninnenraum 3,30 × 2,00 m)
+
+'''Autor und Entstehungszeit:''' Der Autor ist unbekannt; die Bilder dürften der Mitte des 18. Jh. zuzuweisen sein
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A Kreuzgratgewölbe, im Bereich des Bildfeldes sind die Grate verschliffen, B gedrückte Tonne mit Stichkappen
+
+'''Rahmen:''' A, A<sub>1–2</sub>, B, B<sub>1–2</sub> Stuckprofil
+
+'''Technik:''' Secco; polychrom
+
+'''Maße:''' A Höhe 2,90 m; 1,10 × 0,80
+
+B Höhe 2,75 m; 0,55 × 0,50
+
+'''Erhaltungszustand und Restaurierungen:''' Folgende Restaurierungsdaten sind in einer Inschriftkartusche am Chorbogen verzeichnet: 1872, 1932, 1949. – In A gekittete Längsrisse, Abblätterungen. A<sub>2</sub> und B<sub>2</sub> sind zerstört. In den Bildern B, A<sub>1</sub> und B<sub>1</sub> ist die Farbsubstanz nur noch zum Teil erhalten (A<sub>2</sub>, B<sub>2</sub> keine Abbildungen)
+
+[[File:Band02_chunk011_p005_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Wie beim Bau der kleinen Kapelle Anspruch und Formen der ›großen‹ Architektur nachgeahmt wurden, so wurde auch in Form und Anordnung der kleinen Deckenbilder ›große‹ Deckenmalerei nachgeahmt. Die Mittelbilder A und B sind jeweils von zwei kartuschförmigen Seitenbildern begleitet (A<sub>1–2</sub> und B<sub>1–2</sub>). Der einheitliche Ockerton des Bildgrundes und die Graubraun-, Ocker- und Braunrosawerte in den Bildgegenständen lassen die Bilder fast monochrom wirken. Die anspruchsvolle Bildkomposition von A folgt offenbar einer Kupferstichvorlage. Bei der terrestrischen Szenerie wurde auf Untersicht und Verkürzungen verzichtet, bei der Himmelsdarstellung versuchte der Maler eine illusionistische Glorienöffnung zu geben mit Engeln um die lichte Mitte und dunklen Wolken als Repoussoir am oberen Bildrand.
+
+{{Entität|A|rolle=Deckenbild|titel=Anbetung der Hirten|bild=Band02_chunk011_p005_img002.jpg|id=dkxkqrpv}} '''ANBETUNG DER HIRTEN''' Im Schriftband, das Engel oberhalb der Stallarchitektur tragen, ist der Anfang der Bibelstelle {{Abk|Lc}} 2,14 zu erkennen: {{Inschrift|GLORIA|sprache=la|typ=Bibelzitat}} (in excelsis Deo)
+
+[[File:Band02_chunk011_p005_img002.jpg|thumb|A Anbetung der Hirten]]
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Mariä Verkündigung|bild=Band02_chunk011_p006_img001.jpg|id=qfa177ky}} '''MARIÄ VERKÜNDIGUNG''' ({{Abk|Lc}} 1,26–38)
+
+[[File:Band02_chunk011_p006_img001.jpg|thumb|A<sub>1</sub> Mariä Verkündigung]]
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=-|id=pi7i1irz}} Schadhafte, nicht lesbare Darstellung (keine Abbildung)
+
+{{Entität|B|rolle=Deckenbild|titel=Heiligenhimmel|bild=Band02_chunk011_p005_img003.jpg|id=uptjgs8f}} '''HEILIGENHIMMEL''' Im oberen Bilddrittel erkennt man die Dreifaltigkeit mit Maria, darunter zwölf Heilige. Zu erkennen sind: links seitlich der hl. Sebastian (nackt, mit Pfeil), ein Bischof, Antonius von Padua (in Franziskanerkutte, mit Jesuskind). Im Vordergrund der hl. Georg (Rüstung und Kreuzfahne), ein weiterer hl. Ritter (Helm) und der hl. Franz von Assisi (Mönchskutte, Stigmata der Hände); rechts seitlich der hl. Abt Leonhard (Bendiktinerhabit, Pferdekopf) und der hl. Stephanus? (Diakonsgewand). Im Hintergrund vier hll. Jungfrauen, darunter Katharina (Rad), Margareta (Krone) und vielleicht Barbara (?).
+
+[[File:Band02_chunk011_p005_img003.jpg|thumb|B Heiligenhimmel]]
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Christi Himmelfahrt|bild=Band02_chunk011_p006_img002.jpg|id=qlmhbwhf}} '''CHRISTI HIMMELFAHRT''' ({{Abk|Act}} 1,9–11)
+
+[[File:Band02_chunk011_p006_img002.jpg|thumb|B<sub>1</sub> Christi Himmelfahrt]]
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Mariä Himmelfahrt|id=gi0aktnq}} '''MARIÄ HIMMELFAHRT''' (fast völlig zerstört) In der oberen Bildhälfte sind die Umrisse einer weiblichen Figur (der Assunta?) und zweier anbetender Engel zu ihren Seiten zu erkennen (keine Abbildung)

@@ -580,6 +580,8 @@ def _ids(spec: str, n: int) -> dict[int, list[str]]:
     """»1,3:de:Bei,5-7« -> {1: [], 3: ["de", "Bei"], 5: [], 6: [], 7: []}."""
     if spec == "all":
         return {i: [] for i in range(1, n + 1)}
+    if spec == "none":
+        return {}
     out: dict[int, list[str]] = {}
     for part in spec.split(","):
         num, *over = part.strip().split(":")
@@ -596,7 +598,7 @@ def main() -> None:
     ap.add_argument("article", type=Path)
     ap.add_argument(
         "--wrap",
-        help="candidate numbers to wrap: 1,3:de:Bei:1754,5-7 or all (with --set)",
+        help="candidate numbers to wrap: 1,3:de:Bei:1754,5-7, all (with --set) or none (only --text)",
     )
     ap.add_argument(
         "--set",
@@ -640,6 +642,7 @@ def main() -> None:
         return
 
     spans: dict[tuple[int, int], dict[str, str]] = {}
+    missed: list[str] = []
     try:
         if args.wrap:
             chosen = _ids(args.wrap, len(cands))
@@ -661,7 +664,8 @@ def main() -> None:
             t, *over = spec.split("|")
             i = find_unwrapped(body, t)
             if i == -1:
-                sys.exit(f"--text not found (or already wrapped): »{t}«")
+                missed.append(t)
+                continue
             spans[(i, i + len(t))] = apply_overrides(
                 guess_params(body, i, i + len(t)), over
             )
@@ -672,6 +676,10 @@ def main() -> None:
     new = template_block.rstrip("\n") + "\n\n" + body.strip("\n") + "\n"
     args.article.write_text(new, encoding="utf-8")
     print(f"  [WRAPPED] {len(set(spans))} inscription(s) in {args.article}")
+    for t in missed:
+        print(f"  [NOT FOUND] --text (or already wrapped, or the text differs): »{t}«")
+    if missed:
+        sys.exit(2)
 
 
 if __name__ == "__main__":
