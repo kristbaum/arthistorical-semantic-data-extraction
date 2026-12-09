@@ -1,0 +1,74 @@
+{{Artikel
+|Band=2
+|Chunk=12
+|Chunkseite=24
+|Originalseitenvon=594
+|Originalseitenbis=596
+|Lemma=Tegernsee, ehem. Benediktinerabtei, Psallierchor
+|Meta=
+|Typ=Sakral
+|Ort=Tegernsee
+|davor=Tegernsee, ehem. Benediktinerabtei, Klosterkirche
+|danach=Tegernsee, ehem. Benediktinerabtei, Sakristei
+|AutorIn1=Bachter, Falk
+|AutorIn2=Bauer-Wild, Anna
+|AutorIn3=Böhm, Cordula
+|AutorIn4=Lüdicke, Lore
+|AutorIn5=Sinkel, Kristin
+}}
+
+{{Entität|Ehem. Psallierchor|rolle=Bauwerk|id=mxw1qwx1}}, jetzt Bibliothek, in Wittelsbachischem Besitz
+
+'''Zum Bauwerk:''' Dreijochiger Chorraum mit dreiseitigem Schluß in der Achse des Kirchenschiffes. Errichtung einer Trennwand im W zum {{Abk|AR}} erst 1823–24 durch {{Entität|Leo von Klenze|rolle=Baumeister|id=ey5ab3ed}} unter König {{Entität|Max I. Joseph von Bayern|rolle=Person|id=jd8517so}}, dabei wahrscheinlich Zerstörung eines dritten Freskos. Ursprünglich an dieser Stelle eine segmentbogenförmige Wand bis zur Höhe des Hauptaltars, darüber ein Holzgitter-Abschluß (Planskizze S. 565)
+
+'''Auftraggeber:''' Abt {{Entität|Bernhard Wenzl|rolle=Auftraggeber|id=l6tv3y0d}} von Tegernsee (1673–1700)
+
+'''Autor und Entstehungszeit:''' Die Fresken sind nicht datiert und signiert, jedoch archivalisch belegt: In einem Schreiben des {{Entität|Hans Georg Asam|rolle=Maler|id=al5l3ple}} (*1649 Rott am Inn †1711 Sulzbach) vom 7. 9. 1687 an den Prior von Tegernsee (BayHStA I, {{Abk|KL}} 875/519, {{Abk|fol.}} 37, 38; publiziert von S. Lampl, S. 117) bittet er um Aufschub der Ausstattung des Chors in das folgende Frühjahr. Im Vertrag für die Arbeiten in der Kirche (vgl. S. 564) vom 29. 4. 1689 werden die Fresken des Chors als ausgeführt erwähnt, müssen also vom Frühjahr 1688 an entstanden sein.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A, B Tonne mit Stichkappen
+
+'''Rahmen:''' A Stuckprofil mit Blüten-Früchte-Kranz, B Stuckprofil mit Lorbeerkranz
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,50 m || 3,75 × 2,60
+|-
+| B || 8,50 m || 2,70 × 3,80
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Die Fresken wurden noch nicht restauriert. Die Farbsubstanz ist im allgemeinen gut erhalten, beide Bilder sind jedoch verschmutzt und von stärkeren Scheitelrissen durchzogen; Wasserschäden in B
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Himmelfahrt und Krönung Mariens|bild=Band02_chunk012_p023_img002.jpg|id=bxucgbxp}} '''HIMMELFAHRT UND KRÖNUNG MARIENS''' Einansichtiges hochovales Bildfeld mit schmalem terrestrischen Schauplatz an der östlichen Basis und großfiguriger Darstellung in einer Himmelsszenerie (Betrachterstandort unterhalb des westlichen Bildrahmens). In betonter Achsensymmetrie, mit einem Fluchtpunkt weit oberhalb des westlichen Bildrahmens, ist Mariä Himmelfahrt in starker Untersicht und mäßiger Verkürzung dargestellt. Engel und Putti tragen Maria hinauf zu Christus und Gottvater, die sie mit den Insignien der Krönung erwarten; zuoberst die Taube des Hl. Geistes. Der Erdenbereich wird mit dem geöffneten Sarkophag vor der Tegernseer Landschaft mit der Klostervedute über dem See angedeutet.
+
+Hell-Dunkel-Einsatz und Farbgebung unterstützen die Entrückung der Gestalt Mariens in einen überirdischen Bereich, der mit aufgehellten Farbtönen von einer strahlenden Lichtquelle hinterfangen wird.
+
+Die leibliche Aufnahme Mariens in den Himmel und ihre Krönung zur Himmelskönigin durch die Dreifaltigkeit sind in einer Darstellung miteinander verbunden. Das Thema der Krönung Mariens ist mit dem des Patronats von Bayern und speziell von Kloster Tegernsee verquickt. Drei Kronen werden für Maria bereitgehalten: die Königskrone der Glorie (fester Bestandteil der Krönungsikonographie) auf der Weltkugel und zusätzlich ein Blütenkranz in der Hand Christi, unterhalb der Geist-Taube, welcher Maria als Braut bezeichnet (vgl. das Wessobrunner Gnadenbild »Mutter der schönen Liebe«). Hinzu kommen Kurhut und Zepter, die Insignien der Patrona Bavariae, die auf einem Kissen von einem Engel herangetragen werden. Der in der Landschaft sitzende Putto mit dem Spruchband {{Inschrift|SUB HAC PROTECTIONE|sprache=la|typ=Beischrift}} weist auf Maria als die Schirmherrin von Tegernsee. Zusammengelesen mit dem Spruchband in B »{{Inschrift|Sub hac custodia|sprache=la|typ=Beischrift}}« ergibt sich, daß die lateinischen Inschriften abgewandelte Verse des Mariengebetes »Subtuum praesidium confugimus, Sancta Dei Genitrix« sind.
+
+[[File:Band02_chunk012_p023_img002.jpg|thumb|A Himmelfahrt und Krönung Mariens]]
+
+{{Entität|B|rolle=Deckenbild|titel=Schutzengel|bild=Band02_chunk012_p023_img001.jpg|id=lx2dfgqg}} '''SCHUTZENGEL''' Breitrechteckiges Bildfeld mit Betrachterstandort unter A. Die Darstellung ist untersichtig gegeben mit schmaler Bodenzone, die an der vorderen Bildkante einen felsigen Weg zeigt; im tiefen Landschaftsausblick, links im Bild, das Kloster Tegernsee.
+
+Die Hauptgruppe – ein Schutzengel, der die menschliche Seele zum Himmel emporleitet – schwebt im Bildzentrum. Die Seele ist gleich groß wie der Engel, in menschlicher Gestalt ohne Flügel, in weißem Gewand dargestellt. Der Engel umfaßt die Seele und hüllt sie in seinen Mantel ein. Er deutet dabei auf die Glorie, auf den hebräisch geschriebenen Namen Jahwe im Trinitätssymbol (Dreieck).
+
+Warme Braun-, Rot- und Grüntöne herrschen im Bild vor, wobei die Hauptgruppe durch Buntwerte von Rot, Gelb und Blau, abgesetzt mit Grauweiß, betont ist, während die entfernteren Gruppen durch aufgehellte Werte von Karmin und Himmelsblau ausgezeichnet sind, bzw. ganz in die Braun- und Grüntöne der Landschaft integriert werden. Über der schwebenden Gruppe öffnet sich in einem Wolkenkranz eine weißgelbe Himmelspartie, die das Licht der Glorie veranschaulicht.
+
+Von rechts schreitet ein weiterer Engel ins Bild, er führt die Seele, ein weiß gewandetes Kind, zwischen irdischen Lastern und der Hölle hindurch. Zwei perlengeschmückte kartenspielende weibliche Gestalten verkörpern die Laster. Die aus einem Felsspalt hervorzüngelnden Flammen veranschaulichen den Abgrund der Hölle. Die Dornenzweige am felsigen Weg bezeichnen die Mühsalen und Entbehrungen des Tugendpfades.
+
+Gegenüber, am linken Bildrand, ist ganz klein Tobias dargestellt, der auf Geheiß des Erzengels Raphael (bezeichnet durch den Wanderstab) den Fisch ausnimmt ({{Abk|Tob}} 6,3–6). Anstelle des Tigris sind die Wasser des Tegernsees wiedergegeben. Die alttestamentarische Erzählung bietet das historische Exempel für die theologische Schutzengeldeutung, die das Bild allegorisch-lehrhaft veranschaulicht. So wie Raphael den Knaben Tobias auf seiner Reise begleitet und sicher zum Ziel geführt hat, wird die Seele des Menschen von einem Schutzengel durch die Anfechtungen des irdischen Lebens und nach dem Tod zu Gott hingeführt – im Bild dargestellt durch die zwei Schutzengelgruppen (vgl. John B. {{Abk|Knipping}}, Iconography of the Counter Reformation in the Netherlands, Bd 1, Nieuwkoop 1974, S. 127).
+
+Die Darstellung von Schutzengel und menschlicher Seele (anima) ist in der vorliegenden Form innerhalb der Deckenmalerei ungewöhnlich, sie ist jedoch ein sehr verbreitetes Thema innerhalb der emblematischen Erbauungsliteratur im 16.–17. Jh. (vgl. {{Abk|Knipping}}, {{Abk|loc. cit.}}, Bd 2, Register s. v. soul, und zur Gestaltikonographie der Seele vgl. {{Abk|LCI}}, Bd 4, s. v. Seele, Sp. 138–42).
+
+Die Inschrift {{Inschrift|SUB HAC CUSTODIA|sprache=la|typ=Beischrift}} bezeichnet das theologische Thema des Bildes. Die Wahl desselben für den Psallierchor erklärt sich wohl daraus, daß die Bayerische Benediktiner-Kongregation unter das Patronat der hll. Schutzengel gestellt war (Lindner, in: {{Abk|OAVG}} 50, Ergänzungsheft 1898, S. 44 f., und Lampl, S. 109, Anm. 199).
+
+[[File:Band02_chunk012_p023_img001.jpg|thumb|B Schutzengel]]
+
+Literatur siehe S. 597

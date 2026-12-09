@@ -320,6 +320,13 @@ def _caps_runs(mline: str, bold_spans: list[tuple[int, int]]):
 
     for m in re.finditer(r"\S+", mline):
         s, e, tok = m.start(), m.end(), m.group(0)
+        # the book's editorial gloss inside an inscription »TO(=R)ANSLATA«,
+        # »Ü(= II)« does not end the run: read it as capitals
+        gloss = re.sub(r"\(\s?=\s?[A-ZÄÖÜ]{1,4}\)", lambda g: "X" * len(g[0]), tok)
+        if gloss != tok and re.fullmatch(r"X+[.,;:]?", gloss):
+            run.append((s, e, "s"))  # a gloss standing alone »Ü (=II)«
+            continue
+        tok = gloss
         if (
             MASK in tok
             or "''" in tok

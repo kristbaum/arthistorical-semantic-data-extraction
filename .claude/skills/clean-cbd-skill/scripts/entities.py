@@ -101,7 +101,7 @@ _OURS_IDENT = rf"(?:{_HEAD_IDENT}|{_LC}(?:<sub>{_SUBS}</sub>)?|{_LC}–{_LC}|\d{
 # a subscripted identifier may also open a lower-case Latin motto
 # (Iffeldorf: »A<sub>1</sub> mereor candore coronam. – Lilie. …«)
 _HEAD_RE = re.compile(
-    rf"^({_HEAD_IDENT}|{_LC}–{_LC}|{_LC})(?=\s+(?:'''|\(|[A-ZÄÖÜ])|,\s+{_HEAD_IDENT}[\s,])"
+    rf"^({_HEAD_IDENT}|\d{{1,2}}–\d{{1,2}}|{_LC}–{_LC}|{_LC}(?:<sub>{_SUBS}</sub>)?)(?=\s+(?:'''|\(|[A-ZÄÖÜ])|,\s+{_HEAD_IDENT}[\s,])"
     rf"|^({_CAP}<sub>{_SUBS}</sub>)(?=\s+[a-zäöü][^.;–]{{2,60}}\.?\s+–\s)")
 _COMPASS = {"N", "S", "O", "W", "NO", "SO", "SW", "NW"}
 _SUB_RE = re.compile(r"(?<![\w:|=])(" + _CAP + r"<sub>(?:\d+|[a-f]|[IVX]{1,4})</sub>)(?![\w–-])")

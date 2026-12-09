@@ -1,0 +1,28 @@
+## Band02 / Tegernsee, ehem. Benediktinerabtei, Klosterkirche
+<!-- started: 2026-12-09T12:49:04+01:00 -->
+- LEFTOVER p008: book's list of the abbey's buildings »Klosterkirche, jetzt Pfarrkirche Psallierchor … S. 598« — removed (no overview article for the abbey). The place line »Ehemalige Benediktinerabtei, Erzdiözese München und Freising« kept; Bauwerk marked by hand on »Ehem. Klosterkirche«.
+- RESTORED p009: Träger »und (a<sub>1</sub>–f<sub>1</sub>) Quertonnen und (g<sub>1</sub> u. h<sub>1</sub>, a<sub>2</sub>–h<sub>2</sub> u. a<sub>3</sub>–h<sub>3</sub>)« — dropped by Surya, from Transkribus/overview.
+- RESTORED p012: list F<sub>1</sub>–F<sub>16</sub> (16 lines, »Zwei Putti mit Krone« … »(Abbildungen S. 574 und S. 576)«) — dropped by Surya, from Transkribus; F<sub>1</sub>–F<sub>9</sub>/F<sub>11</sub> identifiers read on the overview.
+- RESTORED p013: opening of entry G »G DIE SIEBEN GABEN DES HL. GEISTES Das Bildfeld … Ihre kraftvollen Gestal-« and »(I).« after »im S« — from Transkribus.
+- RESTORED p014: entries I<sub>1</sub> EMMAUS and I<sub>2</sub> DER UNGLÄUBIGE THOMAS, a<sub>1</sub>–a<sub>3</sub>, and the opening of b ÖLBERG — from Transkribus.
+- RESTORED p015: b<sub>1</sub>–b<sub>3</sub>, opening of c GEFANGENNAHME, c<sub>1</sub>–c<sub>3</sub>, opening of d GEISSELUNG — from Transkribus.
+- RESTORED p016: d<sub>2</sub>–d<sub>3</sub> and e<sub>1</sub>–e<sub>3</sub>; d<sub>1</sub> (had been made a heading »== d1 … PEC CATORES ==«) turned back into an entry.
+- RESTORED p017: f<sub>1</sub>–f<sub>3</sub>, whole entry g FALL UNTER DEM KREUZ with g<sub>1</sub>–g<sub>3</sub>, opening of h KREUZAUFRICHTUNG, h<sub>1</sub>–h<sub>3</sub>; the end of the h paragraph »großen Bestand … »tabula magna«).« had been put into an image caption — moved back into the text.
+- RESTORED p018: end of W<sub>1</sub> entry »deren Mitte Maria mit dem Kind … (Abbildung und Ikonographie S. 589)«; section heading »Ikonographie und Ikonologie« (lost) restored as == heading.
+- RESTORED p019: »Preisge-« / »sang des »Te Deum« … zum Chor der« (whole paragraph, 200 words) — pass 1 had glued »Preisgehll. Frauen«; from Transkribus.
+- SLIP p018: Ikonographie F: »dreimaligen »vollendete Erhebung aus dem Zustand der« »Knechtsgestalt«« (text from the previous column) → »dreimaligen »Sanctus««; »Den »Sanctus« um die Dreifaltigkeit« → »Den »Hof««(both OCRs).
+- SLIP: pass-1 <blockquote> wrappers removed (F Beschreibung, christologischer Zyklus quotation).
+- SLIP p009: »29,2 × 18,9 cm (zu Fresko f)« → no »cm« (both OCRs); p012 »von diesen« → »von diesem«; p016 »gefälselten« → »gefesselten«; p022 »Literatur siehe S. 59« → »S. 597« (Transkribus).
+- SCAN p020: »dann eine jugendliche Heilige« → »dann einen jugendlichen Heiligen«; »Johannes der Täufer« → »Johannes den Täufer« (as printed).
+- SCAN p021: »AN. 1157 & 1163« → »AN. 1157 & 11 [63]« (editorial bracket as printed).
+- OCR: »Säulertrommel« → »Säulentrommel«, »In früheren« → »Im früheren«, »OMNES« → »OMNE[S]«, »AGNUS / DEI« → »AGNVS / DEI« (p011), »Iudas« → »Judas«, »c, d. g« → »c, d, g«, »darge stellt«, »Abte/Olampel/Altere/Olkessel/Agidius« → Ä/Ö forms, »g<sub>i</sub>, h<sub>i</sub>« → g<sub>1</sub>, h<sub>1</sub>.
+- LAYOUT: »Beschreibung« bare line → == Beschreibung ==; »== A–F … EPIPHANIE-ZYKLUS ==« made a group-head paragraph like »a–h und Nebenfresken PASSIONS-ZYKLUS«; Zum Bauwerk split at »Dreischiffige Pfeilerbasilika« as printed; several sentences split by images/page breaks rejoined (»Anhang Nr. 4), der die …«, »süddeutschen Deckenmalerei«, »der Apostelfiguren«, »der unter der Bedingungen«, »durchziehen«, »in den Jahren 1002–20«).
+- CAPTION: wrong captions replaced throughout (p008 img001 F<sub>9</sub> in F gallery; p011 img001 »E Verklärung Christ« → D Taufe Jesu; p012 img001 »H Auferstehung Christi« → G Die sieben Gaben des Hl. Geistes; p012 img002 »Entwurfsskizze zu Fresko C« → G; p013 img001 »I Himmelfahrt« → the F grid; p014 img002/003 »1 Emmails«, »12 Der ungläubige Thomas« → F<sub>5</sub>, F<sub>13</sub>; p017 img002 (body text as caption) → Entwurfsskizze zu Fresko f; p018 img001/006 and p019 img002 swapped Putti captions; p020 img003 »N2 …« → EB<sub>3</sub>; p021 img001 »W4 Restauratio« → W<sub>3</sub> Fundatio; p022 img002/004/005 corrected); all other images got their printed captions.
+- RESTORED p010 img001, img002, p012 img003, p014 img004–007: crops dropped by pass 1 (B, C, H, H<sub>1</sub>, H<sub>2</sub>, I<sub>1</sub>, I<sub>2</sub>), added.
+- RECROPPED p018 img008: crop cut across f<sub>2</sub> and f<sub>3</sub> — re-cut to f<sub>2</sub> alone (R10).
+- BADCROP p017 img006: crop holds only text (the h entry column), no picture — kept captionless after the h gallery; should be removed.
+- LAYOUT: the four Entwurfsskizzen (p009 img001, p011 img002, p012 img002, p017 img002) placed after the list of drawings in Autor und Entstehungszeit; floor plan p008 img002 at end of Befund.
+- GALLERY F<sub>1–16</sub>; H<sub>1–2</sub>; I<sub>1–2</sub>; a<sub>1–3</sub>; b<sub>1–3</sub>; c<sub>1–3</sub>; d<sub>1–3</sub>; e<sub>1–3</sub>; f<sub>1–3</sub>; g<sub>1–3</sub>; h<sub>1–3</sub>; EB<sub>1–3</sub>; W<sub>1–2</sub>; W<sub>3–4</sub>; V<sub>1–4</sub>. Crops p013 img001 (12 F cartouches), p017 img005, p018 img002/004/006, p019 img002/004 each hold two or more pictures; captions joined with »; «.
+- ENTITY: the 24 Putti entries a<sub>1</sub>–h<sub>3</sub> were not marked by finalize.py — marked by hand with titel/bild; F<sub>9</sub> titel set to »Zwei Putti mit Lorbeerkranz« (auto: »Putti« from caption).
+- CHECK p013: Transkribus and Surya both lack »(I)« after »im S«; overview shows »im S (I).« — restored.
+<!-- done: 2026-12-09T13:00:47+01:00 -->
