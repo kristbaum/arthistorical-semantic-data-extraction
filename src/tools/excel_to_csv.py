@@ -4,8 +4,8 @@ Skips the first sheet (Bände_Verzeichnis), reads the remaining 16 sheets,
 concatenates all rows, and adds a 'Band' column with the sheet name.
 
 Usage:
-    python excel_to_csv.py                          # default paths
-    python excel_to_csv.py input.xlsx output.csv
+    python src/tools/excel_to_csv.py                # Liste_Bände.xlsx → data/meta/Liste_Bände.csv
+    python src/tools/excel_to_csv.py input.xlsx output.csv
 """
 
 import csv
@@ -14,6 +14,9 @@ import sys
 from pathlib import Path
 
 import openpyxl
+
+REPO_ROOT = Path(__file__).resolve().parent.parent.parent
+META_CSV = REPO_ROOT / "data" / "meta" / "Liste_Bände.csv"
 
 _PAGE_RE = re.compile(r"S\.?\s*(\d+)(?:\s*[-–]\s*(\d+))?\.?\s*$")
 _ZU_RE = re.compile(r"^Zu\s+(.+?)\s*:")
@@ -150,5 +153,5 @@ def excel_to_csv(xlsx_path: Path, csv_path: Path) -> None:
 if __name__ == "__main__":
     args = sys.argv[1:]
     xlsx = Path(args[0]) if len(args) > 0 else Path("Liste_Bände.xlsx")
-    csv_out = Path(args[1]) if len(args) > 1 else xlsx.with_suffix(".csv")
+    csv_out = Path(args[1]) if len(args) > 1 else META_CSV
     excel_to_csv(xlsx, csv_out)

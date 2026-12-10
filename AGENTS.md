@@ -10,7 +10,8 @@ proofreading articles, see the `clean-cbd-skill`.
 
 - **`data/extracted/{Band}_chunk{NNN}/wiki/p{NNN}.wiki`** — one file per PDF
   page. Iterated with chunk/page-aware ordering (`band_chunk_key`,
-  `page_sort_key` in `src/articles/helpers.py`). Used by the `count_*` scripts.
+  `page_sort_key` in `src/articles/helpers.py`). Used by
+  `src/articles/page_index.py`, `fix_zitat.py` and `evaluation/sources.py`.
 - **`data/formatted/{Band}/{Lemma}.wiki`** — one file per article, grouped by
   band. This is the tree most pipeline steps operate on.
 
@@ -74,6 +75,19 @@ Current consumers: `src/run_pass2.py`, `src/articles/format_articles.py`,
     imports, `from .helpers import …`).
   - A standalone script in `src/format/` that needs the helpers must add `src/`
     to `sys.path` first — see `main()` in `src/articles/postprocess.py`.
+
+## Where files go
+
+Keep the repo root clean: it holds only config (`pyproject.toml`,
+`user-config.py`, which pywikibot needs in the working directory) and the
+top-level docs (`README.md`, `AGENTS.md`).
+
+- Pipeline code: the matching package under `src/` (`ocr/`, `format/`,
+  `articles/`, `mediawiki/`).
+- Utility and one-off scripts: `src/tools/`. Delete a one-off fix once it has
+  been applied; git history keeps it.
+- SLURM jobs: `cluster/`. Documentation: `docs/`.
+- Code that belongs to a skill lives in `.claude/skills/<skill>/scripts/`.
 
 ## Deterministic vs. LLM formatting
 

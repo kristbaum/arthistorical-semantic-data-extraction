@@ -11,9 +11,10 @@ Guide for running LLM-based OCR merging and cleanup on the LRZ AI Systems using 
 | Container image  | `~/nvidia+pytorch+23.12-py3.sqsh`                 |
 | Surya wiki files | `data/extracted/Band*/wiki/p*.wiki` (~3000 files) |
 | Transkribus text | `data/extracted/Band*/add_txt/0*_p*.txt`          |
-| Pass 1 output    | `data/pass1/Band*/p*.wiki`                        |
-| Pass 2 output    | `data/pass2/Band*/p*.wiki`                        |
-| Pass 3 output    | `data/pass3/Band*/`                               |
+| Pass 1 output    | `data/extracted/Band*/pass1/p*.wiki`              |
+| Pass 2 input     | `data/formatted/Band*/{Lemma}.wiki`               |
+| Pass 2 output    | `data/pass2/Band*/{Lemma}.wiki`                   |
+| Batch scripts    | `cluster/batch_pass1.sh`, `cluster/batch_pass2.sh`, `cluster/submit.sh` |
 
 ## 1. Quick Test (Interactive Session)
 
@@ -92,8 +93,11 @@ rsync -avz --include='*/' --include='pass1/' --include='pass1/*.wiki' --exclude=
 
 Pass 1 pairs each Surya `.wiki` file with its corresponding Transkribus `.txt` file and sends both to the LLM. The Surya version is the structural base; Transkribus fills in gaps where Surya OCR failed. Output is cleaned MediaWiki markup.
 
+Submit from the repo root through the wrapper (it passes the container image
+and mounts, which pyxis cannot expand inside `#SBATCH` lines):
+
 ```bash
-sbatch batch_pass1.sh
+cluster/submit.sh cluster/batch_pass1.sh
 ```
 
 The script processes all ~3000 pages across all Band chunks. Monitor progress:
@@ -106,36 +110,22 @@ squeue -u $USER
 tail -f logs/log_$(squeue -u $USER -h -o %i | head -1).out
 ```
 
-## 3. Pass 2 — Expand Abbreviations
+## 3. Pass 2 — Article cleanup
 
-Pass 2 takes the cleaned Pass 1 output and expands domain-specific abbreviations using the glossary from each volume.
-
-```bash
-sbatch batch_pass2.sh
-```
-
-Uses the same container setup. The prompt instructs the LLM to expand abbreviations (ABA, Pf, DI, NK, B. V.-F, etc.) based on the volume-specific glossary while preserving all other text.
-
-## 4. Pass 3 — Split into Articles
-
-Pass 3 splits the continuous page text into individual building-based articles and standardizes their structure with sections:
-
-- Patrozinium
-- Zum Bauwerk
-- Auftraggeber
-- Autor und Entstehungszeit
-- Befund
-- Beschreibung und Ikonographie
-- Literatur
-- Photographische Dokumentation
-- Planskizzen
-- Anhang
+Pass 2 runs on the split articles in `data/formatted/` (after the local steps
+5–7 in the [README](../README.md#pipeline)), not on pages. It fixes leftover
+line breaks and punctuation, formats section markers, the Befund table and the
+bibliography, and writes to `data/pass2/{Band}/`. See the docstring of
+[`src/run_pass2.py`](../src/run_pass2.py) for the full list.
 
 ```bash
-sbatch batch_pass3.sh
+cluster/submit.sh cluster/batch_pass2.sh
 ```
 
-## 5. Sync Results
+Upload `data/formatted/` to the cluster first, and sync `data/pass2/` back
+afterwards.
+
+## 4. Sync Results
 
 After each pass completes, sync results to your local machine:
 
@@ -146,7 +136,7 @@ rsync -avz --include='*/' --include='pass*/' --include='pass*/*.wiki' --exclude=
   data/extracted/
 ```
 
-## 6. Debug Commands
+## 5. Debug Commands
 
 ```bash
 # Check GPU status and VRAM usage
@@ -171,7 +161,7 @@ sacct -j <job_id> --format=JobID,State,Elapsed,MaxRSS
 sinfo
 ```
 
-## 7. Model Choice
+## 6. Model Choice
 
 | Model            | VRAM   | Speed | Partition                           | Thinking |
 | ---------------- | ------ | ----- | ----------------------------------- | -------- |

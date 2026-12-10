@@ -12,7 +12,7 @@ Metrics per article:
 Only averages and totals are printed, not per-article rows.
 
 Usage:
-    python result_table.py [--band Band01]
+    python src/tools/result_table.py [--band Band01]
 """
 
 import argparse
@@ -20,7 +20,7 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parent
+REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 OUTPUT_DIR = REPO_ROOT / "data" / "formatted"
 
 _FIELD_RE = re.compile(r"^\s*\|Meta=(.*)$", re.MULTILINE)

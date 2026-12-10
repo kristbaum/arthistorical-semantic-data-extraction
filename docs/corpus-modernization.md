@@ -28,18 +28,18 @@ The goal of this work is to update the contents of the original CbDD to fit the 
 
 - [x] Scanning of the complete Corpus (15 books, 6516 Pages, 12.37 GB)
 - [x] Splitting into smaller sizes for processing on the Transkribus scanning platform
-- [x] Spliting into double page images ([src](src/pdf_to_images.py))
+- [x] Spliting into double page images ([src](../src/ocr/pdf_to_images.py))
 
 ### Text processing
 
 - [x] Hand-checking 100 pages for ground truth
 - [x] Training a custom text recognition model (6.5h on transcribus.org)
 - [x] Running all pages through model (34.5h)
-- [x] Running an additional layout and text recognition model ([surya](https://github.com/VikParuchuri/surya), 2025) on small-scale hardware (GTX 1660) ([src](src/surya_pipeline.py))
-- [x] Parse and transform the laid-out OCR results into [MediaWiki markup language](https://www.mediawiki.org/wiki/Help:Formatting) ([src](src/surya_mediawiki.py)) Result: 3,127 files, 2,347,256 words, 16,934,886 characters
-- [x] Join lines and remove line breaks and dashes ([src](src/surya_mediawiki.py))
-- [x] Adding hidden links to relevant part of the PDFs on dropbox on every page ([src](src/dropbox_links.py))
-- [x] Add original page numbers to each page ([src](src/dropbox_links.py))
+- [x] Running an additional layout and text recognition model ([surya](https://github.com/VikParuchuri/surya), 2025) on small-scale hardware (GTX 1660) ([src](../src/ocr/surya_pipeline.py))
+- [x] Parse and transform the laid-out OCR results into [MediaWiki markup language](https://www.mediawiki.org/wiki/Help:Formatting) ([src](../src/ocr/surya_mediawiki.py)) Result: 3,127 files, 2,347,256 words, 16,934,886 characters
+- [x] Join lines and remove line breaks and dashes ([src](../src/ocr/surya_mediawiki.py))
+- [x] Adding hidden links to relevant part of the PDFs on dropbox on every page ([src](../src/dropbox_links.py))
+- [x] Add original page numbers to each page ([src](../src/dropbox_links.py))
 - [x] Modify formating for improved parsing by LLM (Chapter marks)
 - [x] Shield quotations from LLMs by wrapping them in explicit brackets
 - [x] Merge both OCR results with larger LLM model (qwen3:32b-fp16) on LRZ AI hardware to improve results and fix layout ordering errors from Transkribus OCR (Pass 1)
@@ -68,10 +68,10 @@ The goal of this work is to update the contents of the original CbDD to fit the 
 
 ### Image processing
 
-- [x] Extracting images and caption from the surya detected layout with script ([src](src/surya_layout.py))
-- [x] Match captions to images based on proximity ([src](src/surya_mediawiki.py))
-- [x] Add links to images with captions to parsed MediaWiki markup results ([src](src/surya_mediawiki.py))
-- [x] Improve extracted images by removing blank space ([src](src/preprocess_images.py))
+- [x] Extracting images and caption from the surya detected layout with script ([src](../src/ocr/surya_layout.py))
+- [x] Match captions to images based on proximity ([src](../src/ocr/surya_mediawiki.py))
+- [x] Add links to images with captions to parsed MediaWiki markup results ([src](../src/ocr/surya_mediawiki.py))
+- [x] Improve extracted images by removing blank space ([src](../src/ocr/preprocess_images.py))
 - [x] Upload the improved images to MediaWiki installation (8959 files)
 - [ ] Identify and document errors in image recognition manually (GWAP!)
 - [ ] Upload images into MediaWiki

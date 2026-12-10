@@ -1,7 +1,7 @@
 [project]
 name = "arthistorical-semantic-data-extraction"
 version = "0.1.0"
-description = "Add your description here"
+description = "Digitisation of the printed Corpus der barocken Deckenmalerei (Oberbayern) into MediaWiki articles and Wikidata statements"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
@@ -20,13 +20,6 @@ dependencies = [
 
 [tool.uv]
 package = false
-
-[tool.uv.sources]
-# Python source lives in src/; run scripts from that directory:
-#   cd src && python extract_images.py
-#   cd src && python match_captions.py
-#   cd src && python xml_to_markdown.py
-#   cd src && python pdf_to_images.py
 
 [tool.uv.extra-build-variables]
 # mwparserfromhell (pulled in by pywikibot) ships no cp314 wheels; building its
