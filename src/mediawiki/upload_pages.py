@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Interactively upload Lua modules, templates and articles to the Deckenmalerei-Lab.
 
-Logs in with a normal user account via ``action=clientlogin`` (no bot
-password); username and password are asked for in the terminal.
+Uses pywikibot: the account comes from ``user-config.py`` and the bot
+password from ``user-password.cfg`` (see ``user-password.cfg.example``).
 
 What gets uploaded (in this order, so dependencies exist first):
 
@@ -28,12 +28,11 @@ Usage
 
 import argparse
 import difflib
-import getpass
 import re
 import sys
 from pathlib import Path
 
-import requests
+import pywikibot
 
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 TEMPLATES_DIR = REPO_ROOT / "templates"
@@ -82,73 +81,22 @@ def collect(args) -> list[tuple[str, str, Path]]:
 
 
 # ---------------------------------------------------------------------------
-# API
+# Wiki access (pywikibot)
 # ---------------------------------------------------------------------------
 
 
-class Wiki:
-    def __init__(self, api: str):
-        self.api = api
-        self.s = requests.Session()
-        self.s.headers["User-Agent"] = "cbdd-upload-pages/1.0 (interactive)"
+def fetch_live(site, titles: list[str]) -> dict[str, pywikibot.Page]:
+    """Load the live pages in batches; missing pages have ``exists() == False``."""
+    pages = [pywikibot.Page(site, t) for t in titles]
+    loaded = {p.title(): p for p in site.preloadpages(pages, groupsize=50)}
+    # preloadpages yields normalised titles; map them back to ours
+    return {t: loaded.get(p.title(), p) for t, p in zip(titles, pages)}
 
-    def get(self, **params):
-        params.update(format="json", formatversion="2")
-        r = self.s.get(self.api, params=params, timeout=60)
-        r.raise_for_status()
-        return r.json()
 
-    def post(self, **data):
-        data.update(format="json", formatversion="2")
-        r = self.s.post(self.api, data=data, timeout=120)
-        r.raise_for_status()
-        return r.json()
-
-    def login(self, user: str, password: str) -> str:
-        token = self.get(action="query", meta="tokens", type="login")["query"][
-            "tokens"]["logintoken"]
-        res = self.post(
-            action="clientlogin", username=user, password=password,
-            loginreturnurl="https://example.org/", logintoken=token,
-        )["clientlogin"]
-        while res["status"] == "UI":  # e.g. 2FA
-            print(res.get("message", "Additional input required."))
-            extra = {}
-            for req in res.get("requests", []):
-                for field, spec in req.get("fields", {}).items():
-                    prompt = f"  {spec.get('label', field)}: "
-                    extra[field] = (getpass.getpass(prompt)
-                                    if spec.get("sensitive") else input(prompt))
-            res = self.post(action="clientlogin", logincontinue="1",
-                            logintoken=token, **extra)["clientlogin"]
-        if res["status"] != "PASS":
-            raise SystemExit(f"Login failed: {res.get('message', res)}")
-        return res["username"]
-
-    def current(self, titles: list[str]) -> dict[str, str | None]:
-        out: dict[str, str | None] = {}
-        for i in range(0, len(titles), 50):
-            q = self.get(action="query", prop="revisions", rvprop="content",
-                         rvslots="main", titles="|".join(titles[i:i + 50]))
-            norm = {n["from"]: n["to"] for n in q["query"].get("normalized", [])}
-            by_title = {}
-            for pg in q["query"]["pages"]:
-                if pg.get("missing"):
-                    by_title[pg["title"]] = None
-                else:
-                    by_title[pg["title"]] = pg["revisions"][0]["slots"]["main"]["content"]
-            for t in titles[i:i + 50]:
-                out[t] = by_title.get(norm.get(t, t))
-        return out
-
-    def edit(self, title: str, text: str, summary: str) -> dict:
-        token = self.get(action="query", meta="tokens")["query"]["tokens"]["csrftoken"]
-        extra = {"contentmodel": "sanitized-css"} if title.endswith(".css") else {}
-        res = self.post(action="edit", title=title, text=text, summary=summary,
-                        token=token, **extra)
-        if "error" in res:
-            raise RuntimeError(res["error"].get("info", res["error"]))
-        return res["edit"]
+def write_page(page, text: str, summary: str) -> None:
+    extra = {"contentmodel": "sanitized-css"} if page.title().endswith(".css") else {}
+    page.text = text
+    page.save(summary=summary, minor=False, bot=False, **extra)
 
 
 # ---------------------------------------------------------------------------
@@ -178,18 +126,15 @@ def main(argv=None) -> None:
     if not pages:
         raise SystemExit("Nothing to upload.")
 
-    wiki = Wiki(args.api)
-    print(f"Wiki: {args.api}")
-    user = input("Username: ").strip()
-    password = getpass.getpass("Password: ")
-    name = wiki.login(user, password)
-    del password
-    print(f"Logged in as {name}.\n")
+    site = pywikibot.Site(url=args.api)
+    site.login()
+    print(f"Wiki: {args.api}\nLogged in as {site.username()}.\n")
 
-    live = wiki.current([t for t, _, _ in pages])
+    live = fetch_live(site, [t for t, _, _ in pages])
     todo = []
     for title, text, path in pages:
-        old = live.get(title)
+        page = live[title]
+        old = page.text if page.exists() else None
         if old is None:
             state = "NEW"
         elif old.rstrip() == text.rstrip():
@@ -199,7 +144,7 @@ def main(argv=None) -> None:
         shown = path.relative_to(REPO_ROOT) if path.is_relative_to(REPO_ROOT) else path
         print(f"  [{state:7}] {title}   <- {shown}")
         if state != "same":
-            todo.append((title, text, old))
+            todo.append((page, text, old))
 
     if not todo:
         print("\nEverything is up to date.")
@@ -212,7 +157,8 @@ def main(argv=None) -> None:
         return
 
     done = failed = 0
-    for title, text, old in todo:
+    for page, text, old in todo:
+        title = page.title()
         if mode == "e":
             while True:
                 c = ask(f"\n{title}: write [y], skip [n], show diff [d], quit [q]? ")
@@ -229,8 +175,8 @@ def main(argv=None) -> None:
                 continue
         verb = "Create" if old is None else "Update"
         try:
-            res = wiki.edit(title, text, f"{verb}: {args.summary}")
-            print(f"  {res.get('result')}: {title} (rev {res.get('newrevid', '-')})")
+            write_page(page, text, f"{verb}: {args.summary}")
+            print(f"  {verb}d: {title} (rev {page.latest_revision_id})")
             done += 1
         except Exception as exc:
             print(f"  ERROR: {title} — {exc}", file=sys.stderr)
