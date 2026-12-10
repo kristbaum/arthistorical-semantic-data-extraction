@@ -1,44 +1,31 @@
 {{Artikel
 |Band=32
 |Chunk=9
-|Chunkseite=14
-|Originalseitenvon=425
-|Originalseitenbis=425
+|Chunkseite=13
+|Originalseitenvon=424
+|Originalseitenbis=424
 |Lemma=München, Schloss Nymphenburg, Ehemaliges Kaffeezimmer im Orangeriegebäude
 |Meta=
 |Typ=Profan
 |Ort=München
-|davor=München, Klosterkirche der Chorfrauen von Notre Dame
-|danach=Oberschleißheim, Altes Schloss Schleißheim
+|davor=München, Schloss Nymphenburg, Drei ehemalige Kabinette im Hauptschloß
+|danach=München, Klosterkirche der Chorfrauen von Notre Dame
 |AutorIn1=Bauer-Wild, Anna
 }}
 
-{{Entität|Kirche|rolle=Bauwerk|id=nq4t86dp}}, z. Z. der Ausmalung Pfarrei Sendling, 1944 zerstört, Deckenbilder bereits 1937 übertüncht
+{{Entität|Raum im Obergeschoß des Orangeriegebäudes|rolle=Bauwerk|id=qvoi0z4m}}, das den S-Flügel des nördlichen Hofgevierts bildete. Er liegt an der W-Seite, durch einen Vorraum vom großen Saal getrennt, der nie ausgestattet wurde; Zugang vom Paßspielgebäude über den 1739 entstandenen Wassergang. Zwei Fenster nach S, drei nach W.
 
-'''Patrozinium:''' Hl. Dreifaltigkeit
+'''Auftraggeber:''' Kurfürst {{Entität|Max III. Joseph von Bayern|rolle=Auftraggeber|id=xlbvatyj}} (1745–77)
 
-'''Zum Bauwerk:''' Das Kloster der Chorfrauen von Nôtre Dame, die am 19. Juli 1730, von Kurfürst Karl Albrecht gerufen, aus Luxemburg in München ankamen, wurde ab 1730 im Ostflügel des nördlichen Hofgevierts errichtet. Beginn des Baues der Klosterkirche 1734, Weihe 1739. 1937 wurde das Klostergebäude für ein Jagdmuseum vorgesehen und die Klosterkirche zur Bibliothek bestimmt; die Fresken wurden überstrichen. Am 4. Oktober 1944 wurde die Kirche durch eine Luftmine völlig zerstört. 1965–67 Bau einer Volksschule an der Stelle des alten Klosters und der Kirche (Maria-Ward-Str. 1).
+'''Autor und Entstehungszeit:''' {{Entität|Joseph Adam Mölckh|rolle=Maler|id=ok00rirl}} (*1714 Wien †1794 Wien), 1757. Mölckh quittierte die Ausmalung am 20. 1. 1758 (das Datum 1757 ist von ihm irrtümlich angegeben, {{Abk|BHStA}} I, HR I, 285/261): »Daß von dem Churfrtl. Lobl. Hofzahl Ambt alhir mir endts unterschribenen umbwillen die deckhen des zu Nümphenburg in dem Neuerpaut Linckhen Flügel sich befindent sogenanten Caffee zimmers in fresco gemahlen habe, die yberhaubts veraccordierten fünffhundert Gulden richtig bezahlt worden; würdet hirdurch bescheint München den 20. Januar 1757 Joseph Adam Mölckh Kayserl. Hofcamer-Mahler auß Dieroll.«
 
-Die Kirche war ein zweigeschossiger Saalbau zu sechs Achsen, von O und W belichtet, mit gerundetem Schluß im N. Emporen an beiden Längsseiten. Flache Spiegeldecke.
+'''Verbleib:''' Das Deckengemälde ist nicht erhalten
 
-'''Auftraggeber:''' Kurfürst {{Entität|Karl Albrecht von Bayern|rolle=Auftraggeber|id=sk6590cv}} (1726–40)
+== Darstellung ==
 
-'''Autor und Entstehungszeit:''' Als Autor der Deckenbilder ist – aufgrund einer früheren Signatur? – {{Entität|Johann Baptist Zimmermann|rolle=Maler|id=rvwo3v2d}} überliefert.
-
-'''Verbleib:''' Die Deckenmalereien wurden 1937 übertüncht.
-
-== Darstellungen ==
-
-Drei vierpaßförmige Bildfelder, von S nach N:
-
-{{Entität|Gottvater|rolle=Deckenbild|titel=Gottvater|id=jtawf9dn}} {{Entität|Christus|rolle=Deckenbild|titel=Christus|id=w1kg3el9}} {{Entität|Hl. Geist|rolle=Deckenbild|titel=Hl. Geist|id=irozdfa9}}
+Im Inventar von 1763 ist {{Entität|die Decke|rolle=Deckenbild|titel=-|id=vihoq61t}} folgendermaßen beschrieben: »In dem Salletl, oder dem sogenannten Caffeezimmer nächst dem großen Saal ... Die gemahlte oberdecke bestehet in 4 Grouppen und enthaltet in einer die freyen Künsten, und hierunter insbesondere die Drechselkunst, alsdann aber in den übrigen die Anatomie, die Jagd, und die Alchymie.«
 
 == Quellen und Literatur ==
 
-* Hager (1955), S. 54.
-
-* Heine, Barbara, Tiepolos Dreifaltigkeitsbild in der Klosterkirche zu Nymphenburg, in: Pantheon 33, 1974, S. 144 ff.
-
-* Thon 1977, S. 334.
-
-* Eckardt, Donatilla von, Vom Bau der Institutskirche München-Nymphenburg bis zu ihrer Zerstörung, in: OA 101, 1976, S. 383 ff.
+* Heigel 1891, S. 65.
+* Hager (1955), S. 63.

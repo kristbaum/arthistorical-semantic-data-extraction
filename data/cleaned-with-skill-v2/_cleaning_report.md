@@ -104,7 +104,7 @@ Not finished articles are cleaned again from the source on the next run.
 - [Band03-2 / München, Residenz, Lusthaus im nachmaligen Hofgarten](<_report_parts/Band03-2/München, Residenz, Lusthaus im nachmaligen Hofgarten.md>)
   - `UNSURE` p024 img002: caption head hidden in the strip; »11 Wettstreit der Musen mit den Pieriden (verschollen)« assumed from »…streit der Musen mit den Pieriden (verschollen)« and the order.
 
-### Template, lemma or source data to fix (13)
+### Template, lemma or source data to fix (12)
 
 - [Band01 / Eching a. Ammersee, Pfarrkirche St. Peter und Paul](<_report_parts/Band01/Eching a. Ammersee, Pfarrkirche St. Peter und Paul.md>)
   - `TODO` check_support.py reported 1033 words »in neither OCR« — not invented text. The article starts on printed S. 48/49 = Band01_chunk001/p025 (last page of chunk001), but the template says `|Chunk=2`, and find_sources.py only searches the given chunk and the next one, so p025 was never searched. With a scratch copy set to `Chunk=1` check_support.py prints [OK] for the source and, for the cleaned file, only the new Maße table markup (»goldocker Maße class wikitable Bereich Höhe …«). The template (`Chunk=2`, `Chunkseite=1`) is left unchanged; it should probably read Chunk=1 / Chunkseite=25 (or 26, see the Band01 offset).
@@ -127,9 +127,7 @@ Not finished articles are cleaned again from the source on the next run.
 - [Band03-1 / München, Bürgersaal](<_report_parts/Band03-1/München, Bürgersaal.md>)
   - `TODO` entities: finalize.py links A and B only once per section, so Knoller's A HIMMELFAHRT MARIENS and B VEREHRUNG DES NAMENS MARIENS (second decoration, the documented paintings; photos p003 img001, img003) carry no {{Entität}}; the first-decoration A/B (no images) have them. Hand-added templates are stripped by finalize — needs a tool fix or manual marking.
 - [Band03-2 / München, Klosterkirche der Chorfrauen von Notre Dame](<_report_parts/Band03-2/München, Klosterkirche der Chorfrauen von Notre Dame.md>)
-  - `TODO` p013: lemma swapped with the next article — this body is the book's »EHEMALIGES KAFFEEZIMMER« (Orangeriegebäude, Mölckh 1757, printed first on p. 425), while »München, Schloss Nymphenburg, Ehemaliges Kaffeezimmer im Orangeriegebäude« holds the text of the KLOSTERKIRCHE DER CHORFRAUEN VON NOTRE DAME. Swap |Lemma=, |Typ= (this one is Profan) and |davor=/|danach= of the two templates (or rename the files); body left in book order, template unchanged.
-- [Band03-2 / München, Schloss Nymphenburg, Ehemaliges Kaffeezimmer im Orangeriegebäude](<_report_parts/Band03-2/München, Schloss Nymphenburg, Ehemaliges Kaffeezimmer im Orangeriegebäude.md>)
-  - `TODO` the body is the book's article »KLOSTERKIRCHE DER CHORFRAUEN VON NOTRE DAME« (p425), not »Ehemaliges Kaffeezimmer« (p424); the template fields Lemma/Typ/davor/danach are swapped with »München, Klosterkirche der Chorfrauen von Notre Dame« — template left unchanged, the two files/lemmas need to be swapped by a human.
+  - `TODO` Oberschleißheim, Altes Schloss Schleißheim (not in this folder) still has |davor=München, Schloss Nymphenburg, Ehemaliges Kaffeezimmer im Orangeriegebäude — should be München, Klosterkirche der Chorfrauen von Notre Dame; data/formatted still has the two bodies swapped.
 - [Band03-2 / München, Schloss Nymphenburg, Großer oder Steinerner Saal](<_report_parts/Band03-2/München, Schloss Nymphenburg, Großer oder Steinerner Saal.md>)
   - `TODO` do not re-run finalize.py on this article without re-applying the ENTITY fix above — it strips the second set of painting templates and re-links the 1701 fields to the 1755 photos.
 
@@ -217,7 +215,7 @@ Not finished articles are cleaned again from the source on the next run.
 
 ## Statistics
 
-**344 articles** (Band01: 160, Band02: 120, Band03-1: 27, Band03-2: 36, Band04: 1), **3677 report entries**, 10.7 per article on average.
+**344 articles** (Band01: 160, Band02: 120, Band03-1: 27, Band03-2: 36, Band04: 1), **3678 report entries**, 10.7 per article on average.
 
 ### Kinds of error
 
@@ -225,7 +223,7 @@ Not finished articles are cleaned again from the source on the next run.
 |---|--:|--:|--:|
 | Image captions | 805 | 22 % | 290 (84 %) |
 | OCR misreadings | 663 | 18 % | 302 (88 %) |
-| Layout / structure | 568 | 15 % | 313 (91 %) |
+| Layout / structure | 570 | 15 % | 313 (91 %) |
 | LLM pass-1 slips | 371 | 10 % | 199 (58 %) |
 | Text dropped by OCR | 327 | 9 % | 173 (50 %) |
 | Entity decisions | 260 | 7 % | 235 (68 %) |
@@ -236,7 +234,7 @@ Not finished articles are cleaned again from the source on the next run.
 | Other | 56 | 2 % | 51 (15 %) |
 | Inscriptions | 41 | 1 % | 40 (12 %) |
 | Image crops | 40 | 1 % | 35 (10 %) |
-| Template / source data | 13 | 0 % | 13 (4 %) |
+| Template / source data | 12 | 0 % | 12 (3 %) |
 | Abbreviations | 10 | 0 % | 9 (3 %) |
 | Unresolved | 3 | 0 % | 3 (1 %) |
 
@@ -245,7 +243,7 @@ Not finished articles are cleaned again from the source on the next run.
 | Tag | Entries | Share | Articles | Meaning |
 |---|--:|--:|--:|---|
 | `CAPTION` | 698 | 19 % | 284 | caption added or corrected |
-| `LAYOUT` | 532 | 14 % | 306 | layout / structure repaired |
+| `LAYOUT` | 534 | 15 % | 306 | layout / structure repaired |
 | `OCR` | 393 | 11 % | 276 | OCR misreading fixed |
 | `SCAN` | 332 | 9 % | 215 | settled on the page scan |
 | `RESTORED` | 327 | 9 % | 173 | text dropped by Surya restored |
@@ -260,7 +258,7 @@ Not finished articles are cleaned again from the source on the next run.
 | `INSCRIPTION` | 41 | 1 % | 40 |  |
 | `BADCROP` | 37 | 1 % | 33 | **needs re-crop** |
 | `MOVED` | 14 | 0 % | 14 | text/images moved to or from a neighbour |
-| `TODO` | 13 | 0 % | 13 | **needs a fix outside the text** |
+| `TODO` | 12 | 0 % | 12 | **needs a fix outside the text** |
 | `ABK` | 10 | 0 % | 9 | abbreviation tagging |
 | `UNSURE` | 3 | 0 % | 3 | **needs review** |
 | `MISSING` | 3 | 0 % | 3 | **needs re-crop** |
