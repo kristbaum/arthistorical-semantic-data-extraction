@@ -1,0 +1,166 @@
+{{Artikel
+|Band=31
+|Chunk=4
+|Chunkseite=8
+|Originalseitenvon=163
+|Originalseitenbis=168
+|Lemma=Siegertsbrunn, Filial- und Wallfahrtskirche St. Leonhard
+|Meta=
+|Typ=Sakral
+|Ort=Siegertsbrunn
+|davor=Siegertsbrunn, Pfarrkirche St. Peter
+|danach=Taufkirchen (Kr. München), Pfarrkirche St. Johannes der Täufer
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Filial- und Wallfahrtskirche St. Leonhard|rolle=Bauwerk|id=pceki5ph}}, Pfarrei Siegertsbrunn, Gemeinde Höhenkirchen, Erzdiözese München und Freising; z. Z. der Ausmalung Benefizium, Pfarrei Hohenbrunn, die dem Stift St. Andreas in Freising inkorporiert war, Pfleggericht Schwaben (Markt Schwaben)
+
+'''Patrozinium:''' St. Leonhard
+
+'''Zum Bauwerk:''' Spätgotischer Bau aus der Stiftungszeit des Benefiziums (1460) von St. Andreas in Freising aus. Die im 16. Jh. anwachsende Wallfahrt machte eine Vergrößerung notwendig: 1592 zweigeschossiger Anbau auf der N-Seite, 1609 Renovierung und Einziehung der Tonnengewölbe. Ein Blitzschlag am 17. 8. 1769, bei dem das {{Entität|{{Abk|LHs}}|rolle=Raum|id=j928cx0i}} ausbrannte, löste vermutlich die Erneuerung des Innenraums 1785–93 aus. N. Lieb vermutet als leitenden Baumeister {{Entität|Leonhard Matthäus Gießl|rolle=Baumeister|id=n2m65xxy}} oder {{Entität|Franz Anton Kirchgrabner|rolle=Baumeister|id=xmaadrqz}}. Die Seitenaltäre hat {{Entität|Franz Edmund Doll|rolle=Person|id=etc6ys0p}} 1793 geschaffen.
+
+Dreijochiger Saalbau, eingezogener zweijochiger {{Entität|{{Abk|AR}}|rolle=Raum|id=kq1r5d9b}}, dreiseitig geschlossen. An der N-Seite zweigeschossiger Anbau mit Oratorien im Obergeschoß. Eingang im westlichen Joch von N her. Wandpfeilergliederung im {{Abk|LHs}}, im {{Abk|AR}} ruht das Gewölbe auf Konsolen. Belichtung von der S-Seite her durch je drei Fenster im {{Abk|LHs}} und {{Abk|AR}}.
+
+'''Auftraggeber:''' {{Entität|Franz Xaver Herrnpöck|rolle=Auftraggeber|id=au8b4yl2}}, Wirtssohn aus Humbach, Kaplan in Hohenbrunn und 1779–1821 Benefiziat in St. Leonhard, finanzierte die Ausmalung der Kirche aus seinem Privatvermögen (Skrabal). Stifterinschrift in einer gemalten Kartusche an der Chorwand hinter dem Hochaltar im Schildbogen: {{Inschrift|Franc: Xav: Herrnpoeck / Benef: / liesse durch Augustin Demmel / Hof Maler verfertigen das / Gemälde des Chores Ao. 1785|sprache=de|typ=Bauinschrift|jahr=1785}} / (in brauner Schrift) {{Inschrift|und die Kirche von Hof / M: Winck 1793|sprache=de|typ=Bauinschrift|jahr=1793}} (Zusatz in schwarzer Schrift).
+
+An der Emporenunterseite gemalte Wappenkartusche in Grau-Violett-Weiß auf hellgrauem Grund; Wappenbild Löwe mit erhobenem Schwert und doppelt geringeltem Schwanz, Initialen im Lorbeerkranz {{Inschrift|F.X.H P|typ=Monogramm}} (ligiert) {{Inschrift|B. R. E.|typ=Monogramm}} (= Franz Xaver Herrnpoeck, Benefiziat, Restaurator Ecclesiae).
+
+'''Autor und Entstehungszeit:''' Nach der Inschrift an der Chorwand (s. Auftraggeber) malten {{Entität|Augustin Demmel|rolle=Maler|id=azevswsq}} 1785 den Chor (C, C<sub>1–2</sub>) und {{Entität|Thomas Christian Wink|rolle=Maler|id=cegcluui}} 1793 das Langhaus (A, B, B<sub>1–4</sub>) aus.
+
+Signatur in A links unten: {{Inschrift|Christianus Wink / pictor aulicus Monachii|sprache=la|typ=Signatur}}. Datierungen in zwei gemalten Kartuschen für das {{Abk|LHs}} zwischen A und B: {{Inschrift|MDCC/LXXXXIII|jahr=1793}} und für den Chor westlich von C: {{Inschrift|MDCCLXXXV|jahr=1785}}.
+
+Der Münchner Hofmaler Augustin Demmel (*1724 München †1789 München) malte auch die {{Abk|AR}}-Fresken der Filialkirchen St. Peter in Siegertsbrunn (S. 160) und Hl. Kreuz in Hofolding (S. 122–26), die wie St. Leonhard zur Pfarrei Hohenbrunn gehörten.
+
+Die Ausmalung des {{Abk|LHs}} ist das letzte Freskowerk des Münchner Hofmalers Thomas Christian Wink (*1738 Eichstätt †1797 München). – »Eben dieser Gegenstand war seine letzte große Arbeit«, heißt es im Nekrolog vom 8. 4. 1797 über Siegertsbrunn (vgl. Clementschitsch, S. 152). Für die Dekorationsmalerei des {{Abk|LHs}} wird {{Entität|Franz Seraph Kirzinger|rolle=Maler|id=s7nlzlo2}} (*um 1728 München †1811 München) genannt (vgl. die Notiz auf einem Photo von ca. 1900 im {{Abk|BLfD}}, Schachtel 178). Nach Feulner (S. 48) stammt der Entwurf von Wink, für die Ausführung kommt Kirzinger als Mitarbeiter in Frage. Die Dekorationsmalerei ist stilistisch derjenigen im Bürgersaal in München, die für Kirzinger nachgewiesen ist (1773/75, S. 197, 208), äußerst ähnlich.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A und B) Tonne mit Stichkappen, {{Abk|AR}} (C) spitze Tonne mit Stichkappen, im O gemuldet
+
+'''Rahmen:''' Die gesamte Gewölbedekoration ist in Grau, Ocker und Gold gemalte Stuckimitation: A und B fünffacher, akanthusumwundener Profilstab, C Stuckprofil mit vergoldeter Innenleiste, B<sub>1–4</sub> Medaillonrahmen mit Eichenlaubkranz, C<sub>1–2</sub> Blattgirlande, EB<sub>1–3</sub> Stuckprofil.
+
+'''Technik:''' Fresko; A–C polychrom, B<sub>1–4</sub>, C<sub>1–2</sub> Grisaillen, EB<sub>1–3</sub> grüngrau
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,20 (von der Empore 4,00) m || 1,95 × 4,30
+|-
+| B || 8,20 m || 9,40 × 4,60
+|-
+| C || 7,70 m || 4,10 × 3,00
+|-
+| EB<sub>1–3</sub> || || 0,60 × 1,80
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Infolge von Dachschäden wurden die Deckenbilder, besonders des Chors, immer wieder durch Feuchtigkeitseinwirkung beeinträchtigt. 1909 Restaurierung durch die Maler Anton Ranzinger (Deckenbilder) und Doser (Dekorationsmalerei). 1976 Beseitigung von Wasserschäden im Deckenbereich durch Johann Eder, Vaterstetten.
+
+Die Deckenbilder sind sehr verschmutzt. Zahlreiche schwarze Flecken in B. In B und C auf der N-Seite Feuchtigkeitsschäden und Abblätterungen, in diesem Bereich auch Übermalungen. Der Kirchenbau in C ist teilweise erneuert (auf einem Photo im {{Abk|BLfD}} von ca. 1900 als größere Fehlstelle erkennbar).
+
+[[File:Band03-1_chunk004_p007_img005.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Das Gewölbe ist im Zopfstil mit frühklassizistischen Motiven dekoriert. Die Zwickel, Stichkappen und Schildbögen sind mit grau- bzw. beigefarbigen Brokatmustern überzogen, die Gurtbögen mit Flechtbändern. In den Stichkappen sind Akanthusblattrosetten darauf gesetzt, vor die Zwickel Medaillons mit figürlichen Darstellungen (B<sub>1–4</sub>, C<sub>1–2</sub>) »gehängt«. Ausdrucksvolles Rahmenwerk bilden dabei die Flechtbänder, Laubschnüre, Lorbeerkränze, Empiregirlanden und Bänder. »Die Ornamentation ist ganz flächenhaft... Wink hat sich in Siegertsbrunn ganz losgelöst von dem stuckoartigen Charakter der Dekoration der früheren Zeit« (Feulner, S. 49–50). Wink hat für die {{Abk|LHs}}-Dekoration das im Chor von Demmel vorgegebene Grundschema übernommen, jedoch im Detail reichhaltiger und im ganzen qualitätvoller gestaltet.
+
+{{Entität|A|rolle=Deckenbild|titel=Musizierende Engel|id=n5spimqd}} '''MUSIZIERENDE ENGEL''' Blickrichtung gegen W. In der Mitte der Darstellung singende Engel mit Notenblatt (Inschrift {{Inschrift|Sanctum. sanctum / Dom|sprache=la|typ=Beischrift}} = [inum]), begleitet von Engeln mit Flöte, Gambe, Triangel, Baßgeige und Querflöte (von der Orgel verdeckt, keine Abbildung).
+
+{{Entität|B|rolle=Deckenbild|titel=St. Leonhard als Fürbitter|bild=Band03-1_chunk004_p008_img005.jpg|id=ocpwmt0u}} '''ST. LEONHARD ALS FÜRBITTER''' Einansichtige Bildanlage mit schmaler, seichter Bodenzone am W-Rand. Den größten Teil des Bildfeldes füllt Himmelsgrund in breitangelegten, massiven Wolkenzügen. Mäßige Verkürzungen, Betrachterstandort etwas westlich unterhalb der Bildmitte.
+
+Die illusionistische Einführung in das Bild geschieht durch ein architektonisches Repoussoir, einen Steinsockel, der wie ein Bilderrahmen von einem umflochtenen Profilstab gesäumt ist; dies bedeutet eine rein dekorative Verwendung dieses traditionellen Stilmittels. Eine Säulenhalle mit Freitreppe bildet den irdischen Schauplatz, in den der himmlische Bereich unmittelbar hineinreicht: Die Wolke, auf der der hl. Leonhard mit Engeln schwebt, dringt bis zur Treppe hinab; der Heilige ist für die Bittflehenden in »greifbare« Nähe gerückt.
+
+Die himmlischen und irdischen Personen, maßstäblich alle etwa gleich groß, sind fast durchweg in der vordersten Bildebene angesiedelt: Bildtiefe bzw. -höhe ist nicht angestrebt, dafür Weite. Diese vermittelt Wink durch das Betonen der horizontalen Kompositionslinien, einem von ihm häufig verwendeten Stilmittel.
+
+Die Komposition der figürlichen Szene folgt einem sehr gleichmäßigen, statischen, ja gezielt dekorativen Ordnungsprinzip: sie zieht sich wie eine Girlande durch das Bildfeld. Die Figuren sind – meist frontal dargestellt – aneinandergereiht und formal durch teilweise theatralische Stellungen und Gesten verbunden, die in ihrem Zusammenwirken wiederum die dekorative Absicht bekunden. Jede Figur ist isoliert aufgefaßt und sehr naturalistisch durchgezeichnet, nur die gemeinsame Blickrichtung zum hl. Leonhard bzw. der Hl. Dreifaltigkeit verdeutlicht den Sinnzusammenhang.
+
+Auf der linken Seite werden die Kranken vorgeführt: ein Mann mit Pestglöckchen, eine junge Frau, die einen vornübergebeugten Mann stützt, zwei Mütter mit Kindern – die eine mit dem von sich gestreckten leblosen Kinderkörper –, eine andere Frau, die eine ohnmächtige Kranke hält, außerdem ein Gefangener mit Handfessel. Auf der rechten Seite Kühe, Pferde und ein Schaf, bei ihnen ein Bauer im blauen Gehrock mit Frau und Tochter; ganz im Vordergrund ein Bub über seinem zusammengebrochenen Tier kauernd.
+
+Der hl. Leonhard leitet mit ausgebreiteten Armen die Bitte der Hilfesuchenden an Christus weiter. Dieser wendet sich an Gottvater, dessen weitausholende Gebärde väterlichen Schutz und göttliche Allmacht ausdrückt.
+
+Für die Gesamtwirkung sind Erdfarben maßgeblich: Beige-Ocker-Braun und Olivgrün in der Grundfarbigkeit, in den Gewändern, sogar im Inkarnat. Kontraste dazu in typischen Farbkombinationen des Klassizismus von zartem Rosa, Smaragdgrün, Hellblau und Gelb sind äußerst sparsam (z. B. in dem Engelpaar über dem hl. Leonhard) verwendet.
+
+Die östlich angebrachte Kartusche enthält eine Aufforderung an den Betrachter des Deckenbildes: {{Inschrift|Lobet den Herrn / in seinen Heiligen. / Ps: 150|sprache=de|typ=Bibelzitat}}. (= {{Abk|Ps}} 150,1).
+
+[[File:Band03-1_chunk004_p008_img005.jpg|thumb|B St. Leonhard als Fürbitter; B<sub>1–4</sub> Evangelisten]]
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|bild=Band03-1_chunk004_p008_img005.jpg|id=xku5dy8l}} '''EVANGELISTEN''' Halbfiguren in den Reliefs imitierenden Grisaillemedaillons der Gewölbezwickel:
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Johannes|bild=Band03-1_chunk004_p008_img001.jpg|id=q9ds7h8j}} Johannes
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band03-1_chunk004_p008_img002.jpg|id=m9ao9w2c}} Matthäus
+
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Markus|bild=Band03-1_chunk004_p008_img003.jpg|id=rnhh14np}} Markus
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Lukas|bild=Band03-1_chunk004_p008_img004.jpg|id=v2k3xisg}} Lukas
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk004_p008_img001.jpg|B<sub>1</sub> Jo
+File:Band03-1_chunk004_p008_img002.jpg|B<sub>2</sub> Mt
+File:Band03-1_chunk004_p008_img003.jpg|B<sub>3</sub> Mc
+File:Band03-1_chunk004_p008_img004.jpg|B<sub>4</sub> Lc
+</gallery>
+
+{{Entität|C|rolle=Deckenbild|titel=St. Leonhard als Wundertäter|bild=Band03-1_chunk004_p009_img006.jpg|id=us1fg4ao}} '''ST. LEONHARD ALS WUNDERTÄTER''' Einansichtige Darstellung mit beträchtlicher Höhen- und Tiefenwirkung, Betrachterstandort unter dem westlichen Bildrand. Einem hochaufragenden, stark verkürzt wiedergegebenen Kirchen- und Klosterbau am linken Bildrand entspricht am rechten eine Baumgruppe, in die ein Götzenaltar hineinkomponiert ist. Über einem Sockel, der – ähnlich dem in B – wie ein innerer Bildrahmen wirkt, führt eine Bodenzone in die Tiefe, wo sie im Halbrund durch eine Baumreihe begrenzt wird. Zwei seitlich hochgezogene terrestrische Repoussoirs sind Relikte des Bildsystems mit umlaufender Szenerie.
+
+Im Unterschied zu Fresko B, wo der Heilige im Himmel als Fürbitter und Patron angerufen wird, ist Leonhard hier vor dem von ihm gegründeten Kloster in der Einöde von Noblac als Wundertäter dargestellt. Mit den gleichen Anliegen wie in B scharen sich Kranke, Männer, Frauen, Mütter mit Kindern und Gefangene um ihn. St. Leonhard berührt einen Kranken mit dem Kreuz; durch die Wirkung des Kreuzes stürzt auch die Jupiterstatue vom Sockel.
+
+In Wolken ein Engelpaar, der eine mit den Abtsinsignien, der andere Rosen streuend und mit einem Buch, in dem die Tugenden und Taten des Heiligen verzeichnet werden.
+
+Im Unterschied zu den Fresken Winks im {{Abk|LHs}} steht das Fresko Demmels noch ganz in der Tradition des Rokoko, sowohl kompositionell als auch in der Farbgebung. Die terrestrische Zone weist überwiegend die Farbe Grün in kühlen und in warmen Werten auf, zweite dominante Farbe ist ein fahles Karminrot (Kirchenbau, Gewänder, Wolken); als Kontrastfarben sind Goldocker und gedämpftes Graublau (Gewänder) verwendet.
+
+[[File:Band03-1_chunk004_p009_img006.jpg|thumb|C St. Leonhard als Wundertäter; C<sub>1–2</sub>]]
+
+{{Entität|C<sub>1–2</sub>|rolle=Deckenbild|titel=Die Hll. Johann von Nepomuk und Franz Xaver|bild=Band03-1_chunk004_p009_img006.jpg|id=bydk15uj}} '''DIE HLL. JOHANN VON NEPOMUK UND FRANZ XAVER''' Grisaillemedaillons wie B<sub>1–4</sub>
+
+{{Entität|C<sub>1</sub>|rolle=Deckenbild|titel=Hl. Johann von Nepomuk|bild=Band03-1_chunk004_p009_img004.jpg|id=lnhc171t}} Johannes von Nepomuk ist traditionell mit Almutie und Birett dargestellt, die Hand Schweigen gebietend erhoben, um das Haupt den Sternenkranz.
+
+{{Entität|C<sub>2</sub>|rolle=Deckenbild|titel=Hl. Franz Xaver|bild=Band03-1_chunk004_p009_img005.jpg|id=vl47sqbs}} Die fünf auf den bärtigen Heiligen herabfallenden Kreuze bezeichnen denselben wohl als den Jesuitenheiligen Franz Xaver (vgl. die Darstellung C. Th. Schefflers von 1754 in Hl. Kreuz, Landsberg am Lech, {{Abk|CBD}}, Bd 1, S. 137, 140). Die Heiligen Johann von Nepomuk und Franz Xaver wurden häufig zusammen dargestellt.
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk004_p009_img004.jpg|C<sub>1</sub> Hl. Johann von Nepomuk
+File:Band03-1_chunk004_p009_img005.jpg|C<sub>2</sub> Hl. Franz Xaver
+</gallery>
+
+{{Entität|EB<sub>1–3</sub>|rolle=Deckenbild|titel=Theologische Tugenden|id=x3870hu6}} '''THEOLOGISCHE TUGENDEN'''
+
+{{Entität|EB<sub>1</sub>|rolle=Deckenbild|titel=Caritas|bild=Band03-1_chunk004_p009_img001.jpg|id=wzu0tac6}} Caritas
+
+{{Entität|EB<sub>2</sub>|rolle=Deckenbild|titel=Fides|bild=Band03-1_chunk004_p009_img002.jpg|id=h7t14jv5}} Fides
+
+{{Entität|EB<sub>3</sub>|rolle=Deckenbild|titel=Spes|bild=Band03-1_chunk004_p009_img003.jpg|id=h3uzvxqc}} Spes
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk004_p009_img001.jpg|EB<sub>1</sub> Caritas
+File:Band03-1_chunk004_p009_img002.jpg|EB<sub>2</sub> Fides
+File:Band03-1_chunk004_p009_img003.jpg|EB<sub>3</sub> Spes
+</gallery>
+
+== Quellen und Literatur ==
+
+* Schmidtsche Matrikel, Bd 2, S. 511 f.
+
+* Zum Andenken des Churfürstlichen Hofmahlers Christian Wink (o.V.), in: Münchner Intelligenzblatt, XV. Stück, 8 April 1797, S. 230.
+
+* Mayer-Westermayer, Bd 2, S. 626.
+
+* KDB I OB (1), S. 818.
+
+* Zauner, Franz Paul, Münchens Umgebung in Kunst und Geschichte, München 1911, S. 330–38
+
+* –, Siegertsbrunn, seine Wallfahrtskirche und die Leonhardiwallfahrt, Siegertsbrunn (o.J.).
+
+* Feulner, Adolf, Christian Wink, München 1912, S. 48–51
+
+* Lieb, Norbert, Münchner Barockbaumeister, München 1941, S. 164, 170, 200.
+
+* Dehio-Gall OB, S. 54.
+
+* Clementschitsch, Heide, Thomas Christian Wink, ungedr. Diss. Wien 1968, S. 153 f., Anhang A 1793 u. Anm. 71–74
+
+* Huber, Andreas, Die Kirchen von Siegertsbrunn, Ottobeuren 1974.
+
+* Reichold, Klaus, Wallfahrtskirche von Dieben heimgesucht, in: Münchner Katholische Kirchenzeitung, 8. 11. 1981, S. 16.
+
+* Skrabal, Gerhard, St. Leonhard zu Siegertsbrunn, in: Münchner Stadtanzeiger, Dienstag, 11. Juli 1982, Nr. 5, S. 14.

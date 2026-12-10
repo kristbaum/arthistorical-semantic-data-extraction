@@ -1,0 +1,124 @@
+{{Artikel
+|Band=31
+|Chunk=2
+|Chunkseite=23
+|Originalseitenvon=93
+|Originalseitenbis=96
+|Lemma=München-Perlach, Pfarrkirche St. Michael
+|Meta=
+|Typ=Sakral
+|Ort=München-Perlach
+|davor=München-Moosach, Alte Pfarrkirche St. Martin
+|danach=München-Sendling, Alte Pfarrkirche St. Margareta
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Pfarrkirche St. Michael|rolle=Bauwerk|id=zp0lzo5u}}, Pfanzeltplatz 1, Erzdiözese München und Freising; z. Z. der Ausmalung kurfürstlich bayerische Hofmark Perlach, Landgericht Wolfratshausen, das Präsentationsrecht übten abwechselnd der Bischof von Freising und der Kurfürst von Bayern aus
+
+'''Patrozinium:''' St. Michael
+
+'''Zum Bauwerk:''' Der romanische Vorgängerbau wurde 1728 wegen Baufälligkeit abgebrochen. Seit 1670 bestanden Pläne für einen Neubau, u. a. drei Entwürfe von Maurerpalier {{Entität|Michael Pröbstl|rolle=Baumeister|id=o0ebtras}}. Den Auftrag erhielt 1727 Stadtmaurermeister {{Entität|Johann Mayr|rolle=Baumeister|id=aa9flsa6}}, unter dem Pröbstl am Bau beschäftigt wurde; Zimmermeister war {{Entität|Nikolaus Kraft|rolle=Person|id=dutn2zxp}}. Nach dem Tod Mayrs 1731 übernahm Pröbstl die Bauleitung. Grundsteinlegung und Choreinwölbung 1728, Wölbung des {{Entität|{{Abk|LHs}}|rolle=Raum|id=e8imypwu}} 1729, Weihe am 25. 5. 1732. Stuckierung bis 1736 durch {{Entität|Martin Hörmannstorfer|rolle=Stuckateur|id=rq9n18y6}} und {{Entität|Matthias Schmidtgartner|rolle=Stuckateur|id=po8ohzue}}; Altäre 1766 und 1796. – Inschriftkartusche am Chorbogen {{Inschrift|FUNDITUS EXSTRUCT / ANNO MDCCXXX|sprache=la|typ=Bauinschrift|jahr=1730}}.
+
+Amtierender Pfarrer z. Z. der Ausmalung war {{Entität|Michael Fries|rolle=Person|id=ujr3b74b}} (1714–36).
+
+Wandpfeilerraum zu vier Jochen, eingezogener zweijochiger {{Entität|{{Abk|AR}}|rolle=Raum|id=un4qzpz0}} mit umlaufender Gesims- und Fensterzone, halbrund geschlossen. Belichtung im {{Abk|LHs}} durch hohe Rundbogenfenster, die in die Gewölbezone hineinragen, im {{Abk|AR}} durch einen Kranz großer Fenster. Im westlichen {{Abk|AR}}-Joch beidseitig Oratorien. Im {{Abk|LHs}} ist das dritte Joch von W querhausartig betont durch Altarnischen; Doppelempore an der W-Wand.
+
+'''Autor und Entstehungszeit:''' Signaturen in A {{Inschrift|N. STUber|typ=Signatur}}, in B {{Inschrift|Anthony Zächenberger fecit 1729|sprache=la|typ=Signatur|jahr=1729}}, in C {{Inschrift|NACH ZÄCHENBERGER / LEITENMEIER 1968|sprache=de|typ=Signatur|jahr=1968}}.
+
+Die Ausmalung des {{Abk|LHs}} erfolgte 1730. Dem Hofmaler {{Entität|Nikolaus Gottfried Stuber|rolle=Maler|id=em2lpstz}} (*1688 München †1749 München) traute man wohl die Aufgabe, ein jocheübergreifendes, raumbeherrschendes Deckenbild zu schaffen, auf Grund seiner italienischen Schulung eher zu als Zächenberger (vgl. Unterföhring, S. 174–79, wo Stuber ebenfalls die Freskierung im {{Abk|LHs}} übernahm).
+
+Zu Stubers Fresko (A) existiert eine Entwurfszeichnung in Münchner Privatbesitz, Feder über Bleivorzeichnung, grau laviert und weiß gehöht, mit Quadrierungslinien versehen, 43 × 35,5 cm, die von G. Woeckel identifiziert und publiziert worden ist.
+
+Von {{Entität|Anton Zächenberger|rolle=Maler|id=ayuvtebf}} sind außer den Deckenbildern in Perlach Deckenbilder in der Filialkirche in Puch ({{Abk|OB}} {{Abk|LKr.}} Pfaffenhofen, signiert und 1720 datiert) bekannt, die Fresken in Ottendichl (S. 144–48) und in Lochhausen (S. 86–88) können ihm zugeschrieben werden. Vorausgesetzt, daß der Anton Zächenberger von Puch mit dem in Perlach identisch ist, ist eine beachtliche stilistische Entwicklung von einer hölzern-steifen Malweise (1720/25) zu einem locker-routinierten Kompositionsstil (1730/40) zu erkennen, deutlich orientiert an Münchner Malern wie Nikolaus Gottfried Stuber (von Zächenbergers damals sehr angesehenem Lehrer {{Entität|Joseph Ruffini|rolle=Person|id=fr7nti99}} ist kein Deckenbild bekannt).
+
+Anton Zächenberger (*um 1690 bei Salzburg †19. oder 21. 2. 1773 München, »im 83. Jahr seines Alters«) bewarb sich in einem Schreiben vom 27. 10. 1724 um die Maler-Profession ({{Abk|StadtA}} München, Gewerbeamt 1792/2, Gewerbewesen Maler 1708–1826): »Anton Zächenberger, ehel. Sohn des Simon Zächenberger, Kramer zu Straßwalchen in dem Salzburger Land, hab in München bei Johann (= Joseph) Ruffini Maller die Maler Kunst nit allein ordentlich gelernt, sondern bin auch in dem Römischen Reich wie auch zu Salzburg dann zu Trient und auch zu Wien gewandert und bey etwelchen Bürgerl. Mahlern alhier gearbeitet... und mich anjetzto mit der verwittibten Maria Anna Hörapöckh Bürger- und Mallerin alhier 80 Jahr alt und die Malerprofession nit mehr zu gaudieren verlanget, mir solche gdgst zu überlassen«; am 5. 3. 1725 wurde ihm die Malergerechtigkeit des {{Entität|Daniel Hörapöckh|rolle=Person|id=f1t7igt0}} (†1716) überlassen. 1729–35 und 1742–49 war Zächenberger zusammen mit den Bildhauern {{Entität|Johann Georg Greiff|rolle=Person|id=st6qecqo}} bzw. {{Entität|Ignaz Ingerl|rolle=Person|id=an2f7n3g}} Führer der Zunft. 1739 zahlte er den obligatorischen Beitrag von 1 {{Abk|fl.}} für einen Lehrjungen. 1741 bewarb er sich beim Magistrat in München um die durch den Tod {{Entität|Lorenz Hubers|rolle=Person|id=hnesb2eo}} freigewordene Stelle des Stadtmalers, sie wurde ihm am 10. 6. 1741 zugesagt. 1770 reichte {{Entität|Franz Anton Gaulrapp|rolle=Person|id=zdy7y7cx}} um die Nachfolge ein ({{Abk|loc. cit.}}): »Dermahlen der Anton Zächenperger Bürger und Mahler seines anhabend hohen Alters in der Hauptsach der vorfallenten Stattarbeith allenthalben vorzustehen sich außerstand befindet und derselbe durch mich schon mehrere Zeit ersetzet worden...«, die Stelle wurde ihm am 7. 12. 1770 bewilligt. Nach {{Abk|Thieme-Becker}} (Bd 36, S. 380) war Zächenberger Hofmaler. Ein Bildhauer {{Entität|Joseph Zächenberger|rolle=Person|id=arj1qa8k}}, vielleicht ein Sohn des Anton, ist seit 1768 in der Zunft nachweisbar. ({{Abk|StadtA}} München, Gewerbeamt 1794, Maler-Zunftbuch 1718–92, {{Abk|Liedke-Meisterbuch}}, S. 40, 42 ff., 48.)
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, a, 1–3) weite Gurtbogentonne, durch jocheüberspannende Arkadenbögen seitlich tief eingeschnittene Stichkappen, {{Abk|AR}} (B–C) Tonne, die im O in eine Halbkuppel einmündet
+
+'''Rahmen:''' A geschweiftes, bandumschlungenes Stuckprofil, in den Achsen aufgesetzte Blattornamente, B–C querovales Stuckprofil mit gemalter Bandwerkdekoration darum, a und 3 rundes Stuckprofil mit angefügtem Bandwerkstuck, 1–2 Stuckkartuschen
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 13,90 m || 8,50 × 6,20
+|-
+| B || 12,00 m || 2,70 × 3,70
+|-
+| C || 12,00 m || 3,20 × 3,70
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1856 Restaurierung, 1865/68 Renovierung im »Zeitgeschmack«; das Chorgewölbe erhielt einen Sternenhimmel. 1931/32 wurden die Fresken von Jakob Huwyler restauriert und die neogotischen Zutaten durch Toni Roth entfernt. 1944 stürzte die Apsiswand und mit ihr das Chordeckenbild C ein. Es wurde 1968 nach einer Schwarz-Weiß-Photographie (Pfarramt Perlach, derzeit verschollen) von Manfred Leitenmeier, Augsburg, neu gemalt; vgl. die Inschrift {{Inschrift|NACH ZÄCHENBERGER / LEITENMEIER 1968|sprache=de|typ=Signatur|jahr=1968}}. Gleichzeitig Restaurierung der übrigen Deckenbilder durch Manfred Leitenmeier und Fa. Binapfel, Augsburg.
+
+Alle Deckenbilder sind verschmutzt und von Netzrissen überzogen. In A Längsriß, in B Übermalungen. Die Gewölbmalerei ist vergraut und weist Risse auf.
+
+[[File:Band03-1_chunk002_p022_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Die Stuckdekoration beschränkt sich im {{Abk|LHs}} auf eine einfache Gliederung der Gewölbeabschnitte. Das zwei Joche überspannende Freskofeld A betont die zentralisierende Tendenz des Baues, die mit den Queraltarnischen gegeben ist.
+
+Der ein Jahr früher ausgestattete {{Abk|AR}} zeigt eine gemalte, gewölbefüllende Bandlwerkdekoration.
+
+{{Entität|A|rolle=Deckenbild|titel=Engelsturz|bild=Band03-1_chunk002_p023_img003.jpg|id=e8kueqe0}} '''ENGELSTURZ''' Zentral angelegte, flächig komponierte Himmelsszene (Betrachterstandpunkt unter der Bildmitte). Die Figur des hl. Michael mit Schild und Flammenschwert schwebt im Zentrum. Radial darum sind drei Figurengruppen auf Wolken angeordnet: Rechts darüber sitzt Gottvater mit zwei Engeln, umhüllt von seinem weiten Mantel. Links am Bildrand schwingen drei Engel ein Weihrauchfaß und wenden sich betend Gottvater zu. Unterhalb des Erzengels stürzen die gefallenen Engel nieder. Die plastisch ausgebildeten Muskeln und die nahezu verselbständigten Arme und Beine der Teufelsleiber kontrastieren zu den Gewandfiguren Gottvaters und der Engel. Die Gestalt Michaels ist ähnlich wie die Gottvaters vom Gewand umschrieben.
+
+Die Farbgebung vermittelt die räumliche Ordnung: Am hellsten ist der Himmel bei der Gottvatergruppe; lichtes Gelb – gedämpft in den Wolken, leuchtend im Mantel Gottvaters – deutet diesen Bereich als Glorie. Nahe gesehen sind die anbetenden und die gefallenen Engel in lebhafter Lokalfarbigkeit auf bräunlich verschatteten Wolken. Leuchtende Blaugrünwerte, Ockergelb und Karminrot mit changierenden Effekten in den Gewändern der guten Engel ordnen diese ikonographisch der Gottvatergruppe und Michael zu. Dunkles Violett und Braunrot, grün- und rothaltige Ockerwerte, die grell beleuchtet oder verschattet erscheinen, kennzeichnen die Teufel. Der Erzengel Michael in der diffus hellen Himmelsmitte ist farblich als Bildzentrum anschaulich gemacht: Die zwei tragenden Bildfarben der Himmelsszene, Blaugrau und Ocker, sind in seiner Gestalt konzentriert.
+
+Die Freskoausführung hält sich weitgehend an die Entwurfsskizze. Die Komposition ist jedoch im Fresko weiter auseinandergezogen und hat an Spannung verloren. Dies ist einerseits bedingt durch die erweiterte Rahmenform, andererseits ist zugunsten der besseren Lesbarkeit eine Vereinfachung der Gruppenkomposition vorgenommen worden: Bei den stürzenden Teufeln sind in der Skizze neun ineinander verschränkte Leiber erkennbar, im Fresko dagegen nur fünf, die hinteren, räumliche Tiefe vermittelnden Figuren, sind weggelassen.
+
+[[File:Band03-1_chunk002_p023_img003.jpg|thumb|A Engelsturz 1–2 Embleme zum Engelsturz]]
+
+{{Entität|B|rolle=Deckenbild|titel=Der hl. Michael erscheint dem Bischof von Sipont|bild=Band03-1_chunk002_p023_img001.jpg|id=lfsqjsz0}} '''DER HL. MICHAEL ERSCHEINT DEM BISCHOF VON SIPONT''' Einansichtige, tafelbildmäßige Darstellung in konventionell-barocker Bildanlage: Ein Säulenaufbau mit Vorhangdraperie, vor dem am Betpult der Bischof von Sipont kniet. Von rechts kommt der hl. Michael von Putti begleitet auf Wolken heran. Waage, Kreuzschild und -diadem bezeichnen den Erzengel. Michael deutet auf die links in einem Ausblick sichtbare Höhle des Monte Gargano – {{Inschrift|Mons / gargan|sprache=la|typ=Beischrift}} –, die er dem Bischof als sein Heiligtum bezeichnet ({{Abk|AASS}} Sept., {{Abk|Tom.}} 8, 29. 9., S. 61–63.)
+
+Im Vergleich zu Stubers Fresko in nuancenreicher, kühl gestimmter Farbigkeit wirkt Zächenbergers Bild bunt; die lebhaften Kontraste Grün-Karminrot und Blau-Gelb herrschen vor.
+
+Eine imitierte Stuckkartusche enthält als Inschrift den Bildtitel {{Inschrift|APPARITIO / S. / MICHAELIS / Archangeli|sprache=la|typ=Beischrift}}.
+
+[[File:Band03-1_chunk002_p023_img001.jpg|thumb|B Der hl. Michael erscheint dem Bischof von Sipont]]
+
+{{Entität|C|rolle=Deckenbild|titel=Hl. Dreifaltigkeit|bild=Band03-1_chunk002_p023_img002.jpg|id=vxaxqoff}} '''HL. DREIFALTIGKEIT''' Das 1968 nach Zächenberger rekonstruierte Bild zeigt die Hl. Dreifaltigkeit in Gestalt von drei Männern: Gottvater als Regent mit Zepter und Pluviale, Christus als Erlöser mit dem Passionsmantel und dem Kreuz (die Wundmale fehlen!) und der Hl. Geist, bärtig wie Gottvater und mit einer Tunika bekleidet, vor der Brust die Taube. Zwischen den Figuren ist in der Mitte die Weltkugel wiedergegeben. (Vgl. die Darstellung von Schongau, {{Abk|CBD}}, Bd 1, S. 520f., und Ottendichl, b, S. 144–48.)
+
+[[File:Band03-1_chunk002_p023_img002.jpg|thumb|C Hl. Dreifaltigkeit (Rekonstruktion)]]
+
+{{Entität|a|rolle=Deckenbild|titel=Geisttaube auf dem Deckel der Hl.-Geist-Öffnung|bild=Band03-1_chunk002_p024_img001.jpg|id=je7fmqum}} Geistestaube, von Putti umringt (Heiliggeistloch)
+
+[[File:Band03-1_chunk002_p024_img001.jpg|thumb|a Geisttaube auf dem Deckel der Hl.-Geist-Öffnung]]
+
+{{Entität|1–3|rolle=Deckenbild|titel=Embleme zum Engelsturz|id=qaqesxdp}} '''EMBLEME ZUM ENGELSTURZ''' In den Begleitkartuschen des Bildfeldes A (1–2) und in dem mit dem Heiliggeistloch (a) formal übereinstimmenden Rundmedaillon (3) über der Orgelempore sind polychrome Embleme gemalt, die das Engelsturzthema moralisch deuten. Das reguläre Lemma ist durch ein lateinisches Bibelzitat am oberen Bildrand ersetzt.
+
+{{Entität|1|rolle=Deckenbild|titel=Humilibus dat gratiam|bild=-|id=p1eoep5w}} {{Inschrift|Humilibus dat gratiam|sprache=la|typ=Bibelzitat}}. {{Abk|1 Petr}}. 5,5 – Schilfhalme beugen sich im Wind (drei blasende Windköpfchen).
+
+{{Entität|2|rolle=Deckenbild|titel=Superbis resistit|id=q7rslzcd}} {{Inschrift|Superbis resistit|sprache=la|typ=Bibelzitat}}. {{Abk|1 Petr}}. 5, 5. – Puttoköpfchen schauen auf die hoch aufragenden Fichten, zwischen denen drei vom Sturm gebrochene Strünke stehen.
+
+Die Schriftstelle, der die Zitate der beiden Embleme entnommen sind, lautet im Zusammenhang: »Similiter adolescentes subditi estote senioribus. Omnes autem invicem humilitatem insinuate, quia Deus superbis resistit, humilibus autem dat gratiam.« Das sich beugende Schilf veranschaulicht die Demut der Gott dienenden, die gebrochenen Fichten den Hochmut der gefallenen Engel. Das Emblempaar deutet »das Geschehen in bono et in malo« aus (G. Wirth, Emblem, Emblembuch, in: {{Abk|RDK}}, Bd 5, Sp. 201; vgl. {{Abk|Kemp}}, S. 254 und das Wessobrunner Emblem 32, {{Abk|CBD}}, Bd 1, S. 586).
+
+{{Entität|3|rolle=Deckenbild|titel=Altiora te ne quaesiveris|bild=Band03-1_chunk002_p024_img002.jpg|id=ht6uxm6l}} {{Inschrift|Altiora te ne quaesiveris|sprache=la|typ=Bibelzitat}}. Eccl: (= {{Abk|Eccl}} 3,22: »Altiora te ne quaesiveris, et fortiora te ne scrutatus fueris; …«) – Der Adler kommt der Sonne zu nahe und stürzt ab. Im Gegensatz zu dem geläufigen Emblembild des Adlers, der das Sonnenlicht aushält (in positiver Deutung), ist in Perlach das Bild des Adlers, der der Sonne zu nahe gekommen ist, in negativer Deutung ausgewählt (entsprechend bei {{Abk|Picinelli}}, Liber 4, Nr. 144 DUM VIDEAM, PEREAM – die Sonne versengt die Federn des zu nahe gekommenen Adlers). Auf die Engelsturzdarstellung bezogen ist der stürzende Adler ein Bild Luzifers, des ranghöchsten Engels, der sich in seiner Vermessenheit zu weit erhoben hat.
+
+[[File:Band03-1_chunk002_p024_img002.jpg|thumb|1 Emblem über der Orgel]]
+
+== Quellen und Literatur ==
+
+* Schmidtsche Matrikel, Bd 2, S. 491 f.
+
+* KDB I OB (2), S. 800.
+
+* Thieme-Becker, Bd 32 (1938), S. 228–31 (s. v. Stuber) und Bd 36 (1947), S. 380 (s. v. Zächenberger).
+
+* Woeckel, Gerhard, Ein unbekannter Freskoentwurf eines Münchner Barockmalers, in: Die Kunst und das Schöne Heim 54, 1956, S. 207–09.
+
+* Dehio-Gall OB, S. 37.
+
+* Schütz, Bernhard, St. Michael/Perlach (= KKF, Nr. 933), München 1970.
+
+* Volk, Peter, Bemerkungen zu einigen Zeichnungen von Nikolaus Gottfried Stuber, in: Wallraf-Richartz-Jahrbuch 32, 1970, S. 135–50.
+
+* Lieb/Sauermost, S. 29, 290.
+
+* 800 Jahre St. Michael Perlach, 250 Jahre Barockkirche, Festschrift zum Jubiläum 1980, hg. Kath. Pfarramt St. Michael Perlach, München 1980.
+
+* Kemp, S. 254.

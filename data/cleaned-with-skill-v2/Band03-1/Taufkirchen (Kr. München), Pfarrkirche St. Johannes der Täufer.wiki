@@ -1,0 +1,129 @@
+{{Artikel
+|Band=31
+|Chunk=4
+|Chunkseite=11
+|Originalseitenvon=169
+|Originalseitenbis=173
+|Lemma=Taufkirchen (Kr. München), Pfarrkirche St. Johannes der Täufer
+|Meta=
+|Typ=Sakral
+|Ort=Taufkirchen (Kr. München)
+|davor=Siegertsbrunn, Filial- und Wallfahrtskirche St. Leonhard
+|danach=Unterföhring, Pfarrkirche St. Valentin
+|AutorIn1=Böhm, Cordula
+|AutorIn2=Lüdicke, Lore
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=t30nguvy}}, Erzdiözese München und Freising; z.Z. der Ausmalung Filialkirche der Pfarrei Oberhaching; mit der Kirche verbunden war ein Benefizium, das von den Jesuiten in München besetzt wurde; Hofmark Taufkirchen im Besitz der Jesuiten, Landgericht Wolfratshausen
+
+'''Patrozinium:''' z. Z. der Ausmalung St. Johannes Evangelist und St. Johannes Baptist, seit der Pfarrgründung 1909 St. Johannes der Täufer
+
+'''Zum Bauwerk:''' Neubau des {{Entität|{{Abk|LHs}}|rolle=Raum|id=dopui5yu}} und barocke Umgestaltung des ARs zwischen dem 25. 4. 1737 und dem 28. 6. 1738 durch die Jesuiten.
+
+Baumeister {{Entität|Michael Pröbstl|rolle=Baumeister|id=sjllx40z}}, Poliere {{Entität|Joseph Manz|rolle=Baumeister|id=zdp2f1gi}} und {{Entität|Wolfgang Glasl|rolle=Baumeister|id=ecqg91es}}, Zimmermeister {{Entität|Nikolaus Kraft|rolle=Person|id=bcfbxely}}.
+
+Saalbau zu drei Jochen, eingezogener, einjochiger {{Abk|AR}} gerade geschlossen. Belichtung von N und S durch je drei große Rundbogenfenster im {{Abk|LHs}} und zwei kleinere im {{Abk|AR}}.
+
+'''Auftraggeber:''' Die Jesuiten in München, amtierender Benefiziat Pater {{Entität|Peter Seemüller|rolle=Auftraggeber|id=l8yz5fiu}} (1736–46)
+
+'''Autor und Entstehungszeit:''' Nach der erhaltenen Kirchenrechnung von 1738 ({{Abk|BHStA}} I, {{Abk|GL}} Wolfratshausen 4580, Nr. 167) erhielt der Maler Ignaz Schilling 124 {{Abk|fl.}} 59 {{Abk|kr.}} Es muß sich dabei um die »Ausmalung des Gewölbes« handeln, wie ein Brief des Rektors der Jesuiten vom 26.7. 1737 belegt (Hobmair 1977, S. 91 f., 1979, S. 269). {{Entität|Joseph Ignaz Schilling|rolle=Maler|id=bho2uk6w}}, *1702 Villingen †2. 4. 1773 München, war seit 1726 in München Schüler des {{Entität|Johann Georg Sang|rolle=Person|id=posdkdli}}. 1730 wird Ignaz Schilling als Geselle des {{Entität|Jakob Wörschi|rolle=Person|id=jnj1tih8}} aus München in der Kirche von Beyharting ({{Abk|LKr.}} Rosenheim) erwähnt, die unter Leitung {{Entität|Johann Baptist Zimmermanns|rolle=Person|id=orh42l7z}} ausgemalt wurde. 1730 Heirat mit {{Entität|Maria Katharina Eleonora Sang|rolle=Person|id=h7bn3zfq}}, der Tochter Johann Georg Sangs, und Meister in München (Schilling erwarb die Meistergerechtigkeit des {{Entität|Dominikus Faistenberger|rolle=Person|id=euaof29m}}, die nach seinem Tod an {{Entität|Franz Xaver Lamp|rolle=Person|id=qc16wpad}} überging). Nach dem Tod {{Entität|Nikolaus Gottfried Stubers|rolle=Person|id=ruvegn3w}} 1749 wurde Schilling vom Kurfürstlichen Hof dessen Hofmalerstelle angetragen, die er ausschlug, »um etwa die Mutter nicht zu kränken« (Westenrieder 1783, S. 376–78). Schilling arbeitete überwiegend im Auftrag der Jesuiten, um 1730 malte er die Bibliothek des Münchner Jesuitenkollegs (S. 241–47) aus, 1738 Bibliothek und Treppenhäuser des Jesuitenkollegs in Dillingen (BSchw), daneben lieferte er zahlreiche Theaterdekorationen. Westenrieder (S. 409) berichtet auch, daß Schilling ein Fresko im Saal bei Herrn Albert gemalt habe.
+
+Stilistisch ist Schilling von Johann Baptist Zimmermann und stärker noch von Nikolaus Gottfried Stuber beeinflußt, besonders im Figuralen. Oefele ({{Abk|Oefeleana}} 5, V, S. 253) rühmt seine Illusionsmalerei: »gut in fresco und perspectiv pingit pro spectaculis Jesuitorum, excelliert in perspectif«. Ein 1764 von seinem Sohn {{Entität|Felix Nepomuk|rolle=Person|id=c81pl4ve}} für die Jesuitenkirche in Ebersberg gemalter Sebastians-Zyklus (1780 zerstört; Entwürfe in der SGS Mü) zeigt, daß der Sohn stilistisch ganz in der Tradition seines Vaters stand.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A–C, 1–6, a–d) Flachtonne mit Stichkappen (Holzlattenkonstruktion)
+
+'''Rahmen:''' A–C, 1–6, a–d geschweifte Stuckprofile, rotgelb getönt
+
+'''Technik:''' Fresko; A–c polychrom, 1–6 monochrom ocker, a–d monochrom lila
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,00 m || 2,70 × 3,20
+|-
+| B || 8,00 m || 5,20 × 5,20
+|-
+| C || 8,00 m || 2,70 × 3,90
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Restaurierungen fanden 1823, 1883, 1921 durch Kunstmaler Staudenmayer und 1939/40 durch Johann Michael Schmitt statt. Inschrift am Chorbogen innen: {{Inschrift|Renoviert im Jahr d. H. / 1939|sprache=de|typ=Bauinschrift|jahr=1939}}. In allen Fresken Risse, Verschmutzungen. Feuchtigkeitsschäden und Abblätterungen in der SW-Ecke (d und 5). In der Längsachse der Fresken A–C je drei faustgroße gekittete Löcher. Farbsubstanz im ganzen gut erhalten.
+
+[[File:Band03-1_chunk004_p010_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Das {{Abk|LHs}}-Gewölbe ist mit drei relativ kleinen Fresken dekoriert, wobei das mittlere (B) durch die Vierpaßform, durch die Größe und durch sechs Begleitbilder gegenüber den äußeren (A, C), mit jeweils zwei Nebenbildern, deutlich betont wird. A und C haben das gleiche, von konvexen und konkaven Segmenten umrissene Format. Das Mittelfresko ist auch ikonologisch ausgezeichnet: es enthält die Gloriendarstellung, die beiden Kirchenpatrone als himmlische Fürsprecher. Alle übrigen Fresken enthalten Szenen aus dem Leben der Patrone.
+
+{{Entität|A|rolle=Deckenbild|titel=Enthauptung des hl. Johannes des Täufers|bild=Band03-1_chunk004_p011_img001.jpg|id=hxs4opk6}} '''ENTHAUPTUNG JOHANNES DES TÄUFERS''' ({{Abk|Mt}} 14,10–11) Schauplatz ist ein Kerkerraum über einer Rampe, der trotz perspektivischer Konstruktion kaum einen räumlichen Eindruck vermittelt. Die Gruppe des Johannes mit dem Henker, der das abgetrennte Haupt hochhält, ist in den Bogen eines schmiedeeisernen Tores komponiert und von dem hellen Hintergrund plastisch abgehoben. In Begleitung einer Magd steht Salome links an der Rampe und hält einen Teller bereit.
+
+Die figürliche Komposition ist im Größenmaßstab uneinheitlich und gegenüber der räumlichen überproportional. – Ocker als Raumfarbe und Karminrot in der Rampe sind die beiden beherrschenden Farben, auch in den Gewändern. Einen Kontrast bildet das Himmelsblau im Torausschnitt.
+
+[[File:Band03-1_chunk004_p011_img001.jpg|thumb|A Enthauptung des hl. Johannes des Täufers]]
+
+{{Entität|B|rolle=Deckenbild|titel=Die hll. Johannes der Täufer und Johannes Evangelist als Fürsprecher|bild=Band03-1_chunk004_p011_img005.jpg|id=icuph8eo}} '''JOHANNES DER TÄUFER UND JOHANNES EVANGELIST ALS FÜRSPRECHER''' Himmelsdarstellung (Aufnahmestandpunkt aus der Mitte etwas gegen W. verschoben). In dem vierpaßförmigen Bildfeld sind die Figuren regelmäßig angeordnet. In der Mitte thront Maria mit dem Jesuskind auf ihrem Schoß, hinterfangen von einer Lichtglorie in Form der Sonne und überwölbt von einem puttogesäumten Wolkenbogen. Maria, geschmückt mit dem Sternenkranz, und Jesus wenden sich den beiden Fürsprechern zu ihren Füßen zu. Links kniet Johannes der Täufer mit Fellschurz und übergeworfenem Mantel, den Kreuzstab mit dem {{Inschrift|ECCE-A(gnus)-DEI|sprache=la|typ=Beischrift}}-Band in der Hand und dem Lamm zur Seite. Ihm gegenüber ist ein huldigender Engel dargestellt. In der Mitte unten, ganz im Vordergrund wie auch Johannes der Täufer, erhebt Johannes Evangelist bittend seine Rechte zu Jesus und Maria; er hält das aufgeschlagene Evangelienbuch und die Schreibfeder, an der Seite der Adler.
+
+Die figürlichen und farblichen Details dieses Freskos sind wie bei C von größerer Qualität als bei Fresko A und den Nebenfresken. Der duftig-helle Wolken- und Himmelsgrund, die Inkarnat- und Gewandbehandlung sind in sorgfältig differenzierten Werten mit weichen Farbübergängen gemalt.
+
+[[File:Band03-1_chunk004_p011_img005.jpg|thumb|B Die hll. Johannes der Täufer und Johannes Evangelist als Fürsprecher]]
+
+{{Entität|C|rolle=Deckenbild|titel=Taufe Jesu|bild=Band03-1_chunk004_p011_img003.jpg|id=qfd2f9xq}} '''TAUFE JESU''' ({{Abk|Mt}} 3,13–17 u. {{Abk|Par.}}) In der Mitte des Bildes der breit dahinfließende Jordan mit der Gestalt Jesu im Vordergrund. Vor den steilen Bergabbrüchen der Flußufer steht rechts Johannes der Täufer in barock-bewegter Pose und tauft Jesus. Ein Lichtstrahl senkt sich mit der Geist-Taube auf Jesus hinab (10 1,32–33). Am linken Ufer nimmt das versammelte Volk an dem Ereignis teil.
+
+Die Täufergruppe ist zentral in Szene gesetzt und plastisch durchgezeichnet. In der Figur des Johannes ist Stuber unmittelbar als stilistisches Vorbild zu erkennen. Die Landschaftsszenerie mit der Volksmenge, gegeben in fein differenzierten, dunstig überhauchten Grünblau-Ocker-Farben, wirkt als lichter Grund.
+
+[[File:Band03-1_chunk004_p011_img003.jpg|thumb|C Taufe Jesu]]
+
+{{Entität|1–6|rolle=Deckenbild|titel=Johannes der Täufer-Szenen|id=z8q0hp2e}} '''JOHANNES DER TÄUFER-SZENEN''' Der Taufe Jesu in C sind in den Begleitfresken 1–2 zwei Szenen aus der Jugend des Täufers beigeordnet. Im mittleren {{Abk|LHs}}-Joch folgen im Querformat Szenen des öffentlichen Wirkens (3–4), die sich zwischen den Johannes-Evangelist-Szenen (a–d) befinden. Die Begleitfresken (5–6) von A, (Enthauptung Johannes des Täufers) haben auch Gefangenschaft und Tod zum Thema.
+
+{{Entität|1|rolle=Deckenbild|titel=Geburt und Namensgebung Johannes d. T.|bild=Band03-1_chunk004_p012_img001.jpg|id=phif9hbu}} Geburt und Namensgebung ({{Abk|Lc}} 1,57–66) Links wird der Mutter Elisabeth im Bett eine Suppe gereicht, davor ist eine Magd mit dem Bad des Kindes beschäftigt. Die Darstellung der Pflege von Wöchnerin und Neugeborenem entspricht ikonographisch der Geburt Mariens. – Rechts Zacharias in Priestertracht: Er schreibt den vom Engel bestimmten Namen auf {{Inschrift|Joan/est|sprache=la|typ=Beischrift}}.
+
+{{Entität|2|rolle=Deckenbild|titel=Johannes d. T. in der Wüste|bild=Band03-1_chunk004_p012_img004.jpg|id=rd98f72l}} Johannes der Täufer in der Wüste Der jugendliche Johannes, bekleidet mit einem Fell um die Hüften, in der Hand sein Attribut, den Kreuzstab, sitzt unter einem Baum. Er wendet sich von einer in der Ferne am Fuß eines Berges liegenden mauerbewehrten Stadt (seinem Geburtsort) ab. Nach Lukas (1,80) hielt sich Johannes vor seinem öffentlichen Auftreten in der Wüste auf; er war »gekleidet mit Kamelhaaren« ({{Abk|Mc}} 1,6 vgl. {{Abk|Mt}} 3,4).
+
+{{Entität|3|rolle=Deckenbild|titel=Johannes d. T. bezeugt Gott|bild=Band03-1_chunk004_p011_img002.jpg|id=rr63uzgs}} Johannes der Täufer bezeugt Jesus In einer weiten Landschaft ist rechts im Vordergrund Johannes im Gespräch mit fünf Männern wiedergegeben. Er weist auf die Gestalt Jesu in der Ferne hin.
+
+Es fällt auf, daß in dieser wie in der folgenden Predigt-Szene der Ecce-agnus-Dei-Kreuzstab fehlt, der als Hinweis auf die Johannesstelle 1,29 unmittelbar zum Bildthema gehört. – Die Zuhörer des Johannes sind wie bei der Predigt bärtig und mit bedecktem Haupt gegeben (als die ausgesandten Priester und Leviten, denen der Täufer sein Zeugnis über Jesus ablegt? vgl. 10 1,19–28). Die Johannesgruppe ist dem von Bäumen bestandenen Landschaftsteil zugeordnet, während Jesus allein in der freien, lichten Landschaft von den Männern im Vordergrund entrückt ist.
+
+{{Entität|4|rolle=Deckenbild|titel=Bußpredigt Johannes d. T.|bild=Band03-1_chunk004_p011_img004.jpg|id=wj2xq06u}} Bußpredigt Johannes des Täufers ({{Abk|Mt}} 3,1–12 u. {{Abk|Par.}}) Johannes steht über dem Jordantal auf einem Hügel. Die Zuhörer sind in drei Gruppen in großem Abstand um den Prediger angeordnet.
+
+{{Entität|5|rolle=Deckenbild|titel=Gastmahl des Herodes|bild=Band03-1_chunk004_p012_img006.jpg|id=bjpacww2}} Gastmahl des Herodes ({{Abk|Mt}} 14,3–11) Die Szene zeigt in unmittelbarer Fortsetzung zur Enthauptung des Täufers im Mittelfresko A, wie Salome das Haupt des Johannes auf einem Teller in den festlichen Arkadensaal trägt, wo König Herodes und Herodias mit den Gästen noch beim Mahl sitzen.
+
+{{Entität|6|rolle=Deckenbild|titel=Johannes d. T. sendet Jünger zu Jesus|bild=Band03-1_chunk004_p012_img007.jpg|id=yusfc3sx}} Johannes der Täufer sendet Jünger zu Jesus ({{Abk|Mt}} 11,2-6, {{Abk|Lc}} 7,18) Als Gefangener des Herodes in einem runden Kerkerturm sitzend, spricht Johannes gestenreich zu seinen zwei Jüngern, denen der Wache haltende Soldat die Tür aufhält. Links ein Ausblick in eine Hügellandschaft. Chronologisch gehört die Kerkerszene vor A und 5 eingeordnet.
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk004_p012_img001.jpg|1 Geburt und Namensgebung Johannes d. T.
+File:Band03-1_chunk004_p012_img004.jpg|2 Johannes d. T. in der Wüste
+File:Band03-1_chunk004_p011_img002.jpg|3 Johannes d. T. bezeugt Gott
+File:Band03-1_chunk004_p011_img004.jpg|4 Bußpredigt Johannes d. T.
+File:Band03-1_chunk004_p012_img006.jpg|5 Gastmahl des Herodes
+File:Band03-1_chunk004_p012_img007.jpg|6 Johannes d. T. sendet Jünger zu Jesus
+</gallery>
+
+{{Entität|a–d|rolle=Deckenbild|titel=Johannes Evangelist-Szenen|id=j86c9kbu}} '''JOHANNES EVANGELIST-SZENEN''' Durch die Farbwahl und das Hochformat sind die um die Gloriendarstellung B angeordneten Johannes Evangelist-Szenen formal von den zwei benachbarten Johannes der Täufer-Szenen (3–4) abgehoben.
+
+{{Entität|a|rolle=Deckenbild|titel=Johannes Ev. schreibt das Evang|bild=Band03-1_chunk004_p012_img002.jpg|id=sq0k2o88}} Johannes schreibt das Evangelium. In einer gebirgigen, baumlosen Wüstenlandschaft ist Johannes groß im Vordergrund sitzend dargestellt. Der links im Hintergrund aufragende Kruzifixus sowie Blick und Handgeste des Schreibenden verweisen auf den Gegenstand des Evangeliums und auf Inspiration und Visionen des Lieblingsjüngers, der mit Maria in besonderer Weise an der Passion Christi teilgenommen hat. In dem legendären Vitabericht heißt es zur Abfassung des Prologs ({{Abk|Jo}} 1) auf Patmos: Johannes stieg »auf einen hohen Berg, und senckte sein Hertz in die tieffeste Beschaulichkeit von Göttlichen Dingen, also zwar, daß sein Gemüth gäntzlich in Gott entzucket...« ({{Abk|Ribadeneira-Hornig}}, Bd 2, 27. 12., S. 1045).
+
+{{Entität|b|rolle=Deckenbild|titel=Johannes Ev. auf Patmos|bild=Band03-1_chunk004_p012_img003.jpg|id=p2j6iktw}} Johannes Evangelist auf Patmos zeichnet die Geheime Offenbarung auf. Im Vergleich zu a ist der Gebirgsschauplatz mit Baum und Strauch belebt gegeben, und die Figur des Johannes ist in Stellung und Gebärde etwas variiert. Am Himmel als lichte Erscheinung das apokalyptische Weib, »umkleidet mit der Sonne, der Mond unter ihren Füßen und auf ihrem Haupt ein Kranz von zwölf Sternen« ({{Abk|Apoc}} 12,1).
+
+{{Entität|c|rolle=Deckenbild|titel=Johannes Ev. nimmt den Gifttrank|bild=Band03-1_chunk004_p012_img005.jpg|id=embpbxp1}} Johannes Evangelist nimmt den Gifttrank von Aristodemus. Auf einem freien Platz vor einem mächtigen Bauwerk stehen in der Mitte die beiden Hauptfiguren, links und rechts römische Soldaten. Kenntlich ist die Szene an dem Kelch mit der Schlange, den Johannes emporhebt. Nach der Legende forderte der heidnische Priester Aristodemus Johannes auf, Gift zu trinken, um die Macht des Christengottes zu prüfen (vgl. {{Abk|LA-Benz}}, <sup>4</sup>1963, S. 76).
+
+{{Entität|d|rolle=Deckenbild|titel=Ölmarter des Johannes Ev.|bild=Band03-1_chunk004_p012_img101.jpg|id=prtd2uhx}} Ölmarter des Johannes Evangelist Soldaten führen Johannes gefesselt zu dem Ölkessel, unter dem das Feuer geschürt wird; davor ein liegendes Faß (Öl?); im Hintergrund weitere Soldaten und Häuser der Stadt Rom. Der Legende nach wurde Johannes unter Domitian vor der Porta Latina in siedendem Öl gemartert; er entstieg dem Öl wie von einem Bad erfrischt. Die Ölmarter geht der Verbannung auf die Insel Patmos unmittelbar voraus (vgl. {{Abk|LA-Benz}}, {{Abk|loc. cit.}}, S. 72, {{Abk|Ribadeneira-Hornig}}, {{Abk|loc. cit.}}, S. 1043 f.).
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk004_p012_img002.jpg|a Johannes Ev. schreibt das Evang.
+File:Band03-1_chunk004_p012_img003.jpg|b Johannes Ev. auf Patmos
+File:Band03-1_chunk004_p012_img005.jpg|c Johannes Ev. nimmt den Gifttrank
+File:Band03-1_chunk004_p012_img101.jpg|d Ölmarter des Johannes Ev.
+</gallery>
+
+== Quellen und Literatur ==
+
+* Schmidtsche Matrikel, Bd 2, S. 458f.
+* Mayer-Westermayer, Bd 2, S. 646.
+
+* Eismann Joseph, Taufkirchens schönes Gotteshaus, in: Oberbayerischer Gebirgsbote (= Holzkirchner Merkur), 18./19. 10. 1952
+
+* Hobmair, Karl, Neue Forschungen zur Ausstattung der Kirche zu Taufkirchen bei München, in: Jahrbuch des Vereins für christliche Kunst, Bd 10, 1978, S. 90–93.
+* –, Hachinger Heimatbuch, Oberhaching 1979, S. 269–72.

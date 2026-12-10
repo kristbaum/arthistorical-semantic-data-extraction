@@ -1,0 +1,168 @@
+{{Artikel
+|Band=31
+|Chunk=5
+|Chunkseite=19
+|Originalseitenvon=235
+|Originalseitenbis=240
+|Lemma=München, ehem. Jesuitenkolleg von St. Michael, sog. Schöner Studentensaal
+|Meta=
+|Typ=Sakral
+|Ort=München
+|davor=München, ehem. Jesuitenkolleg von St. Michael
+|danach=München, ehem. Jesuitenkolleg von St. Michael, Saal
+|AutorIn1=Baur, Eva-Gesine
+}}
+
+{{Entität|EHEM. SAAL DER GROSSEN LATEINISCHEN KONGREGATION|rolle=Bauwerk|id=am41kb6w}}, sog. Schöner Studentensaal; Saal der Congregatio Maior Latina Monacensis sub Titulo B. V. Mariae ab angelo salutatae; Oratorium der Lateinischen Kongregation, die aus der Kongregationsteilung am Dreifaltigkeitssonntag 1597 in Congregatio Maior Latina (Adlige, Beamte, Studierende des Lyceums) und Congregatio Minor (des Lateinischen unkundige Bürger und Schüler des Gymnasiums) hervorgegangen war
+
+'''Zum Bauwerk:''' 1697/98 Planung und Bau anläßlich des hundertjährigen Bestehens der Congregatio Maior Latina (s. o.) und der Hundertjahrfeier der Konsekration von St. Michael. Am 27. November 1697 Beratung und Inspektion durch {{Entität|Giovanni Antonio Viscardi|rolle=Baumeister|id=x6owuepy}}; am 9. April 1698 Grundsteinlegung zum Umbau, Bauleitung durch G. A. Viscardi (erhält lt. Abrechnung 1744 {{Abk|fl.}}), 1698 vollendet. Über der Tür war die Weiheinschrift: »{{Inschrift|Deo Ter: optimo maximo. Ad honorem B. V. M. ab Angelo salutatae, Matris propitiae. Hoc suum oratorium angustiori forma extrui fecit Marianorum D. D. sodalium munificentia MDCXCVIII|sprache=la|typ=Bauinschrift|jahr=1698}}.« (Beschreibung 1750).
+
+Am 23. Mai 1698 Bericht über die Bauarbeiten; Veränderung von Vorraum und Treppenaufgang, neue Einwölbung unter Einbeziehung des darübergelegenen Mezzaningeschosses, wo bis dahin die Congregatio Minor ihren Sitz gehabt hatte (Beschreibung 1750, S. 54: »Congreg. Minor war vorhero oberhalb der Alt: grossen Congr: nachdem aber selbige in iezige form aufgericht, Ist diese auch in der vorherigen Rhetorii Schull eingeführt«; Randnotiz »Minor in ablong Rundell fenstern«).
+
+1698 mehrere Gesamtentwürfe zur Innenraumgestaltung von {{Entität|Johann Andreas Wolff|rolle=Maler|id=j2iaatld}} und einem nicht genannten Stukkator (Hoermann, Delineationes, Bl. 11, 12, 13, 14). Stuckierung der Decke durch {{Entität|Johann Georg Bader|rolle=Stuckateur|id=kr8jiqbt}} (869 {{Abk|fl.}}); fertiggestellt am 27. September 1698. Am 21. November 1698 fand in dem neugestalteten Kongregationssaal der erste Konvent statt (Continuatio, {{Abk|BSB}}, {{Abk|Cod.}} lat. 1552). Die einzige bekannte Bildquelle zur Gestalt des Kongregationssaales sind zwei aquarellierte Prospekte von unbekannter Hand, bis 1935 in der Sakristei der Dreifaltigkeitskirche nachweisbar (z. Z. verschollen, Abb. aus Steinbart, Greiff, Berlin 1935, Tafel 28). Das Datum MDCCLII, das in einem der Prospektzeichnungen im Hauptdeckenbild eingetragen war, ist vielleicht als Entstehungsdatum der Skizze zu interpretieren. Dem Datum entspricht stilistisch die dargestellte Stuckdekoration, die in der Deckenaufteilung andererseits jedoch exakt mit dem Entwurf Hörmanns (Bl. 14) übereinstimmt: Ohne photographisches Bildmaterial läßt sich nicht feststellen, ob dieser Stilbefund auf eine Neustuckierung der Decke um die Mitte des 18. Jhs. oder auf eine zeitgemäße Interpretation des Prospektzeichners zu beziehen ist.
+
+1755 wurden die Fenster vermehrt (Öffnung von Blindfenstern). 1784 wurde der Saal profaniert und zur Aufnahme der naturhistorischen Sammlungen der Akademie der Wissenschaften bestimmt (Übertragung der Congregatio Maior Latina in die Dreifaltigkeitskirche am 1. Juni 1802).
+
+Anfang des 19. Jh. wurde der Saal umgestaltet, 1944 Totalzerstörung durch Sprengbomben. Es ist ungeklärt, was zu dieser Zeit von der barocken Raumausstattung noch vorhanden war.
+
+Längsrechteckiger Saal im zweiten Stock des Risalitflügels des ehem. Jesuitenkollegs an der Neuhauserstraße; Maße ca. 24 × 15,45 m (= 82 Schuh × 52 Schuh, 9 Zoll; nach Hoermann, Delineationes, Bl. 13) oder, was im Verhältnis zu den Fensterachsen wahrscheinlicher ist, ca. 24,55 × 16,70 m (= 83 Schuh, 9 Zoll × 57 Schuh; nach Hoermann, Delineationes, Bl. 14). Sieben Fensterachsen nach O, fünf nach S; Rechteck-Fenster, darüber hochovale Fenster, sog. Ochsenaugen. Wandgliederung an den geschlossenen Seiten entsprechend der jeweils gegenüberliegenden Fensterfront. An der W-Seite sieben Rechteckfelder, darüber Ovalfelder; gegenüber dem zweiten und sechsten Fenster je ein Eingang von dahinterliegenden Räumen (Congregatio Minor seu Media und Congregatio Tertia; Steinbart, Greiff, S. 18; »Jagd- und Skelettsaal«). In den übrigen Rechteckfeldern der W-Seite und in allen der N-Seite waren Ölgemälde eingelassen (W<sub>1–10</sub>). In den darüberliegenden Blendoculi, den Ochsenaugenfenstern entsprechend, an der W-Seite jeweils ein ovales Ölbild (W<sub>a–f</sub>, fehlend nur über W<sub>5</sub>, in der siebenten Fensterachse, dort Ansatz der Orgelempore an der N-Seite). Die Ovalfelder der N-Seite waren durch stuckierte eingestellte Rechtecke gegliedert. Die {{Entität|Empore|rolle=Raum|id=swzhhgr1}} war an der N-Seite zwischen der unteren Zone der Rechteckfelder und der oberen der Ovalfelder eingezogen, auf gedrehten Säulen, an der Brüstung fünf rechteckige Felder mit eingelassenen Ölbildern, an der Unterseite der Empore war ein weiteres Ölbild (EU) zu sehen; an der S-Seite war ein Muttergottesaltar.
+
+Horizontale Gliederung durch umlaufendes Gebälk zwischen den beiden Fensterreihen, das mit den vertikalen Gliedern (ionische Doppelpilaster) verkröpft war. Zwischen Gebälk und Dachansatz vermittelten pilasterartige Glieder zwischen den Ovalfenstern. Decke Spiegelgewölbe mit Stichkappen, stuckiert.
+
+'''Auftraggeber:''' Rektor der S. J.
+
+[[File:Band03-1_chunk005_p019_img002.jpg|thumb]]
+
+[[File:Band03-1_chunk005_p019_img003.jpg|thumb|Johann Andreas Wolff, Entwürfe zur Deckengestaltung der Großen Lateinischen Kongregation 1698, in: Johannes Hoermann, Delineationes ... Blatt 13 und 14, München Bayerische Staatsbibliothek]]
+
+'''Autor und Entstehungszeit:''' Erste Ausmalung 1698 nach einem abgeänderten Entwurf eines Deckengliederungs-Systems von Johann Andreas Wolff (Hoermann, Delineationes, Bl. 14); mittleres Deckenbild von Johann Andreas Wolff (*11. 12. 1652 München †9. 4. 1716 ebda., s. S. 103; {{Abk|Oefeleana}} 5, V, {{Abk|fol.}} 39), die acht umgebenden kleineren Bildfelder von {{Entität|Johann Baptist Untersteiner|rolle=Maler|id=ei1y0p8w}} ({{Abk|Oefeleana}}, 5, V, pag. 401 und {{Abk|Oefeleana}} 78, 4, {{Abk|fol.}} 22) bzw. teilweise von Wolff (Verzeichnis von 1760: »In der Oberdecke ist die allerseeligste Mutter Gottes Maria zu sehen, welche nebs denen 6 füllungen von Andre Wolf verfertiget worden ist. Die an bemelter Oberdecke noch weiters fündige 4 Rundellen seind durch die Hand des Hanns Untersteiners gemahlen worden. Ob dem Altar ist ein Rundell die Verkündigung Mariae, von Andre Wolff«).
+
+Johann Baptist Untersteiner, *1661 Vohburg als Sohn eines Soldaten, der in Tölz in bayerischen Diensten stand. 1677 stirbt der aus Brixen gebürtige Vater; die Mutter {{Entität|Katharina Untersteiner|rolle=Person|id=uy4mxae3}}, Mutter vier ehelich gezeugter Kinder, schreibt am 26. Juli 1677 an den Bischof von Brixen, daß er ihr die Auszahlung des väterlichen Erbteils vermitteln solle. In dem Brief, den sie als »Soldatin von Tölz« unterschreibt, sagt sie, ihr Mann habe zwanzig Jahre als Soldat gedient. In demselben Jahr tritt Untersteiner in die Lehre bei {{Entität|Niclas Prugger|rolle=Person|id=wjndvnlb}}; der Kurfürst zahlt Lehr- und Kostgeld für ihn (Sigl vom 3. April 1677) mit der Bedingung, daß Untersteiner immer, wenn er gebraucht werde, ohne Pruggers Widerrede für den Kurfürsten ohne zusätzliche Bezahlung arbeiten und nach Beendigung seiner Lehre der Churfrtl. Drl. dienen solle. Darauf solle das Hofbauamt ihn verpflichten. Gleichzeitig ergeht Befehl an {{Entität|Cammerloher|rolle=Person|id=ub1cq442}}, die 300 {{Abk|fl.}} Lehr- und Kostgeld an Prugger auszuzahlen. Zuvor hat ein Rat in einem Bittschreiben vom 15. 10. 1676 dem Kurfürsten die Bedürftigkeit des jungen Untersteiner dargelegt; er und seine Geschwister seien Waisen und dem Bettel verfallen. Untersteiner habe Zeichnungen und Risse vorgewiesen, die Talent verrieten, habe bei Prugger zur Probe gearbeitet, und dieser sei unter obengenannten Bedingungen bereit, ihn als Lehrling aufzunehmen. 1679 ergeht ein Bericht über seinen Lehrling von Prugger an den Kurfürsten, in welchem er um Bezahlung von sechs Hemden, sechs Krägen, sechs Taschentüchern und sechs Paar Strümpfen für den armen Buben bittet; er habe zwar 1677 Leinwand, 1678 aber gar nichts erhalten. Eine Notiz unter dieser Anfrage läßt vermuten, daß hierfür 10 {{Abk|fl.}} 35 {{Abk|kr.}} ausgezahlt wurden. Am 23. 8. 1679 wird eine von Untersteiner verfaßte Bittschrift zum Bericht an das Hofbauamt weitergeleitet, die an Herzog {{Entität|Max Philipp|rolle=Person|id=l7aegmc8}} gerichtet ist, und, mit dem Hinweis, er gehe ganz zerrissen, eine Liste des Benötigten enthält: dem Gesuch wird willfahren.
+
+Am 15. Mai 1684 sind für Untersteiner insgesamt 60 {{Abk|fl.}} akkordiert, da er für {{Entität|Max Emanuel|rolle=Person|id=jwpgvvtj}} ein Brettspiel auf Pergament mit 60 unterschiedlichen Tieren »auf Miniaturart« (pro Stück 36 {{Abk|kr.}}) gemalt hatte. (Nach {{Abk|BHStA}} I, FS 78, FS 675, 1, {{Abk|fol.}} 180; HR I, 286, Nr. 345.) Oefele ({{Abk|Oefeleana}} 5, V, pag. 401) sagt von Untersteiner, er sei »ein gebohrener bayr von tölz: an ihm mag das Sprichwort ein Rubens von Tölz seine ironiam verlieren, dann er ein trefflicher meister gewesen«. Untersteiner war später Schüler von Wolff, 1691 Heirat in München, ab 1703 wird er als Kurfürstl. Hofmaler genannt.
+
+Zweite Ausmalung 1720/52 (?)
+
+Die Wandgemälde W<sub>1–10</sub> und W<sub>a–f</sub> wurden in einer zweiten Ausstattungsperiode hinzugefügt. In der Schmidtschen Matrikel heißt es, der Saal sei bei Gelegenheit seines hundertjährigen Bestehens im Jahr 1720 »eleganter exstructum« (S. 206–07, {{Abk|Mayer-Westermayer}}, S. 226).
+
+Dieses Datum ist für die beschäftigten Maler wahrscheinlich, mit Ausnahme von J. I. Schilling, der erst 1730 Meister in München wurde. Der terminus ante quem der Vollendung ist das Datum 1752 auf dem aquarellierten Prospekt (s. S. 235 f., 239).
+
+Die Autoren der Wandbilder sind in der zeitgenössischen Literatur vielfach, wenn auch nicht immer übereinstimmend, überliefert. Nach Oefele Westenrieder und Rittershausen stammten die einzelnen Gemälde von folgenden Malern:
+
+W<sub>1</sub> {{Entität|Joseph Ruffini|rolle=Maler|id=mn7ojnjd}} (* Meran †7. 2. 1749 Augsburg)
+
+W<sub>2</sub> {{Entität|Johann Degler|rolle=Maler|id=fgmjwh0x}} (* Vilnöss/Tirol †2. 1. 1726 Tegernsee)
+
+W<sub>3</sub>, W<sub>e</sub> {{Entität|Nikolaus Gottfried Stuber|rolle=Maler|id=a0gcwmrw}} (*15. 1. 1688 München †23. 4. 1749 ebda)
+
+W<sub>4</sub> {{Entität|Jacopo Amigoni|rolle=Maler|id=t4s10965}} (*um 1675 Venedig †1752 Madrid)
+
+W<sub>5</sub>, W<sub>f</sub> {{Entität|Johann Baptist Zimmermann|rolle=Maler|id=t3k66amn}} (*3. 1. 1680 Gaispoint bei Wessobrunn †begraben 2. 3. 1758 München)
+
+W<sub>7</sub> {{Entität|Johann Georg Winter|rolle=Maler|id=msu2gqhk}} (*30. 9. 1707 Groningen †11. 1. 1770 München)
+
+W<sub>8</sub> {{Entität|Cosmas Damian Asam|rolle=Maler|id=yemqd3cj}} (*28. 9. 1686 Benediktbeuern †11. 5. 1739 München)
+
+W<sub>9</sub>, W<sub>b</sub> {{Entität|Balthasar Augustin Albrecht|rolle=Maler|id=wmnqyw5k}} (*1687 Berg bei Starnberg †1. 8. 1765 München)
+
+W<sub>10</sub> {{Entität|Johann Eustachius Kendlbacher|rolle=Maler|id=fc8h0ima}} (tätig Anfang 18. Jh. in München †1725 ebda.)
+
+W<sub>a</sub> {{Entität|Joseph Ignaz Schilling|rolle=Maler|id=ovl5lybj}} (*1702 Villingen †2. 4. 1773 München)
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' stuckiertes Spiegelgewölbe mit Stichkappen
+
+'''Rahmen:''' stuckierte Rahmen
+
+'''Technik:''' Alle Deckenbilder waren in Öl auf Leinwand ausgeführt (zum Mittelbild A s. Lipowsky, Künstlerlexikon 1810, S. 176; zu den Tafeln 1–8 s. {{Abk|Oefeleana}} 5, V, pag. 401). Die Bilder an den Wänden (W<sub>1–10</sub> und W<sub>a–f</sub>) ebenfalls Öl auf Leinwand oder Holz. Sämtliche Bilder vermutlich polychrom.
+
+'''Verbleib:''' Der Raum wurde 1944 zerstört, die Deckenbilder sind nicht erhalten, sie sind auch nicht durch photographische Aufnahmen dokumentiert.
+
+[[File:Band03-1_chunk005_p019_img001.jpg|thumb]]
+
+[[File:Band03-1_chunk005_p019_img004.jpg|thumb]]
+
+[[File:Band03-1_chunk005_p019_img005.jpg|thumb|Johann Andreas Wolff, Entwürfe zur Wand- und Deckengestaltung der Großen Lateinischen Kongregation 1698, in: Johannes Hoermann, Delineationes ... Blatt 11 (unten) und 12 (oben), München, Bayerische Staatsbibliothek]]
+
+== Rekonstruierende Beschreibung und Ikonographie ==
+
+Die Decke läßt sich anhand der oben angeführten aquarellierten Prospekte und der Beschreibungen von Westenrieder und Rittershausen weitgehend rekonstruieren. Der besseren Übereinstimmung mit Archivalien und vor allem der größeren Ausführlichkeit in Angaben der Bildinhalte wegen ist im folgenden die Beschreibung von Rittershausen maßgeblich.
+
+Der bei Hoermann (Delineationes, Bl. 14) abgebildete Entwurf für die Decke ist mit folgendem Kommentar versehen: »Mer ein riß für obgemelte congregation nach den die Decken obenher ist gemacht worden doch in der arbeit selbst in den seiten auf den gewölben etwas mers von laubwerch ist gemacht worden als ich in diesem riß angedeutt hab. 1698«.
+
+Hoermanns Entwurf zeigt eine Decke mit einem größeren längsrechteckigen Bildfeld mit C-Bogenrundungen an den Schmalseiten, daneben rechts und links zwei Bildfelder über quadratischem Grundriß, mit nach außen geschwungenen Seiten oben und unten, mit eingezogenen Seiten rechts und links (parallel zum Mittelbild). Über den vier Ecken sind schräggestellte Ovalfelder in der Achse der Schmalseite, je ein Vierpaß über quadratischem Grundriß, eingesetzt. Alle Bildfelder haben eine Rahmung aus Profilleisten und fein ornamentiertem Rundstab mit Blättchen und Blüten, das Mittelbild hat am oberen und unteren Ende Muschelverzierungen, die Ovalfelder zeigen oben Engelsprotome, unten kleine Kartuschen, und sind von gerolltem Laubwerk umgeben.
+
+Der aquarellierte Prospekt gibt die Bildfelder in Relation zur Deckenfläche wohl etwas zu klein, wahrscheinlich aber die ausgeführten Formen wieder: das Mittelbild (A) ist identisch mit der Bildform in Hoermanns Entwurf, die schräggestellten Ovalfelder über den Ecken (1, 3, 5, 7) sind etwas gelängt; die Bildfelder rechts und links des Mittelbildes (2,6) sind hier in der Form den Ovalbildern über den Ecken angeglichen, d. h. es sind hier sechs gleiche ovale Bildfelder vorhanden. Die Vierpässe an den Schmalseiten (1,8) erscheinen gegenüber Hoermanns Entwurf weiter an den Rand gerückt und in der Wiedergabe verzerrt über querrechteckigem Grundriß.
+
+{{Entität|A|rolle=Deckenbild|titel=Himmelfahrt Mariae|id=nkx77uxh}} '''HIMMELFAHRT MARIAE''' »Die heilige Maria in der Glorie von Engeln getragen; unter ihrem Fuß schwebt verblaßt die Sichel des Mondes der Unvollkommenheit Sinnbild vorüber; einige Engel halten Rauchgefäße, Schilde, flammende Herzen auf goldenen Schalen und andere Zeichen der Ergebenheit und Dienerschaft empor; aber die Verklärte sieht mit einem Blick voll Huld und Gnad auf ihre Pflegekinder herab. Über der Zeichnung Schönheit, der Holdseligkeit des Adels, herrscht noch in der Miene der Jungfrau eine sonderbare Majestät. Der Begriff einer Königin des Himmels ist vielleicht von keinem Maler glücklicher und erhabener ausgedrückt worden« (Rittershausen, S. 106).
+
+{{Entität|1–8|rolle=Deckenbild|titel=Schutz Mariens in verschiedenen Angelegenheiten der Pflichten der Menschheit|id=e4eaw4hl}} '''»SCHUTZ MARIENS IN VERSCHIEDENEN ANGELEGENHEITEN DER PFLICHTEN DER MENSCHHEIT«''' (Rittershausen, S. 106)
+
+{{Entität|1|rolle=Deckenbild|titel=Der Jüngling in der Wahl seines Standes begriffen|id=x5jtcfpo}} »Der Jüngling in der Wahl seines Standes begriffen« (Rittershausen, S. 106). – Junger Mann mit halblangem Haar in fragender, demütiger Haltung, kniend, das rechte Bein aufgestellt. Er legt die Linke ans Herz, den rechten Arm in Rede- und Ergebenheitsgestus ausgestreckt nach unten, das Haupt erhoben zur Muttergottes, die in den Wolken erscheint.
+
+{{Entität|2|rolle=Deckenbild|titel=-|id=d3v8f7k1}} (s. 6)
+
+{{Entität|3|rolle=Deckenbild|titel=Die Ehrenzeichen der weltlichen Mächte, besonders des baierischen Kurhauses|id=jol1z13c}} »Die Ehrenzeichen der weltlichen Mächte, besonders des baierischen Kurhauses« (Rittershausen, S. 106). – Die Ehrenzeichen liegen auf einem von rechts ins Bild geschobenen Tisch, hinter dem ein Engel schwebt, am linken Bildrand eine Draperie.
+
+{{Entität|4|rolle=Deckenbild|titel=Der geistlich fürstliche Stand im Bild eines Seelenhirten|id=e4zrg2w4}} »Der geistlich fürstliche Stand im Bild eines Seelenhirten, mit den bischöflichen Zeichen geschmückt, auf einem goldenen Stuhl sitzend, in der Hand den Hirtenstab, um den sich Lämmer und Schafe versammeln« (Rittershausen, S. 106). – Die Bildwiedergabe in dem Prospekt stimmt mit Rittershausen überein, nur daß der »Stuhl« hier als eine in starker Untersicht gezeigte Thron-Architektur mit Säulen auf hohen Sockeln erscheint.
+
+{{Entität|5|rolle=Deckenbild|titel=Der Edelmann, welcher die Ehre seiner Ähnen durch die Tugend verherrlicht|id=pjsl83w8}} »Der Edelmann, welcher die Ehre seiner Ähnen durch die Tugend verherrlicht« (Rittershausen, S. 106/107). – Ein junger Mann in Rüstung und Helm, auf einem Bein kniend, das andere aufgestellt, hält in der Rechten einen Stift, in der Linken ein Schreibtäfelchen mit Inschrift (nicht rekonstruierbar); er wendet den Kopf über die Schulter hinweg nach links, wo ein Engel erscheint.
+
+{{Entität|6|rolle=Deckenbild|titel=-|id=hm8jp109}} Die Bilder 2 und 6, auf dem Prospekt nicht erfaßt und daher nicht lokalisierbar, stellen laut Rittershausen (S. 106) dar: »Die Verfolgung der Pflichten der untergeordneten Geistlichkeit, welche besonders in der wirksamen Verwendung für den Nebenmenschen besteht« und »christliche Erziehung der Kinder, durch die Frömmigkeit der Aeltern vollzogen«.
+
+{{Entität|7|rolle=Deckenbild|titel=Der Rath, welcher am Ruder des Staats sitzt|id=qo6yzesl}} »Der Rath, welcher am Ruder des Staats sitzt, und zur Handhabung der Gerechtigkeit aufgestellt ist« (Rittershausen, S. 106). – Auf einem hochlehnigen Stuhl sitzt links der Rat in dunkler Robe an einem von rechts ins Bild geschobenen Tisch; er blickt empor zur Erscheinung Mariens in den Wolken.
+
+{{Entität|8|rolle=Deckenbild|titel=Die Tröstung im Sterben|id=m4betel8}} »Die Tröstung im Sterben« (Rittershausen, S. 106). – In starker Verkürzung wird eine in die Bildtiefe hin gelagerte halbbekleidete, mit Tüchern bedeckte Gestalt gezeigt, den Oberkörper leicht aufgestützt, die Arme ausgebreitet.
+
+Rittershausens umständliche Ausdrucksweise steht einer eindeutigen ikonologischen Interpretation der Bilder im Wege; es könnten in den Bildern 1–8 geistliche Werke der Barmherzigkeit dargestellt gewesen sein, die von Maria oder mit ihrer Hilfe erfüllt werden. 1 wäre dann »Zweifelnden raten«, 2 und 6 »Unwissende belehren« und »Sünder zurechtweisen« (was als Sinn der christlichen Erziehung galt), 3 ist nach Rittershausens Beschreibung keinem der barmherzigen Werke zuzuordnen, könnte aber als Erweiterung der kanonischen Werke den barmherzigen Beistand Mariens bei der Regierung bedeuten. 4 wäre als »Betrübte trösten« zu verstehen – Rittershausen spricht vom »Seelenhirten«, 5 vielleicht analog zu 3 wieder als Mariens Beistand bei der Findung der Gerechtigkeit im Regieren, 8 ist wohl in diesem Zusammenhang als Paraphrase der schon erwähnten Tröstung der Betrübten zu interpretieren. Eine andere Deutungsmöglichkeit bezöge sich auf den Beistand Mariens bei allen Schichten und Lebensaltern: dem Jüngling (1), den Eltern (2 oder 6), den Herrschern (3), den hohen (4) und niederen Geistlichen (2 oder 6), dem Rat (7) und dem Sterbenden (8).
+
+{{Entität|W<sub>1–10</sub>|rolle=Deckenbild|titel=Ordensgründer in Marienvisionen|id=pwu5hcmq}} '''ORDENSGRÜNDER IN MARIENVISIONEN''' Die heiligen Gründer verschiedener Orden werden angesichts einer Erscheinung Mariens gezeigt.
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Hl. Hieronymus|id=p2svvlci}} '''HL. HIERONYMUS''' von Joseph Ruffini »Hieronymus, in Bethlehems Höhle, schreibt zwischen gesellschaftlichen Engeln das Lob Mariens, die sich seitwärts in jungfräulichem Putze zu ihm herabläßt« (Rittershausen, S. 107). – Die im 14. Jh. entstandenen Hieronymiten-Orden führen ihre Entstehung fälschlicherweise auf Hieronymus (Fest 30. 9.) zurück.
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Hl. Augustinus|id=pu99jsgm}} '''HL. AUGUSTINUS''' von Johann Degler »Augustin in Bischofsgewanden, hinschmelzend in himmlischer Liebe, scheint eben auf den Ausdruck zu denken, welcher die Ehre Mariens vor der Schlauheit der Arianer rettet; ihm erscheint die Mutter Jesu von Engeln gehalten, hinter ihr ein erhabener himmlischer Jüngling mit gefalteten Händen, und belohnt ihn mit lieblichen Blicken« (Rittershausen, S. 107). – Augustinus begründete den Augustinerorden. (Fest 28. 8.)
+
+{{Entität|W<sub>3</sub>|rolle=Deckenbild|titel=Hl. Benedikt|id=xa1lu4iy}} '''HL. BENEDIKT''' von Nikolaus Gottfried Stuber »Der Ordensstifter Benedikt vor dem Altar kniend, über welchem die Mutter Gottes mit Jesus erhaben thront, er widmet sich ihrem Dienst« (Rittershausen, S. 107). – Benedikt gründete den Benediktinerorden (Fest 21. 3.)
+
+{{Entität|W<sub>4</sub>|rolle=Deckenbild|titel=Hl. Bernhard|id=w7ydx764}} '''HL. BERNHARD''' von Iacopo Amigoni »Bernhard empfängt aus dem Busen Mariens himmlische Nahrung. Die Liebevolle tritt im Rosengewande, hinter ihr fliegend der himmelblaue Mantel von Engeln geschürzt, auf einer hellen Wolke, gegen den Mann, der vor ihr in Entzückung schmachtet. Von oben streuen Engel Blumen herab; auf den Stufen sitzend Knaben mit den Zeichen bitteren Leidens« (Rittershausen, S. 108). – Bernhard ist Stifter des Zisterzienserordens (Fest 20. 8.)
+
+{{Entität|W<sub>5</sub>|rolle=Deckenbild|titel=Hl. Norbert|id=nlczyqw1}} '''HL. NORBERT''' von Johann Baptist Zimmermann »Norbert erhält von Maria das lilienweiße Ordensgewand« (Rittershausen, S. 108). – Norbert ist Ordensgründer der Prämonstratenser. (Fest 6. 6.)
+
+[[File:Band03-1_chunk005_p020_img001.jpg|thumb|Ehemaliger Saal der Großen Lateinischen Kongregation, zwei aquarellierte Zeichnungen um 1752. Oben: Ansicht nach N, gegen den Altar, erkennbar die Deckenbilder A, 3–5, und die Wandbilder W<sub>1–3</sub> und W<sub>a–d</sub>]]
+
+[[File:Band03-1_chunk005_p020_img002.jpg|thumb|Unten: Ansicht nach S, zur Orgelempore, erkennbar die Deckenbilder A, 7, 8, 1 und die Wandbilder W<sub>3–5</sub> (links), W<sub>6–10</sub> (frontal), in den Oculi W<sub>d–g</sub>]]
+
+{{Entität|W<sub>6</sub>|rolle=Deckenbild|titel=Hl. Filippo Neri|id=fxehcrnj}} '''HL. FILIPPO NERI''' von {{Entität|Johann Adam Müller|rolle=Maler|id=djht335e}} »Philippus Nerius mit brünstiger Andacht vor einem Marienbild betend: sein Schutzengel hinter ihm« (Rittershausen, S. 108). – Filippo Neri begründete den Oratorianerorden.
+
+{{Entität|W<sub>7</sub>|rolle=Deckenbild|titel=Hl. Franziskus von Assisi|id=vz89hcig}} '''HL. FRANZISKUS VON ASSISI''' von Johann Georg Winter »Franciscus von Assisi erhält von der göttlichen Mutter das Kind Jesus in seinen Arm; aus der Glorie schwebt der himmlische Vater herab« (Rittershausen, S. 108/109). – Franziskus ist Gründer des Franziskanerordens.
+
+{{Entität|W<sub>8</sub>|rolle=Deckenbild|titel=Hl. Bruno|id=yz9bdpad}} '''HL. BRUNO''' von Cosmas Damian Asam »Bruno erhält von dem Apostel Petrus den Chorpsalm der heiligen Jungfrau; sie aber selbst mit Jesus im Arm tritt unter einem Thronhimmel, von Engeln getragen, prächtig einher« (Rittershausen, S. 109). – Bruno ist Ordensstifter der Kartäuser.
+
+{{Entität|W<sub>9</sub>|rolle=Deckenbild|titel=Hl. Dominikus|id=tocr19q3}} '''HL. DOMINIKUS''' von Balthasar Augustin Albrecht »Dem Dominicus reicht Maria den Rosenkranz; darneben ein Engel mit einer Krone von Rosen« (Rittershausen, S. 109). – Dominikus gründete den Dominikanerorden. (Fest 4. 8.)
+
+{{Entität|W<sub>10</sub>|rolle=Deckenbild|titel=Hl. Ignatius|id=aj7zwj1d}} '''HL. IGNATIUS''' von Johann Eustachius Kendlbacher »Ignatius schreibt in der Einöde seine Betrachtungen; über ihm Maria von vielen Engeln umgeben« (Rittershausen, S. 109). – Ignatius begründete den Orden der Jesuiten. (Fest 31. 7.)
+
+== Empore ==
+
+{{Entität|EB|rolle=Deckenbild|titel=-|id=v613a1po}} An der N-Seite über den Rechteckbildern (W<sub>6–10</sub>) eine Empore, die Bilder auf der Brüstung zeigten nach Rittershausen (S. 110) »verschieden Erscheinungen Mariens ihren frommen Pflegekindern«; er hebt die »ganz sonderbare Beleuchtung« (S. 110) hervor und ordnet sie dem »Stil aus Christoph Schwarzens Zeiten« (S. 110) zu.
+
+{{Entität|EU|rolle=Deckenbild|titel=Jesus am Kreuz von zween Engeln zum Himmel getragen|id=uuwpswrs}} An der Unterseite der Empore befand sich ein weiteres Bild von Johann Andreas Wolff »Jesus am Kreuz von zween Engeln zum Himmel getragen« (Rittershausen, S. 110). Das Bild wird bei Oefele (14, {{Abk|fol.}} 126 v) als »ein verkürztes Crucifixbild, so durch die Engel getragen wird« beschrieben.
+
+{{Entität|W<sub>a–f</sub>|rolle=Deckenbild|titel=Heilige in Marienvisionen|id=rwrargp3}} '''HEILIGE IN MARIENVISIONEN''' Darstellungen auf der W-Seite in Felderungen von Blindfenstern, die den Ochsenaugenfenstern der gegenüberliegenden O-Seite entsprachen (die den Ochsenaugenfenstern der S-Seite entsprechenden Felder auf der N-Seite waren blind). Die dargestellten Heiligen hatten als ikonographisches Merkmal eine Erscheinung Mariens bzw. Christi (W<sub>f</sub>) gemeinsam. Es sind unbekannte neben bekannteren Heiligen, die außer Franz Stanislaus Kostka (Wf) zu den Jesuiten in keiner Beziehung stehen. Nach den hervorstechenden Eigenschaften ihrer Vita können sie zusätzlich christliche Tugenden repräsentiert haben.
+
+{{Entität|W<sub>a</sub>|rolle=Deckenbild|titel=Hl. Franz von Sales|bild=Band03-1_chunk005_p020_img001.jpg|id=gqwrgk6o}} (über W<sub>1</sub>) '''HL. FRANZ VON SALES''' von Joseph Ignaz Schilling »Franz von Sales, in der Ferne die Heimsuchung« (Rittershausen, S. 109). – Franz von Sales (*21. 8. 1567 †28. 12. 1622, Fest 29. 1.) war Dr. jur., wurde 1593 Priester und erreichte als Missionar gegen den Calvinismus am Genfer See nach jahrelanger Erfolglosigkeit und gegen erbitterten Widerstand schließlich die Rekatholisierung. Sein berühmtestes Werk, das in zahlreiche Sprachen übersetzt wurde, trägt den Titel »Traieté de l'amour de Dieu« (Lyon, 1616). Die Liebe zu Gott, die »Amor Dei«, ergänzt traditionell die drei theologischen Tugenden. Die Heimsuchungsszene im Hintergrund verweist auf den von ihm und der hl. Chantal gegründeten Orden der Heimsuchung Mariens (Salesianerinnen).
+
+{{Entität|W<sub>b</sub>|rolle=Deckenbild|titel=Hl. König Stephan von Ungarn|bild=Band03-1_chunk005_p020_img001.jpg|id=wuz77ja7}} (über dem ersten Eingang) '''HL. KÖNIG STEPHAN VON UNGARN''' von Balthasar Augustin Albrecht »König Stephan; von weitem ein Lager, darüber schwebend Maria« (Rittershausen, S. 109). – König Stephan von Ungarn (*969 †15. 8. 1038, Fest 22. 8.) galt als Muster des gerechten und guten apostolischen Herrschers. Er gab seinem Reich eine neue christliche Verfassung und bekämpfte mit Erfolg die heidnische Reaktion. Sein Symbol ist die Marienfahne, unter deren Zeichen er siegte, worauf wohl die Hintergrundsszene verweist. König Stephan kann sowohl Iustitia als auch Fortitudo vertreten.
+
+{{Entität|W<sub>c</sub>|rolle=Deckenbild|titel=Hl. Eleazar (= Elzear)|bild=Band03-1_chunk005_p020_img001.jpg|id=wi6i1jy5}} (über W<sub>2</sub>) '''HL. ELEAZAR (= ELZEAR)''' von Johann Adam Müller »Maria auf Salomons Ruhebett von Engeln getragen; um sie Scharen bewaffneter Engel« (Rittershausen, S. 109). – Über ein Auftreten des Eleazar wird bei Rittershausen nichts gesagt; da Elzear von Sabran, Baron von Ansonis, Graf von Ariano (*1285 †27. 9. 1323, Fest 27. 9.), mit seiner Frau, der hl. Delphina, jungfräulich lebte, steht er vermutlich für die Castitas, die in der Darstellung der von Engeln beschützten schlafenden Maria ebenfalls symbolisiert wird.
+
+{{Entität|W<sub>d</sub>|rolle=Deckenbild|titel=Hl. Johannes von Nepomuk|bild=Band03-1_chunk005_p020_img001.jpg|id=ko22d2v7}} (über W<sub>3</sub>) '''HL. JOHANNES VON NEPOMUK''' von Johann Adam Müller »Johann Nepomuk; ihm zur Seite schwebt die unbefleckte Jungfrau« (Rittershausen, S. 110). – Johannes von Nepomuk (*zwischen 1340–50 †20. 3. 1393) erlitt den Märtyrertod in Prag, weil er der Legende zufolge das Beichtgeheimnis der Königin selbst unter Folter nicht preisgeben wollte. In diesem Sinn repräsentierte er die Constantia.
+
+{{Entität|W<sub>e</sub>|rolle=Deckenbild|titel=Hl. Ivo (Hélory)|id=r15photw}} (über W<sub>4</sub>) '''HL. IVO''' (Hélory) von Nikolaus Gottfried Stuber »Ivo theilt Rechtsschriften unter die Armen aus; die Opferung Mariens im Tempel« (Rittershausen, S. 110). – Der hl. Ivo. (*17. 10. 1253 †19. 5. 1303) verteidigte Arme vor weltlichen und geistlichen Gerichten und stand den Hilflosen bei. Er könnte für Caritas oder Iustitia stehen.
+
+{{Entität|W<sub>f</sub>|rolle=Deckenbild|titel=Hl. Stanislaus Kostka|id=c3z9xjiz}} (über dem zweiten Eingang) '''HL. STANISLAUS KOSTKA''' von Johann Baptist Zimmermann »Stanislaus auf dem Krankenbette wird von Maria besucht; die Opferung Jesu im Tempel« (Rittershausen, S. 110). – Stanislaus Kostka (*28. 10. 1550 †15. 8. 1568, Fest 10. 8.) wurde 1567 Mitglied der Societas Jesu und zeichnete sich durch besonders innige und mystische Liebe und Andacht zur Gottesmutter aus, die ihm erschien. Hier steht er vielleicht für Fides. Analog zu W<sub>10</sub> beendet auch hier die Darstellung eines Jesuiten die Reihe.
+
+Über dem Muttergottesaltar an der S-Seite soll sich ein Bild (=Rundel) von Johann Andreas Wolff befunden haben, das die Verkündigung Mariens zeigte. Es wird im Verzeichnis 1760 und bei Westenrieder (1783, S. 171) genannt, sein Anbringungsort kann nicht mehr rekonstruiert werden (im Prospekt, s. o., nicht zu sehen).
+
+Das gesamte Programm umkreiste wahrscheinlich die barmherzige und tugendreiche Unbefleckte Maria, die in dem Mittelbild der Decke gezeigt wurde. Gleichzeitig ist aus den Wandbildern (W<sub>1–10</sub> und W<sub>a–f</sub>) ein historischer Anspruch herauszulesen, mit dem sich die Jesuiten in die Reihe großer Vorgänger bzw. Orden eingliedern.

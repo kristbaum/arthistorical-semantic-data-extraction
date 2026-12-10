@@ -80,8 +80,11 @@ mixed-case inscriptions in running text and German mottos without an entry
 head. Read the passages around »Inschrift«, »Spruchband«, »Lemma«,
 »bezeichnet«, »signiert«, »Chronogramm« in the article once. A candidate
 whose span is wrong (too short, or including the book's words) is skipped and
-the right span given with `--text`. To undo a wrap, remove the template with
-an ordinary edit.
+the right span given with `--text`. `--text` matches whole words only and
+wraps the first free occurrence; add `|all` for every occurrence (a repeated
+»Gestiftet / von Maria Mair / 1912«) or `|#2` for the second one. A shorter
+string inside a longer one wrapped in the same run is skipped, never nested.
+To undo a wrap, remove the template with an ordinary edit.
 
 ## Parameters: `sprache`, `typ`, `jahr`
 

@@ -1,0 +1,152 @@
+{{Artikel
+|Band=31
+|Chunk=5
+|Chunkseite=24
+|Originalseitenvon=244
+|Originalseitenbis=247
+|Lemma=München, ehem. Jesuitenkolleg von St. Michael, Saal II
+|Meta=
+|Typ=Sakral
+|Ort=München
+|davor=München, ehem. Jesuitenkolleg von St. Michael, Saal
+|danach=München, Stadtpfarrkirche St. Peter
+|AutorIn1=Baur, Eva-Gesine
+}}
+
+'''Zum Bauwerk:''' Längsrechteckiger {{Entität|Raum|rolle=Bauwerk|id=ut9j1le6}}, östlich an Saal I grenzend, sechs Fensterachsen nach N, die übrigen drei Seiten fensterlos. Die Blickrichtung von Texten und Bildfeldern nach O entspricht dem Haupteingang von der W-Seite, also von Saal I her. Eine zweite Tür ging nach O auf den Gang, der an die Kirche grenzte. Stuckierte Flachdecke, Rechteckfenster, vermutlich ähnlich Saal I. Die Stuckdekoration ist stilistisch etwas fortschrittlicher als die von Saal I und um 1700 zu datieren.
+
+'''Autor und Entstehungszeit:''' Erste Ausstattung um 1700, Autor unbekannt
+
+Die im Vergleich zu Saal I entwickeltere Stuckdekoration läßt darauf schließen, daß Saal II im Anschluß an Saal I ausgestattet wurde; nach Wening (S. 31, siehe S. 241) waren beide Räume 1701 vollendet. Für die Ausstattung um 1700 kommen die in die Decke eingesetzten Medaillons im Randbereich in Frage. Die erhaltenen Photographien lassen keinen Hinweis auf einen möglichen Autor zu, den literarischen Quellen nach waren in der fraglichen Zeit zahlreiche Münchner Maler für das Jesuitenkolleg tätig (vgl. S. 237). Ob die erste Ausstattung auch die Mittelbilder umfaßte, muß fraglich bleiben.
+
+Zweite Ausstattung um 1730/40, Zuschreibung an Joseph Ignaz Schilling
+
+Wie für Saal I (vgl. S. 241) ist auch für die Hauptbilder in Saal II aus stilistischen Gründen als Autor {{Entität|Joseph Ignaz Schilling|rolle=Maler|id=ugubrupy}} (*1702 Villingen †1773 München) anzunehmen, vor allem in dem – auf der Photographie gut erkennbaren – Bildfeld C sind die Übereinstimmungen mit gesicherten Deckenbildern Schillings (Taufkirchen, St. Johann, S. 169) eindeutig.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flachdecke
+
+'''Rahmen:''' A–C Die drei mittleren Bildfelder hatten eine innere, kreisrunde Stuckprofilrahmung und eine äußere in Form eines regelmäßigen Achtecks mit alternierend geraden und konvex geschwungenen Seiten, entsprechend den Bildfeldern in Saal I; der äußere Rahmen war aus profilierten Stuckleisten und Blattschnüren gebildet. Die Muschelbekrönungen der beiden Inschriftkartuschen übergriffen in der O-W-Achse den inneren Rahmen des Mittelbildes. a–d Ovalrahmen aus stuckierten Fruchtgirlanden, von einer Muschel bekrönt. 1-4 Ovale Stuckrahmungen aus Blattwerk, Eukalyptusfrüchten, Zedernzäpfchen u. a., von einer Inschriftkartusche bekrönt. I-II Stuckprofilleisten, von Blattwerk überspielt
+
+'''Technik:''' A–C Fresko?, 1-4, a–d, I-II Öl auf Leinwand oder Holz; vermutlich alle Bilder polychrom
+
+'''Verbleib:''' Die Deckenbilder sind nicht erhalten, sie wurden zusammen mit dem Klostergebäude im Zweiten Weltkrieg zerstört. Den Zustand vor der Zerstörung zeigen photographische Aufnahmen (Foto Marburg Nr. 120136 j, p, r, t, v und z).
+
+== Rekonstruierende Beschreibung und Ikonographie ==
+
+Die Decke läßt sich anhand der photographischen Aufnahmen weitgehend rekonstruieren, die Inschriften sind nur teilweise zu erkennen. Die Stuckdekoration gliederte wie bei Saal I die Decke in einen mittleren Bereich mit drei gleichgroßen hintereinanderliegenden runden Bildfeldern (A–C) und in einen Randbereich mit insgesamt zehn Ovalbildern (1-4, a–d, I-II). a und d bzw. b und c sind durch ein quer zur Raumrichtung verlaufendes, stuckiertes Band verbunden, das seitlich von Profilleisten eingefaßt ist und in dessen Mitte sich jeweils eine Textkartusche befindet; die Blickrichtung der Texte ist analog der Blickrichtung der Bilder A–C gegen O.
+
+{{Entität|A|rolle=Deckenbild|titel=Die Wissenschaften als Medium der jesuitischen Mission|bild=Band03-1_chunk005_p023_img003.jpg|id=dffarrf5}} '''DIE WISSENSCHAFTEN ALS MEDIUM DER JESUITISCHEN MISSION''' Die Darstellung ist auf der Photographie kaum zu erkennen. Der Bildschauplatz ist aus architektonischen Versatzstücken gebildet: einem am rechten Bildrand hochgezogenen Stufenaufbau und einem Triumphbogen am linken Bildrand. Über dem westlichen Rahmen ein Sockel, auf dem ein Globus (?) steht, rechts davon ein Fernrohr, Bücher und Schriftstücke. Am W-Rand ist ein Textblatt zu erkennen (unleserlich). Die Darstellung zeigte offensichtlich nur Requisiten der Wissenschaft und Forschung, keine figürlichen Darstellungen.
+
+{{Entität|B|rolle=Deckenbild|titel=Die Kirchenväter als Medium der Exegese|bild=Band03-1_chunk005_p023_img003.jpg|id=knwet130}} '''DIE KIRCHENVÄTER ALS MEDIUM DER EXEGESE''' Schauplatz war ein in starker Untersicht komponierter architektonischer Stufenaufbau, durch verschiedene Sockel und Treppen ausgebildet, links oben von einer offenen Säulenhalle mit breitem Gebälk und Karyatiden begrenzt; seitlich war diese Architektur weit hochgezogen. Im Himmel ist auf dem Photo die Geisttaube in einer Gloriole zu erkennen, umgeben von Wolken, in denen rechts männliche Köpfe, vermutlich Heilige, sichtbar sind, links Puttoköpfchen. Am linken Bildrand thront auf einem Podest Gregor, den Blick zur Geisttaube emporgewandt, die Linke im Redegestus halb erhoben, mit der Rechten in ein Buch schreibend. In der Mitte Augustinus mit dunklem Haupt- und Barthaar in weißem Bischofsornat; er blickt aus dem Bild heraus und hält in seiner Linken sein Attribut, das brennende Herz, dahinter die Mitra, mit der Rechten schreibt er in ein Buch. Auf ihn folgt die weißhaarige und -bärtige Gestalt des Hieronymus im Eremitengewand, den Löwen zur Seite. Er kniet hinter einem repoussoirartig versetzten Sockel und schreibt in ein Buch; auch er blickt nach oben. Rechts neben ihm Ambrosius auf einer Treppe sitzend. Er schreibt in ein Buch, das er in der erhobenen Linken hält; hinter ihm die Mitra. Über die architektonischen Requisiten sind an verschiedenen Stellen Bücher verteilt. Die vier Lichtbahnen, die von der Geisttaube ausgehen, treffen auf die Bücher der Kirchenväter (vgl. die Evangelisten in Saal I, Fresko B). Inschriftkartusche zwischen A und B {{Inschrift|EGO DOCEBO VOS|sprache=la|typ=Bibelzitat}} (Ich werde euch lehren), eine auf die Bestimmung des Raumes als Bibliothek orientierte Paraphrase von {{Abk|Ex}} 4, 12 (doceboque te quid loquaris).
+
+{{Entität|C|rolle=Deckenbild|titel=Hl. Ignatius als Missionsgründer|bild=Band03-1_chunk005_p023_img003.jpg|id=evqtyx3r}} '''HL. IGNATIUS ALS MISSIONSGRÜNDER''' Auf der Photographie ist in starker Verkürzung ein Teil eines zweigeschossigen überkuppelten Raumes zu erkennen; im zweiten Geschoß Nischen, dazwischen Säulenvorlagen, als Abschluß ein breites verkröpftes Gesims. In der Laternenöffnung der Name Jesu {{Inschrift|IHS|typ=Monogramm}}. Seitlich davon, auf dem Gesims aufstehend, zwei Inschriftkartuschen {{Inschrift|IN DOCTRINIS GLORIFICATE DOMINUM|sprache=la|typ=Bibelzitat}} ({{Abk|Is}} 24, 15, Preiset den Herrn in den Grundsätzen) und {{Inschrift|DOCENTES IN NOMINE IESU Act. 4|sprache=la|typ=Bibelzitat}} ({{Abk|Act}} 4, 18, Docerent in nomine Jesu, hier: Lehrend im Namen Jesu). Hinter der Bogenöffnung wird eine Bibliothek sichtbar, an der Schilder mit den Titeln der einzelnen Classes des Jesuitengymnasiums angebracht sind – {{Inschrift|POLEMICA – THEOLOGIA MORALIS – DIALECTICA – GRAMMATICA – POESIS – RHETORICA|sprache=la|typ=Beischrift}} usw. In der Mitte der Bücherwand ein Portal mit Dreiecksgiebel. Auf den Treppen sind eine männliche und vier weibliche Figuren gruppiert, die männliche Gestalt links ist als der hl. Ignatius von Loyola, Gründer des Jesuitenordens, zu deuten. Er hat den Blick zum IHS, dem Zeichen der Gesellschaft Jesu, erhoben, die vom IHS ausgehenden Strahlen treffen auf das Buch in seinen Händen, von wo sie in Richtung der Vier Erdteile reflektiert werden. Die Erdteile werden von weiblichen Gestalten repräsentiert, alle vier blicken oder deuten auf das IHS: Africa mit Elefant, America mit Köcher, Europa mit Stier, Asia mit perlengeschmücktem Haar und Löwe.
+
+[[File:Band03-1_chunk005_p023_img003.jpg|thumb|Saal II: Ansicht der Decke mit C Hl. Ignatius als Missionsgründer B Die Kirchenväter als Medium der Exegese und A Die Wissenschaften als Medium der Jesuitischen Mission (vor der Zerstörung)]]
+
+Inschriftkartusche zwischen B und C {{Inschrift|DOCETE OMNES GENTES|sprache=la|typ=Bibelzitat}} ({{Abk|Mt}} 28, 19, Lehret alle Völker)
+
+I-II Ovalmedaillons an den Schmalseiten, einander zugeordnet
+
+{{Entität|I|rolle=Deckenbild|titel=Vanitas-Allegorie|id=wctp73jz}} '''VANITAS-ALLEGORIE''' Totengerippe, in der Linken die Sense, mit der Rechten das Wort {{Inschrift|FINIS|sprache=la|typ=Beischrift}} zu seinen Füßen schreibend, rechts davon der Deckel eines Buchs mit den Inschriften: links {{Inschrift|MORS ULTIMA|sprache=la|typ=Beischrift}}, rechts {{Inschrift|LINEA RERUM|sprache=la|typ=Beischrift}} (der Tod, die letzte Linie der Dinge)
+
+II nicht rekonstruierbar
+
+1-4 '''JESUITISCHE KARDINÄLE''' Ovalmedaillons mit Porträts in Halbfigur, die Namen und Titel sind jeweils in der bekrönenden Kartusche angegeben
+
+{{Entität|1|rolle=Deckenbild|titel=Johannes de Lugo|id=kril3jw0}} '''JOHANNES DE LUGO''' Obwohl weder Bildfeld noch Kartuscheninschrift bekannt sind, ist an dieser Stelle sinngemäß Johannes de Lugo zu rekonstruieren. In Analogie zu den Bildern 2–4, die jesuitische Gelehrte zeigen, welche zu Kardinälen ernannt werden, kommt unter den drei im fraglichen Zeitraum bekannten Jesuiten-Kardinälen, Peter Pazmany, Primas von Polen, Johannes Casimir, König von Ungarn und Johannes de Lugo nur letztgenannter in Frage: er war, im Gegensatz zu den anderen beiden, bekannt als Gelehrter von überragender Bedeutung. – Johannes de Lugo (1583–1660), Kardinal seit 1643, war Moraltheologe, Dogmatiker, Rechtsgelehrter und Lehrer am römischen Jesuitenkolleg. Papst Benedikt XIV. nannte ihn die »Leuchte der Kirche«.
+
+{{Entität|2|rolle=Deckenbild|titel=Robert Bellarmin|id=q6pt9dkk}} '''ROBERT BELLARMIN''' Die Darstellung des Gelehrten ist auf der Photographie nicht zu erkennen, die Inschrift ist bekannt {{Inschrift|ROBERTUS / BELLARMINUS / S. R. E. CARDIN|sprache=la|typ=Beischrift}}. (= Sanctae Romanae Ecclesiae Cardinalis). – Robert Bellarmin (1542–1621), Kardinal seit 1599, war Autor bedeutender mystischer, aszetischer und exegetischer Schriften und vor allem durch mehrere Katechismen bekannt, die weltweite Verbreitung fanden.
+
+{{Entität|3|rolle=Deckenbild|titel=Petrus Sforza Pallavicini|id=mo0m96n7}} '''PETRUS SFORZA PALLAVICINI''' Porträt eines älteren bärtigen Mannes in Ordenskleidung, nach rechts gewendet, Inschrift {{Inschrift|SFORTIA / PALLAVICINUS / S. R. E. CARDIN|sprache=la|typ=Beischrift}}. – Pallavicini (1607–67), Kardinal seit 1657, war ein bedeutender Theologe, Literat und Historiker.
+
+{{Entität|4|rolle=Deckenbild|titel=Francisco de Toledo|id=jb9h7rtn}} '''FRANCISCO DE TOLEDO''' Porträt eines dunkelhaarigen und -bärtigen Mannes im Ordenshabit, nach links gewendet, vor sich Bücher. Inschrift {{Inschrift|FRANCISCUS / TOLETUS / S. R. E. CARDIN|sprache=la|typ=Beischrift}}. – Francisco de Toledo (1532–1596), Kardinal ab 1593, hatte seit 1569 das Amt des Päpstlichen Predigers bekleidet. Am Jesuitenkolleg in Rom unterrichtete er Theologie und Philosophie, er war Verfasser zahlreicher exegetischer Schriften.
+
+a-d '''JESUITISCHE GELEHRTE (?)''' Ovalmedaillons mit halbfigurigen Porträts, nach dem einen erkennbaren Medaillon (c) war ihr Name mit jeweils einem individuellen Zusatz auf einem Schriftband im unteren Bildbereich angegeben
+
+a nicht rekonstruierbar
+
+b nicht rekonstruierbar
+
+{{Entität|c|rolle=Deckenbild|titel=Cornelius a Lapide|id=zrrsl6hf}} '''CORNELIUS A LAPIDE''' Halbfigur eines Mannes, auf dem Schriftband {{Inschrift|P. CORNELIUS A LA / PIDE SOC. IESU|sprache=la|typ=Beischrift}} – Cornelius a Lapide (1566–1637), in Lüttich als Cornelius van den Steen geboren, wirkte in Rom und Lüttich als Lehrer und verfaßte Kommentare zu fast allen Büchern der Hl. Schrift. Er war so anerkannt, daß man ihn nach seinem Tod selig sprechen wollte.
+
+d nicht rekonstruierbar
+
+Zwischen a und b bzw. c und d waren zwei stuckierte Putten mit den Insignien geistlicher und weltlicher Macht (Bischofsmitra und -stab, Kreuz, Tiara und Kaiserkrone, zwei Bücher), die einen farbig gefaßten Globus hielten. Über ihnen ein stuckiertes Pergament, mit einer Schleife an der äußeren Rahmenleiste von B »befestigt«, Inschrift (zwischen c und d) {{Inschrift|LITTERA OCCIDIT|sprache=la|typ=Bibelzitat}} ({{Abk|2 Cor}} 3, 6, littera enim occidit – [denn] der Buchstabe tötet). Die entsprechende Inschrift gegenüber ist auf der Abbildung nicht zu sehen, kann aber rekonstruiert werden aus der Fortsetzung der ersten als »Spiritus Vivicat« ({{Abk|2 Cor}} 3, 6, der Geist macht lebendig).
+
+Ergänzungen zur Ikonographie: Die Ausstattung der ehem. Jesuitenbibliothek ist der des ehem. Studentensaales ikonographisch so verwandt, daß ihnen ein einheitlicher ikonologischer Entwurf zugrundeliegen muß. Diese Annahme wird bestätigt durch die einheitliche Raumkonzeption und Ausstattung.
+
+Wie im Studentensaal sind die zentralen Themen Lehre und Gelehrtentum. Die Kardinäle (1-4), die alle in Rom als Lehrer wirkten, stehen für die Wissenschaft im Dienste der Erziehung und der Kirche. In dieser Bedeutung sind auch die vier Gelehrten (a–d) zu verstehen, die als Schriftsteller und als Unterrichtende für den Jesuitenorden tätig waren. Das Memento Mori (I, eine analoge Darstellung ist für II vorstellbar) gemahnt an die Vergänglichkeit des Irdischen, das vom Geist überdauert wird: in diesem übergeordneten Sinnzusammenhang steht der Text {{Inschrift|LITTERA OCCIDIT|sprache=la|typ=Bibelzitat}} – SPIRITUS VIVICAT. Ähnlich wie in Saal I wird die Gelehrtheit in ihren schriftlichen Erzeugnissen thematisiert. Die Bibliothek in C, die Kirchenväter in B, wahrscheinlich auch die Wissenschafts-Requisiten in A stehen ebenso wie die Gelehrtenporträts für diesen Komplex. Zugleich aber wird dieser Anspruch eingeschränkt ({{Inschrift|LITTERA OCCIDIT|sprache=la|typ=Bibelzitat}}) bzw. untergeordnet durch die Zurückführung allen Wissens auf eine göttliche Quelle – an zentraler Stelle durch den Hl. Geist – Spiritus – repräsentiert. Von ihm bzw. von dem IHS-Monogramm, das auch das Zeichen der Gesellschaft Jesu ist, gehen die Strahlen auf die Bücher der Kirchenväter bzw. des Ordensgründers Ignatius (C) aus.
+
+Der Bestimmung des Rahmens entsprechend ist in der Jesuitenbibliothek das Thema des Lehrens stärker als im Studentensaal angesprochen {{Inschrift|DOCETE OMNES GENTES|sprache=la|typ=Bibelzitat}} – {{Inschrift|EGO DOCEBO VOS|sprache=la|typ=Bibelzitat}} – {{Inschrift|DOCENTES IN NOMINE IESU|sprache=la|typ=Bibelzitat}} – {{Inschrift|IN DOCTRINIS GLORIFICATE DOMINUM|sprache=la|typ=Bibelzitat}}. Auf diesem Gebiet nahmen die Jesuiten mit der Gründung von Schulen und Universitäten eine bedeutende Stellung ein. Nicht weniger bedeutend war für den Jesuitenorden der Missionsauftrag, die Verbreitung der christlichen Lehre, die in den obengenannten Texten alludiert und in den Vier Erdteilen bildlich dargestellt ist.
+
+Die Stellung des Ordensgründers Ignatius von Loyola (C) verdeutlicht seine Mittlerposition: Er empfängt, wie die Kirchenväter, die göttliche Erleuchtung, die über ihn weitergegeben und in alle Erdteile verbreitet wird.
+
+== Ehem. Oratorium über der Sakristei ==
+
+Rechteckiger, flachgedeckter Raum, im 1. Geschoß des Sakristeianbaues an der W-Seite der Kirche in Höhe des Chors gelegen; an der O- und W-Seite waren je zwei Rundbogenfenster, die östlichen auf die Michaelskirche gehend, an der S- und N-Seite je eine Tür. Erbaut um 1585. Totalzerstörung 1944; heute befindet sich an dieser Stelle ein moderner Raum. Das Oratorium ist nur noch durch eine Innenansicht im Bildband der KDB bekannt. Zur Ausstattung steht dazu in den KDB: »Neben der Thüren Ölgemälde auf Leinwand in einfachen Stuckrahmen, Darstellungen aus der Passion, sehr gedunkelte Bilder aus der Erbauungszeit.« Diese sind erkennbar als Kreuztragung (links der Tür) und als Ecce Homo Darstellung (rechts der Tür).
+
+Oberhalb der Türen bzw. Fenster verlief »ein Fries mit Ornamenten und kleinen symbolischen Bildern, im 18. Jahrhundert ganz übermalt«.
+
+Die Holzkassettendecke zeigte »Darstellungen aus dem alten Testament aus dem 18. Jahrhundert«. Die Gemälde waren in Öl auf Leinwand ausgeführt, der überlieferten Innenansicht nach sind sie in das frühe 18. Jh., um 1700/10, zu datieren. Von den Darstellungen hat sich keine erhalten, die Bildinhalte sind nach der Abbildung nicht zu identifizieren.
+
+{{Abk|KDB I OB}} (2), S. 1042; Bildband I, 2, Tafel 161.
+
+== Quellen und Literatur ==
+
+* BHStA I, Jesuitica 117, Litterae Annuae 1697–1702.
+
+* StAM, Planslg., Pläne Nr. 12053, 12054, 12059, 12063, Grundrisse aller Stockwerke mit Angaben über die Nutzung der einzelnen Räume, 1877.
+
+* BHStA I, FS 78? FS 675, 1, fol. 180.
+
+* –, HR I, 286, Nr. 345.
+
+* Continuatio Ephemeridum Gymnasij Monacensis ab Anno Dni M. DC. LXXXXIV, BSB, Cod. lat. 1552.
+
+* Halm, Bd 7.
+
+* Hoermann, Johannes, Delineationes Variae / Epitaphiorum / aliarumque structurarum, quas manu sua altabre / descripsit clarissimus Frater Noster Johannes Hoermann, Bd 1, BSB, cod. germ. 2643.
+
+* Oefeleana, 5, V, fol. 39 und fol. 253.
+
+* –, 5, VI, fol. 159.
+
+* –, 78, 4, fol. 22.
+
+* –, 14, fol. 126 v.
+
+* Beschreibung 1750.
+
+* Verzeichnis 1760.
+
+* Wening 1701, S. 31.
+
+* Westenrieder 1782, S. 170–72.
+
+* Rittershausen 1787, S. 105–11.
+
+* Burgholzer, Joseph, Stadtgeschichte von München als Wegweiser für Fremde und Reisende, Mit Beylagen und Zusätzen, 2 Bde., München 1796, Bd 1, S. 202/203, 231–53, Bd 2, S. 263f.
+
+* Lipowsky, Künstlerlexikon 1810.
+
+* Mayer-Westermayer, Bd 2, S. 214–34, S. 220–30.
+
+* Forster, S. 220ff.
+
+* Hauttmann-Kunstleben passim.
+
+* Braun, Joseph, Planzeichnungen zur St. Michaelskirche und dem ehemaligen Jesuitenkolleg, München 1931.
+
+* Waagen, Ludwig, Johann Andreas Wolff 1652–1716, Diss. München, Günzburg 1932.
+
+* Steinbart, Kurt, Johann Georg Greiff 1683–1753. Leben und Werk eines bürgerlichen Münchner Barockbildhauers, Forschungen zur Deutschen Kunstgeschichte Bd 14, Berlin 1935.
+
+* Koch, Ludwig S. J., Jesuiten-Lexikon. Die Gesellschaft Jesu einst und jetzt, 2 Bde, Paderborn 1934, Photomech. Nachdruck m. Berichtigungen u. Ergänzungen, Löwen-Haverlee 1962.
+
+* Lippert, Karl Ludwig, Giovanni Antonio Viscardi 1645–1714. Studien zur Entwicklung des barocken Kirchenbaus in Bayern, München 1969, S. 106–111.
+
+* Volk, Peter, Der ehemalige Hofbibliotheksaal von 1783/84 in München. Ein Beitrag zur Geschichte der Bayerischen Akademie der Wissenschaften, phil.-hist. Klasse, Sitzungsberichte Jg. 1974, Heft 9, München 1974.
+
+* Wagner, Karl S. J. und Albert Keller S. J. (Hg.), St. Michael in München. Festschrift zum 400. Jahrestag der Grundsteinlegung und zum Abschluß des Wiederaufbaus, München/Zürich 1983.

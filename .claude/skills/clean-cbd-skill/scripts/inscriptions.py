@@ -27,9 +27,11 @@ sprache / typ / jahr are the script's guesses and are written as shown
 code (`de`), a typ or its prefix (`Bei` = Beischrift), a year (`1754`), or
 `-sprache` / `-typ` / `-jahr` to drop a guess. typ is one of TYPEN.
 
-`--text` wraps the first unwrapped occurrence of an exact string the list
-missed (repeatable), overrides after `|`. Already wrapped text is never
-wrapped twice.
+`--text` wraps the first unwrapped whole-word occurrence of an exact string
+the list missed (repeatable), overrides after `|`. Add `|all` to wrap every
+occurrence (a repeated »Gestiftet / von Maria Mair / 1912«) or `|#2` for the
+second one only. Already wrapped text, and text inside a span wrapped in the
+same run (a shorter string inside a longer one), is never wrapped twice.
 
 finalize.py calls `unwrap_all()` / `rewrap()` so that re-running it after
 the inscriptions are marked keeps them (entities.py sees the plain text).
@@ -230,9 +232,13 @@ def guess_params(body: str, start: int, end: int, kind: str = "") -> dict[str, s
     before = shown_text(body[max(ls, start - 160) : start])
     after = shown_text(body[end : le if le != -1 else len(body)][:60])
     lang = guess_language(text)
+    typ = guess_type(kind, text, before, after)
+    # a monogram or a bare run of letters (»AD«, »I.H.S.«) has no language
+    if typ == "Monogramm" or not re.search(r"[^\W\d_]{3}", text):
+        lang = "?"
     return {
         "sprache": "" if lang == "?" else lang,
-        "typ": guess_type(kind, text, before, after),
+        "typ": typ,
         "jahr": guess_year(text, after),
     }
 
@@ -474,16 +480,23 @@ def wrap_span(body: str, start: int, end: int, params: str = "") -> str:
     return body[:start] + "{{" + TPL + "|" + first + params + "}}" + body[end:]
 
 
-def find_unwrapped(body: str, text: str, frm: int = 0) -> int:
-    """First occurrence of text at or after frm that is not inside a template
-    parameter (»|titel=…«) or an existing {{Inschrift}}; -1 if none."""
+def _bounded_pattern(text: str) -> str:
+    """text as a regex that matches whole words only: »MA« not inside »MARIA«."""
+    return ((r"(?<!\w)" if re.match(r"\w", text) else "") + re.escape(text)
+            + (r"(?!\w)" if re.search(r"\w$", text) else ""))
+
+
+def find_all_unwrapped(body: str, text: str) -> list[int]:
+    """Offsets of every whole-word occurrence of text that is not inside a
+    template parameter (»|titel=…«) or an existing {{Inschrift}}."""
     masked = _mask(body)
-    i = body.find(text, frm)
-    while i != -1:
-        if MASK not in masked[i : i + len(text)]:
-            return i
-        i = body.find(text, i + 1)
-    return -1
+    return [m.start() for m in re.finditer(_bounded_pattern(text), body)
+            if MASK not in masked[m.start():m.end()]]
+
+
+def find_unwrapped(body: str, text: str, frm: int = 0) -> int:
+    """First such occurrence at or after frm; -1 if none."""
+    return next((i for i in find_all_unwrapped(body, text) if i >= frm), -1)
 
 
 # --- used by finalize.py ------------------------------------------------------
@@ -623,7 +636,8 @@ def main() -> None:
         "--text",
         action="append",
         default=[],
-        help="exact string to wrap, overrides after | : »Süß allein|de|Lemma« (repeatable)",
+        help="exact string to wrap, overrides after | : »Süß allein|de|Lemma«; "
+        "add |all for every occurrence or |#2 for the second (repeatable)",
     )
     args = ap.parse_args()
 
@@ -667,17 +681,40 @@ def main() -> None:
                 spans[(c.start, c.end)] = apply_overrides(
                     guess_params(body, c.start, c.end, c.kind), over
                 )
-        for spec in args.text:
+        # longest first, so a shorter string never takes the place of a longer
+        # one that contains it
+        for spec in sorted(args.text, key=lambda x: -len(x.split("|")[0])):
             t, *over = spec.split("|")
-            i = find_unwrapped(body, t)
-            if i == -1:
+            which = [o.strip() for o in over if o.strip() == "all" or re.fullmatch(r"#\d+", o.strip())]
+            over = [o for o in over if o.strip() not in which]
+            occ = find_all_unwrapped(body, t)
+            # #k counts every occurrence; otherwise skip those inside a span
+            # chosen earlier in this run
+            free = [i for i in occ if not any(s < i + len(t) and i < e for s, e in spans)]
+            if not which:
+                free = free[:1]
+            elif which[-1] != "all":
+                k = int(which[-1][1:])
+                free = occ[k - 1:k]
+            if not free:
                 missed.append(t)
                 continue
-            spans[(i, i + len(t))] = apply_overrides(
-                guess_params(body, i, i + len(t)), over
-            )
+            for i in free:
+                spans[(i, i + len(t))] = apply_overrides(
+                    guess_params(body, i, i + len(t)), over
+                )
     except ValueError as e:
         sys.exit(str(e))
+    # a span inside another one (a shorter --text inside a longer one, in
+    # whatever order they were given) is dropped, not nested
+    inner = [k for k in spans if any(o != k and o[0] <= k[0] and k[1] <= o[1] for o in spans)]
+    for k in inner:
+        print(f"  [SKIP] »{body[k[0]:k[1]]}« lies inside another wrapped span")
+        del spans[k]
+    keys = sorted(spans)
+    for a, b in zip(keys, keys[1:]):
+        if b[0] < a[1]:
+            sys.exit(f"overlapping spans: »{body[a[0]:a[1]]}« and »{body[b[0]:b[1]]}«")
     for (s, e), params in sorted(spans.items(), reverse=True):  # back to front
         body = wrap_span(body, s, e, param_string(params))
     new = template_block.rstrip("\n") + "\n\n" + body.strip("\n") + "\n"

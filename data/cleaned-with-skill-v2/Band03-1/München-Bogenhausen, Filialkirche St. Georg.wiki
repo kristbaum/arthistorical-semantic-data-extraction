@@ -1,0 +1,197 @@
+{{Artikel
+|Band=31
+|Chunk=2
+|Chunkseite=13
+|Originalseitenvon=73
+|Originalseitenbis=78
+|Lemma=München-Bogenhausen, Filialkirche St. Georg
+|Meta=
+|Typ=Sakral
+|Ort=München-Bogenhausen
+|davor=München (Berg am Laim), Stadtpfarrkirche St. Michael
+|danach=München-Fröttmaning, Filialkirche Hl. Kreuz
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Filialkirche St. Georg|rolle=Bauwerk|id=rz6vd83p}}, Bogenhauser Kirchplatz 1, Pfarrei Hl. Blut, Wehrlestr. 1, Erzdiözese München und Freising; z. Z. der Ausmalung Pfarrkirche, die dem Kollegiatstift St. Veit in Freising inkorporiert war, Gericht Wolfratshausen
+
+'''Patrozinium:''' St. Georg
+
+'''Zum Bauwerk:''' Erste Erwähnung 808; ältester erhaltener Bauteil der spätgotische Chor. 1759 legte {{Entität|Johann Michael Fischer|rolle=Baumeister|id=xyq38bqx}} einen Kostenvoranschlag über 4800 {{Abk|fl.}} vor, der einen {{Entität|{{Abk|LHs}}|rolle=Raum|id=fug5jwh6}}-Neubau zwischen altem Chor und Turm vorsah (Hartig). Baubeginn 1766, im Todesjahr J. M. Fischers, vermutlich nach dessen Plan; ausführender Zimmermeister {{Entität|Joseph Mahl|rolle=Baumeister|id=mk0945g0}} aus München. 1771 Turmkuppel. Plastische Ausstattung von {{Entität|Johann Baptist Straub|rolle=Person|id=wh5tmkmr}} (Hochaltar) und {{Entität|Ignaz Günther|rolle=Person|id=bdwwhrx2}} (Seitenaltäre, Kanzel). Inschriftkartusche am Chorbogen {{Inschrift|SANCTO / GEORGIO MARTYRI / EXSTRUCTA SIT HAEC ECCLESIA / UT EX PIIS ITA AC EX / GENEROSIS OBLATIONIBUS / EXORNATA|sprache=la|typ=Bauinschrift|jahr=1771}} (= 1771). Saalbau zu vier Jochen (18,00 × 9,60), durch den Emporeneinbau in zwei Quadrate geteilt. Das westliche Joch zerfällt in drei Raumteile: die {{Entität|Vorhalle|rolle=Raum|id=cmlor9o4}} (mit Fresko V), den Turmraum (Mitte) und die {{Entität|Taufkapelle|rolle=Raum|id=qqorqwzn}} (Fresko K). Eingezogener, quadratischer {{Entität|{{Abk|AR}}|rolle=Raum|id=pnmtvy34}} zu 2 Jochen, halbrund geschlossen (an den Außenmauern noch der gotische, dreiseitig geschlossene Chor). Belichtung durch hohe Rundbogenfenster im {{Abk|LHs}} und auf der N-Seite des {{Abk|AR}}, auf der S-Seite durch Oratorienfenster.
+
+'''Auftraggeber:''' {{Entität|Joseph Alois Freiherr von Edelweck|rolle=Auftraggeber|id=sq3f7hns}}, Propst von Neustift St. Veit (1737–70); amtierender Pfarrer {{Entität|Franz Georg Riedl|rolle=Auftraggeber|id=g8idljsh}} (1757–89), der die Seitenaltäre stiftete
+
+'''Autor und Entstehungszeit:''' Die Ausmalung stammt von {{Entität|Philip Helterhof|rolle=Maler|id=wiwwj24i}} 1767/68 (*um 1725 Cham †1807 München). In den Kirchenrechnungen sind Zahlungen an »Philip Hilterhofer Fresco Mahler« aufgeführt, 1767 »für Ausmalung 245 fl.« ({{Abk|fol.}} 21 v), 1768 für »Chor und hinter dem Choraltar 256 fl.« ({{Abk|fol.}} 28 v; frdl. Mitt. Norbert Lieb und Georg Brenninger, München).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A Flachtonne mit Stichkappen, B querelliptische Flachkuppel aus acht Kugelausschnitten über steilaufsteigenden Stichkappen, C Flachkuppel über Pendentifs EU<sub>1–3</sub>, V, K Flachdecken
+
+'''Rahmen:''' A–C imitiertes Stuckprofil, B<sub>1–4</sub>, C<sub>1–4</sub> imitierte Stuckkartuschen, EU<sub>1–3</sub>, EB, K, V gemalte Rahmung; die gesamte Dekoration ist gemalt
+
+'''Technik:''' Fresko mit Secco; A–C, EU<sub>1–3</sub>, EB V, K polychrom; B<sub>1–4</sub> monochrom Veroneser Grün mit marmorroten Rocaillen, C<sub>1–4</sub> Grisaillen
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Stich !! Maße !! Bemerkung
+|-
+| A || 9,00 m || || 3,00 × 5,00 || von der Orgelempore 5,10
+|-
+| B || 10,20 m || 1,60 || 9,00 × 9,60 ||
+|-
+| C || 9,00 m || 1,00 || Ø 5,80 ||
+|-
+| EU<sub>1–3</sub> || 3,40 m || || EU<sub>1</sub> 3,20 × 2,20; Eu<sub>2–3</sub> 3,20 × 2,20 ||
+|-
+| V || 4,20 m || || 2,00 × 3,70 ||
+|-
+| K || 4,20 m || || 1,60 × 2,00 ||
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1866 Restaurierung, 1939 durch Fa. Finkenzeller, Rohrer und Tittus, 1941 Renovierung der Decken- und Wandbilder durch Hans Pfohmann, Hohenschäftlarn. 29. 4. 1944 Beschädigung des Vorhallenfreskos (V) durch Bombenangriff, Abfallen größerer Teile, 1946 durch Hans Pfohmann renoviert. 1951 Restaurierung der malerischen Ausstattung durch Richard Braun. 1954 Reinigung und Entstaubung der Deckenbilder durch Fa. Möhler, München. Bei der umfassenden Restaurierung 1969 durch Alban Wolf, München, Werner Peltzer, Söcking und Fa. Mayerhofer, München, waren die Deckenbilder durch auffallend starke Verstaubung, durch netzartige Rißbildung und durch Übermalungen, letztere besonders der Fresken unter der Empore (EU<sub>1–3</sub>) und in der Vorhalle (V), stark beeinträchtigt. Bei dieser Restaurierung wurden auch ornamentale Malereien im Emporenjoch um die Fresken A und EU<sub>1</sub> sowie die Deckenmalerei der Taufkapelle (K) durch Werner Peltzer freigelegt. Unter den Übermalungen des Vorhallenfreskos (V) wurden nur noch Reste von originaler Malerei gefunden, von Peltzer erneuert und ergänzt (Bewegungen, Draperien). Zustand 1984: Risse und Verschmutzungen in allen Fresken, C<sub>1–4</sub> verwaschen, Darstellung z. T. unleserlich, Ergänzungen und Übermalungen in EU<sub>1–3</sub>; V und K kaum mehr originale Substanz.
+
+[[File:Band03-1_chunk002_p012_img002.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=David psallens|bild=Band03-1_chunk002_p012_img001.jpg|id=qlvrc1v7}} '''DAVID PSALLENS''' Bildanlage mit starken Verkürzungen; Blickrichtung gegen W. David kniend auf einer Treppe vor einem Säulenportal, von links dringen auf Wolken Putti in den Raum, die David ein Notenblatt vorhalten (hebräisierende Schrift). Fahle Farben zwischen Gelblich-Weiß und Karmin.
+
+[[File:Band03-1_chunk002_p012_img001.jpg|thumb|A David psallens]]
+
+{{Entität|B|rolle=Deckenbild|titel=Martyrium des hl. Georg|bild=Band03-1_chunk002_p013_img005.jpg|id=ig2rwqpn}} '''MARTYRIUM DES HL. GEORG''' Schauplatz eine umlaufende landschaftliche Szenerie mit einzelnen Bauten im Hintergrund. Im Zentrum in einer puttogesäumten Wolkengloriole das Dreifaltigkeitsdreieck mit Auge Gottes. Die panoramaartige Szenerie folgt in rhythmischen Wellen den acht Kuppelabschnitten und setzt Akzente in den vier Hauptachsen, wo jeweils der hl. Georg in einer Marterszene dargestellt ist.
+
+Die Hauptansicht im O ist herausgehoben durch einen hohen Baum mit einer Apollostatue, durch größer proportionierte und detaillierter geschilderte Figuren, auch durch lebhaftere Farben in auffallend kräftiger Beleuchtung. St. Georg kniet gefesselt auf einem großen Steinblock, Schwert und Soldatenhelm neben sich, umringt von Soldaten, einer davon zu Pferd. Während der Henker schon mit dem Schwert ausholt, versucht noch ein römischer Priester Georg zum römischen Götzendienst umzustimmen (Apollostatue).
+
+S-Seite Georg, an einen Baum gefesselt, wird mit Fackeln gebrannt
+
+W-Seite Georg wird mit einem Stein beschwert. Links im Hintergrund eine junge Familie, wohl trauernde Christen vor einer römischen Villa
+
+N-Seite Georg wird auf ein Rad geflochten und über ein nagelbespicktes Brett gedreht. Rechts an der Balustrade zwei trauernde Frauen.
+
+Als Farben dominieren kühles Grün, von dunklen bis zu fast kalkig-weißen Farbwerten, rötliches Ocker und Braun, die gleichen Farben, in denen auch die Gewölbedekoration ausgeführt ist. Goldgelb und Rotbraun als Buntfarben gehen in diesem Farbakkord auf, nur Blau in der Hauptansicht im O setzt eine farbliche Gegenkomponente.
+
+[[File:Band03-1_chunk002_p013_img005.jpg|thumb|Gemeinderaumkuppel: B Martyrium des hl. Georg]]
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Georg-Szenen|id=lnefrn08}} '''GEORG-SZENEN''' Von den acht gemalten Kartuschen in den Gewölbezwickeln zeigen die vier inneren kleineren Blumen und Blumengehänge (östlich und westlich), die vier äußeren figürliche Szenen in monochromer Malerei. Die Darstellungen beziehen sich auf das Martyrium des hl. Georg und sind als inhaltliche Ergänzung zum Kuppelfresko B zu sehen:
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Georg wird Kaiser Diokletian vorgeführt|bild=Band03-1_chunk002_p013_img001.jpg|id=ghuz9acb}} Georg wird Kaiser Diokletian vorgeführt
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Verurteilung Georgs|bild=Band03-1_chunk002_p013_img003.jpg|id=awi4oa4m}} Verurteilung Georgs
+
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Georg wird in siedendes Blei getaucht|bild=Band03-1_chunk002_p013_img002.jpg|id=ih4zu66s}} Georg wird in siedendes Blei getaucht
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Georg wird mit Keulen geschlagen|bild=Band03-1_chunk002_p013_img004.jpg|id=ucv53zhu}} Georg wird mit Keulen geschlagen
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk002_p013_img001.jpg|B<sub>1</sub> Georg wird Kaiser Diokletian vorgeführt
+File:Band03-1_chunk002_p013_img003.jpg|B<sub>2</sub> Verurteilung Georgs
+File:Band03-1_chunk002_p013_img002.jpg|B<sub>3</sub> Georg wird in siedendes Blei getaucht
+File:Band03-1_chunk002_p013_img004.jpg|B<sub>4</sub> Georg wird mit Keulen geschlagen
+</gallery>
+
+{{Entität|C|rolle=Deckenbild|titel=Glorie des hl. Georg|bild=Band03-1_chunk002_p014_img005.jpg|id=pznpagpy}} '''GLORIE DES HL. GEORG''' Himmels- und Wolkenszenerie; in einer Lichtgloriole die Hl. Dreifaltigkeit, die den hl. Georg im Himmel empfängt. St. Georg ist als Ritter wiedergegeben, mit weißer Fahne und seinem Attribut, dem Drachen. In einem Kreis reihen sich Engel und Putti mit den Marterwerkzeugen Georgs: nach rechts (südlich) mit Rad, nagelbespicktem Brett und Keule, nach links mit Steinblock und Schwert.
+
+Im Gegensatz zu den kühlen Farben der Gemeinderaumkuppel dominieren im {{Abk|AR}}-Fresko bunte Farben: Gelb, Rot, Blau, die im Zusammenklang mit Gold (Rahmen, Kartuschen und im Hochaltar) eine festlich-sakrale Farbwirkung erzielen.
+
+[[File:Band03-1_chunk002_p014_img005.jpg|thumb|Altarraumkuppel: C Glorie des hl. Georg; C<sub>1–4</sub> Putten in Wolken]]
+
+{{Entität|C<sub>1–4</sub>|rolle=Deckenbild|titel=Putti in Wolken|bild=Band03-1_chunk002_p014_img005.jpg|id=s1sxdov8}} '''PUTTI IN WOLKEN''' goldgerahmte Grisaillekartuschen. Die Gegenstände, welche die Putti in Händen halten, sind nur undeutlich zu erkennen, vermutlich, wie in C, Marterwerkzeuge des hl. Georg:
+
+{{Entität|C<sub>1</sub>|rolle=Deckenbild|titel=Putti mit?|bild=Band03-1_chunk002_p014_img005.jpg|id=y2u9i3s1}} Putti mit?
+
+{{Entität|C<sub>2</sub>|rolle=Deckenbild|titel=Putti mit Fackel?|bild=Band03-1_chunk002_p014_img005.jpg|id=jcgx2d77}} Putti mit Fackel?
+
+{{Entität|C<sub>3</sub>|rolle=Deckenbild|titel=Putti mit Keule?|bild=Band03-1_chunk002_p014_img005.jpg|id=uhh78b9t}} Putti mit Keule?
+
+{{Entität|C<sub>4</sub>|rolle=Deckenbild|titel=Putti mit Steinblock?|bild=Band03-1_chunk002_p014_img005.jpg|id=avgqa1db}} Putti mit Steinblock?
+
+Am Hochaltar die plastische Figurengruppe des hl. Georg als Drachentöter von J. B. Straub.
+
+Zur Georgs-Vita s. {{Abk|LA-Benz}}, S. 328–31, {{Abk|Surius-Via}}, Bd 2, 23.4., S. 510–14; vgl. die Georg-Zyklen in Ramsach, {{Abk|CBD}}, Bd 2, S. 397–400 und Kleinpienzenau, {{Abk|CBD}}, Bd 2, S. 523–28.
+
+{{Entität|EU<sub>1–3</sub>|rolle=Deckenbild|titel=Göttliche Tugenden|id=cct1ro9h}} '''GÖTTLICHE TUGENDEN''' an der Unterseite der Empore
+
+{{Entität|EU<sub>1</sub>|rolle=Deckenbild|titel=Fides-Ecclesia|bild=Band03-1_chunk002_p014_img002.jpg|id=attly0ud}} '''FIDES-ECCLESIA''' thronend in einem Tempietto, Tiara auf dem Kopf, Kreuz und Kelch in Händen, mit den Füßen tritt sie den Teufel. Die Reliefszenen an den Säulen des Tempietto (Ecclesia-Symbol) sind nicht eindeutig zu bestimmen (Petrus trägt sein Kreuz? – links –, Abschied Petri et Pauli? – rechts).
+
+{{Entität|EU<sub>2</sub>|rolle=Deckenbild|titel=Spes|bild=Band03-1_chunk002_p014_img001.jpg|id=wn6era9e}} '''SPES''' auf Wolken thronend, hält in der Linken ein Senkblei, in der Rechten einen Anker.
+
+{{Entität|EU<sub>3</sub>|rolle=Deckenbild|titel=Caritas|bild=Band03-1_chunk002_p014_img003.jpg|id=e91qf0no}} '''CARITAS''' frontal auf Wolken thronend, die Arme schützend um zwei nackte Kinder gelegt.
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk002_p014_img002.jpg|EU<sub>1</sub> Fides-Ecclesia
+File:Band03-1_chunk002_p014_img001.jpg|EU<sub>2</sub> Spes
+File:Band03-1_chunk002_p014_img003.jpg|EU<sub>3</sub> Caritas
+</gallery>
+
+{{Entität|EB<sub>1–3</sub>|rolle=Deckenbild|titel=Rosenkranz|bild=Band03-1_chunk002_p014_img004.jpg|id=goepz79d}} '''ROSENKRANZ''' Gemalte Doppelpilaster gliedern die Emporenbrüstung in fünf Felder: in die seitlichen sind Ziervasen, in die mittleren die drei Rosenkränze gemalt, in der ikonographischen Reihenfolge von rechts nach links. Vier Medaillons umschließen rahmenartig jeweils ein Hauptbild.
+
+{{Entität|EB<sub>1</sub>|rolle=Deckenbild|titel=Freudenreicher Rosenkranz|bild=Band03-1_chunk002_p014_img004.jpg|id=qmv7n5eb}} '''FREUDENREICHER ROSENKRANZ'''
+
+den du, o Jungfrau, vom Heiligen Geist empfangen hast (Mittelbild)
+
+den du, o Jungfrau, zu Elisabeth getragen hast (links oben)
+
+den du, o Jungfrau, geboren hast (rechts oben)
+
+den du, o Jungfrau, im Tempel aufgeopfert hast (links unten)
+
+den du, o Jungfrau, im Tempel wiedergefunden hast (rechts unten)
+
+{{Entität|EB<sub>2</sub>|rolle=Deckenbild|titel=Schmerzhafter Rosenkranz|bild=Band03-1_chunk002_p014_img004.jpg|id=wh1n9h1m}} '''SCHMERZHAFTER ROSENKRANZ'''
+
+der für uns Blut geschwitzt hat (links oben)
+
+der für uns gegeißelt worden ist (rechts oben)
+
+der für uns mit Dornen gekrönt worden ist (links unten)
+
+der für uns das schwere Kreuz getragen hat (rechts unten)
+
+der für uns gekreuzigt worden ist (Mittelbild)
+
+{{Entität|EB<sub>3</sub>|rolle=Deckenbild|titel=Glorreicher Rosenkranz|bild=Band03-1_chunk002_p014_img004.jpg|id=osc1jyhp}} '''GLORREICHER ROSENKRANZ'''
+
+der von den Toten auferstanden ist (links oben)
+
+der in den Himmel aufgefahren ist (rechts oben)
+
+der uns den Hl. Geist gesandt hat (links unten)
+
+der dich, o Jungfrau, in den Himmel aufgenommen hat (rechts unten)
+
+der dich, o Jungfrau, im Himmel gekrönt hat (Mittelbild)
+
+[[File:Band03-1_chunk002_p014_img004.jpg|thumb|EB<sub>1–3</sub> Emporenbrüstung: Freudenreicher, Schmerzhafter und Glorreicher Rosenkranz (von rechts)]]
+
+=== Taufkapelle ===
+
+{{Entität|K|rolle=Deckenbild|titel=Geisttaube|bild=Band03-1_chunk002_p015_img001.jpg|id=rinx9vdw}} '''GEISTTAUBE''' im Strahlenkranz in puttogesäumtem Wolkenring; in den Ecken jeweils ein blasendes Puttoköpfchen.
+
+[[File:Band03-1_chunk002_p015_img001.jpg|thumb|Taufkapelle: K Geisttaube]]
+
+=== Vorhalle ===
+
+{{Entität|V|rolle=Deckenbild|titel=Jüngstes Gericht|bild=Band03-1_chunk002_p015_img002.jpg|id=pp7bay1o}} '''JÜNGSTES GERICHT''' Ein wellenförmiger Wolkenzug scheidet die Darstellung in Himmel und Hölle. Christus erscheint als Weltenrichter über dem Regenbogen, ein Engel hält das Kreuz der Erlösung. Links hebt ein Engel die guten Seelen empor, rechts werden die verdammten Seelen von einem Teufel ins Höllenfeuer gezogen. Beide Gruppen trennt der Baum des Lebens, Symbol des Paradieses und der Endzeit ({{Abk|LCI}}, Bd 1, s. v. Baum, Bäume, Sp. 260).
+
+[[File:Band03-1_chunk002_p015_img002.jpg|thumb|Vorhalle: V Jüngstes Gericht]]
+
+== Quellen und Literatur ==
+
+* Lampart, Michael, Einige Beiträge zur Geschichte des Pfarrdorfes Bogenhausen, in: OAVG 26, 1865/66, S. 159–87.
+
+* KDB I OB (2), S. 1013.
+
+* Thieme-Becker, Bd 16 (1923), S. 361 (s. v. Helterhof).
+
+* Hartig, Michael und Hugo Schnell, St. Georg, München-Bogenhausen (= KKF, Nr. 55) <sup>1</sup>1934, <sup>5</sup>1966 (mit ausführlichen Literaturangaben).
+
+* St. Georg Bogenhausen (o. V.), in: Völkischer Beobachter Nr. 119 vom 29. 4. 1934.
+
+* Hoffmann, Richard, Ein Dorfkirchenidyll des Spätrokoko, in: Neues Münchener Tagblatt 65, Nr. 64, S. 5.
+
+* Lieb, Norbert, Münchner Barockbaumeister, München 1943, S. 138, 203.
+
+* Walch, Erich, St. Georg Bogenhausen, in: Münchner Merkur vom 3. 1. 1951.
+
+* Lieb/Sauermost, S. 185–90 (Veit Loers).

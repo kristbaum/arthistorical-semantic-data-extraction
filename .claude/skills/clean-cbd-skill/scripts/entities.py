@@ -104,6 +104,11 @@ _HEAD_RE = re.compile(
     rf"^({_HEAD_IDENT}|\d{{1,2}}–\d{{1,2}}|{_LC}–{_LC}|{_LC}(?:<sub>{_SUBS}</sub>)?)(?=\s+(?:'''|\(|[A-ZÄÖÜ])|,\s+{_HEAD_IDENT}[\s,])"
     rf"|^({_CAP}<sub>{_SUBS}</sub>)(?=\s+[a-zäöü][^.;–]{{2,60}}\.?\s+–\s)")
 _COMPASS = {"N", "S", "O", "W", "NO", "SO", "SW", "NW"}
+# two-letter words that open a caps inscription line (Saal: »ET QUI AD
+# IUSTITIAM ERUDIUNT MULTOS«) — no field identifier unless a caption uses it
+_CAPS_WORDS = {"ET", "IN", "AD", "EX", "DE", "UT", "SI", "NE", "AB", "OB", "EI", "ME", "TE",
+               "SE", "MI", "TU", "NO", "IM", "AM", "AN", "UM", "ZU", "DA", "SO", "ES", "ER",
+               "DU", "WO", "JA", "IO", "VT", "QU"}
 _SUB_RE = re.compile(r"(?<![\w:|=])(" + _CAP + r"<sub>(?:\d+|[a-f]|[IVX]{1,4})</sub>)(?![\w–-])")
 _LINK_OR_TPL_RE = re.compile(r"\[\[[^\]]*\]\]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}")
 _DETAIL_RE = re.compile(r"\b(?:Ausschnitt|Detail|Teilansicht|aus gesehen)\b")
@@ -478,6 +483,16 @@ def _tidy_titel(titel: str) -> str:
     t = re.sub(r"\s*\([^()]*\b(?:verschollen|Kriegsverlust|nicht erhalten|zerstört|vor der Zerstörung|BSGS)\b[^()]*\)\s*$",
                "", t)
     t = re.sub(r",\s*(?:BSGS|BSV)\b[^,;()]*$", "", t)
+    # a note on the photo or the place, not the subject: »… (Rekonstruktion)«,
+    # »… (Anna-Altar)«
+    t = re.sub(r"\s*\((?:Rekonstruktion|rekonstruiert|Kopie|Entwurf|Fragment|[\w-]*[Aa]ltar)\)\s*$", "", t)
+    # a credit line before the subject: »Nikolaus Gottfried Stuber 1730/…,
+    # Chorfresko D St. Petrus« -> »St. Petrus«
+    t = re.sub(r"^[A-ZÄÖÜ][\w.\- ]{2,60}?\s1[5-9]\d\d\b[^,]*,\s*", "", t)
+    t = re.sub(r"^\w*(?:fresko|bild|gemälde)\s+(?:[A-Z]{1,2}|\d{1,2})(?:<sub>[^<]*</sub>)?\s+", "", t, flags=re.I)
+    # a second field named in the same caption: »Augustinus, links a Tobias«
+    t = re.sub(r",?\s+(?:links|rechts|oben|unten|darunter|darüber|daneben)\s+(?:[A-Z]{1,2}|[a-m])"
+               r"(?:<sub>[^<]*</sub>)?\s.*$", "", t)
     return t.strip() or titel
 
 
@@ -514,6 +529,9 @@ def _head_members(line: str, images) -> list[tuple[str, int, int]]:
     # Widder …«) are no field identifiers unless a caption uses them
     if not m or (m[1] in _COMPASS and m[1] not in images):
         return []
+    if m[1] in _CAPS_WORDS and m[1] not in images and re.match(
+            r"\s+[A-ZÄÖÜ]{2,}\b", line[m.end(1):]):
+        return []  # a caps inscription line starting with »ET«, »IN«, »AD« …
     g = 1 if m[1] else 2
     if re.fullmatch(r"[IVX]+", m[g]) and ROOM_RE.match(
             re.sub(rf"^(?:,\s*{_CAP})+", "", line[m.end(g):]).strip()):

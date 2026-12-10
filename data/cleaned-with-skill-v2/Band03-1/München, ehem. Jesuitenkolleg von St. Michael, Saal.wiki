@@ -1,0 +1,130 @@
+{{Artikel
+|Band=31
+|Chunk=5
+|Chunkseite=22
+|Originalseitenvon=241
+|Originalseitenbis=244
+|Lemma=München, ehem. Jesuitenkolleg von St. Michael, Saal
+|Meta=
+|Typ=Sakral
+|Ort=München
+|davor=München, ehem. Jesuitenkolleg von St. Michael, sog. Schöner Studentensaal
+|danach=München, ehem. Jesuitenkolleg von St. Michael, Saal II
+|AutorIn1=Baur, Eva-Gesine
+}}
+
+{{Entität|Ehem. Bibliothek der Jesuiten|rolle=Bauwerk|id=sjmwrdiw}}, zwei ineinander übergehende Bibliotheksräume; Wening spricht von einer »dopplete(n) mit Büchern wol eingerichte(ten) und schönen Gemählen gezierte(n) Bibliothec«, die er im Zusammenhang mit den Höfen, nicht mit dem vorderen zur Straße gerichteten Schul- und Kongregationstrakt erwähnt. Nach Plänen des 19. Jh. (BHStAI, PLS 12053) können die beiden Räume in dem an die Kirche in Höhe des westlichen Querarms rechtwinklig angrenzenden Kollegtrakt lokalisiert werden, und zwar im zweiten Obergeschoß. Mit dieser Ortung deckt sich auch Burgholzers Beschreibung der Raumabfolge in diesem Geschoß (Bd 1, 1795, S. 234–248). Die Bibliothek ist nicht zu verwechseln mit der 1783/84 ausgestatteten ehem. Hofbibliothek, vor der Säkularisation sog. Studentenbibliothek, die im gleichen Schultrakt im Geschoß an der Straßenfront lag (s. Volk).
+
+'''Zum Bauwerk:''' Der Saal war ein längsrechteckiger Raum ca. 24,60 × 9,80 m (nach Hörmann 84 Schuh × 33 Schuh 6 Zoll), neun Fensterachsen nach N, an der O-, S- und W-Seite Durchgänge zu den Nebenräumen, S-Seite von einem Gang begrenzt. Stuckierte Flachdecke, Stuck nach einem Entwurf Fr. {{Entität|Johannes Hörmanns|rolle=Stuckateur|id=ytv83qci}}. Hörmann war Schreiner und Angehöriger des Jesuitenkollegs in München; er leitete u. a. 1697 die Restaurierungsarbeiten in der Michaels-Kirche. Seine Entwürfe sammelte er in einem von ihm selbst kommentierten Werk, »Delineationes...«. Unter ihnen befindet sich ein Entwurf zu der Decke der Bibliothek (»pilletäg«, Bl. 73) mit der Erklärung: »Ein thier kleidung sambt einer deckhen wie angedeut von weißen gipswerch alles gemacht zu München in der pilletäg sambt unter schidlichen schönen Mallereien in der deckhen 1696.« Der Entwurf stimmte mit der ausgeführten Deckendekoration in Saal I (vgl. die photographischen Aufnahmen) nahezu vollständig überein.
+
+[[File:Band03-1_chunk005_p021_img001.jpg|thumb|Johannes Hoermann, Entwurf zur Deckengestaltung von Saal I, 1696, in: Delineationes ... Blatt 73, München, Bayerische Staatsbibliothek]]
+
+Die Rechteckfenster saßen in Korbbogen-Rahmungen mit kannelierten Stuckleisten, von einer stuckierten Girlande und einer Muschel bekrönt.
+
+'''Autor und Entstehungszeit:''' Erste Ausmalung um 1696, Autor unbekannt. Bei Hörmann sind die »unterschidlichen schönen Mallereien in der deckhen 1696« bereits erwähnt, 1701 beschreibt Wening »ein doppelte mit Büchern wol eingerichte und schönen Gemählen gezierte Bibliothek« im Jesuitenkolleg, die Ausstattung war demnach in beiden Sälen vollendet. Auf diese Ausstattung bezogen sich die ovalen Ölbilder in der Randzone (1–8; die dargestellten Gelehrten lebten großenteils im 17. Jh., bis 1680) Ob diese Ausstattung auch die Mittelfelder miteinbezog, läßt sich nicht mehr ermitteln. Die Puttenköpfchen in C erinnerten sehr an {{Entität|Johann Anton Gumpp|rolle=Person|id=t50yhgvf}} (*1654 Innsbruck †1719 München, vgl. Kapelle der Englischen Fräulein, 1696/97, S. 214–19, nicht aber der übrige stilistische Befund.
+
+Zweite Ausmalung um 1730/40, Zuschreibung an {{Entität|Joseph Ignaz Schilling|rolle=Maler|id=bem954cz}}. Die Mittelbilder A–C sind stilistisch später zu datieren. Als Autor kommt Joseph Ignaz Schilling in Betracht, dessen Stil auf den erhaltenen Photographien zu erkennen und anhand der gesicherten Fresken Schillings in der Pfarrkirche St. Johannes in Taufkirchen (S. 169–73) zu identifizieren ist. Stilistische Unstimmigkeiten in Fresko B, wo die Figuren des Moses und David aufgrund eines differierenden Größenmaßstabs, einer kleinteiligen Gewandauffassung und einer qualitativ schwachen Malweise aus der Komposition herausfallen bzw. wie nachträglich eingesetzt wirken, lassen sich anhand der Photographien nicht mehr klären.
+
+Joseph Ignaz Schilling (*1702 Villingen, 1730 Meister in München †2. 4. 1773 München) war dedizierter Jesuitenmaler. Er war an der Ausmalung des Lateinischen Kongregationssaals (1725/52, siehe S. 235) beteiligt und malte für die Kongregation »allein bey vierzig Jahr das ganze Theater« (Westenrieder, S. 377).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flachdecke
+
+'''Rahmen:''' A und C hatten die Form eines regelmäßigen Achtecks mit alternierend geraden und konvex geschwungenen Seiten. Eine innere gemalte dunkle Rahmenleiste zeigte an den geraden Seiten Bibelzitate, an sie schloß ein Stuckprofilrahmen an, dessen äußeres Profil mit Blattornamenten verziert war. Fresko B hatte eine innere, kreisrunde Stuckprofilrahmung mit bandumflochtener Blatt- und Blütengirlande und eine äußere, analog dem Format von A und C, in Form eines lanzettförmigen Blattkranzes. 1–8 stuckierte Lorbeerblattgirlanden. Die Inschriftkartuschen um das Mittelbild griffen agraffenartig in die Rahmenleisten der benachbarten Bildfelder ein. Tempera oder Öl auf Leinwand (auf den Photographien ist eine Mittelnaht zu erkennen)
+
+'''Technik:''' A–C Fresko; 1-8 Öl auf Leinwand oder Holz, vermutlich alle Bilder polychrom
+
+'''Verbleib:''' Die Deckenbilder sind nicht erhalten, sie wurden 1944 zerstört. Von dem Raum existieren photographische Aufnahmen (Foto Marburg, Nr. 120136 k, o, q, s, u, x und y), die den Zustand vor der Zerstörung zeigen.
+
+[[File:Band03-1_chunk005_p021_img002.jpg|thumb]]
+
+== Rekonstruierende Beschreibung und Ikonographie ==
+
+Die Decke läßt sich nach den erhaltenen photographischen Aufnahmen weitgehend rekonstruieren; die Inschriften sind teilweise zu erkennen und teilweise zu rekonstruieren.
+
+Die Stuckdekoration gliederte die Decke in einen mittleren Bereich mit drei hintereinanderliegenden großen Bildfeldern (A, B, C) und in einen Randbereich mit kleineren ovalen Medaillons (1–8).
+
+{{Entität|A|rolle=Deckenbild|titel=Astronomie|bild=Band03-1_chunk005_p023_img002.jpg|id=a8ag3kgx}} '''ASTRONOMIE''' Zentrale Bildkomposition; um einen Himmelsglobus, den vier Puttoköpfchen umgaben, waren in den Achsen vier männliche Gestalten angeordnet, über den konvexen Seiten ragte in starker Untersicht jeweils eine Balustrade auf. Die vier Figuren sollten wohl bekannte Astronomen darstellen:
+
+Östlich, auf dem Foto erkennbar, eine bartlose Gestalt mit halblangen Haar, in der Rechten ein Papier mit drei Gestirnen auf einer Umlaufbahn, in der Linken ein Buch, Inschrift {{Inschrift|STANTE SOLE TERRA MOVETUR|sprache=la|typ=Beischrift}}. Es muß sich um Nikolaus Kopernikus (1473–1543) handeln, der Typus stimmt mit damals bekannten Porträts überein, die Inschrift formuliert den Grundsatz des heliozentrischen kopernikanischen Weltbildes.
+
+In dem gemalten Rahmen die Inschrift {{Inschrift|MUNDUM|sprache=la|typ=Beischrift}} (analoge Inschriften an den drei anderen Seiten sind nicht zu erkennen).
+
+Südlich eine Gestalt in der Gelehrtentracht des 16./frühen 17. Jh. mit Halskrause, in der Linken einen Zirkel, zu Füßen ein aufgeschlagenes Buch (Inschrift nicht lesbar). Tracht und Habitus können auf den dänischen Hofastronomen am Rudolfinischen Hof, Tycho Brahe (1546–1601), aber auch auf seinen Amtsnachfolger Johannes Kepler (1571–1630) schließen lassen. Der Knebelbart des abgebildeten Astronomen stimmt mit dem Porträttypus des letzteren besser überein.
+
+Westlich eine Gestalt in dunkler, das Haupt verhüllender Kutte, im Profil gegeben. Auf den Knien(?) ein aufgeschlagenes Buch (Inschrift nicht lesbar). Wahrscheinlich handelt es sich um den Franziskanermönch Roger Bacon (1214–1294), den einzigen bedeutenden Astronomen des Mittelalters, der als erster den julianischen Kalender in Frage stellte.
+
+Nördlich ein vollbärtiger Mann in Toga, einen antiken Gelehrten repräsentierend, zu seinen Füßen ein aufgeschlagenes Buch (Inschrift nicht lesbar): wohl Hipparch von Nicäa (2. Jh. v. Chr.) oder Ptolemäos (um 140 n. Chr.).
+
+{{Entität|B|rolle=Deckenbild|titel=Vier Evangelisten als Repräsentanten der Theologie|bild=Band03-1_chunk005_p022_img002.jpg|id=cqr2m05m}} '''VIER EVANGELISTEN ALS REPRÄSENTANTEN DER THEOLOGIE''' In der Mitte des runden Bildfeldes ist Maria in der Glorie zu erkennen, sie trägt ein helles, blütenverziertes Gewand, eine Krone auf dem Haupt und ein Zepter in der Rechten. In der Linken ein Buch mit der Inschrift {{Inschrift|OMNIA SAPIENTIA A DEO EST Eccl 1|sprache=la|typ=Bibelzitat}} ({{Abk|Eccl}} 1, 1, Alle Weisheit ist von Gott). Vor der Hl.-Geist-Taube im Herzen der Himmelskönigin gehen vier Strahlen aus, die auf die aufgeschlagenen Bücher der vier Evangelisten treffen, die Buchinschriften geben den Anfang des jeweiligen Evangeliums wieder. Konzentrisch um Maria angeordnet sind die Figuren der Evangelisten und des Alten Testaments, die über dem Bildrand auf Wolken lagern:
+
+im NW Matthäus mit Engel und Buch {{Inschrift|LIBER GENERATIONIS IESU CHRISTI|sprache=la|typ=Bibelzitat}} ({{Abk|Mt}}. 1, 1, Buch der Abstammung Jesu Christi)
+
+im SW Lukas mit Stier und Buch {{Inschrift|QUONIAM QUIDEM MULTI|sprache=la|typ=Bibelzitat}} (conati sunt ordinare narrationem, {{Abk|Lc}} 1, 1, Da es schon so viele unternommen haben, einen Bericht über die Ereignisse abzufassen)
+
+gegenüber im NO Johannes mit Adler und Buch {{Inschrift|IN PRINCIPIO ERAT VERBUM|sprache=la|typ=Bibelzitat}} ({{Abk|Io}} 1, 1, Im Anfang war das Wort)
+
+neben ihm im SO Markus mit Löwe und Buch {{Inschrift|INITIUM EVANGELII JESU CHRIST|sprache=la|typ=Bibelzitat}} ({{Abk|Mc}} 1, 1, Anfang der Heilsbotschaft von Jesus Christus)
+
+Stilistisch verschieden und vielleicht nicht original sind die beiden Figuren im N und S, Moses mit Hörnern und Gesetzestafeln und König David mit Krone, Lyra und Buch {{Inschrift|BEATUS VIR QUI NON ABIIT IN CŌSILIO ĪPIOTUM|sprache=la|typ=Bibelzitat}} (Consilio impiorum, {{Abk|Ps}} 1, 1, Selig der Mann, der nicht folgt dem Rat der Frevler).
+
+Auf das Mittelbild sind vier Inschriftkartuschen gerichtet, die einen zusammenhängenden Text ergeben
+
+{{Inschrift|QUI AUTEM DOCTI FUERINT|sprache=la|typ=Bibelzitat}} (W)
+
+{{Inschrift|FULGEBUNT QUASI SPLENDOR FIRMAMENTI|sprache=la|typ=Bibelzitat}} (S)
+
+{{Inschrift|ET QUI AD IUSTITIAM ERUNDIUNT MULTOS|sprache=la|typ=Bibelzitat}} (O)
+
+{{Inschrift|QUASI STELLAE IN PERPETUAS AETERNITATES Eccles.|sprache=la|typ=Bibelzitat}} (N)
+
+({{Abk|Dan}} 12, 3, Da werden die Einsichtigen leuchten wie der Glanz des Firmamentes, und die, welche viele zur Gerechtigkeit geführt, wie die Sterne in alle Ewigkeit).
+
+{{Entität|C|rolle=Deckenbild|titel=Vier Herrscher als Repräsentanten der Erdteile|bild=Band03-1_chunk005_p023_img001.jpg|id=ivjvgx8h}} '''VIER HERRSCHER ALS REPRÄSENTANTEN DER ERDTEILE''' Vier männliche Herrschergestalten repräsentieren die Vier Erdteile, sie sind konzentrisch um ein rundes dunkles Feld (? nicht genau zu benennen) in der Bildmitte angeordnet, das von unterschiedlich bekrönten Puttoköpfchen umgeben ist. Die Figuren sind in die Bildachsen komponiert, sie haben den Blick nach oben gerichtet, bei jeder ist als Begleitfigur ein Putto in entsprechender Hautfarbe mit einem Schild zu sehen, auf dem ein Tier als Symbol dargestellt ist. Über den eingezogenen Bildseiten ist – analog zu A – als illusionistische Rahmenzone eine steinerne Balustrade in starker Verkürzung gemalt.
+
+Africa (O) Dunkelhäutige Gestalt in heller, kostbarer Kleidung, eine Krone auf dem Haupt, die Rechte ans Herz gelegt. Auf dem Schild ein Affe in Menschenkleidung. In der Ecke vor der Balustrade ein großer Papierbogen mit der Aufschrift {{Inschrift|GENTES QUAE LEGEM NON HABENT NATURALITER QUAE LEGIS SUNT FACIUNT Rom 10|sprache=la|typ=Bibelzitat}} ({{Abk|Rom}} 2, 14, Wenn nämlich die Heiden, die kein Gesetz haben, von Natur aus die Vorschriften des Gesetzes erfüllen, so sind sie, die sie kein Gesetz haben, sich selbst Gesetz)
+
+Europa (S) Herrscher in Prachtrobe, auf dem Haupt die Kaiserkrone mit Kreuz, die Rechte ans Herz gelegt, mit der Linken ein Buch aufschlagend {{Inschrift|CODEX IUSTINIANUS|sprache=la|typ=Beischrift}}. Rechts über der Balustrade ein Papierbogen, Inschrift {{Inschrift|PER ME REGES REGNANT ET LEGUM CONDITORES IUSTA DECERNUNT|sprache=la|typ=Bibelzitat}} ({{Abk|Prov}} 8, 15, Durch mich regieren die Könige, verfügen die Begründer das Rechte). Der nach vorn gebeugte Putto hält ein Schild mit Pferd oder Einhorn (?). Mit der Herrschergestalt wird auf den oströmischen Kaiser Flavius Justinianus angespielt, der die Gesamtheit der Gesetze im sog. Codex Justinianus, auch Corpus Iuris genannt, publizierte, um zersplitterten und schwer zugänglichen Rechtsstoff zusammenzufassen und verfügbar zu machen.
+
+America (W) Dunkelhäutige Gestalt, um die Schultern ein Federkragen, um das Haupt eine federgeschmückte Kette, als Attribute Pfeil und Bogen. Das Symbol auf dem Schild ein Kakadu oder Papagei (?). In der Ecke vor der Balustrade ein Buch mit der Inschrift {{Inschrift|IUDEX SAPIENS IUDICABIT POPULUM SUUM Eccl 10|sprache=la|typ=Bibelzitat}} ({{Abk|Eccli}} 10, 1, Ein weiser Herrscher festigt sein Volk)
+
+Im gemalten Rahmen das Wort GUBERNATIONI
+
+Asia (N) Weißhaarige, bärtige Gestalt in kostbarer Gewandung, auf dem Haupt einen hellen Turban, die Linke wie zum Schwur erhoben, in der Rechten ein Buch {{Inschrift|LEGEM EIUS INSULAE EXPECTANT Rom 10|sprache=la|typ=Bibelzitat}} (Zitat nicht zutreffend, ähnlich nur {{Abk|Is}} 60, 9: Me enim insulae expectant, Mich erwarten nämlich die Inseln). Dieser Text wurde wohl absichtlich im Sinne der jesuitischen Missionstätigkeit paraphrasiert (= die Inseln erwarten sein Gesetz). Der beigesellte Putto hält den Schild mit Drachen vor der Balustrade.
+
+{{Entität|1–8|rolle=Deckenbild|titel=Jesuitische Gelehrte|id=gt3zx6vx}} '''JESUITISCHE GELEHRTE''' Ovale Porträts in Halbfigur, die in gemalten Kartuschen am unteren Bildrand benannt waren
+
+1 nicht rekonstruierbar
+
+{{Entität|2|rolle=Deckenbild|titel=Athanasius Kircher|bild=Band03-1_chunk005_p022_img002.jpg|id=ul7twlvh}} '''ATHANASIUS KIRCHER''' Älterer bärtiger Mann mit Birett, nach rechts gewendet, weist er zwei Bücher vor, das eine mit dem Titel Oedipus Aegyptiacus (4 Bde, Rom 1652/54), das andere mit der Darstellung einer asiatisch gekleideten Gestalt auf der linken und einem Text (unleserlich) auf der rechten Seite, sinngemäß als »China Illustrata« (erschienen Amsterdam 1667) zu rekonstruieren. Rechts von dem Gelehrten Athanasius Kircher (1601–1680) Bücher und ein Globus, der auf seine kartographische Tätigkeit verweist. Inschrift {{Inschrift|ATHANASIUS KIRCHERIUS|sprache=la|typ=Beischrift}} /... (die zweite Zeile ist auf dem Foto nicht erkennbar)
+
+[[File:Band03-1_chunk005_p022_img002.jpg|thumb|Saal I: Teilansicht der Decke mit dem Mittelbild B und 2 Athanasius Kircher (vor der Zerstörung)]]
+
+{{Entität|3|rolle=Deckenbild|titel=Jakob Balde|id=w8gtqjjf}} '''JAKOB BALDE''' Älterer bärtiger Mann an einem Pult, nach links gewendet, in der Rechten eine Feder, vor ihm ein Buch {{Inschrift|DE SANCTA CRUCE|sprache=la|typ=Beischrift}} (vermutlich auf Baldes berühmte Dichtung »Via Crucis« bezogen). In Hintergrund Bücher, Inschrift {{Inschrift|P. IACO [BUS BALDE] / FV...|sprache=la|typ=Beischrift}} (unleserlich). – Es ist naheliegend, die Figur mit Jakob Balde (1604–1668) zu identifizieren, weil dieser nicht nur einer der bedeutendsten Dichter seiner Zeit, sondern auch speziell München verbunden war: Er kam 1626 als Scholastiker nach München, war 1635–40 Hofprediger und gilt als bayerischer Hofdichter.
+
+4 nicht rekonstruierbar
+
+{{Entität|5|rolle=Deckenbild|titel=Ludwig de Ponte|bild=Band03-1_chunk005_p023_img001.jpg|id=eapq3i8b}} '''LUDWIG DE PONTE''' Jesuit mit Birett, nach links gewendet, in der Rechten eine Feder, die Linke auf einige beschriebene Seiten und einen Rosenkranz gelegt, dahinter Bücher. Inschrift {{Inschrift|P. LUDOVICUS DE PONTE / CLARISSIMUM ASCESEOS[UM] / LUMEN|sprache=la|typ=Beischrift}} (Ludwig de Ponte, das berühmteste asketische Licht). – Der Spanier (eigtl. Luis de La Puente, (1554–1624) war Verfasser bedeutenden und umfangreichen aszetischen Schrifttums.
+
+[[File:Band03-1_chunk005_p023_img001.jpg|thumb|Saal I: Teilansicht der Decke mit C Vier Herrscher als Repräsentanten der Erdteile und 5 Ludwig de Ponte (vor der Zerstörung)]]
+
+{{Entität|6|rolle=Deckenbild|titel=Jeremias Drexel|bild=Band03-1_chunk005_p022_img001.jpg|id=ypzs6ak0}} '''JEREMIAS DREXEL''' Älterer bärtiger Mann an einem Pult mit Büchern, in einem aufgeschlagenen Buch ist eine Sonne über dem Titel Sonnenwend (= Sonnenwende, das ist Gleichförmigkeit des menschlichen Willens mit dem göttlichen, deutsch 1631) dargestellt. Links hinter dem Gelehrten ist eine Wandvertäfelung und der Teil eines Gemäldes zu sehen, rechts ein Bücherregal und ein Gemälde mit Maria und Johannes unter dem Kreuz. Inschrift {{Inschrift|P. HIEREMIAS DREXELIUS / LUX EVANGELICA CATHEDRAE|sprache=la|typ=Beischrift}} (Jeremias Drexel, Das evangelische – d. h. zum Evangelium gehörige – Licht des Lehramtes). – Drexel (1581–1638) war seit 1615 Hofprediger in München und gilt als bedeutendster deutscher aszetischer Schriftsteller des 17. Jh.
+
+[[File:Band03-1_chunk005_p022_img001.jpg|thumb|Saal I: Ansicht der Decke mit C Vier Herrscher als Repräsentanten der Erdteile B Vier Evangelisten als Repräsentanten der Theologie A Astronomie sowie den Jesuitenheiligen 3 Jakob Balde und 6 Jeremias Drexler (vor der Zerstörung)]]
+
+{{Entität|7|rolle=Deckenbild|titel=Famianus Strada|bild=Band03-1_chunk005_p023_img002.jpg|id=mo55dl9t}} '''FAMIANUS STRADA''' Älterer bärtiger Jesuit, vor sich ein Buch mit dem Titel seines Werkes De Bello Belgico (Bd 1, Rom 1632; Bd 2, Rom 1640) auf der linken Seite, auf der rechten Seite ist ein heraldischer Löwe, das Wappentier Belgiens, zu sehen. Links neben dem Gelehrten eine Stadtansicht, davor ein Feldlager, rechts eine Bibliothek. Kartuscheninschrift {{Inschrift|P. FAMIANUS STRADA / ROMAM ELOQUI ET HISTORIAM / STELLA NITIDISSIMA|sprache=la|typ=Beischrift}} (Famianus Strada Von Rom und der Geschichte reden Der gleißendste Stern). – Strada war Historiker und Prediger in Italien (†1649).
+
+[[File:Band03-1_chunk005_p023_img002.jpg|thumb|Saal I: Teilansicht der Decke mit A Astronomie und 7 Faminius Strada (vor der Zerstörung)]]
+
+8 nicht rekonstruierbar
+
+== Ikonologie ==
+
+Mit dem Bildprogramm des ehem. Studentensaals ist ein sehr spezielles und schlüssig durchdachtes Bibliotheksprogramm weitgehend rekonstruiert, das im süddeutschen Raum und im betreffenden Zeitraum als ein seltenes Beispiel einzustufen ist.
+
+A–C Die drei mittleren Bildfelder repräsentierten (vermutlich) drei grundlegende Wissenschaftszweige der Jesuiten: A die Astronomie, die sog. Tochter der Religion, an deren Fortschritt die Jesuiten als Lehrorden maßgeblich beteiligt waren, und die innerhalb der Missionstätigkeit eine Stütze der apostolischen Arbeit darstellte (Errichtung zahlreicher Sternwarten). B bedeutete die Theologie, vor allem deren schriftliche Auslegung: Der Jesuitenorden brachte eine Vielzahl berühmter Exegeten hervor. C repräsentierte das Studium der Rechte, das, in einer weiteren Sinnschicht, auf die Missionstätigkeit bezogen wird. Ziel der Missionstätigkeit ist es, das Gesetz Gottes in alle Erdteile zu verbreiten.
+
+1–8 Eine Inschrift bezeichnete mit dem Namen auch jeweils den Verdienst der betreffenden Gelehrten; diese lebten überwiegend im 17. Jh., waren also teilweise sogar Zeitgenossen. Den erhaltenen Inschriften nach zu schließen wurde darüberhinaus jeder Gelehrte mit einer Himmelserscheinung verglichen: Balde vermutlich mit dem Blitz ({{Inschrift|FU[lgor]|sprache=la|typ=Beischrift}}), Ponte mit dem Licht ({{Inschrift|LUMEN|sprache=la|typ=Beischrift}}), Drexel mit dem Tageslicht oder Lichtglanz ({{Inschrift|LUX|sprache=la|typ=Beischrift}}), Strada mit einem Stern ({{Inschrift|STELLA NITIDISSIMA|sprache=la|typ=Beischrift}}). In ähnlicher Weise stellte auch der Text in den Bildkartuschen durch Metaphern die Verbindung zwischen Theologie und Astronomie her: die Inschriften {{Inschrift|FULGEBUNT QUASI SPLENDOR FIRMAMENTI|sprache=la|typ=Bibelzitat}} und {{Inschrift|QUASI STELLAE|sprache=la|typ=Bibelzitat}} benutzen Bilder aus der Himmelskunde. Der Textbeginn {{Inschrift|DOCTI|sprache=la|typ=Bibelzitat}} bezog sich nicht nur allgemein auf Gelehrte und Gelehrtsein, sondern auch konkret auf die in der Randzone dargestellten jesuitischen Gelehrten. Mit der Inschrift {{Inschrift|ET QUI AD IUSTITIAM ERUDIUNT MULTOS|sprache=la|typ=Bibelzitat}} wird einerseits der Bereich der Gesetzlichkeit (C), andererseits die Missionstätigkeit des Jesuitenordens angesprochen. Die Inschriften stellten also nicht nur eine Erklärung des Bildprogramms, sondern deren übergeordneten Sinnzusammenhang her.
+
+Im Zentrum von B und damit im Mittelpunkt des Raumes verwies Maria als Beschützerin des Ordens auf die Provenienz aller Weisheit und relativierte die menschliche Gelehrtheit {{Inschrift|OMNIA SAPIENTIA A DEO EST|sprache=la|typ=Bibelzitat}}.

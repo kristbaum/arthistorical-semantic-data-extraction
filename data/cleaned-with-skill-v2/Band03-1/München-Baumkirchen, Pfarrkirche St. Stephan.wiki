@@ -1,0 +1,83 @@
+{{Artikel
+|Band=31
+|Chunk=2
+|Chunkseite=8
+|Originalseitenvon=62
+|Originalseitenbis=63
+|Lemma=München-Baumkirchen, Pfarrkirche St. Stephan
+|Meta=
+|Typ=Sakral
+|Ort=München-Baumkirchen
+|davor=München-Aubing, Pfarrkirche St. Quirin
+|danach=München (Berg am Laim), Stadtpfarrkirche St. Michael
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Pfarrkirche St. Stephan|rolle=Bauwerk|id=hmhhi1qj}}, Baumkirchnerstraße 45, z. Z. von der Pfarrei St. Michael Berg am Laim vikariert, Erzdiözese München und Freising; z. Z. der Ausmalung hatte das Collegiatstift St. Veit in Freising das Präsentationsrecht auf die Pfarrei, Landgericht Wolfratshausen
+
+'''Patrozinium:''' St. Stephan
+
+'''Zum Bauwerk:''' Spätgotischer Bau, im frühen 18. Jh. barockisiert (am Chorbogen befanden sich vor der Restaurierung die Jahreszahlen 1511, 1713, 1883.) Amtierender Pfarrer {{Entität|Georg Miller|rolle=Person|id=ahp2bvrq}} (1708–34).
+
+Fünfjochiger Saalbau, eingezogener dreijochiger {{Entität|{{Abk|AR}}|rolle=Raum|id=mme9mkt7}}, dreiseitig geschlossen, Oratorium auf der S-Seite des {{Abk|AR}}. Belichtung im {{Abk|AR}} nördlich durch drei Barockfenster, südlich drei Emporenfenster. Im {{Abk|LHs}} gotisches Kreuzgewölbe, im {{Abk|AR}} frühbarocke Felderteilung. Die Deckenbilder befinden sich im {{Abk|AR}}.
+
+'''Autor und Entstehungszeit:''' Die Deckenbilder sowie die Stuckdekoration passen stilistisch zu dem Datum 1713. Der Autor ist nicht bekannt, die Fresken sind bescheidene, unbeholfene Arbeiten.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Tonnengewölbe mit Stichkappen
+
+'''Rahmen:''' Stuckprofil
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:''' Höhe des {{Abk|AR}} 6,80 m
+{| class="wikitable"
+|-
+! Bereich !! Maße
+|-
+| 1–4 || 2,10 × 2,20
+|-
+| a–d || Ø 0,60
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Die Deckenbilder sind durch die Freilegung in den 50er Jahren beeinträchtigt, die Freskoschicht ist, besonders bei b (Hl. Michael), weitgehend abgerieben.
+
+[[File:Band03-1_chunk002_p007_img005.jpg|thumb]]
+
+== Bildabfolge ==
+
+Die Stuckeinteilung des {{Abk|AR}}-Gewölbes deutet darauf hin, daß auch die beiden – jetzt leeren – Hauptfelder ursprünglich mit Bildern geschmückt waren. Die freigelegten Fresken befinden sich in den Stichkappen (1–4) und den Fensterlaibungen (a–d) des Chorgewölbes.
+
+{{Entität|1–4|rolle=Deckenbild|titel=Kirchenväter|id=ycwv96fc}} '''KIRCHENVÄTER''' Darstellungen in Dreiviertelfigur vor rosa bewölktem Himmelsgrund:
+
+{{Entität|1|rolle=Deckenbild|titel=Augustinus|bild=Band03-1_chunk002_p007_img001.jpg|id=pwuewdtx}} Augustinus im Bischofsgewand, mit flammendem Herz
+
+{{Entität|2|rolle=Deckenbild|titel=Gregor|bild=Band03-1_chunk002_p007_img003.jpg|id=s5lubmsl}} Gregor im Papstornat mit Taube und Buch
+
+{{Entität|3|rolle=Deckenbild|titel=Ambrosius|bild=Band03-1_chunk002_p007_img002.jpg|id=yn6bkun5}} Ambrosius im Bischofsornat, mit Bienenkorb
+
+{{Entität|4|rolle=Deckenbild|titel=Hieronymus|bild=Band03-1_chunk002_p007_img004.jpg|id=fqxwdwyu}} Hieronymus im Kardinalsornat, mit Löwe
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk002_p007_img001.jpg|1 Augustinus, links a Tobias
+File:Band03-1_chunk002_p007_img003.jpg|2 Gregor, rechts b Michael
+File:Band03-1_chunk002_p007_img002.jpg|3 Ambrosius, links c Gabriel
+File:Band03-1_chunk002_p007_img004.jpg|4 Hieronymus, rechts d Raffael
+</gallery>
+
+{{Entität|a–d|rolle=Deckenbild|titel=Erzengel|id=ewg23uvz}} '''ERZENGEL'''
+
+{{Entität|a|rolle=Deckenbild|titel=Tobias|bild=Band03-1_chunk002_p007_img001.jpg|id=qe8blzxr}} Tobias mit Fisch und Wanderstab
+
+{{Entität|b|rolle=Deckenbild|titel=Michael|bild=Band03-1_chunk002_p007_img003.jpg|id=aljn92qe}} Michael mit Schwert und Waage (Typus des Seelenwägers)
+
+{{Entität|c|rolle=Deckenbild|titel=Gabriel|bild=Band03-1_chunk002_p007_img002.jpg|id=a3ffz2nc}} Gabriel als Verkündigungsengel, mit Lilie
+
+{{Entität|d|rolle=Deckenbild|titel=Raffael|bild=Band03-1_chunk002_p007_img004.jpg|id=jhl5lbt4}} Raffael als Schutzengel, mit einem betenden Kind
+
+== Quellen und Literatur ==
+
+* Schmidtsche Matrikel, Bd 2, S. 488.
+* Mayer-Westermayer, Bd 2, S. 617.
+* KDB I OB (1), S. 766.

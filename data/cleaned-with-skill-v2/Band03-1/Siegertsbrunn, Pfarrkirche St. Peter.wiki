@@ -1,0 +1,87 @@
+{{Artikel
+|Band=31
+|Chunk=4
+|Chunkseite=7
+|Originalseitenvon=160
+|Originalseitenbis=162
+|Lemma=Siegertsbrunn, Pfarrkirche St. Peter
+|Meta=
+|Typ=Sakral
+|Ort=Siegertsbrunn
+|davor=Schäftlarn, Ehem. Prämonstratenserabteikirche St. Dionysius und Juliana
+|danach=Siegertsbrunn, Filial- und Wallfahrtskirche St. Leonhard
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=sk0i72t3}}, Gemeinde Höhenkirchen, Erzdiözese München und Freising; z.Z. der Ausmalung Filialkirche der Pfarrei Hohenbrunn (bis 1922), die dem Stift St. Andreas in Freising inkorporiert war, Pfleggericht Schwaben (Markt Schwaben)
+
+'''Patrozinium:''' St. Peter
+
+'''Zum Bauwerk:''' Barocker Neubau aus dem späten 17. Jh. (Datierung der Kanzel 1681), Weihe am 17. 6. 1707 durch Fürstbischof {{Entität|Johann Franz Eckher von Kapfing und Lichteneck|rolle=Person|id=r87ayj83}}. Unter {{Entität|Martin Augustinus von Hofstetten|rolle=Auftraggeber|id=us9iqhsy}}, 1769–95 Pfarrer von Hohenbrunn, wurde der {{Entität|{{Abk|AR}}|rolle=Raum|id=myreyk42}} ausgemalt.
+
+Saalbau zu vier Jochen, eingezogener, zweijochiger {{Abk|AR}} dreiseitig geschlossen; im W Doppelempore. Pilastergliederung; Belichtung durch hohe Rundbogenfenster im N und S, im O durch je 2 übereinander angeordnete querovale Fenster. Auf der N-Seite des {{Abk|AR}} Oratorien.
+
+'''Autor und Entstehungszeit:''' Im Lunettenfresko W<sub>4</sub> befindet sich rechts unten eine unvollständig lesbare Signatur {{Inschrift|AD|typ=Signatur}} (ligiert) {{Inschrift|emmel p [inxit] / [1] 78|sprache=la|typ=Signatur}} [?] ({{Entität|Augustin Demmel|rolle=Maler|id=s6jwj2e7}} *1724 München †1789 München, 1775 Münchner Hofmaler).
+
+Die Chorfresken sind demnach in den 80er Jahren entstanden; in der Pfarrei Hohenbrunn malte Demmel außerdem 1778 in Hofolding (S. 122–26) und 1785 in der Wallfahrtskirche von Siegertsbrunn (S. 163).
+
+Decken- und Wandfresken sind auffallend stark von Fresken des {{Entität|Matthäus Günther|rolle=Person|id=r50wfv62}} beeinflußt.
+
+Die {{Abk|LHs}}-Deckenbilder stammen von {{Entität|Anton Ranzinger|rolle=Maler|id=t8u8xigl}} und {{Entität|Oskar Wieleitner|rolle=Maler|id=nkhcaaci}} aus dem Jahr 1912; über der Orgel: Hl. Cäcilia, {{Abk|LHs}}-Decke: Kreuzigung Christi, darin die Inschrift {{Inschrift|Gestiftet / von Maria Mair / 1912|sprache=de|typ=Bauinschrift|jahr=1912}}, vor dem Chorbogen: Geist-Taube im Strahlenkranz beim Hl.-Geist-Loch.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|AR}} Tonne mit Stichkappen W<sub>1–4</sub> in den Schildbögen / an der N- und S-Wand des {{Abk|AR}}
+
+'''Rahmen:''' A gemalter, goldfarbener Profilrahmen mit imitierten Stuckkonsolen, W<sub>1–4</sub> gemalter, graufarbener Stuckwulst
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,00 m || 6,20 × 3,10
+|-
+| W<sub>1–4</sub> || || 1,50 × 2,30
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1912 Restaurierung durch Anton Ranzinger und Oskar Wieleitner (vgl. Autor). Von dieser Restaurierung stammen Übermalungen in A (Kopf Christi, Engel bei Gottvater, Strahlen der Geist-Taube) und verkittete Risse, in W<sub>3</sub> vor allem die Figur des Soldaten. Die Dekorationsmalerei wurde nach freigelegten Spuren weitgehend neu gemalt.
+
+1982/84 Restaurierung durch Fa. Hans Wimmer, München. Die Decken- und Wandbilder waren sehr verschmutzt; W<sub>1–4</sub> fleckig, die Farbsubstanz abgerieben; besonders beeinträchtigt war W<sub>2</sub>: klaffender Riß längs durch die Gestalt Christi. Die Schäden sind jetzt behoben. Die photographischen Aufnahmen zeigen den Zustand vor 1982.
+
+{{Abk|LHs}}-Deckenbilder 1912 von Anton Ranzinger und Oskar Wieleitner, über der Orgel: Hl. Cäcilia (ohne Rahmung), {{Abk|LHs}}-Decke: Kreuzigung Petri (Inschrift: {{Inschrift|Gestiftet / von Maria Mair / 1912|sprache=de|typ=Bauinschrift|jahr=1912}}), vor dem Chorbogen: Geisttaube im Strahlenkranz um Hl.-Geist-Loch.
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Glorie des hl. Petrus|bild=Band03-1_chunk004_p006_img001.jpg|id=pk3v0vfp}} '''GLORIE DES HL. PETRUS''' Reine Himmelsszenerie: geringe Untersicht; Betrachterstandpunkt unter dem westlichen Bilddrittel. Höhenillusion wird erzielt durch den Einsatz von Licht und Schatten in der gemalten Rahmung wie in den Wolken des Bildhimmels.
+
+Über die tiefblaue Himmelsfolie zieht ein üppiger, dicht von Figuren besetzter Wolkenbogen, der am östlichen Bildrand in einen ornamental den Rahmen überspielenden Wolkenschnörkel ausläuft. Im westlichen Bildteil lösen sich die Wolken in der dunstig gelben Glorie der Dreifaltigkeit auf. Diese ist von einem repoussoirartigen, dunklen Wolkenstreifen am Bildrand und von den weitausschwingenden rosaroten und gelben Mänteln Christi und Gottvaters eingefaßt.
+
+Im Bildzentrum der hl. Petrus in goldfarbenem, blauunterfütterten Ornat. Die Schlüssel hält er in der Hand, die weiteren Attribute – Tiara, Papststab und Martyrerkreuz – tragen zahlreiche in lebhaften Gruppierungen ihn begleitende Engel. Christus-Salvator wendet sich Petrus zu und weist seine Wundmale vor. Ein Christus zu Füßen niedergefallener Engel ist virtuos in Rückenansicht gemalt.
+
+Die Farbgebung ist insgesamt gesehen helltonig. Die Licht- und Schattenpartien des Wolkenhimmels erscheinen verhalten und in weichen Farbabstufungen. Charakteristisch sind in klassizistischer Manier intensiv klare Buntfarben in den Gewändern – Rosarot, Kobaltblau, Smaragdgrün changierend mit Gelbgrün – die sich vom graugelben Wolkengrund abheben. Das Himmelsblau ist als Hintergrund abgesetzt.
+
+[[File:Band03-1_chunk004_p006_img001.jpg|thumb|A Glorie des hl. Petrus]]
+
+{{Entität|W<sub>1–4</sub>|rolle=Deckenbild|titel=Petrus-Szenen|id=bqie7u6p}} '''PETRUS-SZENEN''' Großzügig komponierte, meist zweifigurige Darstellungen, die elegant in die muschelförmigen Bildfelder eingepaßt sind. Komposition und Figurentypus erinnern an Günthers Petrusszenen in Mittenwald (1740, {{Abk|CBD}}, Bd 2, S. 360, W<sub>1–2</sub>).
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Berufung des hl. Petrus zum Apostel|bild=Band03-1_chunk004_p007_img001.jpg|id=ztke2c2b}} Berufung Petri zum Apostel ({{Abk|Mt}} 4,19), im Hintergrund das Fischerboot auf dem See Genezareth.
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Berufung des hl. Petrus zum Kirchenfürsten|bild=Band03-1_chunk004_p007_img003.jpg|id=a7xn9wzq}} Du bist Petrus – Berufung zum Kirchenfürsten ({{Abk|Mt}} 16,18); Petrus ist vor dem Fels mit der Kirche, einem Tempietto, dargestellt.
+
+{{Entität|W<sub>3</sub>|rolle=Deckenbild|titel=Petrus im Kerker|bild=Band03-1_chunk004_p007_img002.jpg|id=w8ubf3vs}} Petrus gefesselt im Kerker ({{Abk|Act}} 12,4)
+
+{{Entität|W<sub>4</sub>|rolle=Deckenbild|titel=Befreiung aus dem Kerker|bild=Band03-1_chunk004_p007_img004.jpg|id=wgbx6es4}} Befreiung aus dem Kerker durch den Engel ({{Abk|Act}} 12,11)
+
+<gallery mode="packed" heights="160">
+File:Band03-1_chunk004_p007_img001.jpg|W<sub>1</sub> Berufung des hl. Petrus zum Apostel
+File:Band03-1_chunk004_p007_img003.jpg|W<sub>2</sub> Berufung des hl. Petrus zum Kirchenfürsten
+File:Band03-1_chunk004_p007_img002.jpg|W<sub>3</sub> Petrus im Kerker
+File:Band03-1_chunk004_p007_img004.jpg|W<sub>4</sub> Befreiung aus dem Kerker
+</gallery>
+
+Die gotische Figur des thronenden Petrus im Papstornat, jetzt über der Sakristeitür angebracht, nahm früher den ikonologisch wichtigen Platz auf dem Hochaltar ein und bildete sinngemäß die Ergänzung zum Freskenzyklus.
+
+Literatur s. S. 168

@@ -17,6 +17,9 @@ scattered over the pages.)
     uv run python .claude/skills/clean-cbd-skill/scripts/check_support.py \
         "data/cleaned/Band01/{Lemma}.wiki"              # after: should be quiet
 
+It also lists Bible references (»Lk 3,16«) whose chapter and verse stand
+together in neither OCR — pass 1 sometimes invented or »corrected« them.
+
 Captions, templates and markup are ignored; letters are compared
 case-insensitively with umlauts folded, so OCR letter noise rarely triggers it.
 Exit code 1 when something is reported.
@@ -106,6 +109,30 @@ def _raw(texts: list[str], spans: list[tuple[int, int, int]], i: int, j: int) ->
     return " ".join(parts)
 
 
+ISLAND = 5   # a covered run this short between two long gaps is a stock phrase
+GAP = 15     # (»in der lauretanischen litanei«), not the article's text
+
+
+def _bridge_islands(cov: list[bool], first: int, last: int) -> None:
+    """Uncover short covered runs that sit between two long uncovered runs, so
+    a dropped passage is reported as one stretch instead of pieces that each
+    fall below the length threshold."""
+    runs, i = [], first
+    while i <= last:
+        j = i
+        while j <= last and cov[j] == cov[i]:
+            j += 1
+        runs.append((cov[i], i, j))
+        i = j
+    for k in range(1, len(runs) - 1):
+        c, a, b = runs[k]
+        if (c and b - a <= ISLAND and not runs[k - 1][0] and not runs[k + 1][0]
+                and runs[k - 1][2] - runs[k - 1][1] >= GAP
+                and runs[k + 1][2] - runs[k + 1][1] >= GAP):
+            for x in range(a, b):
+                cov[x] = False
+
+
 def missing(path: Path, fields: dict, body: str, minimum: int) -> list[tuple[str, str, str, str]]:
     """Stretches of >= minimum words that the OCR has but the article lacks.
 
@@ -160,6 +187,8 @@ def missing(path: Path, fields: dict, body: str, minimum: int) -> list[tuple[str
         if not any(cov):
             continue
         first, last = cov.index(True), len(cov) - 1 - cov[::-1].index(True)
+        if key == "trkb":
+            _bridge_islands(cov, first, last)
         i = first
         while i <= last:
             if cov[i]:
@@ -176,13 +205,40 @@ def missing(path: Path, fields: dict, body: str, minimum: int) -> list[tuple[str
                     i = j
                     continue  # the neighbour's text
                 wordy = sum(x.isalpha() and len(x) >= 4 for x in seg) / len(seg)
-                if key == "trkb" and wordy < 0.6:
+                # a long stretch is running text even with many short words
+                # (Latin inscriptions, Bible sigla, »die der ist«); garbage
+                # (captions, page furniture) comes in short pieces
+                noisy = sum(bool(re.search(r"\d", x)) and bool(re.search(r"[a-z]", x))
+                            for x in seg) / len(seg)
+                long_text = len(seg) >= 40 and noisy < 0.03
+                if key == "trkb" and wordy < (0.45 if long_text else 0.6):
                     i = j
                     continue  # Transkribus garbage (captions, page furniture)
                 if key == "surya" and conf >= 0.5 or key == "trkb" and conf < 0.5:
                     out.append((key, " ".join(seg), _raw(texts[key], spans[key], i, j),
                                 _raw(texts[key], spans[key], max(first, i - 6), i)))
             i = j
+    return out
+
+
+# a Bible reference: »Lk 3,16–17«, »Mt 1,19«, »1 Kor 13,4«, »Ps. 51, 10«, »Apoc 4,1«
+_BOOKS = ("Gen|Ex|Exod|Lev|Num|Dtn|Deut|Jos|Ri|Judc|Rut|Ruth|Sam|Kön|Reg|Chr|Par|Esr|Neh|Tob|Jdt|Judith|"
+          "Est|Makk|Mach|Job|Ijob|Hi|Ps|Psal|Psalm|Spr|Prov|Koh|Eccl|Eccli|Sir|Hld|Cant|Weish|Sap|Jes|Is|Isa|"
+          "Jer|Klgl|Thr|Bar|Ez|Ezech|Dan|Hos|Os|Joel|Am|Obd|Jon|Mi|Mich|Nah|Hab|Zef|Soph|Hag|Sach|Zach|Mal|"
+          "Mt|Matth|Mk|Mc|Marc|Lk|Lc|Luc|Joh|Jo|Io|Ioh|Joa|Apg|Act|Röm|Rom|Kor|Cor|Gal|Eph|Phil|Kol|Col|"
+          "Thess|Tim|Tit|Phlm|Hebr|Jak|Jac|Petr|Jud|Offb|Apoc|Apk")
+_REF_RE = re.compile(rf"(?<![\w,])((?:[1-4]\.?\s?)?(?:{_BOOKS}))\.?\s?(\d{{1,3}})\s?[,:]\s?(\d{{1,3}})(?!\d)")
+
+
+def unsupported_refs(body: str, ocr_words: list[str]) -> list[str]:
+    """Bible references of the article whose chapter and verse stand together
+    in neither OCR (pass 1 invented »Lk 3,16–17« for the printed »10 1,32–33«,
+    Taufkirchen). The words are compared, so »Lc. 1, 26« matches »Lc 1,26«."""
+    pairs = {(ocr_words[k], ocr_words[k + 1]) for k in range(len(ocr_words) - 1)}
+    out = []
+    for m in _REF_RE.finditer(normalise(strip_markup(body))):
+        if (m.group(2), m.group(3)) not in pairs:
+            out.append(m.group(0))
     return out
 
 
@@ -220,6 +276,7 @@ def main() -> None:
         von = int(fields["Originalseitenvon"])
         bis = int(fields.get("Originalseitenbis") or von)
         grams: set[tuple[str, ...]] = set()
+        ocr_words: list[str] = []
         # one spread of slack: the printed range is sometimes a page short
         pages = find_pages(band, chunk, von - 2, bis + 2)
         for cdir, stem, _printed in pages:
@@ -228,14 +285,21 @@ def main() -> None:
                 if p and p.exists():
                     w = words(p.read_text(encoding="utf-8"))
                     grams |= {tuple(w[k:k + N]) for k in range(len(w) - N + 1)}
+                    ocr_words += w + [""]
         if not grams:
             print(f"[SKIP] {path}: no OCR pages found")
             continue
         raw = _WORD_RE.findall(normalise(strip_markup(body)))
         art = [fold(w) for w in raw]
         spans = list(unsupported(art, grams, args.min))
+        refs = unsupported_refs(body, ocr_words)
+        if refs:
+            found = True
+            print(f"[REF] {path}: {len(refs)} Bible reference(s) whose chapter,verse is in neither OCR "
+                  f"(invented by pass 1?): {'; '.join(refs)}")
         if not spans:
-            print(f"[OK] {path}")
+            if not refs:
+                print(f"[OK] {path}")
             continue
         found = True
         n = sum(j - i for i, j in spans)

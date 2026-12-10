@@ -94,6 +94,12 @@ hunting scene), the model's own notes left in the text (Polling Bibliothek:
 apologetic filler (Iffeldorf: »… aufgrund des Scanfragments nicht vollständig
 rekonstruierbar«), and text of the neighbouring article.
 
+A `[REF]` line lists Bible references whose chapter and verse stand together
+in neither OCR: pass 1 sometimes invented or »corrected« them (Taufkirchen:
+»Lk 3,16–17« for the printed »10 1,32–33«). Check each one on the scan and
+restore the printed reference, even when it looks wrong; log `SLIP`, or
+`CHECK` when the scan confirms it.
+
 **Check for dropped text** — the reverse: `prepare.py` also runs
 `check_support.py --missing`, which lists every OCR stretch inside the
 article's part of its pages that the article lacks (`trkb`: only
@@ -105,6 +111,10 @@ Transkribus page; fix its OCR slips. Restore each from
 Transkribus (checked on the scan when the reading is doubtful), log it
 `RESTORED`; a caption, page furniture or the neighbour's text is not
 restored. The cleaned article should print `[OK]` here too.
+`--missing` bridges short stock phrases (»in der lauretanischen litanei«)
+inside a dropped passage, so a passage comes out as one stretch. Still read
+a large `ocr_diff` BLOCK (Surya a few tokens, Transkribus hundreds) against
+the article: a whole page half that Surya dropped looks like that.
 
 **Check single words both OCRs read alike** — `ocr_diff.py` compares the
 OCRs with each other and `check_support.py` needs 8 words in a row, so a

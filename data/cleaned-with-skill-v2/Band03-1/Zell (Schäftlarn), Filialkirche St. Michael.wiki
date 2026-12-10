@@ -1,0 +1,72 @@
+{{Artikel
+|Band=31
+|Chunk=4
+|Chunkseite=17
+|Originalseitenvon=180
+|Originalseitenbis=181
+|Lemma=Zell (Schäftlarn), Filialkirche St. Michael
+|Meta=
+|Typ=Sakral
+|Ort=Zell (Schäftlarn)
+|davor=Unterföhring, Pfarrkirche St. Valentin
+|danach=München, ehem. Klosterkirche St. Anna Damenstift
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=y7v22wn9}}, Gemeinde Schäftlarn, Pfarrei Schäftlarn-St. Benedikt Ebenhausen, Erzdiözese München und Freising; z. Z. der Ausmalung Klosterhofmark Schäftlarn
+
+'''Patrozinium:''' St. Michael
+
+'''Zum Bauwerk:''' Ein Weihedatum vom 1. 12. 1206 ist überliefert. Spätgotischer Bau, vor 1734 neu ausgestattet. Weihe am 20. 9. 1734, einen Tag nach der Weihe der Hohenschäftlarner Kirche.
+
+{{Entität|Saalbau|rolle=Raum|id=iuy2zex9}} (10,20 × 6,00 m) mit eingezogenem, gerade geschlossenem {{Entität|{{Abk|AR}}|rolle=Raum|id=uh644esl}} (5,10 × 3,80 m), im W Empore
+
+'''Auftraggeber:''' Abt {{Entität|Hermann Josef Frey|rolle=Auftraggeber|id=f8zdwxzg}} von Schäftlarn (1719–51)
+
+'''Autor und Entstehungszeit:''' Die Kirchen in Zell und Hohenschäftlarn wurden gleichzeitig um 1734 ausgestattet. Die Deckenbilder beider Kirchen weisen auf einen Maler, der auch die Kirche in Wangen (1736, {{Abk|CBD}}, Bd 1, S. 360 f.) ausmalte. Stilistische Verwandtschaft besteht zu den Deckenbildern des Frater {{Entität|Lucas Zais|rolle=Person|id=oa410fda}} (*1674 Lambach/{{Abk|OÖ}} †1739 Benediktbeuern), Klostermaler von Benediktbeuern (Lebensdaten und Werke s. {{Abk|CBD}}, Bd 2, S. 261).
+
+Die Figur der Maria in Zell ist in Gesichtstypus, Haltung und Gebärde den Marienfiguren in Benediktbeuern, ehem. Schlafzimmer, und in Klösterl ({{Abk|CBD}}, Bd 2, S. 94f. und 195–97) auffallend ähnlich.
+
+Zu diesem Fresko existiert eine Vorzeichnung (Feder in Grau, grau laviert, mit Bleistift quadriert, 33,1 × 21,6 cm, Innsbruck, Tiroler Landesmuseum Ferdinandeum, Graphische Sammlung, {{Abk|Inv.}}Nr. T 28), die überzeugend {{Entität|Johann Degler|rolle=Maler|id=e6aaf6dq}} zugeschrieben und 1718 datiert ist. Sie deckt sich bis ins kleinste Detail mit dem ausgeführten Fresko und deutet auch die Rahmenform an. Bei der Ausmalung von Straßbach ({{Abk|OB}}, Lkr. Dachau, s. {{Abk|CBD}}, Bd 4) konnte nachgewiesen werden, daß unbedeutendere Maler nach Entwürfen Deglers freskierten. Das kann hier in Zell auch der Fall gewesen sein. Ein weiteres Fresko, das die Entwurfszeichnung für Zell wiederholt – wenn auch mit kleinen Abweichungen – existiert in Itzling ({{Abk|OB}}, Lkr. Erding, s. {{Abk|CBD}}, Bd 5).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Flachdecke, {{Abk|AR}} verschliffenes Kreuzgratgewölbe
+
+'''Rahmen:''' Stuckprofil
+
+'''Technik:''' Fresko mit Seccoübermalungen; polychrom
+
+'''Maße:''' Höhe 4,70 m; 4,90 × 3,00
+
+'''Erhaltungszustand und Restaurierungen:''' Innenrestaurierung 1916. 1952 Restaurierung des Deckenbildes im {{Abk|LHs}}. Der Freilegung gotischer Fresken im {{Abk|AR}} fiel ein barockes Deckenbild, eine {{Entität|Darstellung Gottvaters|rolle=Deckenbild|titel=Gottvater|bild=Band03-1_chunk004_p016_img002.jpg|id=q7cnm2rq}} mit Weltkugel und Zepter und der Geistestaube vor seiner Brust, zum Opfer ({{Abk|BLfD}}, Akten Zell, Aktennotiz 1952 von Blatner). 1978 Restaurierung durch Josef Keilhacker, Taufkirchen/Vils: Die in der photographischen Aufnahme (von 1970) sichtbaren Schäden, Durchscheinen der Holzlattendecke und Sprünge, sind jetzt behoben.
+
+[[File:Band03-1_chunk004_p016_img002.jpg|thumb|Gottvater, ehemaliges barockes Deckenbild im Altarraum über einer gotischen Ausmalung (1952 abgetragen)]]
+
+[[File:Band03-1_chunk004_p016_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+'''{{Entität|HIMMELFAHRT MARIENS|rolle=Deckenbild|titel=Himmelfahrt Mariens|bild=Band03-1_chunk004_p016_img004.jpg|id=gy5f4dgr}}''' Das Deckenbild liegt in der Mitte der Flachdecke im {{Abk|LHs}}; Betrachterstandpunkt unter der Bildmitte. In der Entwurfszeichnung Deglers sind sowohl in dem schräg in den unteren Bildrand gerückten Sarkophag als auch in der Figurengruppe Untersichten und Verkürzungen schlüssig angewandt. Im Fresko dagegen sind die Proportionen zum Teil verschoben, und der einheitliche Blickwinkel ist nicht eingehalten.
+
+Über dem leeren Sarkophag, auf dem das Leichentuch liegt, schwebt Maria in einer figurenreichen, bewegten Gruppe nach oben. Ein großer Engel mit weitgespannten Flügeln trägt sie, Engel und Putten begleiten sie. Die Spitze der Komposition bildet die Figur Christi, der sich über eine große Weltkugel der aufschwebenden Maria zuneigt und eine Krone hält, um sie zu krönen.
+
+Die Komposition mit ihren großen und bewegten Figuren, mit der Körperhaftigkeit ihrer Darstellungen, die sich bis auf die Wolken erstreckt, geht auf die Münchner Malerei vor 1700 zurück, deren Hauptvertreter {{Entität|Johann Anton Gumpp|rolle=Person|id=qjqaexiy}} und {{Entität|Andreas Wolff|rolle=Person|id=coyf0adl}} waren. Der Freskant konnte den vorgegebenen Entwurf nicht adäquat ins Bild setzen: die Komposition ist nicht nur in den illusionistischen Effekten, sondern auch in den Größenverhältnissen (Figur Christi) nicht stimmig.
+
+[[File:Band03-1_chunk004_p016_img003.jpg|thumb|Johann Degler, Himmelfahrt Mariens, Entwurf für ein Deckenbild, Innsbruck, Ferdinandeum]]
+
+[[File:Band03-1_chunk004_p016_img004.jpg|thumb|Himmelfahrt Mariens, Deckenbild im Gemeinderaum]]
+
+Der Wolkenschauplatz, unten tief verschattet und in dunklen Grautönen gegeben, lichtet sich nach oben bis zu einer fast farblosen Wolkenöffnung über dem Haupt Christi auf.
+
+Davor erscheinen als Buntfarben in Gewändern Blau, Rosa und Gelb.
+
+== Quellen und Literatur ==
+
+* Hinterloner, Joannes, Der gerechte und vollkommene Noe in seinem Opffer, München 1745, S. 7.
+
+* Mayer-Westermayer, Bd 3, S. 650 f., 656.
+
+* Abstreiter, Leo, Geschichte der Abtei Schäftlarn, Schäftlarn 1916, S. 108f.
+
+* Kirche in Zell wird restauriert (o. V.), in: Isar-Loisach-Bote 84, 23. Juli 1952, Nr. 176, S. 1.

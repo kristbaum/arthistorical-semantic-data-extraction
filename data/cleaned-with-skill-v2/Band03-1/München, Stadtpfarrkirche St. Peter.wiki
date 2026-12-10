@@ -13,97 +13,95 @@
 |AutorIn1=Böhm, Cordula
 }}
 
-{{Entität|Stadtpfarrkirche|rolle=Bauwerk|id=zi885em3}}, Petersplatz 1, Erzdiözese München und Freising; Deckenbilder 1945 zerstört
+{{Entität|Stadtpfarrkirche|rolle=Bauwerk|id=h2sc0jb4}}, Petersplatz 1, Erzdiözese München und Freising; Deckenbilder 1945 zerstört
 
 '''Patrozinium:''' St. Peter
 
-'''Zum Bauwerk:''' Älteste Kirche Münchens. Gründungsbau um 1050, romanischer Bau 2. Hälfte 12. Jh. Wiederaufbau nach dem Stadtbrand von 1327, Weihe 1368. Erste umfassende Barockisierung 1630–54 unter Kurfürst {{Entität|Maximilian I.|rolle=Auftraggeber|id=qik2ubz3}}: 1630 Neubau des {{Entität|Chores|rolle=Raum|id=qo9fmi83}} in Gestalt einer Dreikonchenanlage durch {{Entität|Isaak Pader|rolle=Baumeister|id=gcwn948m}}, 1636 Chorwölbung und -ausgestaltung 1640/42 und 1653/54 Umbau des MSch. und der {{Entität|SSch.|rolle=Raum|id=uw5b5qax}}; 1654 Weihe. Die unbefriedigende Hochaltarlösung von 1642/44 führte 1730–34 zu einer Neugestaltung des Hochaltars und im Anschluß daran des Chores. Architekt {{Entität|Ignaz Anton Gunetzrhainer|rolle=Baumeister|id=cpncjfoy}}, Stukkaturen {{Entität|Johann Baptist Zimmermann|rolle=Maler|id=rwkga56w}}, Fresken {{Entität|Nikolaus Gottfried Stuber|rolle=Maler|id=vohpei5k}}; Hochaltar von {{Entität|Egid Quirin Asam|rolle=Person|id=o3era9um}} nach Plänen Stubers (Weihe 1748). 1753–56 Neugestaltung des {{Entität|LHs|rolle=Raum|id=wf1j0x6w}}, Baumeister wieder Ignaz Anton Gunetzrhainer, Stukkaturen und Fresken Johann Baptist Zimmermann.
+'''Zum Bauwerk:''' Älteste Kirche Münchens. Gründungsbau um 1050, romanischer Bau 2. Hälfte 12. Jh. Wiederaufbau nach dem Stadtbrand von 1327, Weihe 1368. Erste umfassende Barockisierung 1630–54 unter Kurfürst {{Entität|Maximilian I.|rolle=Auftraggeber|id=gc8boj3v}}: 1630 Neubau des {{Entität|Chores|rolle=Raum|id=hasth2zc}} in Gestalt einer Dreikonchenanlage durch {{Entität|Isaak Pader|rolle=Baumeister|id=hlaxn7vo}}, 1636 Chorwölbung und -ausgestaltung; 1640/42 und 1653/54 Umbau des {{Abk|MSch.}} und der {{Abk|SSch.}}; 1654 Weihe. Die unbefriedigende Hochaltarlösung von 1642/44 führte 1730–34 zu einer Neugestaltung des Hochaltars und im Anschluß daran des Chores. Architekt {{Entität|Ignaz Anton Gunetzrhainer|rolle=Baumeister|id=nuy4etuv}}, Stukkaturen {{Entität|Johann Baptist Zimmermann|rolle=Maler|id=fqm1zkff}}, Fresken {{Entität|Nikolaus Gottfried Stuber|rolle=Maler|id=hgr8zyan}}; Hochaltar von {{Entität|Egid Quiri Asam|rolle=Person|id=famd1k72}} nach Plänen Stubers (Weihe 1748). 1753–56 Neugestaltung des {{Entität|{{Abk|LHs}}|rolle=Raum|id=hau6a1q0}}, Baumeister wieder Ignaz Anton Gunetzrhainer, Stukkaturen und Fresken Johann Baptist Zimmermann.
 
-1944/45 wurde die Kirche durch Bombenangriffe fast ganz zerstört. Wiederaufbau ab 1947, 1952 Einwölbung des LHs, 1953 des Chores. Weihe 27.–29. 6. 1954.
+1944/45 wurde die Kirche durch Bombenangriffe fast ganz zerstört. Wiederaufbau ab 1947, 1952 Einwölbung des {{Abk|LHs}}, 1953 des Chores. Weihe 27.–29. 6. 1954.
 
 Dreischiffige Pfeilerbasilika zu neun Jochen, eingezogenes Eingangsjoch unter dem W-Turm mit seitlichen Kapellen (Katharinen- und Taufkapelle). Mittelschiff doppelgeschossig; Arkaden- und Hochgadenwand durch ein umlaufendes, verkröpftes Gebälk getrennt; Pilastergliederung. An den Hochschiffwänden Oratorien, darüber Blendenarkaden (mit den Wandfresken W<sub>1–16</sub>); darüber (in den Stichkappen) Rundfenster. Im W Doppelempore.
 
-Seitenschiffe mit je zwei Eingangsjochen im 1. und 8. Joch von W und dazwischen je 6 Wandpfeilerkapellen auf der N- (N<sub>1–6</sub>) und S-Seite (S<sub>1–6</sub>), je einer Kapelle an der O-Wand im 9. Joch (K<sub>1</sub> {{Entität|Corpus-Christi-Kapelle|rolle=Raum|id=co45my3b}} und K<sub>2</sub> {{Entität|Mariahilfkapelle|rolle=Raum|id=afg1bis6}}).
+Seitenschiffe mit je zwei Eingangsjochen im 1. und 8. Joch von W und dazwischen je 6 {{Entität|Wandpfeilerkapellen|rolle=Raum|id=yr2u8x8a}} auf der N- (N<sub>1–6</sub>) und S-Seite (S<sub>1–6</sub>), je einer Kapelle an der O-Wand im 9. Joch (K<sub>1</sub> {{Entität|Corpus-Christi-Kapelle|rolle=Raum|id=t1ri34kn}} und K<sub>2</sub> {{Entität|Mariahilfkapelle|rolle=Raum|id=ups215tl}}).
 
-Chor Dreikonchenanlage mit je 3 Hochgadenfenstern und darüberliegenden Rundfenstern. AR in der Breite des MSch., von den seitlichen Konchen im Erdgeschoß abgetrennt (Sakristeiräume), im Obergeschoß der Abseiten Oratorien.
+Chor Dreikonchenanlage mit je 3 Hochgadenfenstern und darüberliegenden Rundfenstern. {{Abk|AR}} in der Breite des {{Abk|MSch.}}, von den seitlichen Konchen im Erdgeschoß abgetrennt (Sakristeiräume), im Obergeschoß der Abseiten Oratorien.
 
-'''Auftraggeber:''' Für die Chorausstattung Kurfürst {{Entität|Karl Albrecht von Bayern|rolle=Auftraggeber|id=qsxady6m}} und seine Gemahlin {{Entität|Maria Amalia von Österreich|rolle=Auftraggeber|id=xisl2gkk}} (Allianzwappen von Bayern-Österreich an der W-Seite der Chorkuppel D). Für die Neugestaltung des Chores wies der Kurfürst 1731–35 insgesamt 5000 fl. aus der sogen. »Ehebruchskassa« an (Geiß, S. 127); entsprechenden Einfluß übte er auf die Wahl Stubers zum entwerfenden Künstler aus (vgl. Autor). Große Verdienste um die Barockisierung der Kirche erwarb sich der amtierende Pfarrer, Dekan {{Entität|Anton Kajetan von Unertl|rolle=Auftraggeber|id=qmdehvkc}} (13. 6. 1724-16. 8. 1753). Sein Nachfolger, Dekan {{Entität|Ignaz von Unertl|rolle=Auftraggeber|id=gzzn03qx}} (1753–59) überließ die Bauaufsicht seinem Kooperator {{Entität|Johann Kajetan Gensberg|rolle=Person|id=hkg1qvl8}} (1745–66), welcher Akkorde und Rechnungen mit dem Titel »Baudirector« unterzeichnete. Dank eines vom Hochstift Freising geforderten Rechenschaftsberichtes sind durch ihn alle Einnahmen und Ausgaben belegt (AEM, zitiert nach Geiß, S. 130).
+'''Auftraggeber:''' Für die Chorausstattung Kurfürst {{Entität|Karl Albrecht von Bayern|rolle=Auftraggeber|id=ocuamrui}} und seine Gemahlin {{Entität|Maria Amalia von Österreich|rolle=Auftraggeber|id=hhmq3vnt}} (Allianzwappen von Bayern-Österreich an der W-Seite der Chorkuppel D). Für die Neugestaltung des Chores wies der Kurfürst 1731–35 insgesamt 5000 {{Abk|fl.}} aus der sogen. »Ehebruchskassa« an (Geiß, S. 127); entsprechenden Einfluß übte er auf die Wahl Stubers zum entwerfenden Künstler aus (vgl. Autor). Große Verdienste um die Barockisierung der Kirche erwarb sich der amtierende Pfarrer, Dekan {{Entität|Anton Kajetan von Unertl|rolle=Auftraggeber|id=m6sq2m90}} (13. 6. 1724–16. 8. 1753). Sein Nachfolger, Dekan {{Entität|Ignaz von Unertl|rolle=Auftraggeber|id=wgq5byc8}} (1753–59) überließ die Bauaufsicht seinem Kooperator {{Entität|Johann Kajetan Gensberg|rolle=Person|id=hlv02lr2}} (1745–66), welcher Akkorde und Rechnungen mit dem Titel »Baudirector« unterzeichnete. Dank eines vom Hochstift Freising geforderten Rechenschaftsberichtes sind durch ihn alle Einnahmen und Ausgaben belegt ({{Abk|AEM}}, zitiert nach Geiß, S. 130).
 
 '''Autor und Entstehungszeit:'''
 
 === Ausmalung 1636 ===
 
-Eine erste – offenbar überwiegend dekorative – Ausmalung fand anläßlich der Barockisierung der Kirche unter Kurfürst Maximilian I. 1630–54 statt. Nach der Wölbung des Chores 1636 »gingen die Maler daran, da Chor- und Kuppelgewelb, auch das neue Langhaus bis auf das alte auszumalen«. Die Leitung dieser Arbeiten lag in Händen der Maler {{Entität|Thomas Hofmann|rolle=Maler|id=w9ithp7q}} (*Landshut, 1624 Meister in München †1646 München) und seines Nachfolgers {{Entität|Christoph Bluemb|rolle=Maler|id=e1016x6t}}. Sie hatten die Malerei »wie Stucador Arbeit« herzustellen (Alte Gewölbemalereien in St. Peter in: Münchener Neueste Nachrichten Nr. 448 vom 25. 9. 1911, unter Berufung auf mündliche Auskünfte bzw. archivalische Notizen von Karl Trautmann).
+Eine erste – offenbar überwiegend dekorative – Ausmalung fand anläßlich der Barockisierung der Kirche unter Kurfürst Maximilian I. 1630–54 statt. Nach der Wölbung des Chores 1636 »gingen die Maler daran, da Chor- und Kuppelgewelb, auch das neue Langhaus bis auf das alte auszumalen«. Die Leitung dieser Arbeiten lag in Händen der Maler {{Entität|Thomas Hofmann|rolle=Maler|id=oz2msjat}} (*Landshut, 1624 Meister in München †1646 München) und seines Nachfolgers {{Entität|Christoph Bluemb|rolle=Maler|id=gvisphlh}}. Sie hatten die Malerei »wie Stucador Arbeit« herzustellen (Alte Gewölbemalereien in St. Peter in: Münchener Neueste Nachrichten Nr. 448 vom 25. 9. 1911, unter Berufung auf mündliche Auskünfte bzw. archivalische Notizen von Karl Trautmann).
 
-1911 wurden an den Gewölben der Seitenschiffe Spuren dieser Malereien vorübergehend freigelegt, »Rahmenwerk, durch das auch der Stukkateur die Gewölbe in Felder teilt«, vermutlich vergleichbar den Grotesken in den Korridoren der Residenz (loc. cit.). Da die SSch.-Gewölbe von den Bombardierungen 1945 verschont blieben, müßten Spuren dieser Malerei unter dem jetzigen Anstrich erhalten sein.
+1911 wurden an den Gewölben der Seitenschiffe Spuren dieser Malereien vorübergehend freigelegt, »Rahmenwerk, durch das auch der Stukkateur die Gewölbe in Felder teilt«, vermutlich vergleichbar den Grotesken in den Korridoren der Residenz ({{Abk|loc. cit.}}). Da die {{Abk|SSch.}}-Gewölbe von den Bombardierungen 1945 verschont blieben, müßten Spuren dieser Malerei unter dem jetzigen Anstrich erhalten sein.
 
 === Ausmalung des Chores 1730/31 und 1753 ===
 
-Die Ausmalung des Chores, das sind das Kuppelfresko D und die Apsiden des Chorraumes E und F, ging an Nikolaus Gottfried Stuber (*1688 München †1749 München). In Fresko F war (nach KDB, S. 1046) die Signatur N. G. Stuber zu sehen. Das Kuppelfresko D wurde 1753 von Johann Baptist Zimmermann überarbeitet, es trug (nach einer erhaltenen photographischen Aufnahme) die Signatur Zimmerman / pinx. 1753. Stuber lieferte 1728 einen Riß für den Hochaltar, für den sich Kurfürst Karl Albrecht gegen einen Entwurf Egid Quirin Asams entschied. Stuber lieferte auch Entwürfe für die Änderung der Chorarchitektur. Eine Entwurfszeichnung für Fresko F ist 1729 von Stuber signiert (Volk, S. 135), im gleichen Jahr bewarb sich {{Entität|Matthias Schmidtgartner|rolle=Person|id=shi02iiz}} um die Stuckarbeiten nach Stubers Riß, so daß die Entwürfe für die Chorfresken 1729 vorgelegen haben müssen.
+Die Ausmalung des Chores, das sind das Kuppelfresko D und die Apsiden des Chorraumes E und F, ging an Nikolaus Gottfried Stuber (*1688 München †1749 München). In Fresko F war (nach KDB, S. 1046) die Signatur {{Inschrift|N. G. Stuber|typ=Signatur}} zu sehen. Das Kuppelfresko D wurde 1753 von Johann Baptist Zimmermann überarbeitet, es trug (nach einer erhaltenen photographischen Aufnahme) die Signatur {{Inschrift|Zimmerman / pinx. 1753|sprache=la|typ=Signatur|jahr=1753}}. Stuber lieferte 1728 einen Riß für den Hochaltar, für den sich Kurfürst Karl Albrecht gegen einen Entwurf Egid Quirin Asams entschied. Stuber lieferte auch Entwürfe für die Änderung der Chorarchitektur. Eine Entwurfszeichnung für Fresko F ist 1729 von Stuber signiert (Volk, S. 135), im gleichen Jahr bewarb sich {{Entität|Matthias Schmidtgartner|rolle=Stuckateur|id=yvqfnuvl}} um die Stuckarbeiten nach Stubers Riß, so daß die Entwürfe für die Chorfresken 1729 vorgelegen haben müssen.
 
 21. Mai 1730 Abtragen des Gewölbes
 
-6. Juni 1730 Vertrag mit Nikolaus Gottfried Stuber über 1100 fl. für Chorkuppel und Apsiden (»das gemähl in fresco nach den verfaster Rissen sowoll bei dem Chor, als der mitteren, und zwey seithen«), dazu 100 fl. Recompens nach vollendeter Arbeit. Sollte die Arbeit den Erwartungen nicht entsprechen, so mußte er sie auf eigene Kosten ändern (Pfarrarchiv St. Peter, zitiert nach Geiß, S. 128 und Volk, S. 147).
+6. Juni 1730 Vertrag mit Nikolaus Gottfried Stuber über 1100 {{Abk|fl.}} für Chorkuppel und Apsiden (»das gemähl in fresco nach den verfasten Rissen sowoll bei dem Chor, als der mitteren, und zwey seithen«), dazu 100 {{Abk|fl.}} Recompens nach vollendeter Arbeit. Sollte die Arbeit den Erwartungen nicht entsprechen, so mußte er sie auf eigene Kosten ändern (Pfarrarchiv St. Peter, zitiert nach Geiß, S. 128 und Volk, S. 147).
 
-9. 11. 1731 Quittungen über insgesamt erhaltene 1000 fl. Die Fresken waren demnach zu diesem Zeitpunkt wohl vollendet (Volk, S. 137 f., S. 148 Anm. 10, Quittung im Wortlaut).
+9. 11. 1731 Quittungen über insgesamt erhaltene 1000 {{Abk|fl.}} Die Fresken waren demnach zu diesem Zeitpunkt wohl vollendet (Volk, S. 137 f., S. 148 Anm. 10, Quittung im Wortlaut).
 
-Stubers Fresken erfüllten die Erwartungen jedoch nicht. Als Stuber 16 Jahre später, 1747, beim Kurfürstl. Geistl. Rat Klage führte über die ihm noch zustehenden 200 fl., nahm Dekan Unertl Stellung und beschwerte sich in einem Brief vom 5. 12. 1747 an den Geistl. Rat darüber, daß Stubers Fresken »sich sehr verendteret und wirkhlich herabgefahlen seindt« und daß »in denen entworffenen Persohnen eine solche unformbliche Stehlung gebraucht worden«, daß »...kheiner aus ihnen geglaubet hette das dise Mallerey von ihme Hof Mahler... were verfertiget worden...«
+Stubers Fresken erfüllten die Erwartungen jedoch nicht. Als Stuber 16 Jahre später, 1747, beim Kurfürstl. Geistl. Rat Klage führte über die ihm noch zustehenden 200 {{Abk|fl.}}, nahm Dekan Unertl Stellung und beschwerte sich in einem Brief vom 5. 12. 1747 an den Geistl. Rat darüber, daß Stubers Fresken »sich sehr verendteret und wirkhlich herabgefahlen seindt« und daß »in denen entworffenen Persohnen eine solche unformbliche Stehlung gebraucht worden«, daß »...kheiner aus ihnen geglaubet hette das dise Mallerey von ihme Hof Mahler... were verfertiget worden...«
 
-Stuber erbot sich, das »ihme von selbsten nit mehr woll fahlente gemähl in der mittleren Khupl« ohne Bezahlung gegen Aufstellung des Gerüsts zu verändern, besonders die »Fürsten Persohnen« (= Allegorie der Europa; AEM; St. Peter, Bauakten, zitiert nach Volk, S. 138f., S. 146f. Anhang). Nach diesen vielleicht im Jahr 1748 vorgenommenen Ausbesserungen wurden Stuber am 8. 8. 1748 die noch ausstehenden 100 fl. samt den 100 fl. Recompens bezahlt (Geiß, S. 128, Anm. 9).
+Stuber erbot sich, das »ihme von selbsten nit mehr woll fahlente gemähl in der mittleren Khupl« ohne Bezahlung gegen Aufstellung des Gerüsts zu verändern, besonders die »Fürsten Persohnen« (= Allegorie der Europa; {{Abk|AEM}}; St. Peter, Bauakten, zitiert nach Volk, S. 138f., S. 146f. Anhang). Nach diesen vielleicht im Jahr 1748 vorgenommenen Ausbesserungen wurden Stuber am 8. 8. 1748 die noch ausstehenden 100 {{Abk|fl.}} samt den 100 {{Abk|fl.}} Recompens bezahlt (Geiß, S. 128, Anm. 9).
 
-Daß auch diese Verbesserungen nicht zur endgültigen Zufriedenheit ausfielen, zeigt der spätere stilistische Befund, der eindeutig J. B. Zimmermanns persönlichen Stil erkennen läßt. In diesem Zusammenhang ist auch die Signatur Zimmerman / pinx. 1753 zu erklären. Anläßlich der Freskierung des LHs wurde Zimmermann wohl auch damit beauftragt, die »nie woll fahlente... Fürsten Persohnen« (s. oben) höfischer zu gestalten. Eine verschollene Entwurfszeichnung, ehem. in der Graphischen Sammlung München (s. unten) kann eindeutig als Detailentwurf für die Chorkuppel in St. Peter identifiziert werden; nach erhaltenen photographischen Aufnahmen stimmen Entwurf und Ausführung exakt überein. Die Figuren agieren in der für Zimmermann charakteristischen höfischen Pose, Kopfputz und Gewänder sind in üppiger Fülle drapiert, sie blicken teilweise selbstbewußt aus dem Bild heraus auf den Betrachter. – Über den Entwurf hinausgehend hat Zimmermann auch die Figuren der W-Seite der Kuppel überarbeitet und die Szenerie mit seinen geläufigen Staffagen – Pflanzen, Draperien, Schirmchen – ausgestattet.
+Daß auch diese Verbesserungen nicht zur endgültigen Zufriedenheit ausfielen, zeigt der spätere stilistische Befund, der eindeutig J. B. Zimmermanns persönlichen Stil erkennen läßt. In diesem Zusammenhang ist auch die Signatur {{Inschrift|Zimmerman / pinx. 1753|sprache=la|typ=Signatur|jahr=1753}} zu erklären. Anläßlich der Freskierung des {{Abk|LHs}} wurde Zimmermann wohl auch damit beauftragt, die »nie woll fahlente... Fürsten Persohnen« (s. oben) höfischer zu gestalten. Eine verschollene Entwurfszeichnung, ehem. in der Graphischen Sammlung München (s. unten) kann eindeutig als Detailentwurf für die Chorkuppel in St. Peter identifiziert werden; nach erhaltenen photographischen Aufnahmen stimmen Entwurf und Ausführung exakt überein. Die Figuren agieren in der für Zimmermann charakteristischen höfischen Pose, Kopfputz und Gewänder sind in üppiger Fülle drapiert, sie blicken teilweise selbstbewußt aus dem Bild heraus auf den Betrachter. – Über den Entwurf hinausgehend hat Zimmermann auch die Figuren der W-Seite der Kuppel überarbeitet und die Szenerie mit seinen geläufigen Staffagen – Pflanzen, Draperien, Schirmchen – ausgestattet.
 
 ==== Zeichnungen ====
 
-Entwurfszeichnung für Fresko E, Sturz des Magiers Simon, bezeichnet links unten: Nicolaus Stuber 1729, Bleigriffel auf blauem Papier, 44,4 × 58,9 cm, Köln, Wallraf-Richartz-Museum, Inv. Nr. Z 1236 (publ. von Volk). Ein heute verschollener Entwurf befand sich im Nachlaß N. G. Stubers: »Zwey Kupl, aine von Würzburg und die andere von St. Peter beede von H. Stuber sel verfast« (BHStA I, VA 8, Nr. 215).
+Entwurfszeichnung für Fresko E, Sturz des Magiers Simon, bezeichnet links unten: Nicolaus Stuber 1729, Bleigriffel auf blauem Papier, 44,4 × 58,9 cm, Köln, Wallraf-Richartz-Museum, {{Abk|Inv.}} Nr. Z 1236 (publ. von Volk). Ein heute verschollener Entwurf befand sich im Nachlaß N. G. Stubers: »Zwey Kupl, aine von Würzburg und die andere von St. Peter beede von H. Stuber sel verfast« ({{Abk|BHStA}} I, VA 8, Nr. 215).
 
 [[File:Band03-1_chunk005_p025_img003.jpg|thumb|Nikolaus Gottfried Stuber, Entwurf zu Fresko E Sturz des Magiers Simon, 1729, Köln, Wallraf-Richartz-Museum]]
 
-Entwurfszeichnung Johann Baptist Zimmermanns um 1753, für das Kuppelfresko D, Detailentwurf der O-Ansicht mit der zentralen Glorie, Pinselzeichnung in grauer Tusche, quadriert, 58,5 × 79,1 cm. Die Zeichnung befand sich zu Beginn des Zweiten Weltkriegs in der SGS Mü, Inv.Nr. 14363 (Röhlig, Ms ca. 1949, Nr. 19), sie wurde 1955 als verschollen gemeldet.
+Entwurfszeichnung Johann Baptist Zimmermanns um 1753, für das Kuppelfresko D, Detailentwurf der O-Ansicht mit der zentralen Glorie, Pinselzeichnung in grauer Tusche, quadriert, 58,5 × 79,1 cm. Die Zeichnung befand sich zu Beginn des Zweiten Weltkriegs in der SGS Mü, {{Abk|Inv.}}Nr. 14363 (Röhlig, Ms ca. 1949, Nr. 19), sie wurde 1955 als verschollen gemeldet.
 
 [[File:Band03-1_chunk005_p025_img002.jpg|thumb|Johann Baptist Zimmermann, Teilentwurf zu Fresko D St. Petrus Patron der Stadt und des Weltkreises 1753 (verschollen)]]
 
 === Ausmalung des Langhauses 1753–56 ===
 
-In Fresko B befand sich die Signatur Zimmermann (nach KDB, S. 1047) (Johann Baptist Zimmermann *1680 Gaispoint †1756 München)
+In Fresko B befand sich die Signatur {{Inschrift|Zimmermann|typ=Signatur}} (nach KDB, S. 1047) (Johann Baptist Zimmermann *1680 Gaispoint †1756 München)
 
-10. 7. 1753 Vertrag mit Johann Baptist Zimmermann von 900 fl. über Stuckierung des LHs-Gewölbes »nach dem Vorgezaigten Riß«, über Ausmalung und Stuckierung von 9 Kapellen und Erneuerungsarbeiten in der Mariahilf- (K<sub>8</sub>), Laurentius- (K<sub>9</sub>) und Leonhardi-Kapelle (K<sub>10</sub>).
+10. 7. 1753 Vertrag mit Johann Baptist Zimmermann von 900 {{Abk|fl.}} über Stuckierung des {{Abk|LHs}}-Gewölbes »nach dem Vorgezaigten Riß«, über Ausmalung und Stuckierung von 9 Kapellen und Erneuerungsarbeiten in der Mariahilf- (K<sub>8</sub>), Laurentius- (K<sub>9</sub>) und Leonhardi-Kapelle (K<sub>10</sub>).
 
-1. 4. 1754 Vertrag über 1100 fl. über Ausmalung des MSch.-Gewölbes (A–C) samt Stukkaturen, Dekoration der SSch., Ausmalung der Blendarkaden (W<sub>1–16</sub>), Stuckierung der Orgelemporenbrüstung und des Frieses über den MSch.-Arkaden.
+1. 4. 1754 Vertrag über 1100 {{Abk|fl.}} über Ausmalung des {{Abk|MSch.}}-Gewölbes (A–C) samt Stukkaturen, Dekoration der {{Abk|SSch.}}, Ausmalung der Blendarkaden (W<sub>1–16</sub>), Stuckierung der Orgelemporenbrüstung und des Frieses über den {{Abk|MSch.}}-Arkaden.
 
-16. 5. 1755 Quittung über 60 fl. für Malereien und Stukkaturen in der Taufkapelle (über ein Deckengemälde Zimmermanns in der Taufkapelle ist nichts bekannt, obgleich ein dafür vorgesehenes Bildfeld noch existiert).
+16. 5. 1755 Quittung über 60 {{Abk|fl.}} für Malereien und Stukkaturen in der Taufkapelle (über ein Deckengemälde Zimmermanns in der Taufkapelle ist nichts bekannt, obgleich ein dafür vorgesehenes Bildfeld noch existiert).
 
-25. 10. 1756 Quittung über 40 fl. für Fresken und Stuck in der Johann-Nepomuk-Kapelle (K<sub>11</sub>). – (Alle Quellen AEM, zitiert nach Thon, S. 275 Anm. 69a.)
+25. 10. 1756 Quittung über 40 {{Abk|fl.}} für Fresken und Stuck in der Johann Nepomuk-Kapelle (K<sub>11</sub>). – (Alle Quellen {{Abk|AEM}}, zitiert nach Thon, S. 275 Anm. 69a.)
 
-Aus den Quellen geht auch hervor, daß Zimmermann-Schüler in hohem Umfang bei der Ausmalung beteiligt waren. In dem Verzeichnis von 1760 wird der Wand-Zyklus W<sub>1–16</sub> als Gehilfenarbeit ausgewiesen: »In der Mitte der obern Decke ist die Marter des heiligen Petri von Franz Zimmermann dem ältern, und unter denen Fenstern das Leben obgemelten heiligen Apostels in Fresco durch seine Scholaren gemahlen.« Laut Geiß (S. 131) erhielt Zimmermann für Malereien und Stukkaturen 2000 fl. (die obengenannten Quellen ergeben 2100 fl.), der Maler Gartenschmid und »ein anderer Maler« erhielten 1800 fl.
+Aus den Quellen geht auch hervor, daß Zimmermann-Schüler in hohem Umfang bei der Ausmalung beteiligt waren. In dem Verzeichnis von 1760 wird der Wand-Zyklus W<sub>1–16</sub> als Gehilfenarbeit ausgewiesen: »In der Mitte der obern Decke ist die Marter des heiligen Petri von Franz Zimmermann dem ältern, und unter denen Fenstern das Leben obgemelten heiligen Apostels in Fresco durch seine Scholaren gemahlen.« Laut Geiß (S. 131) erhielt Zimmermann für Malereien und Stukkaturen 2000 {{Abk|fl.}} (die obengenannten Quellen ergeben 2100 {{Abk|fl.}}), der Maler Gartenschmid und »ein anderer Maler« erhielten 1800 {{Abk|fl.}}
 
-Lipowsky nennt als Mitarbeiter den Maler {{Entität|Philip Helterhof|rolle=Maler|id=c9tg5y6e}} (*um 1725 Cham †1807 München), Joseph Weiß und Zauner nennen für die Seitenschiffe {{Entität|1=Franz (= Franz Michael) Zimmermann|rolle=Maler|id=dzcepjpc}} (*1709 Miesbach †1784 München). Röhlig (S. 115) wertet die gesamte Ausmalung von St. Peter als Werkstattarbeit. Eine Stellungnahme ist nicht mehr möglich.
+Lipowsky nennt als Mitarbeiter den Maler {{Entität|Philip Helterhof|rolle=Maler|id=pxrq0mip}} (*um 1725 Cham †1807 München), Joseph Weiß und Zauner nennen für die Seitenschiffe {{Entität|Franz (= Franz Michael) Zimmermann|rolle=Maler|id=ngmy7asg}} (*1709 Miesbach †1784 München). Röhlig (S. 115) wertet die gesamte Ausmalung von St. Peter als Werkstattarbeit. Eine Stellungnahme ist nicht mehr möglich.
 
-{{Entität|Johann Wolfgang Gartenschmid|rolle=Maler|id=c0y58knl}}, * Minichstorf (= Münchsdorf?), Schüler von {{Entität|Johann Michael Beindtner|rolle=Person|id=dwhxvxou}} in Münchsdorf, 1741 Meister in München übernimmt die Malergerechtigkeit des {{Entität|Simon Unfalt|rolle=Person|id=namp00vy}}, die 1758 wieder frei ist, weil Gartenschmid sich in Dachau niedergelassen hat. (StadtA München, Gewerbeamt 1792/4 und 1794; ebd. Zimelie 55 = Liedke-Meisterbuch, S. 47 f.)
+{{Entität|Johann Wolfgang Gartenschmid|rolle=Maler|id=ixh3vwzg}}, * Minichstorf (= Münchsdorf?), Schüler von {{Entität|Johann Michael Beindtner|rolle=Person|id=fu06i8r7}} in Münchsdorf, 1741 Meister in München übernimmt die Malergerechtigkeit des {{Entität|Simon Unfalt|rolle=Person|id=s9fyc23t}}, die 1758 wieder frei ist, weil Gartenschmid sich in Dachau niedergelassen hat. ({{Abk|StadtA}} München, Gewerbeamt 1792/4 und 1794; ebd. Zimelie 55 = {{Abk|Liedke-Meisterbuch}}, S. 47 f.)
 
 ==== Zeichnungen ====
 
-Entwurfsskizze Johann Baptist Zimmermanns zum LHs-Fresko B, Kreuzigung Petri, Öl auf Leinwand, jetzige Maße 120 × 58 cm. Die Skizze ist offensichtlich seitlich knapp und oben um etwa ein Drittel (Glorie) beschnitten: unten ist der Freskorahmen sichtbar, oben endet der Ausschnitt unvermittelt bei den wolkentragenden Putti der Glorie. Die Skizze ist stark nachgedunkelt, sie befindet sich im Pfarramt von St. Peter.
+Entwurfsskizze Johann Baptist Zimmermanns zum {{Abk|LHs}}-Fresko B, Kreuzigung Petri, Öl auf Leinwand, jetzige Maße 120 × 58 cm. Die Skizze ist offensichtlich seitlich knapp und oben um etwa ein Drittel (Glorie) beschnitten: unten ist der Freskorahmen sichtbar, oben endet der Ausschnitt unvermittelt bei den wolkentragenden Putti der Glorie. Die Skizze ist stark nachgedunkelt, sie befindet sich im Pfarramt von St. Peter.
 
-[[File:Band03-1_chunk006_p001_img008.jpg|thumb|Johann Baptist Zimmermann, Entwurfsskizze zum Langhausfresko B Kreuzigung Petri, München, St. Peter]]
+Acht Entwürfe zu den Wandfresken des {{Abk|MSch.}} befinden sich in der SGS Mü, alle Pinsel in Grau, grau laviert, mit Bleistift quadriert
 
-Acht Entwürfe zu den Wandfresken des MSch. befinden sich in der SGS Mü, alle Pinsel in Grau, grau laviert, mit Bleistift quadriert
+zu W<sub>3</sub> Wandel auf dem See, 40,7 × 26,4 cm, {{Abk|Inv.}} Nr. 7059
 
-zu W<sub>3</sub> Wandel auf dem See, 40,7 × 26,4 cm, Inv. Nr. 7059
+zu W<sub>4</sub> Du bist Christus, 40,5 × 26,4 cm, {{Abk|Inv.}} Nr. 7069
 
-zu W<sub>4</sub> Du bist Christus, 40,5 × 26,4 cm, Inv. Nr. 7069
+zu W<sub>5</sub> Petrus der Fels, 40,5 × 26,5 cm, {{Abk|Inv.}} Nr. 7052
 
-zu W<sub>5</sub> Petrus der Fels, 40,5 × 26,5 cm, Inv. Nr. 7052
+zu W<sub>6</sub> Schlüsselgewalt Petri, 40,5 × 26,6 cm, {{Abk|Inv.}} Nr. 7076
 
-zu W<sub>6</sub> Schlüsselgewalt Petri, 40,5 × 26,6 cm, Inv. Nr. 7076
+zu W<sub>7</sub> Verklärung Christi, 40,7 × 27,1 cm, {{Abk|Inv.}} Nr. 7070
 
-zu W<sub>7</sub> Verklärung Christi, 40,7 × 27,1 cm, Inv. Nr. 7070
+zu W<sub>8</sub> Verleugnung Petri, 40,5 × 26,5 cm, {{Abk|Inv.}} Nr. 7052
 
-zu W<sub>8</sub> Verleugnung Petri, 40,5 × 26,5 cm, Inv. Nr. 7052
+zu W<sub>10</sub> Erscheinung Jesu, 40,6 × 26,6 cm, {{Abk|Inv.}} Nr. 7071
 
-zu W<sub>10</sub> Erscheinung Jesu, 40,6 × 26,6 cm, Inv. Nr. 7071
-
-zu W<sub>16</sub> Befreiung Petri, 40,1 × 27,2 cm, Inv. Nr. 7061
+zu W<sub>16</sub> Befreiung Petri, 40,1 × 27,2 cm, {{Abk|Inv.}} Nr. 7061
 
 <gallery mode="packed" heights="160" caption="Johann Baptist Zimmermann, Entwurfszeichnungen zu den Wandfresken im Mittelschiff, 1753–56, München, Staatl. Graph. Sammlung">
 File:Band03-1_chunk006_p001_img001.jpg|zu W<sub>3</sub> Wandel auf dem See
@@ -118,7 +116,7 @@ File:Band03-1_chunk006_p001_img007.jpg|zu W<sub>16</sub> Befreiung Petri aus dem
 
 == Befund ==
 
-'''Träger der Deckenmalerei:''' LHs (A–C) Stichkappentonne, Chor (D) Flachkuppel, Chorapsiden (E, F) Halbkuppeln, dreiseitig abfallend (Konchen), östliche Seitenkapellen (K<sub>1–2</sub>) verschliffene Kreuzgewölbe, Kapellen an der N- und S-Wand (N<sub>1–6</sub>, S<sub>1–6</sub>) Quertonnen, Wandfresken (W<sub>1–16</sub>) Blendarkaden an den MSch-Wänden
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A–C) Stichkappentonne, Chor (D) Flachkuppel, Chorapsiden (E, F) Halbkuppeln, dreiseitig abfallend (Konchen), östliche Seitenkapellen (K<sub>1–2</sub>) verschliffene Kreuzgewölbe, Kapellen an der N- und S-Wand (N<sub>1–6</sub>, S<sub>1–6</sub>) Quertonnen, Wandfresken (W<sub>1–16</sub>) Blendarkaden an den MSch-Wänden
 
 '''Rahmen:''' Stuckrahmungen
 
@@ -129,7 +127,7 @@ File:Band03-1_chunk006_p001_img007.jpg|zu W<sub>16</sub> Befreiung Petri aus dem
 |-
 ! Bereich !! Höhe !! Stich !! Maße
 |-
-| LHs (A, B, C) || 22,20 m || ||
+| {{Abk|LHs}} (A, B, C) || 22,20 m || ||
 |-
 | Chorkuppel (D) || 24,30 m || 3,30 m ||
 |-
@@ -142,9 +140,9 @@ File:Band03-1_chunk006_p001_img007.jpg|zu W<sub>16</sub> Befreiung Petri aus dem
 
 '''Erhaltungszustand und Verbleib:''' Alle Deckenbilder sind bei Bombenangriffen am 7. 1. und 25. 2. 1945 zerstört worden; erhalten blieben nur die 6 westlichen (W<sub>6–11</sub>) der 16 Wandbilder an den Hochschiffwänden.
 
-Vor der Zerstörung waren die Decken- und Wandbilder in schlechtem Zustand und galten als stark übermalt. Restaurierungen fanden 1821, 1837–40, 1859, 1882 (Signatur in Fresko C Wirsing renov. 1882; zitiert nach KDB, S. 1047) statt. Vor der letzten Restaurierung 1911/12 durch Anton Ranzinger wurden die Deckenbilder als ruinös bezeichnet: Ausblühungen, Abblätterungen, Feuchtigkeitsschäden, starke, oberflächlich gekittete Risse, Übermalungen. Die durch »Ruß, Staub und Dunst verursachten, eingewachsenen Nachdunklungen« konnten auch durch die Restaurierung nicht beseitigt werden (BLfD, Akten, München St. Peter). Ursula Röhlig bemerkt (S. 116), daß »das im 19. Jh. übermalte Fresko (B) zum großen Teil bereits zerstört war, ehe es dem Krieg zum Opfer fiel«. Die erhaltenen photographischen Aufnahmen der Fresken B und D zeigen einen teilweise ruinösen Erhaltungszustand und starke Übermalungen.
+Vor der Zerstörung waren die Decken- und Wandbilder in schlechtem Zustand und galten als stark übermalt. Restaurierungen fanden 1821, 1837–40, 1859, 1882 (Signatur in Fresko C {{Inschrift|Wirsing renov. 1882|sprache=la|typ=Signatur|jahr=1882}}; zitiert nach KDB, S. 1047) statt. Vor der letzten Restaurierung 1911/12 durch Anton Ranzinger wurden die Deckenbilder als ruinös bezeichnet: Ausblühungen, Abblätterungen, Feuchtigkeitsschäden, starke, oberflächlich gekittete Risse, Übermalungen. Die durch »Ruß, Staub und Dunst verursachten, eingewachsenen Nachdunklungen« konnten auch durch die Restaurierung nicht beseitigt werden ({{Abk|BLfD}}, Akten, München St. Peter). Ursula Röhlig bemerkt (S. 116), daß »das im 19. Jh. übermalte Fresko (B) zum großen Teil bereits zerstört war, ehe es dem Krieg zum Opfer fiel«. Die erhaltenen photographischen Aufnahmen der Fresken B und D zeigen einen teilweise ruinösen Erhaltungszustand und starke Übermalungen.
 
-'''Rekonstruktion:''' 1952 Wiederherstellung und Ausschmückung des LHs-Gewölbes mit z.T. rekonstruiertem Stuck und einfacher rhythmischer Felderteilung. 1953 Rekonstruktion und Dekoration des Chorgewölbes nach vorhandenem Muster, »provisorische« Ausmalung der Chorkuppel mit Gewölk durch Fa. Richard Kunze, München.
+'''Rekonstruktion:''' 1952 Wiederherstellung und Ausschmückung des {{Abk|LHs}}-Gewölbes mit z.T. rekonstruiertem Stuck und einfacher rhythmischer Felderteilung. 1953 Rekonstruktion und Dekoration des Chorgewölbes nach vorhandenem Muster, »provisorische« Ausmalung der Chorkuppel mit Gewölk durch Fa. Richard Kunze, München.
 
 1964 Restaurierung der sechs erhaltenen Wandfresken W<sub>6–11</sub>, an denen Kriegsschäden nur provisorisch ausgebessert worden waren, durch Werner Peltzer, Söcking. Sie wiesen starke Übermalungen, Verfärbungen und Abblätterungen auf, wohl infolge Einlassens mit ölhaltigem Lack.
 
@@ -160,51 +158,51 @@ Vor der Zerstörung waren die Decken- und Wandbilder in schlechtem Zustand und g
 
 ==== Mittelschiff-Fresken ====
 
-{{Entität|A|rolle=Deckenbild|titel=Geisselung des Petrus|id=uk7t22y0}} '''GEISSELUNG DES PETRUS''' (Kriegsverlust; keine Abbildung)
+{{Entität|A|rolle=Deckenbild|titel=Geisselung des Petrus|id=lfruie0c}} '''GEISSELUNG DES PETRUS''' (Kriegsverlust; keine Abbildung)
 
-{{Entität|B|rolle=Deckenbild|titel=Kreuzigung Petri|id=qh1c0tzs}} '''KREUZIGUNG PETRI''' (Kriegsverlust; Photographie, Entwurfsskizze), Langgestrecktes Bildfeld, vier Joche umfassend, Rahmenform entlang der Stichkappen und Gewölbezwickel ein- und ausschwingend. Einansichtige Bildanlage, in zwei Hälften durch irdische und himmlische Zone geteilt. O-Seite: Kreuzigung Petri. Exponiert das schräg ins Bild ragende Kreuz mit dem kopfüber hängenden Petrus. Im Vordergrund sind Jünger auf einen Erdhügel gruppiert, im Hintergrund links oben Rundtempel auf einem Felsen, von dem aus eine Wolkenbahn in die himmlische Szenerie überleitet, welche auf eine Puttengloriole mit Dreifaltigkeitsdreieck konzentriert ist.
+{{Entität|B|rolle=Deckenbild|titel=Kreuzigung Petri|id=vh2a3ags}} '''KREUZIGUNG PETRI''' (Kriegsverlust; Photographie, Entwurfsskizze), Langgestrecktes Bildfeld, vier Joche umfassend, Rahmenform entlang der Stichkappen und Gewölbezwickel ein- und ausschwingend. Einansichtige Bildanlage, in zwei Hälften durch irdische und himmlische Zone geteilt. O-Seite: Kreuzigung Petri. Exponiert das schräg ins Bild ragende Kreuz mit dem kopfüber hängenden Petrus. Im Vordergrund sind Jünger auf einen Erdhügel gruppiert, im Hintergrund links oben Rundtempel auf einem Felsen, von dem aus eine Wolkenbahn in die himmlische Szenerie überleitet, welche auf eine Puttengloriole mit Dreifaltigkeitsdreieck konzentriert ist.
 
-{{Entität|C|rolle=Deckenbild|titel=Petrus im Gefängnis|id=h5eoi777}} '''PETRUS IM GEFÄNGNIS''' (Kriegsverlust; keine Abbildung)
+[[File:Band03-1_chunk006_p001_img008.jpg|thumb|Johann Baptist Zimmermann, Entwurfsskizze zum Langhausfresko B Kreuzigung Petri, München, St. Peter]]
 
-{{Entität|W<sub>1–16</sub>|rolle=Deckenbild|titel=Petrus-Szenen|id=umsi4ywu}} '''PETRUS-SZENEN''' (W<sub>6–11</sub> erhalten, alle übrigen rekonstruiert, teilweise Entwurfszeichnungen) Wandfresken in den Blendarkaden der MSch-Wände, chronologisch fortlaufend von O nach W (S-Seite) und W nach O (N-Seite), jeweils mit einer Inschriftkartusche am oberen Bildrand, die die betreffende Schriftstelle nach NT bzw. Act nennt.
+{{Entität|C|rolle=Deckenbild|titel=Petrus im Gefängnis|id=ole03yhg}} '''PETRUS IM GEFÄNGNIS''' (Kriegsverlust; keine Abbildung)
 
-===== S-Seite von O nach W =====
+{{Entität|W<sub>1–16</sub>|rolle=Deckenbild|titel=Petrus-Szenen|id=i5du0uem}} '''PETRUS-SZENEN''' (W<sub>6–11</sub> erhalten, alle übrigen rekonstruiert, teilweise Entwurfszeichnungen) Wandfresken in den Blendarkaden der MSch-Wände, chronologisch fortlaufend von O nach W (S-Seite) und W nach O (N-Seite), jeweils mit einer Inschriftkartusche am oberen Bildrand, die die betreffende Schriftstelle nach NT bzw. Act nennt.
 
-{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Berufung des Petrus zum Apostel (Rekonstruktion)|bild=Band03-1_chunk006_p003_img001.jpg|id=ivkuq60c}} Berufung des Petrus – FACIAM / VOS FIERI / PISCATORES / MATTH. 4,19
+S-Seite von O nach W
 
-{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Sturm auf dem See (Rekonstruktion)|bild=Band03-1_chunk006_p003_img009.jpg|id=gbk4klxy}} Sturm auf dem See – DOMINE / SALVA / NOS / MATTH. 8,25
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Berufung des Petrus zum Apostel|bild=Band03-1_chunk006_p003_img001.jpg|id=fmvbm9tl}} Berufung des Petrus – {{Inschrift|FACIAM / VOS FIERI / PISCATORES / MATTH. 4,19|sprache=la|typ=Bibelzitat}}
 
-{{Entität|W<sub>3</sub>|rolle=Deckenbild|titel=Wandel auf dem See (Rekonstruktion)|bild=Band03-1_chunk006_p003_img002.jpg|id=iy8n08j6}} Wandel auf dem See – MODICAE / FIDEI QUARE / DUBITASTI / MATTH. 14,31
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Sturm auf dem See|bild=Band03-1_chunk006_p003_img009.jpg|id=fc461bet}} Sturm auf dem See – {{Inschrift|DOMINE / SALVA / NOS / MATTH. 8,25|sprache=la|typ=Bibelzitat}}
 
-{{Entität|W<sub>4</sub>|rolle=Deckenbild|titel=Petrus bekennt sich zu Christus (Rekonstruktion)|bild=Band03-1_chunk006_p003_img003.jpg|id=ndjhzv7a}} Petrus bekennt sich zu Christus – TU ES / CHRISTUS / FILIUS DEI / MATTH. 16,16
+{{Entität|W<sub>3</sub>|rolle=Deckenbild|titel=Wandel auf dem See|bild=Band03-1_chunk006_p003_img002.jpg|id=jmxrur3o}} Wandel auf dem See – {{Inschrift|MODICAE / FIDEI QUARE / DUBITASTI / MATTH. 14,31|sprache=la|typ=Bibelzitat}}
 
-{{Entität|W<sub>5</sub>|rolle=Deckenbild|titel=Verheißung an Petrus (Rekonstruktion)|bild=Band03-1_chunk006_p003_img004.jpg|id=glw1idym}} Verheißung an Petrus – SUPER / HANC / PETRAM / MATTH. 16,18
+{{Entität|W<sub>4</sub>|rolle=Deckenbild|titel=Petrus bekennt sich zu Christus|bild=Band03-1_chunk006_p003_img003.jpg|id=ub4itmog}} Petrus bekennt sich zu Christus – {{Inschrift|TU ES / CHRISTUS / FILIUS DEI / MATTH. 16,16|sprache=la|typ=Bibelzitat}}
 
-{{Entität|W<sub>6</sub>|rolle=Deckenbild|titel=Schlüsselgewalt des Petrus|bild=Band03-1_chunk006_p003_img005.jpg|id=dda1pfgf}} Schlüsselgewalt des Petrus – PECUNIA / TUA / TECUM / APOG. 8,20. Die Darstellung fällt aus der Folge der Vita-Szenen heraus. Die Schriftstelle bezieht sich auf die Bestrafung des Simon Magus und gehört inhaltlich zu Fresko F. Die Darstellung hat aber symbolischen Charakter und knüpft sinngemäß an W<sub>5</sub> an: Petrus hat mit der Schlüsselgewalt die Kraft, Irrlehrer wie Simon Magus zu besiegen.
+{{Entität|W<sub>5</sub>|rolle=Deckenbild|titel=Verheißung an Petrus|bild=Band03-1_chunk006_p003_img004.jpg|id=bnkz7zyy}} Verheißung an Petrus – {{Inschrift|SUPER / HANC / PETRAM / MATTH. 16,18|sprache=la|typ=Bibelzitat}}
 
-{{Entität|W<sub>7</sub>|rolle=Deckenbild|titel=Verklärung Jesu|bild=Band03-1_chunk006_p003_img006.jpg|id=kv1x8cbf}} Verklärung Jesu – BONUM / EST / NOS / MATTH. 17,4
+{{Entität|W<sub>6</sub>|rolle=Deckenbild|titel=Schlüsselgewalt des Petrus|bild=Band03-1_chunk006_p003_img005.jpg|id=k6sq6q4p}} Schlüsselgewalt des Petrus – {{Inschrift|PECUNIA / TUA / TECUM / APOG. 8,20|sprache=la|typ=Bibelzitat}}. Die Darstellung fällt aus der Folge der Vita-Szenen heraus. Die Schriftstelle bezieht sich auf die Bestrafung des Simon Magus und gehört inhaltlich zu Fresko F. Die Darstellung hat aber symbolischen Charakter und knüpft sinngemäß an W<sub>5</sub> an: Petrus hat mit der Schlüsselgewalt die Kraft, Irrlehrer wie Simon Magus zu besiegen.
 
-{{Entität|W<sub>8</sub>|rolle=Deckenbild|titel=Verleugnung Petri|bild=Band03-1_chunk006_p003_img007.jpg|id=yg3xzyym}} Verleugnung Petri – TER / ME / NEGABIS / MATTH. 26,34
+{{Entität|W<sub>7</sub>|rolle=Deckenbild|titel=Verklärung Jesu|bild=Band03-1_chunk006_p003_img006.jpg|id=vafgxych}} Verklärung Jesu – {{Inschrift|BONUM / EST / NOS / MATTH. 17,4|sprache=la|typ=Bibelzitat}}
 
-===== N-Seite von W nach O =====
+{{Entität|W<sub>8</sub>|rolle=Deckenbild|titel=Verleugnung Petri|bild=Band03-1_chunk006_p003_img007.jpg|id=t0wimwtv}} Verleugnung Petri – {{Inschrift|TER / ME / NEGABIS / MATTH. 26,34|sprache=la|typ=Bibelzitat}}
 
-{{Entität|W<sub>9</sub>|rolle=Deckenbild|titel=Reuiger Petrus|bild=Band03-1_chunk006_p003_img008.jpg|id=h0ncryn8}} Reuiger Petrus – ET / EGRESSUS / FORAS / MATTH. 26,75.
+N-Seite von W nach O
 
-{{Entität|W<sub>10</sub>|rolle=Deckenbild|titel=Jesus erscheint den Jüngern|bild=Band03-1_chunk006_p003_img010.jpg|id=ag09ed1r}} Jesus erscheint den Jüngern – ACCIPITE / SPIRITUM / SANCTUM / JOH. 20,22
+{{Entität|W<sub>9</sub>|rolle=Deckenbild|titel=Reuiger Petrus|bild=Band03-1_chunk006_p003_img008.jpg|id=dx8ln5t2}} Reuiger Petrus – {{Inschrift|ET / EGRESSUS / FORAS / MATTH. 26,75|sprache=la|typ=Bibelzitat}}.
 
-{{Entität|W<sub>11</sub>|rolle=Deckenbild|titel=Übertragung des Hirtenamts|bild=Band03-1_chunk006_p003_img011.jpg|id=xj1cxueu}} Übertragung des Hirtenamts – PASCE / OVES / MEAS / JOH. 21,17
+{{Entität|W<sub>10</sub>|rolle=Deckenbild|titel=Jesus erscheint den Jüngern|bild=Band03-1_chunk006_p003_img010.jpg|id=hmrxxv0o}} Jesus erscheint den Jüngern – {{Inschrift|ACCIPITE / SPIRITUM / SANCTUM / JOH. 20,22|sprache=la|typ=Bibelzitat}}
 
-{{Entität|W<sub>12</sub>|rolle=Deckenbild|titel=Pfingsten (Rekonstruktion)|bild=Band03-1_chunk006_p003_img013.jpg|id=slo8jp0k}} Pfingsten – REPLETI / SUNT / OMNES / APG 2,4
+{{Entität|W<sub>11</sub>|rolle=Deckenbild|titel=Übertragung des Hirtenamts|bild=Band03-1_chunk006_p003_img011.jpg|id=y8zj7ffn}} Übertragung des Hirtenamts – {{Inschrift|PASCE / OVES / MEAS / JOH. 21,17|sprache=la|typ=Bibelzitat}}
 
-{{Entität|W<sub>13</sub>|rolle=Deckenbild|titel=Strafgericht über Ananias (Rekonstruktion)|bild=Band03-1_chunk006_p003_img014.jpg|id=sxqcv2fz}} Strafgericht über Ananias – MENTITUS / ES / DEO / APG. 5,4
+{{Entität|W<sub>12</sub>|rolle=Deckenbild|titel=Pfingsten|bild=Band03-1_chunk006_p003_img013.jpg|id=kjbmhfwr}} Pfingsten – {{Inschrift|REPLETI / SUNT / OMNES / APG 2,4|sprache=la|typ=Bibelzitat}}
 
-{{Entität|W<sub>14</sub>|rolle=Deckenbild|titel=Petrus firmt in Samaria (Rekonstruktion)|bild=Band03-1_chunk006_p003_img015.jpg|id=kfskwysh}} Petrus firmt in Samaria – ACCIPIEBANT / SPIRITUM / SANCTUM / APG. 8,17
+{{Entität|W<sub>13</sub>|rolle=Deckenbild|titel=Strafgericht über Ananias|bild=Band03-1_chunk006_p003_img014.jpg|id=xljkbsl9}} Strafgericht über Ananias – {{Inschrift|MENTITUS / ES / DEO / APG. 5,4|sprache=la|typ=Bibelzitat}}
 
-{{Entität|W<sub>15</sub>|rolle=Deckenbild|titel=Vision zu Joppe (Rekonstruktion)|bild=Band03-1_chunk006_p003_img016.jpg|id=ve936gwc}} Vision zu Joppe – OCIDE / ET / MANDUCA / APG. 10,13
+{{Entität|W<sub>14</sub>|rolle=Deckenbild|titel=Petrus firmt in Samaria|bild=Band03-1_chunk006_p003_img015.jpg|id=i40372u6}} Petrus firmt in Samaria – {{Inschrift|ACCIPIEBANT / SPIRITUM / SANCTUM / APG. 8,17|sprache=la|typ=Bibelzitat}}
 
-{{Entität|W<sub>16</sub>|rolle=Deckenbild|titel=Befreiung aus dem Kerker (Rekonstruktion)|bild=Band03-1_chunk006_p003_img012.jpg|id=t4q8lw5s}} Befreiung aus dem Kerker – NUNC / SCIO / VERE / APG. 12,1
+{{Entität|W<sub>15</sub>|rolle=Deckenbild|titel=Vision zu Joppe|bild=Band03-1_chunk006_p003_img016.jpg|id=shu0ta4m}} Vision zu Joppe – {{Inschrift|OCIDE / ET / MANDUCA / APG. 10,13|sprache=la|typ=Bibelzitat}}
 
-[[File:Band03-1_chunk006_p002_img001.jpg|thumb|Blick ins Langhausgewölbe mit Fresko B Kreuzigung Petri und den Wandfresken W<sub>1–16</sub> von Joh. Bapt. Zimmermann 1753–56 (vor der Zerstörung)]]
+{{Entität|W<sub>16</sub>|rolle=Deckenbild|titel=Befreiung aus dem Kerker|bild=Band03-1_chunk006_p003_img012.jpg|id=opg75raq}} Befreiung aus dem Kerker – {{Inschrift|NUNC / SCIO / VERE / APG. 12,11|sprache=la|typ=Bibelzitat}}
 
 <gallery mode="packed" heights="160">
 File:Band03-1_chunk006_p003_img001.jpg|W<sub>1</sub> Berufung des Petrus zum Apostel (Rekonstruktion)
@@ -225,9 +223,11 @@ File:Band03-1_chunk006_p003_img016.jpg|W<sub>15</sub> Vision zu Joppe (Rekonstru
 File:Band03-1_chunk006_p003_img012.jpg|W<sub>16</sub> Befreiung aus dem Kerker (Rekonstruktion)
 </gallery>
 
+[[File:Band03-1_chunk006_p002_img001.jpg|thumb|Blick ins Langhausgewölbe mit Fresko B Kreuzigung Petri und den Wandfresken W<sub>1–16</sub> von Joh. Bapt. Zimmermann 1753–56 (vor der Zerstörung)]]
+
 ==== Chor-Fresken ====
 
-{{Entität|D|rolle=Deckenbild|titel=Nikolaus Gottfried Stuber 1730/Johann Baptist Zimmermann 1753, Chorfresko D St. Petrus Patron der Stadt und des Weltkreises|bild=Band03-1_chunk006_p002_img002.jpg|id=g8eooqur}} '''ST. PETRUS PATRON DER STADT UND DES WELTKREISES''' (Kriegsverlust, rekonstruiert; Photographie und Entwurfszeichnung) Die sphärische Kuppel weist als Bildanlage ein umlaufendes Landschaftspanorama auf, das im Scheitel in eine Himmelsglorie mündet. Beachtliche Verkürzungen; Betrachterstandpunkt unter dem westlichen Bilddrittel. In der Hauptansicht kniet der hl. Petrus als Fürbitter vor der Hl. Dreifaltigkeit. In der mit Bäumen, architektonischen Requisiten und Draperien ausgestalteten terrestrischen Szenerie sind – in den vier Buchten der sphärischen Kuppel – die Personifikationen der Vier Erdteile wiedergegeben, südöstlich Asia, südwestlich Africa, nordwestlich America und, hervorgehoben durch die Hauptansichtsseite, nordöstlich Europa, gekrönt mit der Kaiserkrone, Reichsapfel und Reichsadler als Attribute auf den Stufen. In ihrer Begleitung die allegorische Gestalt der Fides-Ecclesia, mit Kirchenmodell und Kelch, und eine heraldische Figur, gelehnt an eine Weltkugel mit der Ansicht der Stadt München, eine Wappenkartusche vor den Knien, die vermutlich das Münchner Stadtwappen zeigte (auf dem Photo unkenntlich). Von der himmlischen Gruppe fällt ein Strahlenbündel auf die Gruppe der Europa, und die Inschriftkartusche in der O-Achse, unmittelbar unterhalb der Stadtansicht, nennt das Bildthema: SANCT. / PETRUS, PATRONUS / URBIS ET ORBIS, ergänzt durch die Anrufungen in der nördlichen (SALVUM FAC / POPULUM TUUM / DOMINE) und der südlichen Inschriftkartusche (BENEDIC / HAEREDITATI TUAE). In der W-Achse das Allianzwappen Bayern-Österreich des Kurfürstlichen Auftraggeber-Paares.
+{{Entität|D|rolle=Deckenbild|titel=St. Petrus Patron der Stadt und des Weltkreises|bild=Band03-1_chunk006_p002_img002.jpg|id=u646250d}} '''ST. PETRUS PATRON DER STADT UND DES WELTKREISES''' (Kriegsverlust, rekonstruiert; Photographie und Entwurfszeichnung) Die sphärische Kuppel weist als Bildanlage ein umlaufendes Landschaftspanorama auf, das im Scheitel in eine Himmelsglorie mündet. Beachtliche Verkürzungen; Betrachterstandpunkt unter dem westlichen Bilddrittel. In der Hauptansicht kniet der hl. Petrus als Fürbitter vor der Hl. Dreifaltigkeit. In der mit Bäumen, architektonischen Requisiten und Draperien ausgestalteten terrestrischen Szenerie sind – in den vier Buchten der sphärischen Kuppel – die Personifikationen der Vier Erdteile wiedergegeben, südöstlich Asia, südwestlich Africa, nordwestlich America und, hervorgehoben durch die Hauptansichtsseite, nordöstlich Europa, gekrönt mit der Kaiserkrone, Reichsapfel und Reichsadler als Attribute auf den Stufen. In ihrer Begleitung die allegorische Gestalt der Fides-Ecclesia, mit Kirchenmodell und Kelch, und eine heraldische Figur, gelehnt an eine Weltkugel mit der Ansicht der Stadt München, eine Wappenkartusche vor den Knien, die vermutlich das Münchner Stadtwappen zeigte (auf dem Photo unkenntlich). Von der himmlischen Gruppe fällt ein Strahlenbündel auf die Gruppe der Europa, und die Inschriftkartusche in der O-Achse, unmittelbar unterhalb der Stadtansicht, nennt das Bildthema: {{Inschrift|SANCT. / PETRUS, PATRONUS / URBIS ET ORBIS|sprache=la|typ=Beischrift}}, ergänzt durch die Anrufungen in der nördlichen ({{Inschrift|SALVUM FAC / POPULUM TUUM / DOMINE|sprache=la|typ=Bibelzitat}}) und der südlichen Inschriftkartusche ({{Inschrift|BENEDIC / HAEREDITATI TUAE|sprache=la|typ=Bibelzitat}}). In der W-Achse das Allianzwappen Bayern-Österreich des Kurfürstlichen Auftraggeber-Paares.
 
 In den Zwickeln der Chorkuppel waren vier Stuckreliefs von Johann Baptist Zimmermann angebracht, 1731 (rekonstruiert). Sie stellen Begegnungen Jesu mit Petrus dar, ikonographisch auf das Kuppelfresko bezogen.
 
@@ -241,47 +241,47 @@ NW Fußwaschung
 
 [[File:Band03-1_chunk006_p002_img002.jpg|thumb|D Nikolaus Gottfried Stuber 1730/Johann Baptist Zimmermann 1753, Chorfresko D St. Petrus Patron der Stadt und des Weltkreises (vor der Zerstörung)]]
 
-{{Entität|E|rolle=Deckenbild|titel=Sturz des Magiers Simon|bild=Band03-1_chunk006_p003_img017.jpg|id=bhnnurjv}} (nördliche Chorapsis) '''STURZ DES MAGIERS SIMON''' (Act 8, 9–24; Kriegsverlust, Photographie und Entwurfszeichnung)
+{{Entität|E|rolle=Deckenbild|titel=Sturz des Magiers Simon|bild=Band03-1_chunk006_p003_img017.jpg|id=hxs57xc8}} (nördliche Chorapsis) '''STURZ DES MAGIERS SIMON''' ({{Abk|Act}} 8, 9–24; Kriegsverlust, Photographie und Entwurfszeichnung)
 
 [[File:Band03-1_chunk006_p003_img017.jpg|thumb|E Sturz des Magiers Simon (vor der Zerstörung)]]
 
-{{Entität|F|rolle=Deckenbild|titel='heilung eines Lahmen durch Petrus'|id=tgdqn2bt}} (südliche Chorapsis) '''HEILUNG EINES LAHMEN DURCH PETRUS''' (Act 3, 1–8; Kriegsverlust, keine Abbildung)
+{{Entität|F|rolle=Deckenbild|titel=Heilung eines Lahmen durch Petrus|id=ucq2ur0u}} (südliche Chorapsis) '''HEILUNG EINES LAHMEN DURCH PETRUS''' ({{Abk|Act}} 3, 1–8; Kriegsverlust, keine Abbildung)
 
-{{Entität|K<sub>1–2</sub>|rolle=Deckenbild|titel=Petrus-Szenen|id=rcv9p3c8}} '''PETRUS-SZENEN''' Die Deckenbilder der östlichen Kapellen der Seitenschiffe gehörten ikonographisch zum Petrus-Zyklus (Kriegsverlust, keine Abbildungen)
+{{Entität|K<sub>1–2</sub>|rolle=Deckenbild|titel=Petrus-Szenen|id=d6lqw50v}} '''PETRUS-SZENEN''' Die Deckenbilder der östlichen Kapellen der Seitenschiffe gehörten ikonographisch zum Petrus-Zyklus (Kriegsverlust, keine Abbildungen)
 
-{{Entität|K<sub>1</sub>|rolle=Deckenbild|titel=Fußwaschung|id=izg136vy}} (Corpus-Christi-Kapelle) Fußwaschung (Io, 13, 4–11)
+{{Entität|K<sub>1</sub>|rolle=Deckenbild|titel=Fußwaschung|id=li5evuou}} (Corpus-Christi-Kapelle) Fußwaschung (Io, 13, 4–11)
 
-{{Entität|K<sub>2</sub>|rolle=Deckenbild|titel=Petrus heilt Kranke|id=mhrash8s}} (Mariahilfkapelle) Petrus heilt Kranke
+{{Entität|K<sub>2</sub>|rolle=Deckenbild|titel=Petrus heilt Kranke|id=oziu5e36}} (Mariahilfkapelle) Petrus heilt Kranke
 
-{{Entität|N<sub>1–6</sub>|rolle=Deckenbild|titel=Heilige|id=yfhzo121}}, {{Entität|S<sub>1–6</sub>|rolle=Deckenbild|titel=Heilige|id=rit8kkmi}} '''HEILIGE''' Wandpfeilerkapellen in den Seitenschiffen Die Deckenbilder zeigten Heilige, die sich teilweise auf die betreffenden Kapellen-Altäre bezogen (Kriegsverlust, keine Abbildungen, Bildabfolge nach Schulz, S. 36–65)
+{{Entität|N<sub>1–6</sub>|rolle=Deckenbild|titel=Heilige|id=gcvex8dk}}, {{Entität|S<sub>1–6</sub>|rolle=Deckenbild|titel=Heilige|id=db8gwzag}} '''HEILIGE''' Wandpfeilerkapellen in den Seitenschiffen Die Deckenbilder zeigten Heilige, die sich teilweise auf die betreffenden Kapellen-Altäre bezogen (Kriegsverlust, keine Abbildungen, Bildabfolge nach Schulz, S. 36–65)
 
-===== N-Seite von W nach O =====
+N-Seite von W nach O
 
-{{Entität|N<sub>1</sub>|rolle=Deckenbild|titel=Hl. Georg|id=zh6j76w6}} Hl. Georg
+{{Entität|N<sub>1</sub>|rolle=Deckenbild|titel=Hl. Georg|id=k6bn8fg4}} Hl. Georg
 
-{{Entität|N<sub>2</sub>|rolle=Deckenbild|titel=Die hll. Anna und Maria (Anna-Altar)|id=acj6ujri}} Die hll. Anna und Maria (Anna-Altar)
+{{Entität|N<sub>2</sub>|rolle=Deckenbild|titel=Die hll. Anna und Maria|id=jh1syxcs}} Die hll. Anna und Maria (Anna-Altar)
 
-{{Entität|N<sub>3</sub>|rolle=Deckenbild|titel=Bischof und Hoherpriester (Kirchenlehrer)|id=bhvg6z9u}} Bischof und Hoherpriester (Kirchenlehrer)
+{{Entität|N<sub>3</sub>|rolle=Deckenbild|titel=Bischof und Hoherpriester|id=si1hze2n}} Bischof und Hoherpriester (Kirchenlehrer)
 
-{{Entität|N<sub>4</sub>|rolle=Deckenbild|titel=Hl. Ivo|id=r41imap8}} Hl. Ivo, Patron der Juristen (†1303, Fest 22. 5.)
+{{Entität|N<sub>4</sub>|rolle=Deckenbild|titel=Hl. Ivo|id=mhfvhb2a}} Hl. Ivo, Patron der Juristen (†1303, Fest 22. 5.)
 
-{{Entität|N<sub>5</sub>|rolle=Deckenbild|titel=Die hll. Nikolaus und Regina|id=q0l37s1j}} Die hll. Nikolaus und Regina (Jungfrau und Martyrin, †251, Fest 7. 9.)
+{{Entität|N<sub>5</sub>|rolle=Deckenbild|titel=Die hll. Nikolaus und Regina|id=h3rwtix7}} Die hll. Nikolaus und Regina (Jungfrau und Martyrin, †251, Fest 7. 9.)
 
-{{Entität|N<sub>6</sub>|rolle=Deckenbild|titel=Der unbarmherzige Knecht|id=p7bcuxik}} Der unbarmherzige Knecht (Mt 18, 23)
+{{Entität|N<sub>6</sub>|rolle=Deckenbild|titel=Der unbarmherzige Knecht|id=cwx8fd2a}} Der unbarmherzige Knecht ({{Abk|Mt}} 18,21)
 
-===== S-Seite von O nach W =====
+S-Seite von O nach W
 
-{{Entität|S<sub>1</sub>|rolle=Deckenbild|id=l1j579fo}} Die hll. Laurentius und Achatius (ehem. Altarpatrone)
+{{Entität|S<sub>1</sub>|rolle=Deckenbild|titel=Die hll. Laurentius und Achatius|id=k8sta2en}} Die hll. Laurentius und Achatius (ehem. Altarpatrone)
 
-{{Entität|S<sub>2</sub>|rolle=Deckenbild|id=aalekpjj}} Die hll. Leonhard und Wolfgang (ehem. Altarpatrone)
+{{Entität|S<sub>2</sub>|rolle=Deckenbild|titel=Die hll. Leonhard und Wolfgang|id=frdteesl}} Die hll. Leonhard und Wolfgang (ehem. Altarpatrone)
 
-{{Entität|S<sub>3</sub>|rolle=Deckenbild|id=lxhrotr6}} Hl. Johann Nepomuk (ehem. Altarpredella)
+{{Entität|S<sub>3</sub>|rolle=Deckenbild|titel=Hl. Johann Nepomuk|id=j20co29y}} Hl. Johann Nepomuk (ehem. Altarpredella)
 
-{{Entität|S<sub>4</sub>|rolle=Deckenbild|titel=Hl. Walpurga|id=q4rsrgmy}} Hl. Walpurga
+{{Entität|S<sub>4</sub>|rolle=Deckenbild|titel=Hl. Walpurga|id=q0zel7d8}} Hl. Walpurga
 
-{{Entität|S<sub>5</sub>|rolle=Deckenbild|titel=Die hll. Joseph und Dominikus|id=vzhbednu}} Die hll. Joseph und Dominikus
+{{Entität|S<sub>5</sub>|rolle=Deckenbild|titel=Die hll. Joseph und Dominikus|id=s3gc5eyh}} Die hll. Joseph und Dominikus
 
-{{Entität|S<sub>6</sub>|rolle=Deckenbild|id=wxqtlvi5}} Die hll. Johann Baptist und Johanna, Frau des Chusa, eines Hofbeamten des Herodes (Lc 8, 3; Fest 24. 5.)
+{{Entität|S<sub>6</sub>|rolle=Deckenbild|titel=Die hll. Johann Baptist und Johanna|id=p4pw4hb9}} Die hll. Johann Baptist und Johanna, Frau des Chusa, eines Hofbeamten des Herodes ({{Abk|Lc}} 8,3; Fest 24. 5.)
 
 == Quellen und Literatur ==
 
@@ -302,5 +302,5 @@ NW Fußwaschung
 * Röhlig, Ursula, Die Deckenfresken Johan Baptist Zimmermans, ungedr. Diss. München 1949, S. 115 f.
 * –, Johan Baptist Zimmerman. Zeichnungen, die sich am Anfang des Krieges in der Graphischen Sammlung in München befanden, Ms. mit Photographien in der SGS Mü, ca. 1949
 * Volk, Peter, Bemerkungen zu einigen Zeichnungen von Nikolaus Gottfried Stuber, in: Wallraf-Richartz-Jahrbuch 32, 1970, S. 135–50.
-* Hartig, Michael, Peterskirche München, (= KKF, Nr. 604), <sup>3</sup>1976.
+* Hartig, Michael, Peterskirche München, (= KKF, Nr. 604), 31976.
 * Thon, Christina, Johann Baptist Zimmermann als Stukkator, München und Zürich 1977, S. 182 f., 274 f., 317 f., 341 f.
