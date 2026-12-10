@@ -97,7 +97,9 @@ File:Band01_chunk003_p002_img008.jpg|A<sub>4</sub> Abt Friedrich
 
 [[File:Band01_chunk003_p003_img001.jpg|thumb|B<sub>1</sub> Adrian]]
 
-{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Mystiker Hermann Joseph|id=bb1l5x0s}} '''MYSTIKER HERMANN JOSEPH''' Maria, die Himmelskönigin, steckt dem sel. Prämonstratenserchorherrn einen Ring an den Finger. Die Szene der mystischen Vermählung beruht auf einer Vision des Chorherrn von Steinfeld.
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Mystiker Hermann Joseph|bild=Band01_chunk003_p003_img101.jpg|id=bb1l5x0s}} '''MYSTIKER HERMANN JOSEPH''' Maria, die Himmelskönigin, steckt dem sel. Prämonstratenserchorherrn einen Ring an den Finger. Die Szene der mystischen Vermählung beruht auf einer Vision des Chorherrn von Steinfeld.
+
+[[File:Band01_chunk003_p003_img101.jpg|thumb|B<sub>2</sub> Hermann Joseph]]
 
 Die gleichen Heiligen und Seligen ({{Abk|LThK}}<sup>1</sup>, Bd 8, Sp. 427 ff.) sind inschriftlich bezeichnet in Schäftlarn ({{Abk|OB}}, {{Abk|LKr.}} München) von J. B. Zimmermann und in Steingaden (s. {{Abk|LKr.}} Weilheim-Schongau, siehe dort Literatur) von J. G. Bergmüller wiedergegeben.
 

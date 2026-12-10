@@ -89,7 +89,7 @@ Das Glorienbild des Kirchenpatrons gehört inhaltlich zum Hochaltarbild (Johann 
 
 {{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Emblematische Darstellungen|id=xdx1eext}} '''EMBLEMATISCHE DARSTELLUNGEN'''
 
-{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Purgantes opprimo flammas|id=rdi9dgvw}} '''PURGANTES OPPRIMO FLAMMAS.''' Regen löscht ein Holzscheitfeuer. – Der Wortlaut des Lemmas PURGANTES... FLAMMAS zu dem Bild der brennenden Holzscheite bezieht sich augenscheinlich auf das Feuer unter dem Rost, das dem hl. Laurentius den glorreichen Martertod brachte. Das Lemma deutet das Martyrium als Läuterung des Heiligen. Der löschende Regen (OPPRIMO) bedeutet wahrscheinlich die Göttliche Vorsehung, welche die Marterqualen erträglich macht. Die legendäre Passio berichtet von himmlischer Stärkung während des Martyriums (vgl. {{Abk|Ribadeneira-Hornig}}, Bd 2, 10. Aug., S. 189 f.). Das Bild des Regens hat {{Abk|Picinelli}} in Liber 2, s. v. pluvia, Nr. 190, für die göttliche Vorsehung, die den menschlichen Schmerz mildert und so bemißt, daß er dem Menschen zum Heil gereicht.
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Purgantes opprimo flammas|bild=Band01_chunk003_p005_img101.jpg|id=rdi9dgvw}} '''PURGANTES OPPRIMO FLAMMAS.''' Regen löscht ein Holzscheitfeuer. – Der Wortlaut des Lemmas PURGANTES... FLAMMAS zu dem Bild der brennenden Holzscheite bezieht sich augenscheinlich auf das Feuer unter dem Rost, das dem hl. Laurentius den glorreichen Martertod brachte. Das Lemma deutet das Martyrium als Läuterung des Heiligen. Der löschende Regen (OPPRIMO) bedeutet wahrscheinlich die Göttliche Vorsehung, welche die Marterqualen erträglich macht. Die legendäre Passio berichtet von himmlischer Stärkung während des Martyriums (vgl. {{Abk|Ribadeneira-Hornig}}, Bd 2, 10. Aug., S. 189 f.). Das Bild des Regens hat {{Abk|Picinelli}} in Liber 2, s. v. pluvia, Nr. 190, für die göttliche Vorsehung, die den menschlichen Schmerz mildert und so bemißt, daß er dem Menschen zum Heil gereicht.
 
 {{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Igne probatur|bild=Band01_chunk003_p005_img001.jpg|id=id5vwlrm}} '''IGNE PROBATUR.''' Ein Goldklumpen wird auf einem Amboß durch Feuer geläutert. – Inschrift und Bild ergeben ein geläufiges Emblem, das sich bei {{Abk|Picinelli}}, {{Abk|Lib.}} 13, s. v. aurum Nr. 17 für Laurentius entsprechend mit der Inschrift »NON LAEDITUR, SED PROBATUR« findet.
 
@@ -98,6 +98,7 @@ Das Glorienbild des Kirchenpatrons gehört inhaltlich zum Hochaltarbild (Johann 
 {{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Sponte crematur|bild=Band01_chunk003_p005_img003.jpg|id=ktb3i0rv}} '''SPONTE CREMATUR.''' Phönix erhebt sich aus den Flammen. (Rechts im Bild eine mauerumwehrte Stadt.) – Ein geradezu klassisches Emblem für St. Laurentius und andere durch Feuer gemarterte Heilige (vgl. {{Abk|Picinelli}}, {{Abk|Lib.}} 4, s. v. phoenix; Nr. 592 bringt auch das Lemma »SPONTE CREMATUR«).
 
 <gallery mode="packed" heights="160">
+File:Band01_chunk003_p005_img101.jpg|B<sub>1</sub>
 File:Band01_chunk003_p005_img001.jpg|B<sub>2</sub>
 File:Band01_chunk003_p005_img002.jpg|B<sub>3</sub>
 File:Band01_chunk003_p005_img003.jpg|B<sub>4</sub>

@@ -17,7 +17,7 @@
 - ADDED p018 img101: »I<sub>2</sub>« — cut from the scan, in the I gallery.
 - ADDED p020 img101: »IV<sub>3</sub>« — cut from the scan, in the IV gallery.
 - ADDED p023 img101: »VI<sub>2</sub>« — cut from the scan, in the VI gallery.
-- BADCROP p018 img004: cuts across I<sub>3</sub>/I<sub>4</sub>; left caption-less after the I gallery (recrop budget used up) — re-cut to I<sub>4</sub> (region R4).
+- RECROPPED p018 img004: crop cut across I<sub>3</sub>/I<sub>4</sub> — re-cut to the I<sub>4</sub> photo alone, moved into the I gallery with the printed caption; bild of I<sub>4</sub> changed from img002 to img004.
 - BADCROP p020 img006: crop across IV<sub>1</sub>–IV<sub>4</sub> and the frame, no picture of its own — remove.
 - BADCROP p022 img004: near-duplicate of img005 (V<sub>4</sub>) — remove.
 - ENTITY: room headings »==== I Vorzimmer ====« etc. are turned into entries »I '''Vorzimmer'''« by check_headings.py --apply (Roman numeral read as field); restored by hand — do not re-run check_headings --apply on this file.

@@ -10,8 +10,8 @@
 - CAPTION p021 img001: »A<sub>1</sub> David psallens« sat on the floor plan → »Übersicht in Höhe des Kirchenraums«, moved to the end of Befund; img002: none → »A Engelskonzert«; img003: none → »A<sub>1</sub> David psallens«.
 - CAPTION p022 img001: none → »B Der Teich Bethesda«; p023 img001: none → »D Heiligenhimmel«; p023 img002/003: captions shifted by one → »S<sub>1</sub> … ; S<sub>b</sub> …«, »S<sub>2</sub> Hl. Benedikt; S<sub>c</sub> Putti mit Kreuz und Nägeln«.
 - CAPTION p024 img001: »FII Fides« → »S<sub>3</sub> Hl. Rasso; S<sub>d</sub> Putti mit Schwamm und Lanze«; img003: none → »EU Fides«; img004: none → »EU<sub>1</sub> Caritas; EU<sub>2</sub> Spes«; img005: none → »EU<sub>3</sub> Justitia und Prudentia«; p025 img001/002: »S<sub>a</sub>«, »S<sub>f</sub>«.
-- BADCROP p024 img002: crop cuts across the lower S<sub>3</sub>/S<sub>4</sub> cartouches and the EU text; no caption, kept after S<sub>3</sub>.
-- MISSING p024: photo »S<sub>4</sub> Hl. Michael; S<sub>e</sub> Putti mit Geißelsäule« has no crop.
+- RECROPPED p024 img002: crop cut across the lower S<sub>3</sub>/S<sub>4</sub> cartouches and the EU text — re-cut to the S<sub>4</sub>/S<sub>e</sub> photo (R1), moved after the S<sub>4</sub> entry with the printed caption; bild set on S<sub>4</sub> and S<sub>e</sub>.
+- CHECK p024: photo »S<sub>4</sub> Hl. Michael; S<sub>e</sub> Putti mit Geißelsäule« now covered by the re-cut img002 (see RECROPPED).
 - GALLERY A<sub>1</sub>–A<sub>2</sub>; GALLERY S<sub>a</sub>, S<sub>f</sub>; GALLERY EU<sub>3</sub>–EU<sub>4</sub>.
 - ENTITY: Merani and Sappel marked Baumeister (only initials printed); Zimmermann marked at »Johann Baptist Zimmermann« in the Autor section; Halle and Empore marked Raum.
 - SLIP: quotation »Schultern« → printed »Schulteren« (both OCRs; consensus.py)

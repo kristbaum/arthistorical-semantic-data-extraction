@@ -10,7 +10,7 @@
 - CAPTION p011 img001: none → »B<sub>1–2</sub> Verkündigung« (was on img002); img003: »B Verherrlichung Mariens« (belonged to img004) → »B Ausschnitt Ostseite: Die vier Erdteile«; img004: none → »B Verherrlichung Mariens«.
 - NOCAPTION p011 img002: shares the caption »B<sub>1–2</sub> Verkündigung« printed under img001.
 - NOCAPTION p009 img001: floor plan, no caption; stays at the end of Befund.
-- MISSING p010: medallion »A<sub>1</sub> Matthäus« has no crop (entity has titel but no bild).
+- ADDED p010 img101: »A<sub>1</sub> Matthäus« — cut from the scan (R1), gallery before A<sub>2</sub>; bild set on the A<sub>1</sub> entity.
 - GALLERY A<sub>2</sub>–A<sub>4</sub> (after the A<sub>1–4</sub> group paragraph); GALLERY B<sub>1–2</sub> (after the B<sub>1–2</sub> entry).
 - ENTITY: »Saal« marked as Raum for the Langhaus (fresco A); Joseph Schmuzer marked Baumeister (also Stukkator).
 - SLIP: »gemeinte Ornamentik« → »gemeinter« (both OCRs; consensus.py)

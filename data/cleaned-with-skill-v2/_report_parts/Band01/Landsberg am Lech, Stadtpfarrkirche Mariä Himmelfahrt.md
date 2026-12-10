@@ -19,7 +19,7 @@
 - LAYOUT p016: EU image moved from inside the Ikonographie (splitting »sei-|ner Mutter«) to after the EU entry; a–d emblem crops moved out of the middle of entry c.
 - GALLERY a, b, c, d (p016 img002–005, printed captions are just the letters).
 - CAPTION p017 img001: one crop holding the four medallions EU<sub>1</sub>–EU<sub>4</sub> (printed labels only) — caption »EU<sub>1</sub>; EU<sub>2</sub>; EU<sub>3</sub>; EU<sub>4</sub>«, placed after the EU<sub>4</sub> entry.
-- MISSING p014: floor plan (»Chorfresken 1902/03 erneuert« … »EU<sub>1–4</sub> Embleme«) on the right page has no crop (drawing, not re-cut).
+- ADDED p014 img101: floor plan (no caption) — cut from the scan by eye, placed at the end of Befund.
 - LAYOUT p014: Maße as table; entry titles and emblem lemmas bolded; »a–d EMBLEME IM LANGHAUS:« and »EU<sub>1–4</sub> EMBLEME …« heading/caps lines made group-head paragraphs.
 - ENTITY: Latin lemma titles set by hand (automatic re-casing gave »VIS Nvlla Tenebit«, »EO Foecvndior«); EU<sub>1–4</sub> group titel added by hand; the a–d group head was not marked automatically.
 - CHECK p014: Erhaltungszustand says the Chor frescoes were renewed 1901/02, the Ikonographie and the plan say 1902/03 — left as printed.

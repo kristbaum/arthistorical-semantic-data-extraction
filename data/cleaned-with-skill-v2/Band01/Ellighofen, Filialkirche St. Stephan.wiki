@@ -60,11 +60,14 @@ Bei Figuren und Architekturen fehlt jede Verkürzung und Untersicht. An die spez
 
 [[File:Band01_chunk002_p008_img003.jpg|thumb|B Vision des hl. Stephanus]]
 
-{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Hl. Stephanus|id=a9es6icu}} Hl. Stephanus A<sub>1</sub> zeigt den Heiligen mit gefalteten Händen und Nimbus zwischen Wolken, eine abgekürzte Gloriendarstellung
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Hl. Stephanus|bild=Band01_chunk002_p008_img004.jpg|id=a9es6icu}} Hl. Stephanus A<sub>1</sub> zeigt den Heiligen mit gefalteten Händen und Nimbus zwischen Wolken, eine abgekürzte Gloriendarstellung
 
-{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Bekehrung des Paulus|id=kh7rmmhq}} Bekehrung des Paulus ({{Abk|Act}} 9,3–7). Diese Szene ist inhaltlich mit der Stephanusgeschichte insofern verbunden, als Saulus, der Christenverfolger, nach der Schrift bei der Steinigung zugegen war und die Kleider der Zeugen hütete ({{Abk|Act}} 7,57).
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Bekehrung des Paulus|bild=Band01_chunk002_p008_img101.jpg|id=kh7rmmhq}} Bekehrung des Paulus ({{Abk|Act}} 9,3–7). Diese Szene ist inhaltlich mit der Stephanusgeschichte insofern verbunden, als Saulus, der Christenverfolger, nach der Schrift bei der Steinigung zugegen war und die Kleider der Zeugen hütete ({{Abk|Act}} 7,57).
 
-[[File:Band01_chunk002_p008_img004.jpg|thumb]]
+<gallery mode="packed" heights="160">
+File:Band01_chunk002_p008_img004.jpg|A<sub>1</sub> Hl. Stephanus
+File:Band01_chunk002_p008_img101.jpg|A<sub>2</sub> Bekehrung des Paulus
+</gallery>
 
 {{Entität|A<sub>a–b</sub>|rolle=Deckenbild|titel=Emblematische Bilder ohne Lemmata|id=lmpx3qsz}} Emblematische Bilder ohne Lemmata
 

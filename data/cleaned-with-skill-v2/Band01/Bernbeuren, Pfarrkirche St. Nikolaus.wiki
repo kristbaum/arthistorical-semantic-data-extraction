@@ -70,7 +70,7 @@ Im Pfarrhof befindet sich eine Entwurfsskizze, Öl auf Leinwand, 73,5 × 58 cm (
 
 1–8 '''MAGNIFICAT''' Vier Medaillons und vier Kartuschen, jeweils mit der Darstellung der auf Wolken thronenden Maria zur Illustrierung einer Versstelle des Magnificat ({{Abk|Lc}} 1, 46–55).
 
-{{Entität|1|rolle=Deckenbild|titel=Exultavit spiritus meus in Deo salutari meo|id=d8ktnzji}} '''EXULTAVIT SPIRITUS MEUS IN DEO / SALUTARI MEO''' Luc. C. I. V. 47. Maria blickt zum Himmel und greift zu ihrem Herzen, vor dem die Geistestaube schwebt. Hier wird durch die Geist-Taube vor dem Herzen die Empfängnis Christi durch den Hl. Geist veranschaulicht.
+{{Entität|1|rolle=Deckenbild|titel=Exultavit spiritus meus in Deo salutari meo|bild=Band01_chunk008_p017_img101.jpg|id=d8ktnzji}} '''EXULTAVIT SPIRITUS MEUS IN DEO / SALUTARI MEO''' Luc. C. I. V. 47. Maria blickt zum Himmel und greift zu ihrem Herzen, vor dem die Geistestaube schwebt. Hier wird durch die Geist-Taube vor dem Herzen die Empfängnis Christi durch den Hl. Geist veranschaulicht.
 
 {{Entität|2|rolle=Deckenbild|titel=Respexit humilitatem ancillae suae|bild=Band01_chunk008_p017_img004.jpg|id=o0zzunk9}} '''RESPEXIT HUMILITATEM ANCILLAE SUAE ECCE ENIM EX / HOC BEATAM ME DICENT OMNES GENERATIONES.''' Lc. C. I. V. 48. Maria, strahlenumglänzt, sitzt mit demütig gebeugtem Haupt und blickt auf ihren Leib, in dem das Herz Christi erstrahlt; eine Maria gravida Darstellung, in der das Herzsymbol anstelle der vom Mittelalter her tradierten Kindsgestalt bevorzugt wurde.
 
@@ -89,6 +89,7 @@ Im Pfarrhof befindet sich eine Entwurfsskizze, Öl auf Leinwand, 73,5 × 58 cm (
 {{Entität|8|rolle=Deckenbild|titel=Sicut locutus est ad patres nostros|bild=Band01_chunk008_p017_img008.jpg|id=rahq30s7}} '''SICUT LOCUTUS EST AD PATRES NOSTROS / ABRAHAM ET SEMINI EIUS IN SAECULA''' Luc. C. I. V. 55. Maria, die aufgehende Sonne auf der Brust, zeigt auf zwei Bildern das Erlösungswerk Gottes, das er schon den Vätern versprochen hatte: die Menschwerdung Christi im Stall von Bethlehem und den Kreuzestod.
 
 <gallery mode="packed" heights="160">
+File:Band01_chunk008_p017_img101.jpg|1
 File:Band01_chunk008_p017_img004.jpg|2
 File:Band01_chunk008_p017_img006.jpg|3; 4; 5; 6
 File:Band01_chunk008_p017_img007.jpg|7

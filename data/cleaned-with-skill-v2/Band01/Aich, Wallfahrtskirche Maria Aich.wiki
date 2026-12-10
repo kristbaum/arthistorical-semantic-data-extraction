@@ -62,9 +62,10 @@ Den Farbcharakter des Bildes bestimmen aufeinander bezogene helle, silbrig wirke
 
 [[File:Band01_chunk008_p010_img002.jpg|thumb|A Ausschnitt Westseite: Sturz der Häretiker]]
 
-{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelistenbilder|id=b6zx24am}} '''EVANGELISTENBILDER''' in kleinen seitlichen Kartuschen in den vier Gewölbezwickeln. Halbfiguren, jeweils in Schreibpose mit Feder und Buch. Sie werden von ihren Symbolen begleitet: Matthäus von dem Engel ({{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Matthäus|id=ebuykmhz}}), Johannes von dem Adler ({{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Johannes|bild=Band01_chunk008_p010_img003.jpg|id=mdlb18oi}}), Lukas von dem Stier ({{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Lukas|bild=Band01_chunk008_p010_img004.jpg|id=j7xjlj2p}}) und Markus von dem Löwen ({{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Markus|bild=Band01_chunk008_p010_img005.jpg|id=cpd3tua7}}).
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelistenbilder|id=b6zx24am}} '''EVANGELISTENBILDER''' in kleinen seitlichen Kartuschen in den vier Gewölbezwickeln. Halbfiguren, jeweils in Schreibpose mit Feder und Buch. Sie werden von ihren Symbolen begleitet: Matthäus von dem Engel ({{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band01_chunk008_p010_img101.jpg|id=ebuykmhz}}), Johannes von dem Adler ({{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Johannes|bild=Band01_chunk008_p010_img003.jpg|id=mdlb18oi}}), Lukas von dem Stier ({{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Lukas|bild=Band01_chunk008_p010_img004.jpg|id=j7xjlj2p}}) und Markus von dem Löwen ({{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Markus|bild=Band01_chunk008_p010_img005.jpg|id=cpd3tua7}}).
 
 <gallery mode="packed" heights="160">
+File:Band01_chunk008_p010_img101.jpg|A<sub>1</sub> Matthäus
 File:Band01_chunk008_p010_img003.jpg|A<sub>2</sub> Johannes
 File:Band01_chunk008_p010_img004.jpg|A<sub>3</sub> Lukas
 File:Band01_chunk008_p010_img005.jpg|A<sub>4</sub> Markus

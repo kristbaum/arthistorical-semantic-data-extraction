@@ -5,7 +5,7 @@
 - SCAN p015: inscription »… IN DESERTO Joann: Cap: 1.« (Transkribus »I.«) — scan shows 1.
 - SCAN p016: Tintelnot »S. 133.« (article/Surya »S. 122«); »Deutschland, München«; Clementschitsch »B I a und B I c«; Feulner »S. 19 f.« — from crop.
 - RESTORED p015 img002, img003, img006, img007: crops A<sub>1</sub>–A<sub>4</sub> dropped by pass 1, added as gallery.
-- BADCROP p015 img006: crop holds A<sub>3</sub> Lukas but also cuts into the left half of A<sub>4</sub> Markus — used for A<sub>3</sub>, should be re-cropped.
+- RECROPPED p015 img006: crop held A<sub>3</sub> Lukas but cut into the left half of A<sub>4</sub> Markus — re-cut to A<sub>3</sub> alone (R3), caption unchanged.
 - BADCROP p015 img004, img005: near-duplicate crops of A<sub>2</sub> Matthäus (same picture as img003, slightly shifted) — not restored; can be deleted on the wiki.
 - GALLERY A<sub>1</sub>–A<sub>4</sub> (p015), after entry A<sub>4</sub>; GALLERY C<sub>1</sub>–C<sub>2</sub> (p016 img001–002), after entry C<sub>1–2</sub>.
 - CAPTION p014 img002: floor plan carried »Tod Johannes' des Täufers« (caption of the neighbouring Hadorf image) — removed.

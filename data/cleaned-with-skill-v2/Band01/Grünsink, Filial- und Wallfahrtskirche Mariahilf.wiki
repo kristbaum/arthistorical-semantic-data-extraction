@@ -84,17 +84,16 @@ Alle Szenen sind durch Bildunterschriften im Kartuschrahmen bezeichnet.
 
 {{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Flucht nach Ägypten|bild=Band01_chunk007_p013_img002.jpg|id=lbz8vcyd}} Maria fliechet nach Egypten ({{Abk|Mt}} 2,13–15) Maria mit dem Kind in Begleitung des hl. Joseph.
 
-{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Mariä Geburt|id=ig95zcrp}} Mariä Geburt. Drei Frauen wickeln das neugeborene Kind in Windeln. Dahinter steht der Vater Joachim, Gott dankend.
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Mariä Geburt|bild=Band01_chunk007_p013_img003.jpg|id=ig95zcrp}} Mariä Geburt. Drei Frauen wickeln das neugeborene Kind in Windeln. Dahinter steht der Vater Joachim, Gott dankend.
 
 {{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Mariä Tempelgang|bild=Band01_chunk007_p013_img004.jpg|id=xadzhugm}} Maria Opfer-/ung. Maria, begleitet von Joachim und Anna, betritt den Tempel. Sie wird empfangen von einem Hohenpriester und einem kerzentragenden Knaben. Dahinter auf einem Altar befinden sich die Gesetzestafeln.
 
 <gallery mode="packed" heights="160">
 File:Band01_chunk007_p013_img001.jpg|B<sub>1</sub> Verkündigung
 File:Band01_chunk007_p013_img002.jpg|B<sub>2</sub> Flucht nach Ägypten
+File:Band01_chunk007_p013_img003.jpg|B<sub>3</sub> Mariä Geburt
 File:Band01_chunk007_p013_img004.jpg|B<sub>4</sub> Mariä Tempelgang
 </gallery>
-
-[[File:Band01_chunk007_p013_img003.jpg|thumb]]
 
 {{Entität|C<sub>1</sub>|rolle=Deckenbild|titel=Mariä Tod|bild=Band01_chunk007_p013_img006.jpg|id=b0aldf8f}} Maria Stirbt. Drei Apostel sind am Sterbebett Mariens versammelt, darunter links Johannes und in der Mitte Petrus.
 

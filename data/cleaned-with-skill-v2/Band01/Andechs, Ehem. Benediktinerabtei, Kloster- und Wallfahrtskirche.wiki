@@ -118,9 +118,9 @@ Sehr bezeichnend für den Rokoko-Stil ist die Wandlung des illusionistischen Bil
 
 [[File:Band01_chunk006_p024_img001.jpg|thumb|S<sub>3</sub> Hl. Rasso; S<sub>d</sub> Putti mit Schwamm und Lanze]]
 
-[[File:Band01_chunk006_p024_img002.jpg|thumb]]
+{{Entität|S<sub>4</sub>|rolle=Deckenbild|titel=Hl. Michael – das Wunder am Monte Gargano|bild=Band01_chunk006_p024_img002.jpg|id=rf757wp4}} '''HL. MICHAEL – DAS WUNDER AM MONTE GARGANO''' In bergiger Landschaft, vor dem Eingang zu einer Höhle, stürzt ein Edelmann, vom Pfeil getroffen, in die Arme seiner beiden Diener. Im Hintergrund, unter einer Gruppe hoher Bäume, beobachtet eine weitere Person händeringend das Geschehen. Vor der Höhle kniet ein Stier. Im Bildvordergrund liegen ein Köcher mit Pfeilen und ein Jagdhorn. Über der Szene schwebt Michael mit seinem Attribut, der Waage. Zimmermann nimmt hier ein Thema auf, das er bereits 1743 als Teil der großen Kuppel in Berg am Laim (München) gestaltete. Die Gruppe des Edelmanns und der Diener ist in Andechs fast identisch, nur seitenverkehrt wiedergegeben.
 
-{{Entität|S<sub>4</sub>|rolle=Deckenbild|titel=Hl. Michael – das Wunder am Monte Gargano|id=rf757wp4}} '''HL. MICHAEL – DAS WUNDER AM MONTE GARGANO''' In bergiger Landschaft, vor dem Eingang zu einer Höhle, stürzt ein Edelmann, vom Pfeil getroffen, in die Arme seiner beiden Diener. Im Hintergrund, unter einer Gruppe hoher Bäume, beobachtet eine weitere Person händeringend das Geschehen. Vor der Höhle kniet ein Stier. Im Bildvordergrund liegen ein Köcher mit Pfeilen und ein Jagdhorn. Über der Szene schwebt Michael mit seinem Attribut, der Waage. Zimmermann nimmt hier ein Thema auf, das er bereits 1743 als Teil der großen Kuppel in Berg am Laim (München) gestaltete. Die Gruppe des Edelmanns und der Diener ist in Andechs fast identisch, nur seitenverkehrt wiedergegeben.
+[[File:Band01_chunk006_p024_img002.jpg|thumb|S<sub>4</sub> Hl. Michael; S<sub>e</sub> Putti mit Geißelsäule]]
 
 {{Entität|S<sub>a–f</sub>|rolle=Deckenbild|titel=Arma Christi|id=lq5knql0}} '''ARMA CHRISTI''' In den sechs Kartuschen des nördlichen und südlichen Seitenschiffs jeweils zwei Putti mit Leidenswerkzeugen auf einer Wolke vor Goldgrund. Dieser besteht aus einem ockerfarbenen Fond mit aufgetragenen goldenen Punkten.
 
@@ -206,7 +206,7 @@ S<sub>a–f</sub> '''ARMA CHRISTI''' Putti präsentieren
 
 {{Entität|S<sub>d</sub>|rolle=Deckenbild|titel=Putti mit Schwamm und Lanze|bild=Band01_chunk006_p024_img001.jpg|id=bp2fkxxe}} Schwamm und Lanze
 
-{{Entität|S<sub>e</sub>|rolle=Deckenbild|titel=Geißelsäule|id=nd71utwh}} Geißelsäule
+{{Entität|S<sub>e</sub>|rolle=Deckenbild|titel=Geißelsäule|bild=Band01_chunk006_p024_img002.jpg|id=nd71utwh}} Geißelsäule
 
 {{Entität|S<sub>f</sub>|rolle=Deckenbild|titel=Kelch und Sudarium|bild=Band01_chunk006_p025_img002.jpg|id=vg12lpir}} Kelch und Sudarium
 

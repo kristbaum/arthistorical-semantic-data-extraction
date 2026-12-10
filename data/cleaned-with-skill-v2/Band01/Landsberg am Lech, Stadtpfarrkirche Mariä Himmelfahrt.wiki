@@ -58,6 +58,8 @@ Die Bilder sind wie Wandbilder konzipiert, das Hauptbild (EU) zeigt geringfügig
 
 '''Erhaltungszustand und Restaurierungen:''' 1901/02 umfassende Innenrestaurierung, bei welcher die Deckenbilder im Chor so gut wie vollständig durch W. Kolmsperger erneuert wurden und daher nur kurz in ikonographischer Hinsicht behandelt werden (keine Abbildungen). Die Fresken im {{Abk|LHs}} (A–C) sind nur in einigen Partien geringfügig übergangen, sie sind inzwischen verschmutzt und weisen Risse auf. In B sind auch Feuchtigkeitsschäden. Die Medaillonbilder a–d sind recht gut erhalten, ebenso die Ölbilder unterhalb der Empore, EU und EU<sub>1–4</sub> sind nur leicht verschmutzt.
 
+[[File:Band01_chunk003_p014_img101.jpg|thumb]]
+
 == Beschreibung ==
 
 {{Entität|A|rolle=Deckenbild|titel=St. Veit Patron der Pfarrei|bild=Band01_chunk003_p014_img001.jpg|id=r17oytek}} '''ST. VEIT ALS PATRON DER PFARREI''' Einansichtige Bildanlage, Basis im Westen. – Die Himmelszenerie nimmt drei Viertel des Bildfeldes ein, sie ist dicht gefüllt mit Wolkenpolstern. In das untere Bildviertel ist ausschnittartig die Stadtansicht von Landsberg in Vogelperspektive wiedergegeben. Die Vogelperspektive widerspricht der illusionistisch-perspektivisch gemalten Rahmenleiste ebenso wie der unperspektivischen achsialen Himmelsdarstellung.

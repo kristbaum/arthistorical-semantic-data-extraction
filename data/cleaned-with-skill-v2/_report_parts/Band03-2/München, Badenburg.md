@@ -13,7 +13,7 @@
 - CAPTION p007 img001: »✓ Zustand 1986« → »Saal, Decke mit Der Morgen, der Frühling und das Wasser (Vorkriegszustand; Photomontage)«.
 - CAPTION p007 img002: none → »Zustand 1986« (printed above right of the photo with a ▽ pointer, pointer dropped).
 - CAPTION p008 img001: none → »Kabinett, sog. Affenplafond«; placed at the end of the Kabinett section.
-- MISSING p006: floor plan of the Badenburg (left page, bottom of the left column, labels »Der Morgen, der Frühling, das Wasser«, »Affenplafond«, »Bad«) has no crop — line drawing, not re-cut.
+- ADDED p006 img101: floor plan of the Badenburg (no caption) — cut from the scan by eye, placed at the end of Befund.
 - ENTITY: finalize.py marks the compass-point list heads »NO/SO/SW/NW Sternzeichen …« (Stuck groups) as Deckenbild identifiers and then skips the bold caps titles; the 4 compass templates were removed by hand after the last finalize run and the 7 paintings (Der Morgen…, Mythologische Szenen, the 4 cartouches, Affenplafond) marked by hand. Re-running finalize.py will re-add the compass templates.
 - ENTITY: Bauwerk marked at »Badenburg« in Autor und Entstehungszeit (no opening sentence, Zum Bauwerk never names it).
 - INSCRIPTION p008/p009: »Costeé bon«, ›Bain de thetys‹ — labels on Bertin's design drawing, not on the ceiling; left plain.

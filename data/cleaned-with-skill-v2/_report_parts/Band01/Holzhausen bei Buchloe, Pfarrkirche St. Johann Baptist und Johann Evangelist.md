@@ -8,7 +8,7 @@
 - CAPTION p002 img005–007: captions »A<sub>1</sub> Abt Gilbert«, »A<sub>2</sub> Gottfried von Kappenberg«, »A<sub>3</sub> Abt Siard« added; img008: »A4 Abt Friedrich von Meißen« → »A<sub>4</sub> Abt Friedrich« (printed).
 - GALLERY A<sub>1</sub>–A<sub>4</sub> (p002 img005–008), after entry A<sub>4</sub>.
 - CAPTION p003 img001: »B<sub>2</sub> Hermann Joseph« → »B<sub>1</sub> Adrian« (the image is B<sub>1</sub>); moved after entry B<sub>1</sub>.
-- MISSING p003: photo »B<sub>2</sub> Hermann Joseph« (printed beside B<sub>1</sub>) has no crop.
+- ADDED p003 img101: »B<sub>2</sub> Hermann Joseph« — cut from the scan (R1), placed after the B<sub>2</sub> entry; bild set on B<sub>2</sub>.
 - NOCAPTION p002 img001: floor plan, no caption printed.
 - ENTITY: titel of B<sub>2</sub> fixed by hand (»Mystiker hermann joseph« → »Mystiker Hermann Joseph«).
 <!-- done: 2026-12-01T23:40:35+01:00 (migrated) -->

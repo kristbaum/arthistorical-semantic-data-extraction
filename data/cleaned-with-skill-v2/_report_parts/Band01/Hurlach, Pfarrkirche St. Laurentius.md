@@ -12,7 +12,7 @@
 - NOCAPTION p004 img002–005: only the identifiers A<sub>1</sub>–A<sub>4</sub> printed.
 - GALLERY B<sub>2</sub>–B<sub>4</sub> (p005 img001–003), after entry B<sub>4</sub>.
 - NOCAPTION p005 img001–003: only the identifiers B<sub>2</sub>–B<sub>4</sub> printed.
-- MISSING p005: photo »B<sub>1</sub>« (top left of p108, inscription PURGANTES OPPRIMO FLAMMAS) has no crop.
+- ADDED p005 img101: »B<sub>1</sub>« (PURGANTES OPPRIMO FLAMMAS) — cut from the scan (R0), gallery before B<sub>2</sub>; bild set on B<sub>1</sub>.
 - NOCAPTION p003 img002: floor plan, no caption printed; moved to end of Befund.
 - ENTITY: »Gemeinderaum« marked as Raum (Langhaus, fresco A); Franz Joseph Freiherr von Pemler marked as Auftraggeber (commissioned the first decoration of 1730); »Theresia, geb. Donnersberg« as Person. titel »Igne Probatur« / »Sponte Crematur« normalised to »Igne probatur« / »Sponte crematur«.
 <!-- done: 2026-12-01T23:42:39+01:00 (migrated) -->

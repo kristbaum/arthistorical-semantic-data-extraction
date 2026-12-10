@@ -29,8 +29,9 @@
 - ADDED p004 img101: »P<sub>32</sub> Albrecht II. (IV.), der Weise« — cut from the scan (R11), in the P gallery.
 - ADDED p005 img101: »P<sub>36</sub> Maximilian I.« — cut from the scan (R6), in the P gallery.
 - BADCROP p004 img010: sub-crop of img009 (inscription tablet of P<sub>26</sub> only) — kept caption-less after the P gallery; can be removed.
-- BADCROP p025 img009, img011 (zu 5 Lech, zu 7 Burghausen): crops cut the picture edge / reach into the neighbour sketch — kept in the gallery.
-- BADCROP p003 img012 (P<sub>14</sub>), p004 img012 (Stephan), p005 img004 (P<sub>34</sub>): crops offset from the medallion — kept, re-cut not done (budget).
+- RECROPPED p025 img009, img011 (zu 5 Lech, zu 7 Burghausen): crops cut the picture edge / reached into the neighbour sketch — re-cut to each sketch alone (R8, R10), captions unchanged.
+- RECROPPED p003 img012 (P<sub>14</sub>), p004 img012 (Stephan), p005 img004 (P<sub>34</sub>): crops offset from the medallion — re-cut to the medallion (R13, R10, R5), captions unchanged.
 - ENTITY: titles of 5–17 come from the printed captions (Lech, Donau, Landshut …), not from the Latin caps titles (LYCUS …); P<sub>30</sub> titel set to »Ernst«.
 - INSCRIPTION: the Latin caps titles of 1–17 (CONCORDIA …) wrapped as Beischrift — they are the names painted on the pedestals (»eine lateinische Inschrift auf dem Sockelabschnitt … bezeichneten die Figur«; scan shows ACADEMIA, VENATIO).
+- CHECK p004 img012: the book prints »P<sub>23</sub> Stephan II.«, but the medallion's tablet reads »28« and the row runs P<sub>26</sub>, P<sub>27</sub>, …, P<sub>32</sub> — probably a misprint for P<sub>28</sub>; left as printed.
 <!-- done: 2026-12-04T06:47:47+01:00 -->

@@ -17,6 +17,6 @@
 - ADDED p003 img101: »K<sub>6</sub> Mariä Heimsuchung« — cut from the scan (R5), placed in the K gallery.
 - GALLERY a–d; K<sub>1–8</sub> (after the Beschreibung group entry); ED<sub>1–4</sub>.
 - NOCAPTION p025 img001: floor plan (no caption printed), moved to the end of Befund.
-- BADCROP p025 img001: the floor-plan crop covers only the Klosterkirche — it cuts off the top of the Psallierchor and the whole wing of the ehem. Pfarrkirche St. Martin printed to its left (one plan for all three articles).
+- RECROPPED p025 img001: floor-plan crop covered only the Klosterkirche — re-cut to the whole plan (Psallierchor, Klosterkirche, ehem. Pfarrkirche St. Martin); the text column inside the L-shaped box painted out in paper colour. Article unchanged (one plan for all three articles).
 - ENTITY: »Joseph Martin Heigl« marked as Person — Röhlig's attribution of the frescoes to him is rejected by the authors.
 <!-- done: 2026-12-03T04:43:58+01:00 -->

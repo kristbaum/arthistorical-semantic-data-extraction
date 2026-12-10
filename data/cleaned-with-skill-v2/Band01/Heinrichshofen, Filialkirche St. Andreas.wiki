@@ -109,7 +109,7 @@ File:Band01_chunk002_p025_img005.jpg|B<sub>4</sub> Andreas
 
 {{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Bartholomäus|bild=Band01_chunk002_p025_img006.jpg|id=ju1uj230}} Bartholomäus weist mit dem Messer auf seinen entblößten Körper
 
-{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Philippus|id=mo54aozi}} Philippus mit dem Kreuzstab
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Philippus|bild=Band01_chunk002_p025_img007.jpg|id=mo54aozi}} Philippus mit dem Kreuzstab
 
 {{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band01_chunk002_p025_img008.jpg|id=ft0289zx}} Matthäus im Evangelistenhabitus mit Schreibfeder und Buch
 
@@ -121,7 +121,7 @@ File:Band01_chunk002_p025_img005.jpg|B<sub>4</sub> Andreas
 
 <gallery mode="packed" heights="160">
 File:Band01_chunk002_p025_img006.jpg|A<sub>1</sub> Bartholomäus
-File:Band01_chunk002_p025_img007.jpg
+File:Band01_chunk002_p025_img007.jpg|A<sub>2</sub> Philippus
 File:Band01_chunk002_p025_img008.jpg|A<sub>3</sub> Matthäus
 File:Band01_chunk002_p025_img009.jpg|A<sub>4</sub> Simon
 File:Band01_chunk002_p025_img010.jpg|A<sub>5</sub> Thomas

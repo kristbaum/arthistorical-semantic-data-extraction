@@ -14,7 +14,7 @@
 - ADDED p016 img102: »A<sub>10</sub> Jakobus Minor« — cut from the scan (R10), in the A gallery.
 - RECROPPED p016 img023: crop straddled B<sub>2</sub>/B<sub>3</sub> — re-cut to B<sub>3</sub> Isidor alone (R18).
 - RECROPPED p016 img024: crop straddled B<sub>3</sub>/B<sub>4</sub> — re-cut to B<sub>4</sub> Wendelin alone (R19).
-- BADCROP p016 img014: crop cuts across A<sub>9</sub> Bartholomäus and A<sub>10</sub> (region R9/R10) — needs a re-cut of A<sub>9</sub> alone (recrop budget used); kept as caption-less thumb after the A gallery.
+- RECROPPED p016 img014: crop cut across A<sub>9</sub> Bartholomäus and A<sub>10</sub> — re-cut to A<sub>9</sub> alone, moved into the A gallery with the printed caption; bild set on A<sub>9</sub>.
 - BADCROP p016 img009, img011, img015, img016, img020: near-duplicates of img008 (A<sub>6</sub>), img017 (A<sub>8</sub>), img002 (A<sub>b</sub>), img006 (A<sub>4</sub>), img019 (B<sub>b</sub>) — kept without caption, can be removed.
 - ENTITY: »Saalbau« marked as Raum for the Langhaus; Abbots Pracht and Gaßner (extension and furnishing, coats of arms on the Chorbogen) as Auftraggeber, Abt Wiedemann (1564 founding) as Person; Zick and Heel both as Maler (attribution discussion). Titel of A<sub>9</sub> set to the printed caption »Bartholomäus«, of B<sub>1–4</sub> to »Vier Heilige in Ganzfigur mit ihren Attributen« by hand.
 <!-- done: 2026-12-02T06:02:00+01:00 -->

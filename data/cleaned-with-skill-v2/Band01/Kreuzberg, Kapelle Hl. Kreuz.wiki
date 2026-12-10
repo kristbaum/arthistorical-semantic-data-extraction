@@ -72,7 +72,7 @@ Das westliche, in der Gesamtwirkung wesentlich hellere Bildfeld ist von Engeln u
 
 {{Entität|A<sub>8</sub>|rolle=Deckenbild|titel=Simon|bild=Band01_chunk009_p016_img017.jpg|id=t176s3nq}} Simon mit Säge
 
-{{Entität|A<sub>9</sub>|rolle=Deckenbild|titel=Bartholomäus|id=wx1lrwm9}} Bartholomäus mit Messer und geschundener Haut
+{{Entität|A<sub>9</sub>|rolle=Deckenbild|titel=Bartholomäus|bild=Band01_chunk009_p016_img014.jpg|id=wx1lrwm9}} Bartholomäus mit Messer und geschundener Haut
 
 {{Entität|A<sub>10</sub>|rolle=Deckenbild|titel=Jakobus Minor|bild=Band01_chunk009_p016_img102.jpg|id=wq2mqdb4}} Jakobus Minor mit Wollbogen
 
@@ -89,12 +89,11 @@ File:Band01_chunk009_p016_img007.jpg|A<sub>5</sub> Matthias
 File:Band01_chunk009_p016_img008.jpg|A<sub>6</sub> Judas Thaddäus
 File:Band01_chunk009_p016_img010.jpg|A<sub>7</sub> Matthäus
 File:Band01_chunk009_p016_img017.jpg|A<sub>8</sub> Simon
+File:Band01_chunk009_p016_img014.jpg|A<sub>9</sub> Bartholomäus
 File:Band01_chunk009_p016_img102.jpg|A<sub>10</sub> Jakobus Minor
 File:Band01_chunk009_p016_img012.jpg|A<sub>11</sub> Johannes
 File:Band01_chunk009_p016_img013.jpg|A<sub>12</sub> Andreas
 </gallery>
-
-[[File:Band01_chunk009_p016_img014.jpg|thumb]]
 
 [[File:Band01_chunk009_p016_img009.jpg|thumb]]
 

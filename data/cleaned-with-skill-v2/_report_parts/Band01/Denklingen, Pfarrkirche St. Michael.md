@@ -7,5 +7,5 @@
 - CAPTION p016 img001: »B Triumph Michael« sat on the floor plan → plan has no caption (end of Befund); img002 → »B Triumph Michaels«.
 - CAPTION p018 img001–012: captions were shifted (»EB1 David psallens« on img001 etc.); all twelve set from the caption sheet.
 - GALLERY 1–10 (apostles); GALLERY EB<sub>1</sub>–EB<sub>2</sub>.
-- BADCROP p018 img003: crop covers »3 Jakobus Major« and most of »4 Thomas« (img004 shows Thomas again); captioned »3 Jakobus Major«.
+- RECROPPED p018 img003: crop covered »3 Jakobus Major« and most of »4 Thomas« — re-cut to Jakobus Major alone (caption unchanged).
 <!-- done: 2026-12-01T23:44:02+01:00 (migrated) -->

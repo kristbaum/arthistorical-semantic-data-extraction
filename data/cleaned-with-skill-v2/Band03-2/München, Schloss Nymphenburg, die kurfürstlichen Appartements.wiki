@@ -206,15 +206,14 @@ Auf die Liebe zwischen Alpheus und Arethusa spielen im Bild sowohl die mit Bogen
 
 {{Entität|I<sub>3</sub>|rolle=Deckenbild|titel=Nymphe|bild=Band03-2_chunk008_p018_img003.jpg|id=rccnxyvj}} Nymphe, zwei Schilfstengel mit beiden Händen haltend
 
-{{Entität|I<sub>4</sub>|rolle=Deckenbild|titel=Nymphe|bild=Band03-2_chunk008_p018_img002.jpg|id=sjsgqyaj}} Nymphe, sich abwendend, in halber Rückenansicht.
+{{Entität|I<sub>4</sub>|rolle=Deckenbild|titel=Nymphe|bild=Band03-2_chunk008_p018_img004.jpg|id=sjsgqyaj}} Nymphe, sich abwendend, in halber Rückenansicht.
 
 <gallery mode="packed" heights="160">
 File:Band03-2_chunk008_p018_img002.jpg|I<sub>1–4</sub> Quellnymphen; I<sub>1</sub>
 File:Band03-2_chunk008_p018_img101.jpg|I<sub>2</sub>
 File:Band03-2_chunk008_p018_img003.jpg|I<sub>3</sub>
+File:Band03-2_chunk008_p018_img004.jpg|I<sub>4</sub>
 </gallery>
-
-[[File:Band03-2_chunk008_p018_img004.jpg|thumb]]
 
 {{Entität|I<sub>a–d</sub>|rolle=Deckenbild|id=z81w6va1}} Die Nebenbilder in den Seitenmitten der Decke zeigen in grüngrauer Malerei mit weißen Höhungen jeweils das Monogramm {{Inschrift|FM|typ=Monogramm}} (= Ferdinand Maria) auf dunklem Grund zwischen einfachen Ranken (Keine Abbildungen).
 

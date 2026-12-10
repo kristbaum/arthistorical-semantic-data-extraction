@@ -10,7 +10,7 @@
 - CAPTION p013 img006: »C3 Mariä Vermählung« → »C Marienkrönung mit C<sub>1</sub> Mariä Tod; C<sub>2</sub> …; C<sub>4</sub> Mariä Heimsuchung« (moved to entry C).
 - CAPTION p013 img001/img002/img004: added »B<sub>1</sub> Verkündigung«, »B<sub>2</sub> Flucht nach Ägypten«, »B<sub>4</sub> Mariä Tempelgang«.
 - GALLERY B<sub>1</sub>, B<sub>2</sub>, B<sub>4</sub>.
-- BADCROP p013 img003: crop shows B<sub>2</sub> again plus half of B<sub>3</sub>; kept without caption after the gallery. B<sub>3</sub> Mariä Geburt has no full crop (titel set by hand, no bild).
+- RECROPPED p013 img003: crop showed B<sub>2</sub> again plus half of B<sub>3</sub> — re-cut to B<sub>3</sub> Mariä Geburt, moved into the B gallery with the printed caption; bild set on B<sub>3</sub>.
 - SLIP p013: C<sub>3</sub> cartouche title »Maria Vermählung.« → printed »Maria vermehlung« (both OCRs, scan).
 - OCR p012: »A MARIA HIMMELFAHRT« → »MARIÄ« (Transkribus, caption, scan).
 - LAYOUT p012: »Technik: Fresko; polychrom« run into Rahmen line — split off as label.

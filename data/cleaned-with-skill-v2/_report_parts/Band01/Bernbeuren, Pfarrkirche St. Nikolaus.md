@@ -21,7 +21,7 @@
 - GALLERY 2, 3–6, 7, 8: medallions/cartouches in one gallery after entry 8.
 - CAPTION p019 img001: none → »Altarraumgewölbe: D Nikolaus und die unschuldigen Ritter; D<sub>1–4</sub> Kirchenväter; E Verherrlichung der Eucharistie« (scan); placed after the E entry, since it shows D, D<sub>1–4</sub> and E together.
 - BADCROP p017 img005: the box covers the text of entry 3 (top of the right column), not a picture; kept after entry 3 without caption.
-- MISSING p017: cartouche »1« (bottom of page 383, left of img004) has no crop.
+- ADDED p017 img101: »1« (Exultavit cartouche) — cut from the scan (R7), gallery before 2; bild set on entity 1.
 - ENTITY: rooms »Langhauses«, »Chorraum«, »AR« marked in Zum Bauwerk; »Alexander Sigmund« and »Clemens Wenzeslaus« (bishops) and »Bergmüller« (rejected attribution of the sketch) as Person.
 - LAYOUT: 8 Latin emblem lemmas at entry starts bolded (check_headings TITLE, later tooling run).
 <!-- done: 2026-12-01T23:34:04+01:00 (migrated) -->

@@ -1,6 +1,6 @@
 ## Band02 / Eschenlohe, Pfarrkirche St. Clemens
 <!-- started: 2026-12-03T04:49:02+01:00 -->
-- MISSING p015: the floor plan on page 278 (left half, below Zum Bauwerk) has no crop — not re-cut (drawing).
+- ADDED p015 img101: floor plan on page 278 (no caption) — cut from the scan by eye, placed at the end of Befund.
 - LAYOUT p015: floor-plan labels »B Quellwunder des hl. Clemens« / »Glorie des hl. Clemens – Die sieben Notare …« read into Zum Bauwerk — removed, sentence »flaches Joch im S mit Empore …« rejoined; »Kloster-Ettalisches-Gericht«, »Gesamtrestaurierung«, »Kaltenhauser«, »Ribadeneira-Hornig« line-break splits joined.
 - SCAN p015: inscriptions »+ F K + B, 17 + B I + S: Pff 65 und Kaltenhauser.« (letter-spaced initials); »Signatur im Kuppelfresko A auf dem Fuß« — »A« restored.
 - LAYOUT p016: duplicated »Betrachterstandort unter dem südlichen Bilddrittel.« removed, »gegen N, Betrachterstandort« as printed; page number »280« and »als / Zeugen« split by the image removed/rejoined.

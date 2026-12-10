@@ -14,7 +14,7 @@
 - GALLERY A<sub>1</sub>–A<sub>6</sub> (p025 img006, 008–011; captions added, »Andreas vor Aegeas« on img010 → »A<sub>5</sub> Thomas«) after entry A<sub>6</sub>.
 - GALLERY EB<sub>1</sub>–EB<sub>5</sub> (chunk003 p001 img001, 002, 004, 003, 005; »St. Ulrich« on img003 → »EB<sub>4</sub> Hl. Vitus«, »EB5 Hl. Rochu« → »EB<sub>5</sub> Hl. Rochus«) after entry EB<sub>3–5</sub>.
 - BADCROP p025 img002: narrow strip across B<sub>1</sub>/B<sub>2</sub> — kept in the B gallery without caption.
-- BADCROP p025 img007: covers only part of A<sub>2</sub> plus the edge of A<sub>1</sub> — kept in the A gallery without caption.
-- MISSING p025: no full crop of »A<sub>2</sub> Philippus«.
+- RECROPPED p025 img007: covered only part of A<sub>2</sub> plus the edge of A<sub>1</sub> — re-cut to A<sub>2</sub> Philippus alone, captioned in the A gallery; bild set on A<sub>2</sub>.
+- CHECK p025: »A<sub>2</sub> Philippus« now covered by the re-cut img007 (see RECROPPED).
 - ENTITY: titel of the group template A<sub>1–6</sub> set by hand to »Brustbilder von Heiligen« (auto: sentence fragment); A<sub>2</sub> titel → »Philippus«; B<sub>1</sub> → »Johannes Ev.«.
 <!-- done: 2026-12-01T23:44:19+01:00 (migrated) -->

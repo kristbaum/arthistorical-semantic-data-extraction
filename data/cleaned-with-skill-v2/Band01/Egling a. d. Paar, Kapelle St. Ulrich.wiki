@@ -42,11 +42,12 @@
 
 [[File:Band01_chunk002_p007_img001.jpg|thumb|A St. Ulrich]]
 
-{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|id=rcrtjdrc}} '''EVANGELISTEN''' In den Kartuschen sind die vier Evangelisten wiedergegeben: {{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band01_chunk002_p007_img002.jpg|id=jfut4802}} Matthäus, {{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Johannes|id=pfbggu3v}} Johannes, {{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Lukas|id=h0crget7}} Lukas und {{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Markus|bild=Band01_chunk002_p007_img004.jpg|id=mgltl3n9}} Markus.
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|id=rcrtjdrc}} '''EVANGELISTEN''' In den Kartuschen sind die vier Evangelisten wiedergegeben: {{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band01_chunk002_p007_img002.jpg|id=jfut4802}} Matthäus, {{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Johannes|bild=Band01_chunk002_p007_img003.jpg|id=pfbggu3v}} Johannes, {{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Lukas|bild=Band01_chunk002_p007_img101.jpg|id=h0crget7}} Lukas und {{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Markus|bild=Band01_chunk002_p007_img004.jpg|id=mgltl3n9}} Markus.
 
 <gallery mode="packed" heights="160">
 File:Band01_chunk002_p007_img002.jpg|A<sub>1</sub> Matthäus
-File:Band01_chunk002_p007_img003.jpg
+File:Band01_chunk002_p007_img003.jpg|A<sub>2</sub> Johannes
+File:Band01_chunk002_p007_img101.jpg|A<sub>3</sub> Lukas
 File:Band01_chunk002_p007_img004.jpg|A<sub>4</sub> Markus
 </gallery>
 

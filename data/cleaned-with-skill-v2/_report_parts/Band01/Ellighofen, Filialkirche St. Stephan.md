@@ -9,9 +9,9 @@
 - CAPTION p008 img003: none → »B Vision des hl. Stephanus«.
 - CAPTION p008 img006: »A<sub>1</sub> Hl. Stephanus« removed — see BADCROP.
 - GALLERY A<sub>a</sub>, A<sub>b</sub> (img005, img007; printed captions are just »Aa«/»Ab«) after the A<sub>a–b</sub> paragraphs.
-- BADCROP p008 img004: box runs from the middle of the A<sub>1</sub> medallion across A<sub>2</sub> — no caption, kept after the A<sub>2</sub> entry.
+- RECROPPED p008 img004: box ran from the middle of A<sub>1</sub> across A<sub>2</sub> — re-cut to A<sub>1</sub> Hl. Stephanus alone (R2), in a gallery after the A<sub>2</sub> entry with the printed caption; bild set on A<sub>1</sub>.
 - BADCROP p008 img006: small box over the lower part of the A<sub>a</sub> medallion (duplicate fragment of img005) — no caption, kept after the gallery.
-- MISSING p008: the medallions »A<sub>1</sub> Hl. Stephanus« and »A<sub>2</sub> Bekehrung des Paulus« have no proper crop (only the cross-cutting img004).
+- ADDED p008 img101: »A<sub>2</sub> Bekehrung des Paulus« — cut from the scan (R3), gallery after A<sub>1</sub>; bild set on A<sub>2</sub>.
 - NOCAPTION p008 img001: floor plan, no caption; stays at the end of Befund.
 - ENTITY: »Saal« (LHs, A) and »AR« (B) marked as Raum; Johann Adam Schöpf as Person (named only as Merz' collaborator); titel for A<sub>1</sub>/A<sub>2</sub> added by hand; A<sub>a–b</sub> got no template from finalize.py (letter subscripts).
 - SLIP: »Umgebung« → printed »Umgegend« (both OCRs; consensus.py)
