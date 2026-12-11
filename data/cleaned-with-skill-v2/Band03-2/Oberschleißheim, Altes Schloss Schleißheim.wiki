@@ -1,0 +1,107 @@
+{{Artikel
+|Band=32
+|Chunk=9
+|Chunkseite=16
+|Originalseitenvon=428
+|Originalseitenbis=430
+|Lemma=Oberschleißheim, Altes Schloss Schleißheim
+|Meta=
+|Typ=Profan
+|Ort=Oberschleißheim
+|davor=München, Schloss Nymphenburg, Ehemaliges Kaffeezimmer im Orangeriegebäude
+|danach=Oberschleißheim, Altes Schloss Schleißheim, Saal und Wohnräume
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Sinkel, Kristin
+}}
+
+Ehemalige {{Entität|Schloßanlage|rolle=Bauwerk|id=qd3ed7bw}} der bayerischen Herzöge, Kurfürsten und Könige, bestehend aus dem Alten Schloß, Schloß Lustheim und dem Neuen Schloß im Bereich einer großen Gartenanlage, jetzt unter der Bayerischen Verwaltung der staatlichen Schlösser, Gärten und Seen.
+
+Öffentlich zugänglich sind
+* Altes Schloß: Sammlung Weinhold, Zweigmuseum des Bayerischen Nationalmuseums
+* Schloß Lustheim: Meißener Porzellansammlung, Stiftung Ernst Schneider, Zweigmuseum des Bayerischen Nationalmuseums
+* Neues Schloß: Schauräume sowie Staatsgalerie Schleißheim, Zweigmuseum der Bayerischen Staatsgemäldesammlungen
+
+* Baugeschichtlicher Überblick S. 428
+* Altes Schloß S. 429
+** Saal und Wohnräume S. 430
+** Wilhelmskapelle S. 448
+* Schloß Lustheim S. 449
+** Saal und Wohnräume S. 449
+** Renatuskapelle S. 482
+** Sog. Schöner Stall S. 484
+* Neues Schloß S. 488
+** Salle des Colonnes S. 488
+** Sala Terrena S. 493
+** Südliche Antecamera S. 496
+** Nördliche Antecamera S. 499
+** Speisesaal S. 502
+** Prunktreppenhaus S. 506
+** Großer oder Weißer Saal S. 510
+** Viktoriensaal S. 515
+** Große Galerie S. 519
+** Die Kurfürstlichen Appartements S. 525
+** Vor-, Audienz-, Schlaf- und Wohnzimmer des Kurfürsten S. 525
+** Jagdkabinett oder Rotes Kabinett S. 534
+** Niederländisches Malerei-Kabinett oder Braunes Kabinett S. 536
+** Vor-, Audienz-, Schlaf- und Wohnzimmer der Kurfürstin S. 538
+** Kammerkapelle der Kurfürstin S. 547
+** Maximilianskapelle S. 548
+** Gesamtikonologie S. 553
+* Quellen und Literatur S. 557
+
+== Baugeschichtlicher Überblick ==
+
+{| class="wikitable"
+|-
+! colspan="2" | Altes Schloß
+|-
+| 1598–1600 || Erbauung eines Landschlosses und Gutshofs mit neun im Umkreis gelegenen Einsiedlerklausen durch Herzog {{Entität|Wilhelm V.|rolle=Auftraggeber|id=e5xxswgi}}
+|-
+| 1616 || Errichtung eines neuen Hauptbaus des Schlosses unter Einbeziehung der älteren Flügelbauten durch Herzog {{Entität|Maximilian I.|rolle=Auftraggeber|id=yy2o1kbi}} unter Leitung des Hofbaumeisters {{Entität|Heinrich Schön d. Ä.|rolle=Baumeister|id=jt1ijfq1}}
+|-
+| Bis 1623 || Ausstattung von Hauptgebäude und Kapelle im S-Trakt
+|-
+| 1651/52 || Im N-Trakt Abbruch und Wiedererrichtung des Obergeschosses unter Kurfürstin {{Entität|Maria Anna|rolle=Auftraggeber|id=ebkofl22}}
+|-
+| 1656 || Kurfürst {{Entität|Ferdinand Maria|rolle=Person|id=otnadpqm}} läßt drei polygonale Erker an das Hauptgebäude anbauen
+|-
+! colspan="2" | Schloß Lustheim
+|-
+| 1684–89 || Anstelle der mit dem Alten Schloß achsial verbundenen Renatusklause wird unter Kurfürst {{Entität|Max Emanuel|rolle=Person|id=g2dmq7mb}} das Jagdschloß Lustheim nach Plänen von {{Entität|Enrico Zuccalli|rolle=Baumeister|id=fjo0chqr}} errichtet und ausgestattet
+|-
+| 1686–89 || Bau von zwei im N und S des Schlosses freistehenden Pavillons, im südlichen die Renatuskapelle
+|-
+| ab 1695 || Verbindung der Pavillons durch eine halbkreisförmige, zweigeschossige Galerie im O, die nur teilweise fertiggestellt wurde
+|-
+! colspan="2" | Neues Schloß
+|-
+| 1701 || Nach jahrelanger Vorplanung durch Enrico Zuccalli Grundsteinlegung unmittelbar nach der Rückkehr Max Emanuels aus Brüssel
+|-
+| 1702 || Nach Fertigstellung des Rohbaus Einsturz des Mittelteils der Gartenfassade, Planänderung und Fortführung des Baus
+|-
+| 1704–15 || Bauunterbrechung während des Exils von Max Emanuel
+|-
+| 1719–22 || Ausbau des Schlosses unter Leitung von {{Entität|Joseph Effner|rolle=Baumeister|id=agzhg52o}}, der auch den Außenbau gestaltet
+|-
+| 1719 || Vollendung des südlichen oder »Herkules«-Pavillons, Beginn der Innenausstattung
+|-
+| 1724 || Einrichtung der Appartements im Hauptgeschoß, anschließend Errichtung des nördlichen oder »Pallas«-Pavillons
+|-
+| 1726 || Beim Tod Max Emanuels bleibt das Schloß unvollendet
+|-
+| 1768–71 || Ausstattung des Speisesaals im Erdgeschoß
+|}
+
+== Altes Schloß ==
+
+Schloß mit Schwaige, im Zweiten Weltkrieg schwer beschädigt, Deckenbilder nicht erhalten
+
+'''Baugeschichte:''' Neben dem Ausbau von Ökonomiegebäuden und neun Einsiedeleien (in Entsprechung zu den neun Stationskirchen in Rom) wurde in Schleißheim 1598–1600 durch Herzog Wilhelm V. (1579–98; †1626) das Herrenhaus errichtet, das 44 Räume aufwies. Der sog. Wilhelmsbau wurde von dem verschuldeten Wilhelm 1616 an seinen Sohn Maximilian I. (1598–1651, Kurfürst ab 1623) gegen eine Leibrente von jährlich 2500 {{Abk|fl.}} abgetreten; das Schloß wurde jedoch erst 1625 offiziell übereignet ({{Abk|BHStA}} I, FS 450, {{Abk|fol.}} 63 ff.).
+
+Ab Dezember 1616 erfolgte auf den Fundamenten des teilweise abgebrochenen Wilhelmsbaus der Neubau des mittleren Haupttraktes im O der Gesamtanlage unter Aufsicht des Hofbaumeisters Heinrich Schön durch die Maurermeister {{Entität|Georg Graff|rolle=Baumeister|id=cj0oh6de}}, {{Entität|Hans Reitter|rolle=Baumeister|id=k8d3cuqt}} und {{Entität|Michael Spözl|rolle=Baumeister|id=v0u79lc8}}; Steinmetzarbeiten durch den Hofsteinmetzmeister {{Entität|Hans Staudacher|rolle=Person|id=mmejp0d7}}; »Caspar Marolt und seine Consorten Stuckhator Maurer, haben das ganze neue gepey im mittern Gaden, das ist die Capeln, Saal, zway flez oder Gäng, vier Stüben, vier Cämmer und vier guardaroba, also in allem 16 absonderliche Zimmer, und ortt, von Stuckhwerch mit platn und mödlwerch, auch Zierat und anderem, wie die Visieren, vermögt, dazue auch das gmeürwerch in disen Zimern, bis auf den poden ... abbrait und geweist, verferttigt unnd gemacht, darfür ist Imo verdingt und bezalt worden ... 1200 fl.« ({{Abk|BHStA}} I, HR II, 15/119, Maurer Nr. 67). Der Ornamentstuck und die Rustizierung der fürstlichen Räume im Hauptgeschoß stammen also von {{Entität|Caspar Marolt|rolle=Stuckateur|id=sgm6luy9}}, während der ebenfalls in Schleißheim laufend tätige Hofstukkator {{Entität|Isaak Pader|rolle=Person|id=bc8pg89f}} mit anderen Arbeiten beschäftigt war. Am Neubau beteiligt waren auch {{Entität|Blasius Fistulator|rolle=Stuckateur|id=lfsso2xo}} und seine Mitarbeiter (ebd., Stuckhator und Possierarbeit, passim) offenbar mit Stuckmarmorarbeiten, deren Verwendung nur einmal angegeben ist: »Gesims und ander Zier zu den Fenstern« (Nr. 1). Ende des Jahres 1617 war der Haupttrakt des Schlosses – der Trakt im O – im wesentlichen fertig und ausgestattet.
+
+[[File:Band03-2_chunk009_p015_img001.jpg|thumb|Saal, Ansicht nach W (Zustand zwischen 1928 und ca. 1938)]]
+
+[[File:Band03-2_chunk009_p015_img002.jpg|thumb|Altes Schloß, Hauptgeschoß im Ostflügel, Rekonstruktion der Bildanordnung]]
+
+Noch unter Maximilian I. wurde ab Ende 1650, nach dessen Tod (27. 9. 1651) unter seiner Witwe Maria Anna der nördliche Trakt des Schlosses umgebaut ({{Abk|BHStA}} I, HR II, 16/129). Über Küchenräumen und Silberkammer entstanden im Hauptgeschoß drei fürstliche Wohnungen und ein Saal. Für den {{Entität|Saal|rolle=Raum|id=tevz1uqw}}, der mit Stuckmarmor- und Scagliolaarbeiten aus der Fistulator-Werkstatt ausgestattet wurde und einen Grottenbrunnen von {{Entität|Christoph Langenbuecher|rolle=Person|id=etpprolx}} bekam, malte {{Entität|Caspar Amort|rolle=Maler|id=c2jcd1te}} (*1612 Jachenau †1675 München) eine perspektivische Decke in Wasserfarben auf Leinwand (Nr. 611). Sechs Zimmer hatten Kassettendecken mit Füllungen; Amort malte zumindest einen Teil dieser Füllungen (Nr. 748). Von den Bildern Amorts in diesem Schloßtrakt ist weiter nichts bekannt.

@@ -1,0 +1,40 @@
+{{Artikel
+|Band=32
+|Chunk=12
+|Chunkseite=17
+|Originalseitenvon=581
+|Originalseitenbis=581
+|Lemma=München, Schloss Neuberghausen
+|Meta=
+|Typ=Profan
+|Ort=München
+|davor=München, Schloss Harlaching
+|danach=Ortsregister (Band 3-II)
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Schloß der Grafen Törring-Jettenbach im heutigen Bogenhausen|rolle=Bauwerk|id=v67oyloe}}, südlich der Kirche St. Georg, an der Stelle der heutigen Fachakademie für Sozialwesen, 1893 abgebrochen, Deckenbilder nicht erhalten
+
+'''Zum Bauwerk:''' Das in mehreren Bauperioden errichtete Schlößchen wurde am 14. 6. 1760 von {{Entität|Graf Spreti|rolle=Person|id=oxapm5ig}} um 10000 {{Abk|fl.}} an Graf Törring-Jettenbach verkauft. Am 15. 6. 1760 wurde Stadtoberbaumeister {{Entität|Ignaz Anton Gunetzrhainer|rolle=Baumeister|id=qzfjdvo5}} mit Umbau-Plänen beauftragt. {{Entität|François Cuvilliés|rolle=Baumeister|id=g32odk21}} legte im gleichen Jahr Pläne vor, die mit einigen Änderungen und unter Leitung Gunetzrhainers 1761/63 zur Ausführung kamen; Innenausstattung 1764/65.
+
+27. 12. 1827 Verkauf des Schlosses durch einen Sohn Graf Törrings an {{Entität|Maria Linder-Buchmayer|rolle=Person|id=uxwstntj}}, Gastwirtin des Tivoli, die im Schloß eine Wirtschaft einrichtete. 21. 11. 1839 Verkauf an Buchmayers Stiefbruder {{Entität|Martin Danner|rolle=Person|id=h7gjm8vp}}; Verfall des Gebäudes. 1862 Verkauf an König {{Entität|Max II.|rolle=Person|id=cqwipps4}}; 1863 Abbruch, 1863/64 Neubau einer Königlichen Versorgungsanstalt für Beamtentöchter nach Plänen von Oberbaurat {{Entität|von Riedel|rolle=Baumeister|id=wahacp6y}}.
+
+Der ehem. Schloßbau war eine nach O, zur Gartenseite hin gerichtete eingeschossige Anlage mit zweigeschossigem, dreiachsigen Mittelrisalit und Eckrisaliten. Auf der N- und S-Seite waren Flügelanbauten. Die Lage der 1753 erbauten, 1754 durch Pfarrer {{Entität|Simon Mayr|rolle=Person|id=dt3ppxdo}} benedizierten, in den späteren Umbau einbezogenen Kapelle ist nicht bekannt.
+
+'''Auftraggeber:''' {{Entität|August Joseph Clemens Lorenz Graf Törring zu Jettenbach|rolle=Auftraggeber|id=ai1x2mrd}} (1728–1802) und seine Gemahlin {{Entität|Maria Anna geborene Gräfin Lerchenfeld zu Menkofen|rolle=Auftraggeber|id=qzm546ow}} (1731–1811)
+
+'''Autor und Entstehungszeit:''' Für die malerische Innenausstattung des Schlößchens 1764 wird der Maler und Marmorierer {{Entität|Ambrosius Hörmannstorffer|rolle=Maler|id=ix37b6p4}} (Herkunft unbekannt †1781 München) genannt (Wilmersdoerffer, S. 12), der laut {{Abk|Thieme-Becker}} (Bd 17, [1924] S. 219) zahlreiche Gartenschlößchen des Münchner Adels ausgemalt hat (nichts erhalten, s.S. 347).
+
+Die {{Entität|Schloßkapelle|rolle=Raum|id=wxlwys7j}} malte 1765 {{Entität|Christian Thomas Wink|rolle=Maler|id=k07t565v}} (*1738 Eichstätt †1797 München) in Fresko mit einer {{Entität|Darstellung der Marter des hl. Laurentius|rolle=Deckenbild|titel=Marter des hl. Laurentius|id=xnafrqje}} aus (Augsburger Kunstzeitung 1770; {{Abk|Halm}}, s. Clementschitsch). Sie zählte zusammen mit einer Darstellung gleichen Inhalts in Haag an der Amper ({{Abk|OB}}, Lkr. Freising, 1764) zu den frühesten Werken Winks.
+
+== Quellen und Literatur ==
+
+* Augsburger Kunstzeitung 1770.
+
+* Geographisch Topographisches Lexikon von Bayern, 1796, S. 438.
+
+* Nekrolog = Zum Andenken des Churfürstl. Hofmahlers Christian Wink (o.V.), in: Münchner Intelligenzblatt, 15. Stück, 8. April 1797, S. 230.
+
+* Wilmersdoerffer, Theodor, Beiträge zur Geschichte der Vorstädte Münchens. I. Neuberghausen, in: OAVG 58, 1914, S. 1–143. (mit einem Lageplan und einer Bleistiftskizze des Schlosses von Lebschée).
+
+* Clementschitsch, Heide, Christian Wink, ungedr. Diss, Wien 1968, S. 18 und Anhang A.

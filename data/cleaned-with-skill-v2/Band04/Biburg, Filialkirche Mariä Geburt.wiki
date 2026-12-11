@@ -1,0 +1,69 @@
+{{Artikel
+|Band=4
+|Chunk=1
+|Chunkseite=15
+|Originalseitenvon=26
+|Originalseitenbis=28
+|Lemma=Biburg, Filialkirche Mariä Geburt
+|Meta=
+|Typ=Sakral
+|Ort=Biburg
+|davor=Aufkirchen, Pfarrkirche St. Georg
+|danach=Dünzelbach, Pfarrkirche St. Nikolaus
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=t1gfxkh3}}, Gemeinde Alling, Pfarrei Pfaffing-Biburg, Erzdiözese München und Freising; z. Z. der Ausmalung hatte die Zisterzienserabtei Fürstenfeld das Recht, die Pfarrei Pfaffing mit einem Konventualen zu besetzen. Gericht Starnberg
+
+'''Patrozinium:''' Mariä Geburt
+
+'''Zum Bauwerk:''' Der Chor der Kirche stammt wohl aus der Spätgotik, vom Vorgängerbau zeugt der romanische Turm. Die Barockisierung fand nicht vor 1740 statt (Schmidt: ›Inter rurales communis‹). Das {{Abk|LHs}} wurde wahrscheinlich nicht barockisiert, denn es hatte bis zum Neubau noch eine Holzdecke und war im Vergleich zum Chor sehr niedrig ({{Abk|AEM}}, Bauten II). 1883 wurde es länger, weiter und höher in neuromanischen Formen neu erbaut. Gleichzeitig wurden die Fenster im {{Entität|{{Abk|AR}}|rolle=Raum|id=mueyfnq9}} entsprechend verändert. Neuromanische Einrichtung von Fa. {{Entität|Sebastian Steiner|rolle=Person|id=ncdnfin2}}, Fürstenfeldbruck.
+
+Saalbau mit eingezogenem, dreiseitig geschlossenen {{Abk|AR}} (6,40 × 6,00 m) ohne Gliederung; Belichtung durch fünf Fenster. Die Ausmalung betrifft den {{Abk|AR}}.
+
+'''Auftraggeber:''' Äbte von Fürstenfeld in der fraglichen Zeit waren {{Entität|Konstantin Haut|rolle=Auftraggeber|id=fj9qxvfb}} (1734–44) und {{Entität|Alexander Pelhammer|rolle=Auftraggeber|id=z8p51knc}} (1745–61). Pfarrer von Pfaffing waren P. {{Entität|Nonnosus Schindler|rolle=Auftraggeber|id=ls38uq5z}} (1735–48) und P. {{Entität|Romanus Weixer|rolle=Auftraggeber|id=u74952u8}} (1748–62).
+
+'''Autor und Entstehungszeit:''' Autor unbekannt, um 1750
+
+Die gemalten Rocaillekartuschen zeigen die Stilformen etwa der Jahrhundertmitte. Lokalhistorisch kommt als Autor {{Entität|Franz Schmid|rolle=Maler|id=ksgwgwaf}} oder sein Sohn? {{Entität|Johann Schmid|rolle=Maler|id=ufm8mcb7}}, Maler in Alling, in Frage. Von Franz Schmid stammt die Ausmalung der Pfarrkirche in Lochhausen um 1740 ({{Abk|CBD}}, Bd 3/I, S. 86–88), von Johann Schmid der Kreuzweg in Maisach (1769). Der überarbeitete Erhaltungszustand läßt jedoch keine stilkritische Stellungnahme zu.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|AR}} verschliffenes Rippengewölbe
+
+'''Rahmen:''' Gemalte Rahmung
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:''' Höhe 5,80 m; 3,50 × 2,00
+
+'''Erhaltungszustand und Restaurierungen:''' Auf einer Photographie von 1905 ist noch die neuromanische Ausmalung des {{Abk|AR}} mit einem Sternenhimmel auf gemalter Felderteilung zu sehen. Anläßlich einer geplanten Neuausmalung des {{Abk|AR}} 1916 wurde die barocke Ausmalung aufgefunden, von Michael Gottschalk freigelegt und in eine neoklassizistische Dekoration eingebunden, die auch die {{Abk|LHs}}-Decke umfaßte. 1956 Restaurierung durch Fa. Hausch sen. und Sebastian Hausinger: Beseitigung der neoklassizistischen Deckendekoration und nüchterne Deckengliederung im {{Abk|LHs}}, in der Mitte Darstellung des Hl. Geistes. 1992 Vorbereitung einer Innenrestaurierung, die den Zustand von 1916 wiederherstellen soll. Im nordwestlichen {{Abk|AR}}-Joch ist eine Freilegungsprobe zu sehen, die eine Schar von Köpfen zeigt, verschiedener Stände angehörig – die Darstellung läßt auf vergleichbare schließen, vielleicht Anrufungen aus der Lauretanischen Litanei oder ein ähnliches Stifterbild wie in Lochhausen. Die Deckenbilder sind in ihrer barocken Substanz sehr beeinträchtigt.
+
+== Bildabfolge ==
+
+{{Entität|A|rolle=Deckenbild|titel=Mariä Himmelfahrt|bild=Band04_chunk001_p014_img003.jpg|id=ct2laegm}} '''MARIÄ HIMMELFAHRT''' Das große {{Abk|AR}}-Fresko zeigt auf einer kleinen terrestrischen Rampe mit Rosen- und Lilienbusch den Sarkophag Mariens im Zentrum, Grabtuch und Rosen liegen auf dem Rand. Auf einer Wolke wird Maria von Engeln nach oben getragen; diese Gruppe bildet die Mitte des Bildes. Oben erscheint in einem Wolkenkranz, der von Putten besetzt ist, das Namenszeichen {{Inschrift|MARIA|typ=Monogramm}}. Die Putten tragen ein umlaufendes schmales Schriftband, auf dem, von den Putten häufig unterbrochen, zu lesen ist {{Inschrift|REGINA ANGELORUM|sprache=la|typ=Beischrift}}. Seitlich darunter auf Wolken sind verehrende Engel zu sehen.
+
+Das Hauptbild wird durch acht Rocaille-Kartuschen an den Gewölbezwickeln begleitet, davon sind sechs klein und ohne Darstellung.
+
+[[File:Band04_chunk001_p014_img003.jpg|thumb|A Mariä Himmelfahrt]]
+
+{{Entität|A<sub>1–2</sub>|rolle=Deckenbild|titel=Lauretanische Symbole|bild=Band04_chunk001_p014_img002.jpg|id=uzvafu1f}} In den mittleren Kartuschen im {{Abk|AR}} sind lauretanische Symbole dargestellt.
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Erwählt wie die Sonne|bild=Band04_chunk001_p014_img001.jpg|id=m18hk93x}} (N) {{Inschrift|Erwählt wie die Sonne|sprache=de|typ=Beischrift}} Strahlende Sonne vor hellem Himmel, darüber lichte Wolken.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Schön wie der Mond|bild=Band04_chunk001_p014_img002.jpg|id=itsn0ttl}} (S) {{Inschrift|Schön wie der Mond|sprache=de|typ=Beischrift}} Mondsichel im hellem Wolkenkranz, hinterfangen von dunklen Wolken, über ihnen eine stadtähnliche Darstellung.
+
+<gallery mode="packed" heights="160">
+File:Band04_chunk001_p014_img001.jpg|A<sub>1</sub> Erwählt wie die Sonne
+File:Band04_chunk001_p014_img002.jpg|A<sub>2</sub> Schön wie der Mond; A<sub>1–2</sub> Lauretanische Symbole
+</gallery>
+
+== Quellen und Literatur ==
+
+* AEM, Pfarrakten Fürstenfeldbruck, 56: Erweiterung und Restaurierung der Filialkirche sowie Benediktion 1881–83.
+
+* Schmidtsche Matrikel, Bd 2, S. 301.
+* Mayer-Westermayer, Bd 1, S. 259.
+* Heimatbuch Fürstenfeldbruck 1963, S. 127.
+* Kunst- und Kulturdenkmäler 1977, S. 211.
+* Der Landkreis Fürstenfeldbruck 1992, S. 562 f.

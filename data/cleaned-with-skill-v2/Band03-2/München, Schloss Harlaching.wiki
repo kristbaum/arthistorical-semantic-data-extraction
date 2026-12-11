@@ -1,0 +1,60 @@
+{{Artikel
+|Band=32
+|Chunk=12
+|Chunkseite=16
+|Originalseitenvon=579
+|Originalseitenbis=580
+|Lemma=München, Schloss Harlaching
+|Meta=
+|Typ=Profan
+|Ort=München
+|davor=München, Gasthof zum Schwarzen Adler
+|danach=München, Schloss Neuberghausen
+|AutorIn1=Lüdicke, Lore
+}}
+
+{{Entität|Schloß|rolle=Bauwerk|id=i6umjlq2}}, am Isarhang nordöstlich der St.-Anna-Kirche, erbaut für Baron von Mayr; 1795 abgebrannt, Deckenbilder nicht erhalten
+
+'''Zum Bauwerk:''' Das Schloß wurde bald nach 1700 nach Plänen des Hofbaumeisters {{Entität|Enrico Zuccalli|rolle=Baumeister|id=wf9h6h8b}} für Baron {{Entität|Marx Christoph von Mayr|rolle=Auftraggeber|id=ohlhtavq}}, den Geheimen Rat {{Entität|Max Emanuels|rolle=Person|id=tna4pvvh}}, erbaut. Der Kurfürst hatte dem Baron die Schwaige Harlaching zum Dank für besondere Verdienste 1700 übergeben. Stiche und Zeichnungen des 18. und 19. Jh. überliefern das Bauwerk, dessen von {{Entität|Matthias Disel|rolle=Person|id=jph66d2x}} geschaffene Gartenanlage vor allem bekannt war (ausführlich bei Andersen, S. 199–200). Das Lusthaus brannte beim Einfall der Franzosen in Bayern 1795 ab.
+
+'''Autor und Entstehungszeit:''' {{Entität|Johann Eustach Kendlbacher|rolle=Maler|id=n466no5l}}? (*1660, 1698 Meister in München, †1725) um 1700
+
+Die Ausmalung eines {{Entität|Saales|rolle=Raum|id=k5wybl5s}} des Harlachinger Schlosses ist in einer Beschreibung von 1738 anläßlich des Schloßverkaufes erwähnt: In dem »lustgepäu« befindet sich »ein großer, vortrefflicher saal, khünstlich in fresco gemahlen, mit schönen spalieren undt vihlen sünnreichen simbolis auf daß herrlichste gezieret« ({{Abk|StadtA}} München, Vororte Harlaching 20, Verkaufsverhandlungen. Zitiert nach Andersen, S. 199 u. Anm. 65 mit Angabe älterer Publikationen).
+
+Liselotte Andersen hat für Harlaching eine ikonographisch detaillierte Beschreibung von drei Deckenbildern in einer um 1700 entstandenen mit einzeln eingeklebten Federzeichnungen versehenen Handschrift gefunden und 1973 im Münchner Jahrbuch für bildende Kunst publiziert (München, Zentralinstitut, Manuskript, o.V. o.O., fol 23r-25r, beigebunden einem Exemplar von »Gerardi de Lairesse ... zu Leiden in Holland Außerlösenes schönes Werk ... «, hg. v. Johann Ulrich Krauß, Augsburg, o.J.) Zum mittleren Bild, Sommer (B), und zum zweiten Nebenbild, Herbst (C), sind die Skizzen eingeklebt. Die Federzeichnung für den Frühling (A) ist aus dem Manuskript herausgelöst. Doch hat Andersen eine lavierte Federzeichnung von der gleichen Hand gefunden, deren Komposition und Darstellung eindeutig mit dem an zweiter Stelle beschriebenen Bild übereinstimmen.
+
+Andersen identifiziert den Autor der Handschrift und der Federzeichnungen mit dem Münchner Maler Johann Eustach Kendlbacher, der ein Schüler des {{Entität|Andreas Wolff|rolle=Person|id=m8qfdq9m}} war und z. B. mit {{Entität|Benedikt Albrecht|rolle=Person|id=q4apjain}} in Kloster Herrenchiemsee und in Kloster Reichersberg zusammen arbeitete, und hält ihn auch für den Autor der zugrundegegangenen drei Harlachinger Deckenbilder (ausführliche Zuschreibung und Lebensdaten bei Andersen, S. 200–205).
+
+'''Verbleib:''' Die Ausmalung des Schlosses ging bei dem Brand 1795 zugrunde.
+
+== Darstellungen ==
+
+Das Thema der drei Deckenbilder wird angegeben: »die 3 Gratien, so sich mit denen 3 jahrszeiten, in welchen man die gärten und välder genießen kan.« ({{Abk|fol.}} 23r, zitiert nach Andersen wie alles Folgende, s.S. 236–37) Die drei Bilder zeigen jeweils eine Grazie mit einer Jahreszeit in einem Himmelschauplatz. Putti halten ein Inschriftband – der Text dazu ist jeweils in der Beschreibung angegeben. Die Unterschiede zwischen Beschreibung und Zeichnungen – sie betreffen die Attribute der Figuren – verzeichnet Andersen.
+
+{{Entität|A|rolle=Deckenbild|titel=Frühling|bild=Band03-2_chunk012_p015_img001.jpg|id=bbhbkqun}} '''FRÜHLING''' Lavierte Federzeichnung, 17,2 × 25,8 cm, SGS Mü, {{Abk|Inv.}} Nr. 1968:13. Am oberen Rand ist eine Maßeinteilung angedeutet »als Anfang einer Quadrierung ... Es ist also als Vorlage für eine Vergrößerung zum Bozzetto oder zum endgültigen Bild zumindest in Erwägung gezogen worden« (Andersen, S. 198, dazu Abb. 19).
+
+Die weibliche Personifikation des Frühlings rechts im Bild reicht der Grazie Blumen aus einem Korb. Die Grazie – in der Mitte – läßt Münzen aus der rechten Hand herabfallen. Zu ihren Füßen links drei geflügelte Jünglinge, die Monate März, April und Mai vorstellend, unter dem Zodiakusbogen mit Widder, Stier und Zwillingen (in der Beschreibung genau angegeben). {{Inschrift|NOVA TEMPORIS AETAS|sprache=la|typ=Beischrift}} OVID: I. I. FAST.
+
+[[File:Band03-2_chunk012_p015_img001.jpg|thumb|J. E. Kendlbacher, Entwurf zu A Frühling]]
+
+{{Entität|B|rolle=Deckenbild|titel=Sommer|bild=Band03-2_chunk012_p016_img002.jpg|id=b3iavmg4}} '''SOMMER''' (»in der mittleren veldung«) Federzeichnung, im Ms um 1700, {{Abk|fol.}} 23r, {{Abk|loc. cit.}}. Links kniet die Personifikation des Sommers und präsentiert der Grazie ein Kornbündel. Die Grazie streut mit einer Hand Blumen aus. Ein Putto hält ihr eine Fackel. Rechts die Monate Juni, Juli und August mit den Zeichen Krebs, Löwe und Jungfrau. Darunter ist in einer Gartenszene Chronos-Saturn mit einer Sense im Vordergrund dargestellt. Um ihn herum sind Putti bei der Gartenarbeit gezeigt. Eine Gartenmauer mit den römischen Ziffern VI–XII und I–VI zur Bezeichnung der Tagesstunden – schließt die Szene ab. {{Inschrift|ULLA NEC UBERIOR|sprache=la|typ=Beischrift}}. OVID: XV METAMOR. Der untere Bildstreifen ist in der Originalbeschreibung nicht erwähnt (Andersen, S. 197–98 u. 236).
+
+[[File:Band03-2_chunk012_p016_img002.jpg|thumb|J. E. Kendlbacher, Zeichnung nach B Sommer]]
+
+{{Entität|C|rolle=Deckenbild|titel=Herbst|bild=Band03-2_chunk012_p016_img001.jpg|id=ogcskh7g}} '''HERBST''' Federzeichnung im Ms um 1700, {{Abk|fol.}} 24v, {{Abk|loc. cit.}} Die Personifikation Herbst reicht der Grazie eine Weintraube dar und deutet auf weitere Früchte, die von einer Schale auf die Erde fallen. Die Grazie soll laut Beschreibung »pflaumen und andere frichten« austeilen. In der Federzeichnung sind eher Blumen zu erkennen. Rechts bezeichnen die drei geflügelten Jünglinge mit den Sternzeichen Waage, Skorpion und Schütze die Monate September, Oktober und November. {{Inschrift|NEC QUIDQUAM TIBI TERRA NEGAT|sprache=la|typ=Beischrift}}. OVID: XV METAMOR.
+
+[[File:Band03-2_chunk012_p016_img001.jpg|thumb|J. E. Kendlbacher, Zeichnung nach C Herbst]]
+
+== Quellen und Literatur ==
+
+* Disel Matthias, Erlustierende Augenweide in Vorstellung Herrlicher Gärten und Lustgebäude ..., Bd 1, o.O., ca. 1717, Tf. 15.
+
+* Alt-München in Bild und Wort, hg. v. Otto Aufleger und Karl Trautmann, München 1897, Tf. 93 u. 94. (= Disel u. Dillis Ansichten).
+
+* Martin Anselm, Topographie und Statistik des Königlich Bayerischen Amtsgerichtes Au, München 1937, S. 31.
+
+* Wellnhofer, Matthias, Claude Lorrain und Harlaching, Traunstein 1951, S. 12.
+
+* Lessing, Waldemar, Johann Georg von Dillis, München 1951, Abb. 6.
+
+* Andersen, Liselotte, Eine unbekannte Quellenschrift aus der Zeit um 1700, in: Münchner Jahrbuch für bildende Kunst XIV, 1973, S. 197–200 u. 236–37 (mit Quellen und Literatur).

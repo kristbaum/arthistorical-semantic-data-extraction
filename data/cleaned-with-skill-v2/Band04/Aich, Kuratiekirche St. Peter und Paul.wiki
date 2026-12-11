@@ -1,0 +1,100 @@
+{{Artikel
+|Band=4
+|Chunk=1
+|Chunkseite=12
+|Originalseitenvon=21
+|Originalseitenbis=23
+|Lemma=Aich, Kuratiekirche St. Peter und Paul
+|Meta=
+|Typ=Sakral
+|Ort=Aich
+|davor=Adelshofen, Kuratiekirche St. Michael
+|danach=Aufkirchen, Pfarrkirche St. Georg
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Kuratiekirche|rolle=Bauwerk|id=d9cgbieu}} (seit 1965), Stadt Fürstenfeldbruck, Pfarrverband Schöngeising, Erzdiözese München und Freising; z. Z. der Ausmalung Filialkirche der Pfarrei Jesenwang, die der Zisterzienserabtei Fürstenfeld inkorporiert war. Gericht Landsberg
+
+'''Patrozinium:''' St. Peter und Paul
+
+'''Zum Bauwerk:''' Barocker Neubau 1728 (Mauerreste des mittelalterlichen Vorgängerbaus 1988 ergraben). Abbruch der alten Kirche in der ersten Hälfte des Jahres 1728; Konsens aus Freising zur Grundsteinlegung am 30. 6. 1728. Baumeister war {{Entität|Jakob Schmidt|rolle=Baumeister|id=su52pssz}} aus Bruck. Die neue Kirche war im Vergleich zur alten etwas größer (67 × 27 statt 53 × 25 Schuh) und 20 statt 13½ Schuh hoch. Die Ausstattung stammt aus dem 17./18. Jh. Das {{Entität|Langhaus|rolle=Raum|id=wjtk3z3z}} wurde 1920 um das heutige tiefe Emporenjoch verlängert.
+
+Einfacher Saal zu ehemals drei Jochen (11,00 × 7,50 m) mit zwei Fenstern in jedem Joch. {{Entität|{{Abk|AR}}|rolle=Raum|id=mo1rbd2r}} (6,30 × 5,00 m) zu einem Joch mit dreiseitigem Schluß, ein Fenster von S, zwei in den Schrägen.
+
+'''Auftraggeber:''' Abt {{Entität|Liebhard Kellerer|rolle=Auftraggeber|id=ub5ny7kq}} von Fürstenfeld (1714–34). Pfarrer von Jesenwang war P. {{Entität|Melchior Wieland|rolle=Person|id=lag5reuf}}. Am Chorbogen befand sich ehemals wohl das Doppelwappen von Fürstenfeld und Abt Liebhard Kellerer (heute leer), seitlich von zwei Engeln mit Posaunen gehalten.
+
+'''Autor und Entstehungszeit:''' Autor unbekannt, um 1728
+
+Datum an der Innenseite des Chorbogens {{Inschrift|MDCC/XXIII|typ=Bauinschrift|jahr=1723}}
+
+Das Dekorationssystem der Ausmalung von 1728 stimmt sowohl im Ganzen als auch in allen Details überein mit der 1729 datierten, wesentlich besser erhaltenen Ausmalung der Kirche von Puchschlagen ({{Abk|LKr.}} Dachau, {{Abk|CBD}}, Bd 5). Es kann kein Zweifel sein, daß Puchschlagen und Aich vom selben Maler ausgemalt wurden. In Puchschlagen finden sich die Initialen O. Z. (D. Z.?), die sich bisher noch nicht deuten ließen.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Flachdecke mit Hohlkehle; die gemalte Dekoration nimmt die ehemalige Deckenfläche mit Ausnahme des ehem. Emporenjochs ein. {{Abk|AR}} Muldengewölbe mit Stichkappen
+
+'''Rahmen:''' gemalte Rahmung innerhalb eines gewölbefüllenden Dekorationssystems
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| {{Abk|LHs}} || 5,80 m ||
+|-
+| A<sub>1–4</sub> || || ∅ ca. 1,20
+|-
+| {{Abk|AR}} || 6,50 m || 6,30 × 5,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1849 Wasserschaden und anschließende Reparatur von Dachstuhl und Dach; im Anschluß daran erhielt die Kirche 1865/70 eine neue Ausmalung durch Kirchenmaler Josef Gustav Kitzinger, München (Abb. Aich 1989, S. 21: dargestellt waren Szenen aus dem Leben des hl. Petrus, im {{Abk|LHs}} ein flächenfüllendes quadratisches Bild, im {{Abk|AR}} neue Malereien in die barocke Dekoration). 1908 wurde eine Restaurierung von Gewölbe- und Wandflächen genehmigt, die möglicherweise aus Geldmangel nicht zustande kam ({{Abk|AEM}}, Bauten II). Bei der Renovierung 1947 wurde die Übermalung von 1865/70 entfernt und von Helmut Dechert, München, durch symbolische Darstellungen der Vier Evangelisten im {{Abk|LHs}} und eine Geisttaube im {{Abk|AR}} ersetzt (Abb. ebd., S. 22). Bei der letzten durchgreifenden Innenrenovierung 1988/92 entschloß man sich, die barocke Ausmalung an Decken und Wänden wieder freizulegen; die Arbeiten führten die Firma Hausch, Fürstenfeldbruck, und Gerhard Jehl, München, aus. Die vier Medaillons im {{Abk|LHs}} waren noch in Fragmenten vorhanden und wurden rekonstruiert, die vier Medaillons im {{Abk|AR}} waren nicht mehr zu rekonstruieren. Die Bildinschriften waren nicht mehr zu entziffern. Aufgefundene Apostelkreuze an den Wänden und ein großes Wandbild im {{Abk|AR}} mit der Darstellung des hl. Markus (19. Jh., keine Abb.) wurden ergänzt. Nicht mehr auffindbar waren die Darstellungen der beiden großen Freskofelder in {{Abk|LHs}} und {{Abk|AR}}. Sie wurden 1992 neu gemalt durch Stefano Cafaggi aus Regenstauf. Von der barocken Substanz ist im wesentlichen das Dekorationssystem erhalten.
+
+== Bildabfolge ==
+
+Die Kirche zeigt eine einheitliche barocke Ausmalung, die eine Stuckdekoration imitiert und die die Deckenbilder in ein Dekorationssystem einbindet, das sich auch auf die Fenster und die Wände erstreckt.
+
+{{Entität|A|rolle=Deckenbild|titel=Kreuzigung des Petrus|id=tiuk2emi}} Kreuzigung des Petrus (Cafaggi 1992)
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Domine quo vadis?|bild=Band04_chunk001_p012_img001.jpg|id=ovxzet30}} Domine quo vadis?
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Gefangennahme Petri|bild=Band04_chunk001_p012_img003.jpg|id=s18972hz}} Gefangennahme Petri
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Befreiung Petri aus dem Kerker|bild=Band04_chunk001_p012_img002.jpg|id=gur3hq3n}} Befreiung Petri aus dem Kerker
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Berufung Petri|bild=Band04_chunk001_p012_img004.jpg|id=q957toia}} Berufung Petri
+
+<gallery mode="packed" heights="160">
+File:Band04_chunk001_p012_img001.jpg|A<sub>1</sub> ›Domine quo vadis?‹
+File:Band04_chunk001_p012_img003.jpg|A<sub>2</sub> Gefangennahme Petri
+File:Band04_chunk001_p012_img002.jpg|A<sub>3</sub> Befreiung Petri aus dem Kerker
+File:Band04_chunk001_p012_img004.jpg|A<sub>4</sub> Berufung Petri
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Petrus in der Glorie|bild=Band04_chunk001_p011_img002.jpg|id=ob1f6y69}} Petrus in der Glorie (Cafaggi 1992)
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=-|id=vx3qm26h}} Die Darstellungen in den gemalten Kartuschen der Gewölbezwickel sind nicht erhalten
+
+Inschrift auf einem gemalten Schriftband, das von Putten getragen wird und den Rahmen des Hauptbildes begleitet: {{Inschrift|TV ES PETRVS / ET / SVPER HANC / PETRAM AEDI / FICABO / EC / CLESIAM MEAM|sprache=la|typ=Bibelzitat}}
+
+[[File:Band04_chunk001_p011_img002.jpg|thumb|Chorgewölbe mit Mittelbild von 1992: Petrus in der Glorie]]
+
+{{Entität|CB<sub>1–3</sub>|rolle=Deckenbild|titel=-|id=uvlrwdef}} Im Chorbogen befinden sich drei ovale Bildfelder (keine Abbildungen)
+
+{{Entität|CB<sub>1</sub>|rolle=Deckenbild|titel=Christus als Hirte|id=uk321jxl}} (Mitte) Christus als Hirte mit Stab und Schaf (Brustbild). Inschrift nicht mehr lesbar.
+
+{{Entität|CB<sub>2</sub>|rolle=Deckenbild|titel=-|id=dgpbt7pa}} (N) Auf einem Felsen mit der Aufschrift {{Inschrift|Petri Kirch|sprache=de|typ=Beischrift}} steht ein säulengetragener Rundtempel (Ecclesia-Symbol), in dem ein Kelch mit Hostie steht. Inschrift: {{Inschrift|Der Glauben groß / hat vil Anstoß|sprache=de|typ=Beischrift}}.
+
+{{Entität|CB<sub>3</sub>|rolle=Deckenbild|titel=-|id=fmdapsn6}} (S) Das Bild ist offenbar verdorben. Es zeigt oben eine Hand aus den Wolken, die einen Schlüssel reicht, darunter die Worte {{Inschrift|Petri spricht|sprache=de|typ=Beischrift}}. In der unteren Hälfte des Bildes ist ein Stierkopf (?) frontal zu sehen. Überschrift und Unterschrift heißen heute: {{Inschrift|Zu Gott von Alezeit / Uns gebuet die Gerechtigkeit|sprache=de|typ=Beischrift}}.
+
+== Quellen und Literatur ==
+
+* AEM, Pfarrakten Jesenwang: Filiale Aich 1727–28; Bauten II.
+
+* Schmidtsche Matrikel Bd 2, S. 290.
+* Mayer-Westermayer Bd 1, S. 303.
+* Kunst- und Kulturdenkmäler 1977, S. 189.
+* Dehio 1990, S. 3 f.
+* Aus der Geschichte der Kirche St. Peter und Paul in Aich, hg. von der Kirchenverwaltung Aich (Toni Rauch), Eigenverlag 1989 (mit Auswertung der Quellen).
+* Heimatbuch Fürstenfeldbruck 1992, S. 584.

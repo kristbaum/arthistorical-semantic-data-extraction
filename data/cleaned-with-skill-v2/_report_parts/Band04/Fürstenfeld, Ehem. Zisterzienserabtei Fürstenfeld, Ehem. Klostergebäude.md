@@ -1,0 +1,25 @@
+## Band04 / Fürstenfeld, Ehem. Zisterzienserabtei Fürstenfeld, Ehem. Klostergebäude
+<!-- started: 2026-12-11T20:31:07+01:00 -->
+- CHECK: preservation FAIL »images lost: Band04_chunk003_p001.jpg×2« is expected — pass 1 had made up a whole-page file name (BAD-FILENAME) twice; replaced by the real crops p008 img001 and p009 img001 (both UNUSED-CROP), see the next entries.
+- RESTORED p008 img001: crop dropped by pass 1 (stood as p001.jpg), caption »Fürstensaal (Raum III): Freilegungsproben an dem mittleren Friesbild (III-Fr<sub>5</sub>) der westlichen Schmalseite« — placed after the III-Fr<sub>5</sub> entry.
+- RESTORED p009 img001: crop dropped by pass 1 (stood as p001.jpg inside a sentence), caption »Fürstensaal (Raum III): Wappen des Abtes Balduin Helm (1690–1705) an der Südseite« — placed after the III-W entry.
+- SLIP p008: pass 1 had invented »Der Saal lag im EG …« at a page break; restored the printed »(z. B. im Refektorium im EG und im »Großen Sommerabteizimmer« …)« as one sentence.
+- SCAN p010/p011: entry »HERKULES RUHT …« is III-Fr<sub>2</sub> (article: Fr<sub>3</sub>), also in Erhaltungszustand »Mittelfeld der O-Wand (III-Fr<sub>2</sub>)«; »III-Fr<sub>3</sub> Noch nicht freigelegt« was a heading, made an entry line (printed in mixed case).
+- CHECK p012: the Wappen entry prints »III–W WAPPEN VON ABT BALDUIN HELM« while Befund/Auftraggeber write »III–Wa« — left as printed.
+- CAPTION p010 img001: none → »Herkules trägt das Himmelsgewölbe, Radierung von Pietro Aquila …«; img002 »III-Fr<sub>1</sub>: …« → »III-Fr<sub>1</sub> Herkules trägt das Himmelsgewölbe«.
+- CAPTION p011 img001: had the caption of img003 → »III-Fr<sub>2</sub> Herkules ruht nach vollbrachten Taten aus(?), freigelegter Teil: Eberkopf und Kerberus«; img003 got the Radierung caption; img002 none → »III-Fr<sub>4</sub> David schlägt das Haupt Goliaths ab (?), freigelegter Teil: David erhebt das Schwert«.
+- CAPTION p012 img001: none → »III-Fr<sub>5</sub> … Herde unter einem Baum«; img002 had the Fr<sub>6</sub> caption → Schönach photo caption (»Der Festsaal von Schloß Schönach …«); img003 had the Fr<sub>5</sub> caption → »III-Fr<sub>6</sub> Triumph Davids nach dem Sieg über Goliath«.
+- CAPTION p014 img001: none → »V<sub>1</sub> Rentamt München, …«; p015 img001: had the Themis caption → »VI Himmelfahrt Mariens«.
+- GALLERY V<sub>1</sub>, V<sub>2</sub>, V<sub>3</sub> (p014 img001, p014 img002, p013 img001) after V<sub>3</sub>.
+- NOCAPTION p007 img001: floor plan of the rooms — moved to the end of Befund.
+- LAYOUT: images moved out of sentences and after their entries (III-Fr<sub>1</sub>, Fr<sub>2</sub>, Fr<sub>4</sub>, Fr<sub>5</sub>, Fr<sub>6</sub>, VI, VIII, IX); running header »== FÜRSTENFELD ==« removed and »Balu-/strade.« rejoined (p015/p016); page-break splits »Es ist eine / reiche«, »Porträts / konnten«, »mit denen / der Fürst« rejoined.
+- LAYOUT: room heads in Beschreibung (»Fürstensaal (Raum III)« — garbled OCR copy of the next line removed —, »Ehem. Hof- oder Tafelstube (Raum V)«, »Kapelle (Raum VI)«, »Themis-Zimmer (Raum VIII)«, »Apollo-Zimmer (Raum IX)«, the last one was »==«) made »=== … ===«; »'''IX Apoll und die Musen am Parnass'''« restored to the printed entry »IX APOLL UND DIE MUSEN AM PARNASS Das querrechteckige …«.
+- RESTORED p012: »Jeweils in der Mitte ist eine allegorische Figur über Stufen sitzend in Untersicht dargestellt und von links oben beleuchtet.« (pass 1 kept only »tet.«), from Transkribus.
+- SLIP p013: the 1933 quotation stood twice (pass 1 repeat inside the citation) — one copy removed, citation »(Ein Gang durch das Bezirksmuseum, …, S. 18)« as printed.
+- SLIP p009: Befund Maße »Ø 2,50 m«/»2,50 × 4,00 m« — »m« not printed, removed; »III–Wa ohne Maße, rund« (»rund« dropped) and »Inv.Nr. 517« (article: 51) restored; Maße built as a table.
+- SCAN p009: »bezeichnet: IACOBVS …«, »(Christel Karnehm«, »(BHStA, HR II«, »Laiter Jacob, ein«, »(ebd., fol. 420r)«, »Saals, für die«; OCR »Too fl.« → »100 fl.«, »Jahr gänge«, »Themis- Zimmer«, »fürs liches« → »fürstliches«, »Hesperider« → »Hesperiden«.
+- SCAN p011/p012: »(1 Sam 17,51)«, »(1 Sam 17,32–37)«, »(1 Sam 18,6–7)« without space; »›Herkules zwischen Tugend und Laster‹«, »›Herkules mit dem Himmelsgewölbe‹«, »›Triumph Davids‹ des«, »Israels, stimmt«, »(Holz, 33,2«, »Den Haag, L. No.«; p013 »›main de justice‹«, »›Straubing‹«, p010 »›Imagines Farnesiani Cubiculi ...‹« (Transkribus).
+- LAYOUT p017: signature »B.V.-K« removed; Literatur ditto dashes restored (»–, Kirche und Kloster …« was »+/-/- -«, »–, in: Kat. …«, »–, Die Ausstattungskünstler …«).
+- ENTITY: the Fürstensaal frieze paintings (III-Fr<sub>1–6</sub>, group heads, III-W) are not recognised by finalize.py — marked by hand with titel/bild; III-Fr<sub>3</sub> »Noch nicht freigelegt« titel=-. Bauwerk template shortened to »Ehemalige Fürsten- oder Kurfürstenzimmer mit Festsaal und Kapelle«; V<sub>1</sub> titel trimmed to »Rentamt München«.
+- INSCRIPTION p016/p017: the Latin verses on Dorigny's engravings (»Hic Regina comas …«, »Ast ubi frondenti …«) are on the model prints, not on the frescoes — left plain.
+<!-- done: 2026-12-11T20:38:16+01:00 -->

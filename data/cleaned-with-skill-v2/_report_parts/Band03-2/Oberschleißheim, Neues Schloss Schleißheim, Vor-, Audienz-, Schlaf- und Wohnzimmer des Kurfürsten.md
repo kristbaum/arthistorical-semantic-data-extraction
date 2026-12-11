@@ -1,0 +1,38 @@
+## Band03-2 / Oberschleißheim, Neues Schloss Schleißheim, Vor-, Audienz-, Schlaf- und Wohnzimmer des Kurfürsten
+<!-- started: 2026-12-11T20:16:08+01:00 -->
+- TODO: the file holds the whole book chapter »Die kurfürstlichen Appartements« (I–XI, printed S. 525–547: I–IV, V Jagdkabinett, VI Niederländisches Kabinett, VII–X Kurfürstin, XI Kammerkapelle, each with its own Literatur and signature), but |Originalseitenbis=534 — should be 547 (or V–XI split into own lemmas). Template left unchanged; OCR checks for p019–p024 were run on a scratch copy with the extended range.
+- RESTORED p013: room list »I Vorzimmer (10,00 × 10,70 m) … IV Wohnzimmer … (Raum 9)« under the I–IV heading — dropped by Surya, from Transkribus.
+- RESTORED p015: »II<sub>1–4</sub> JAHRESZEITEN …« with the entries II<sub>1</sub> Herbst … II<sub>4</sub> Frühling — dropped by Surya, from Transkribus/scan.
+- RESTORED p015: identifier »I<sub>2</sub>« before »Putto, auf einem Ziegenbock reitend« and the I<sub>1</sub>–I<sub>4</sub> entries split into paragraphs (scan).
+- RESTORED p019: V Befund »Rahmen: über der stuckierten Hohlkehle ansetzender weißgoldener ornamentierter Stuckprofilrahmen« (article had a stub run into Träger), from Transkribus/scan.
+- RESTORED p023 img003, img004: crops dropped by pass 1 (IX<sub>b</sub>, IX<sub>d</sub>), added to the IX<sub>a–d</sub> gallery.
+- SLIP p020: Maße Audienzzimmer (VIII) »10,00 × 9,50« → »10,00 × 9,60« (scan; the room list above prints 9,50).
+- SLIP p014: Erhaltungszustand »I<sub>1-2</sub> Übermalungen« → »I<sub>1-4</sub>« (Transkribus, scan).
+- SLIP p013/p014: »dass« ×2 → »daß« (both OCRs).
+- SLIP p021/p022: duplicated paragraph of the VII Vorzimmer description and a duplicated block »VIII<sub>1</sub> Landschaft … VIII<sub>d</sub> Putti mit Kriegsgerät« (pass-1 repeats) removed; <math>VIII_d</math> debris removed.
+- SCAN p022: »in den Diagonalen VIII<sub>1-4</sub>« (pass 1) → printed »VIII<sub>a–a</sub>« (sic; probably VIII<sub>a–d</sub>); »in den Achsen VII<sub>1–4</sub>« printed so (probably VIII) — left as printed.
+- CHECK p020: Technik »VII<sub>1-4</sub> monochrom karmin« printed so (probably VIII<sub>1–4</sub>) — left as printed.
+- SCAN p022: »VIII<sub>1-4</sub> PUTTI« → »VIII<sub>a–d</sub> PUTTI« (scan, Transkribus).
+- SCAN p018: »IV, Frau …« / »V<sub>2</sub> Frau, schreibend …« → IV<sub>1</sub> / IV<sub>3</sub>; »Klic« → »Klio«; »um den Felsen; sieben … zwei dahinter. Nur«; »Tambourin, Urania«.
+- SCAN p020: »im SW und NC«, »NW und SC« → »NO«, »SO« (scan; both OCRs misread).
+- OCR: »Audienzzimme«, »Kahinett«, »ode«, »Türc«, »Jakol«, »Ol«/»Ö« → Öl, »Putt«, »Drape rie«, »Frucht schale«, »Assoziationkreis«, »Schlafalkover«, »EIN- TRACHT«, »Amigo-nis«, ›quadraturista‹, »1500 fl.,«, »1723/24«, »473/894«, »Elemente, sondern«, »Goldstickereien, eingesetzte« fixed from Transkribus.
+- LAYOUT: running headers »SCHLEISSHEIM, NEUES SCHLOSS« ×2, junk line »* i«, signatures W.H./A.B. removed; page-break fragment »ert, einzige originale Partie …« rejoined; »an der N- / und S-Seite« joined; Befund labels run into Träger split off (V, VI); room headings inside Beschreibung made ===; Literatur split into bullets.
+- CAPTION p015 img002–005: none → I<sub>1</sub>–I<sub>4</sub> (printed labels; group caption »I<sub>1–4</sub> Putti«); GALLERY I<sub>1–4</sub>.
+- CAPTION p016: captions shifted — img001 »Schlafalkoven des Kurfürsten, Teilansicht der Groteskendecke«, img002 »Schlafalkoven des Kurfüsten, Teilansichten S- und N-Seite« (sic), img007 »II Audienzzimmer des Kurfürsten Decke mit II …«; img003–006 »II<sub>1</sub> Herbst« … »II<sub>4</sub> Frühling« (printed above the medallions); GALLERY II<sub>1–4</sub>.
+- CAPTION p017 img001: none → »III Schlafzimmer des Kurfürsten, Decke mit III Der ruhende Mars«.
+- CAPTION p018: img001 »IV,_, Allegorien« → »IV<sub>1–4</sub> Allegorien«; img002 → »III Schlafzimmer des Kurfürsten, Decke (Zustand 1945)«; img003 → »IV Wohnzimmer des Kurfürsten, Decke (Zustand 1945)«; img004 → »Jagdkabinett oder Rotes Kabinett V Groteskenplafond« (was on img003).
+- CAPTION p020: img005 »Vorzimmer der Kurfürstin Decke mit VII … Christliche Tugenden« (was on img001); img001–004 VII<sub>1</sub> Spes … VII<sub>4</sub> Caritas; img006–008 VII<sub>a</sub>, VII<sub>c</sub>, VII<sub>d</sub>; GALLERY VII<sub>1–4</sub>, VII<sub>a–d</sub>.
+- CAPTION p021: img001–003 VIII<sub>1</sub>, VIII<sub>3</sub>, VIII<sub>4</sub>; img007–009, img006 VIII<sub>a</sub>–VIII<sub>d</sub> (img006 had »<math>\Pi_o</math>«); GALLERY VIII<sub>1–4</sub>, VIII<sub>a–d</sub>.
+- CAPTION p022: img001 »Schlafalkoven der Kurfürstin, Groteskenplafond« (had IX's caption); img002 »Schlafzimmer der Kurfürstin, Decke mit IX … und IX<sub>a–d</sub> Putti in Landschaften«; p023 img001–004 IX<sub>a–d</sub>; GALLERY IX<sub>a–d</sub>.
+- CAPTION p023 img005: »Vohnzimmer« → »Wohnzimmer der Kurfürstin, Decke (Zustand 1945)«.
+- CAPTION p024: img001 »Dreifaltigkeit« → »Wohnzimmer der Kurfürstin, Decke mit X Triumph der Tugend über das Laster und X<sub>a–d</sub> Mythologische Szenen«; img002–005 X<sub>a</sub> Zentaurenkampf … X<sub>d</sub> Apoll und Pan (GALLERY X<sub>a–d</sub>); img006 »Dreifaltigkeit«, img007 »ngei« → »Engel«, img008 »Putti; Kammerkapelle der Kurfürstin, Durchblicke in den Raum um die Kuppellaterne« (group caption printed under img008; img005 had it).
+- NOCAPTION p014 img001, img002: floor plans (Obergeschoß Nord-/Südflügel), legend inside the image; placed at the end of the I–IV Befund.
+- RECROPPED p016 img003: crop cut into II<sub>2</sub> — re-cut (R3).
+- ADDED p020 img101: »VII<sub>b</sub>« — cut from the scan (R6), in the VII<sub>a–d</sub> gallery.
+- ADDED p021 img101: »VIII<sub>2</sub>« — cut from the scan (R1), in the VIII<sub>1–4</sub> gallery.
+- ADDED p021 img102: »Audienzzimmer der Kurfürstin Decke mit VIII Drei Grazien …« — main VIII fresco had no crop, cut from the scan (R4), after the VIII entry.
+- BADCROP p021 img004, img005: near-duplicates of img008/img009 (img004 straddles VIII<sub>b</sub>/VIII<sub>c</sub>) — kept caption-less after the VIII<sub>a–d</sub> gallery; can be removed.
+- ENTITY: III and IV templates set by hand to bild=p017_img001/p017_img002 (finalize.py picks the »Zustand 1945« photos because the main captions name the field twice: »III … Decke mit III …«); titel of I–IV fixed by hand (finalize took the room caption). Re-running finalize.py resets those bild values.
+- ENTITY: the GROTESKEN templates of V, VI and the Kurfürstin's Schlafalkoven are hand-made and carry no id — finalize.py drops every repeated bold caps title after the first (seen-set in entities.py); XI »DREIFALTIGKEIT« marked by hand.
+- ENTITY: Beich-like comparisons: Brunetti and Bertin marked Person (Bertin's ceiling was planned, not executed); Stuber marked Maler at his first full mention (Hauttmann's attribution), as painter of V and XI.
+<!-- done: 2026-12-11T20:25:47+01:00 -->

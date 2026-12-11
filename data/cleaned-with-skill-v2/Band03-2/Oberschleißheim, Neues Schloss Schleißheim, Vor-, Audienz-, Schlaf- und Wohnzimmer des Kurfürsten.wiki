@@ -1,0 +1,560 @@
+{{Artikel
+|Band=32
+|Chunk=11
+|Chunkseite=14
+|Originalseitenvon=525
+|Originalseitenbis=534
+|Lemma=Oberschleißheim, Neues Schloss Schleißheim, Vor-, Audienz-, Schlaf- und Wohnzimmer des Kurfürsten
+|Meta=
+|Typ=Profan
+|Ort=Oberschleißheim
+|davor=Oberschleißheim, Neues Schloss Schleißheim, Große Galerie
+|danach=Oberschleißheim, Neues Schloss Schleißheim, Maximilianskapelle
+|AutorIn1=Holler, Wolfgang
+}}
+
+{{Entität|Zwei Appartements im Obergeschoß|rolle=Bauwerk|id=w4ccdrfr}}, an die Galerie angrenzend. Das südliche Appartement (I-VI) war für den Kurfürsten bestimmt, das nördliche (VII-XI) für die Kurfürstin.
+
+'''Zum Bauwerk:''' Innenausbau durch {{Entität|Joseph Effner|rolle=Baumeister|id=aenphbdu}} 1722/25, das Appartement des Kurfürsten, auch Rotes Appartement, Bel Appartement d'en haut oder L'appartement de Parade genannt, wurde 1722/23 beinahe vollständig, das der Kurfürstin aber nur teilweise ausgestattet (1724/25 vollendet).
+
+Wandvertäfelungen aus der Werkstatt {{Entität|Adam Pichlers|rolle=Kistler|id=nzoffdly}}, Stuckhohlkehlen {{Entität|Johann Baptist Zimmermann|rolle=Stuckateur|id=buzvc3uu}} 1722/26 (Thon, S. 81 und 86).
+
+Zwei Appartements, einander spiegelbildlich gleich, die sich über die gesamte Länge des Corps de Logis erstrecken. Z.Z. der Ausmalung bestand die Raumfolge jeweils aus {{Entität|Vorzimmer|rolle=Raum|id=rxco82ri}} (Antichambre), {{Entität|Audienzzimmer|rolle=Raum|id=a1bctucc}} (Chambre d'Audience), {{Entität|Paradeschlafzimmer|rolle=Raum|id=qvnsu61s}} (Chambre à coucher), {{Entität|Wohnzimmer|rolle=Raum|id=u7uvrkq1}} (Grand Cabinet), Kleinen Kabinetten ({{Entität|Jagdkabinett|rolle=Raum|id=cnxr9pt0}} und {{Entität|Niederländischem Malerei-Kabinett|rolle=Raum|id=bqfhhb3i}}) bzw. der {{Entität|Kammerkapelle|rolle=Raum|id=pkef027k}} im Appartement der Kurfürstin. Diesen Haupträumen schlossen sich kleinere Räumlichkeiten an. Zu den weißgefaßten Wandvertäfelungen waren ursprünglich (die Gobelins an den Wänden sind nicht original) Wandbespannungen, Vorhänge und Portieren geplant. Das Appartement des Kurfürsten sollte in den Farben Rot und Gold, das der Kurfürstin in Silber und Blau gehalten werden. Zugang zu den Appartements von der Galerie bzw. von kleinen seitlichen Treppenhäusern in die Vorzimmer. Die übrigen Räume sind untereinander verbunden.
+
+'''Auftraggeber:''' Kurfürst {{Entität|Max Emanuel von Bayern|rolle=Auftraggeber|id=tkdu34xm}} (1680–1726)
+
+== I-IV Vor-, Audienz-, Schlaf- und Wohnzimmer des Kurfürsten ==
+
+I Vorzimmer (10,00 × 10,70 m), drei Fenster nach O (Raum 6)
+
+II Audienzzimmer (10,00 × 9,50 m), drei Fenster nach O (Raum 7)
+
+III Schlafzimmer (11,00 × 7,10 m), eine Balustrade trennt den Alkoven mit dem Paradebett vom anderen Raumteil. Die Trennung der Raumteile setzt sich an Wänden und Decke durch Pilaster bzw. durch einen Gurtbogen fort, zwei Fenster nach O (Raum 8)
+
+IV Wohnzimmer (10,00 × 11,50 m), drei Fenster nach O, eines nach N (Raum 9)
+
+'''Autor und Entstehungszeit:''' {{Entität|Jacopo Amigoni|rolle=Maler|id=xlp15ytc}} (*um 1685 Venedig? †1752 Madrid) 1722/23. Die Autorschaft Amigonis, in den Inventaren des 18. Jh. genannt, ist nie angezweifelt worden.
+
+Die Ausstattung des Appartements des Kurfürsten wurde im Spätherbst 1722 angeordnet (Hauttmann, Effner, S. 122). Die Zahlungsaufstellungen überliefern die letzten von Amigoni akkordierten und quittierten Summen über 500 {{Abk|fl.}} am 7. 4. 1725. Im Herbst 1725 war Amigoni bereits wieder in Ottobeuren tätig und kehrte am 7. 11. 1725 nach München zurück mit dem Auftrag, vier Ölbilder für Ottobeuren zu malen. Im Herbst 1725 wurde er auch mit der Ausmalung des Palais Preysing beauftragt (S. 577); in die gleiche Zeit fällt die Planung für das Altarbild der Magdalenenklause in Nymphenburg. Im Februar 1726 starb der Kurfürst; Aufträge vom Hof waren zunächst nicht zu erwarten. Die Ausmalung der Kurfürstlichen Appartements entstand demnach in der Zeit zwischen Herbst 1722 und Frühjahr 1725, begonnen wurde mit dem Appartement des Kurfürsten. Da die Ausmalung der übrigen Innenausstattung (Stuckhohlkehlen, Wandvertäfelungen, Vergoldungen, Tapeten und Einrichtung) voraufging, ist eine frühe Datierung innerhalb dieser Zeitspanne, um 1722/23, wahrscheinlich.
+
+Die ornamentalen und architektonischen Teile der Quadraturmalerei stammen nicht von Amigoni. Eine Arbeitsteilung zwischen Figurenmalerei und Quadratura war üblich (vgl. Lustheim, S. 449; s. I. Sjöström, Quadratura, Stockholm 1978). Von Amigonis Tätigkeit in England ist bekannt, daß ihm immer ein ›quadraturista‹ zur Seite stand. Als Mitarbeiter namentlich genannt wird dafür 1731 erstmals {{Entität|Gaetano Brunetti|rolle=Person|id=j68jferu}}. Das figurale Mittelfresko führte Amigoni, den Überlieferungen zufolge, immer eigenhändig aus, und auch die wesentlichen figuralen Partien innerhalb der Quadratura sind ihm zuzuschreiben.
+
+Die Quadratura in den Appartements lehnt sich eng an die bolognesische Tradition an; Bologna war im 17. und frühen 18. Jh. Zentrum der Quadraturmalerei. Der namentlich nicht bekannte Quadraturist gehört einer Stilrichtung an, die für das beginnende Settecento charakteristisch ist: Insgesamt geht der Anteil der Quadratura an der Deckengestaltung zurück, architektonische Elemente werden von ornamentalen und pflanzlichen Motiven verdrängt, aber das Formengut bleibt im wesentlichen das des 17. Jh. Dieser »Barocchetto-Stil« war besonders im Venedig des frühen 18. Jh. beliebt.
+
+Hauttmann (1913, S. 122) schreibt die Quadraturmalerei des Paradeschlafzimmers des Kurfürsten {{Entität|Nikolaus Gottfried Stuber|rolle=Maler|id=mdkl9pi9}} zu und nennt dafür das Jahr 1723. In der Werkliste Stubers ({{Abk|BHStA}} I, HR 473/894; s.S. 490 f.) ist die Arbeit nicht erwähnt. Stilistisch steht die Rahmenmalerei mit der des Vorzimmers und des Audienzzimmers in so eindeutigem Zusammenhang und andererseits der Dekorationsmalerei Stubers so fern, daß Hautmanns Zuschreibung als irrig angesehen werden muß.
+
+== Schlafalkoven ==
+
+Die Dekorationsmalerei im {{Entität|Schlafalkoven|rolle=Raum|id=sh2truzx}} ist stilistisch der in der Großen Galerie nahestehend und dem Groteskenmaler Waxschlunger zuzuschreiben (s. S. 519). Auf eine Entstehungszeit im Winter 1723/24 deutet die Anweisung Max Emanuels vom Sommer 1723 ({{Abk|BHStA}} I, FS 147 d, {{Abk|fol.}} 128): »Le plafon de la chambre a coucher et Alcove de Lappartement den haut doit être peint a fresco du crotesque leger, cela ce pe(i)nt en hiver car il y a poel et cheminee«.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' In Vorzimmer, Audienzzimmer und Schlafzimmer (I-III) Flachdecke mit leicht gewölbtem Ansatz. Im Wohnzimmer (IV) Spiegelgewölbe über vorspringender Stuckhohlkehle.
+
+'''Rahmen:''' In allen Räumen setzt die Malerei über einer teilvergoldeten Stuckhohlkehle an. Im Vorzimmer Régenceformen, alternierend Gitterfelder, Ranken- und Bandelwerk, Trophäengehänge und geflügelte Drachen (J. B. Zimmermann).
+
+Im Audienzzimmer Gitterfelder, Trophäen mit Kronen, Zeptern, Schilden, Schwertern, Perlstab (J. B. Zimmermann oder J. G. Baader).
+
+Im Schlafzimmer gerahmte Trophäengehänge, geschweifte, durch Rankenspiralen verbundene Gitterfelder, auf denen Putti mit Fernrohr bzw. mit einem Blatt Papier sitzen; zum Alkoven hin Gurtbogen mit Rautengittern und Mittelrosette (J. B. Zimmermann).
+
+Im Wohnzimmer Gitterfelder, Trophäengehänge, geflügelte Drachen (C. Dubut?).
+
+'''Technik:''' Fresko; I-IV polychrom, die Rahmenzonen violettgrau, I<sub>1–4</sub> monochrom rotviolett, II<sub>1–4</sub> monochrom violettgrau, IV<sub>1–4</sub> monochrom violett
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| Vorzimmer (I) || 5,60 m || 9,60 × 10,70
+|-
+| Audienzzimmer (II) || 5,60 m || 9,80 × 9,50
+|-
+| Schlafzimmer (III) || 5,60 m || vorderer Raumteil 8,00 × 7,10, Alkoven 2,80 × 7,10
+|-
+| Wohnzimmer (IV) || 7,90 m || 9,60 × 10,80
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Zwei Bombenvolltreffer im April 1945 beschädigten u. a. die Deckenbilder schwer. Nach dem Krieg wurden in allen Räumen Restaurierungen vorgenommen, bei denen unterschiedlich große Fehlstellen ergänzt und die Kartuschbilder übergangen wurden. Die Deckenbilder von Vor- und Audienzzimmer sind noch weitgehend original erhalten und in relativ gutem Zustand, die von Schlaf- und Wohnzimmer sind großenteils erneuert.
+
+Vorzimmer: I Ergänzungen am linken Bildrand (Figur mit Turban), Feuchtigkeitsschäden am rechten Bildrand, I<sub>1–4</sub> Übermalungen
+
+Audienzzimmer: II zahlreiche gekittete und verschraubte Risse, Flecken, Ergänzungen (blaue Gestalt vorn links, gelbe oben rechts); von allen Fresken ist dieses am besten erhalten
+
+Schlafzimmer: Das Deckenbild III ist großenteils erneuert, originale Partien noch an der O-Seite und die Puttogruppe südwestlich, auch die Rahmenzone ist erneuert, deutlich erkennbar an den steinfarbenen Figuren (photographische Aufnahme des zerstörten Zustands BSV, Nr. SNS 182).
+
+Wohnzimmer: Fresko IV ist 1956 fast ganz erneuert worden, zum Teil bildverändernd, IV<sub>1–4</sub> weitgehend zerstört bzw. übermalt (photographische Aufnahmen vor der Zerstörung und während der Restaurierung BSV Nr. SNS 61 und KB Schleißheim 1956).
+
+[[File:Band03-2_chunk011_p014_img001.jpg|thumb]]
+
+[[File:Band03-2_chunk011_p014_img002.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+In den Appartement-Räumen verwendet Amigoni nicht das im Weißen Saal und im Viktoriensaal neu entwickelte Kompositionsschema der dreiviertelumlaufenden Szenerie, sondern knüpft an die traditionelle Deckengestaltung an, in der eine Quadraturamalerei zwischen reale Wand und Bildfeld eingeschoben wird (vgl. Lustheim, S. 458). Ein wesentlicher Grund für diese Gestaltungsweise dürfte wohl in der verhältnismäßig geringen Raumhöhe liegen: Eine einheitliche bildliche Darstellung wäre bei den bestehenden Raummaßen nicht überschaubar. Ein zweiter Grund wird die raumerweiternde Wirkung der illusionistischen Rahmenmalerei gewesen sein, mit der ungünstigen Raumproportionen entgegengewirkt werden kann. Dabei sind in den Appartement-Räumen – im Gegensatz zu Lustheim – Decken- und Wandbereich klar voneinander getrennt, die Deckenfläche untersteht einer eigenen Bild- und Raumlogik. Die Rahmenzonen sind jeweils in einem lilafarbenen, reichlich abgeschatteten Grau gehalten. Dagegen setzen sich die Mittelbilder in hellen und leuchtenden Farben ab. Es sind Kompositionen von hoher lichter Weite, der strahlend blaue Himmel nimmt mehr als die Hälfte der Bildfelder ein. Höhen- und Tiefenillusion sind als wesentliche Kompositionsfaktoren eingesetzt. Der Schauplatz ist als Bühne komponiert; mehrere Raumschichten sind hintereinander gestaffelt und schaffen durch einen nach »hinten« diminuierenden Größenmaßstab die Illusion enormer Tiefe.
+
+Ebenso wichtiges Kompositionsmittel ist die Farbe. Ein stark abgeschattetes Repoussoir – Erdrampe, Treppe, Wolke – führt meist in den Schauplatz ein; dieser ist in matten Farbwerten von Grau zu Grün gehalten, die sich nach »hinten« aufhellen und in der Ferne verblauen. Die Hauptfiguren sind vor diesen Grund scharf konturiert in Szene gesetzt, mit den hier eingesetzten Gewandfarben Blau, Türkis, Goldgelb, Karminrot werden effektvolle Kontraste erzielt. Starke Aufhellungen bzw. Weißhöhungen der Gewandpartien schaffen die Wirkung einer extremen Beleuchtung: jede Figur wirkt für sich ins Licht gesetzt.
+
+Mit dieser Eigenart stehen Amigonis Kompositionen auch in der Tradition venezianischer Malerei des Settecento. Am deutlichsten wird das in dem Mittelbild des Audienzzimmers, wo Amigoni auf dem geläufigen Schauplatz einer Freitreppe noch zusätzlich die traditionellen Staffagefiguren unterbringen konnte.
+
+Die Decken der ersten drei Räume, Vor-, Audienz- und Schlafzimmer, sind in der Blickrichtung nach W, also mit dem Licht im Rücken, zu betrachten, die des Wohnzimmers gegen Süden.
+
+=== I Vorzimmer ===
+
+Über der Stuckcorniche steigt ein gemaltes Gesims auf, das mit einer umlaufenden Blattgirlande abschließt, die zugleich den Rahmen für den »fatto« bildet. Die Ecken des Gesimses sind zu vegetabilisch gerahmten Kartuschenfeldern ausgebildet (I<sub>1–4</sub>), die Darstellungen zeigen spielende Putti. Die grünen Pflanzengirlanden, die die Kartuschen umwinden, leiten zur zweiten Zone der Rahmenmalerei über, einer lilafarbenen, perspektivisch stark verkürzten architektonischen Sockelzone, die die Rahmenform des Bildfeldes vorschreibt: ein Quadrat mit seitlichen Ausbuchtungen. In den Ecken sind den Pilastern bronzefarbene Atlantenfiguren vorgesetzt, jeweils eine männliche und eine weibliche, die das Gesims stützten; darüber in der Gesimszone goldfarbene runde Nischen mit steinfarbenen männlichen und weiblichen Büsten. Vor den ausschwingenden Nischen über den Seiten agieren auf einem Sockel jeweils zwei stark plastisch aufgefaßte Figuren in hellerer, steinfarbener Malerei, zwischen ihnen bronzefarbene Amphoren (O- und W-Seite) bzw. Löwenköpfe (N- und S- Seite), rote und blaue Draperien.
+
+{{Entität|I|rolle=Deckenbild|titel=Zweikampf zwischen Achill und Hektor|bild=Band03-2_chunk011_p015_img001.jpg|id=wjwy5rg0}} '''ZWEIKAMPF ZWISCHEN ACHILL UND HEKTOR''' (Homer, Ilias XXII, 297–366) Schauplatz ist eine bewegte Landschaft, repoussoirartig eingeführt durch eine nach vorn abbrechende Rampe mit niedrigem Buschwerk, auf der der Zweikampf stattfindet. Nach hinten fällt sie jäh ab, so daß einige Krieger dahinter nur als Halbfiguren sichtbar werden. Rechts steigt eine felsige Anhöhe in zwei Stufen auf, darauf Zuschauer und, in der Ferne verblauend, Krieger und Zelte. In der Hauptansicht sieht man Achill in seiner von Vulkan geschmiedeten Rüstung und mit drachenbekröntem Helm (Drache als Sinnbild des Furor), wie er mit gezücktem Schwert auf Hektor eindringt. Dieser, barhäuptig, auf einer großen blauen Draperie am Boden liegend, versucht seinerseits den Gegner mit dem Schwert abzuwehren. Halbkreisförmig scharen sich die Angehörigen beider Parteien um die zentrale Figurengruppe, links die Trojaner mit Fahnen und Hektors Streitwagen, rechts die Griechen mit Liktorenbündeln.
+
+Unter den Zuschauern fällt am rechten Bildrand ein ganz in Weiß gekleideter junger Mann auf, eine Mütze, die einer Malerkappe ähnelt, auf dem Kopf, der, sich nach vorn beugend, aus dem Bild herausschaut: Pose und Kostüm lassen die Vermutung zu, daß es sich hier um ein Selbstporträt Amigonis handelt. Am gegenüberliegenden Bildrand thront, in umgekehrter Blickrichtung, die Beschützerin des Achill, Minerva, durch Helm und Speer gekennzeichnet.
+
+[[File:Band03-2_chunk011_p015_img001.jpg|thumb|I Vorzimmer des Kurfürsten Decke mit I Zweikampf zwischen Achill und Hektor]]
+
+{{Entität|I<sub>1–4</sub>|rolle=Deckenbild|titel=Putti|id=ibtd675a}} '''PUTTI'''
+
+{{Entität|I<sub>1</sub>|rolle=Deckenbild|titel=Zwei Putti mit Schild, Helm, Panflöte und Blumenkorb|bild=Band03-2_chunk011_p015_img002.jpg|id=yns8chxe}} Zwei Putti mit Schild, Helm, Panflöte und Blumenkorb
+
+{{Entität|I<sub>2</sub>|rolle=Deckenbild|titel=Putto, auf einem Ziegenbock reitend|bild=Band03-2_chunk011_p015_img003.jpg|id=j5xw8d5y}} Putto, auf einem Ziegenbock reitend, den ein zweiter Putto führt
+
+{{Entität|I<sub>3</sub>|rolle=Deckenbild|titel=Zwei Putti, einen Ziegenbock führend|bild=Band03-2_chunk011_p015_img004.jpg|id=pluijp92}} Zwei Putti, einen Ziegenbock führend (schlecht erhalten)
+
+{{Entität|I<sub>4</sub>|rolle=Deckenbild|titel=Putti mit Windrädchen und Tambourin|bild=Band03-2_chunk011_p015_img005.jpg|id=myjt62tx}} Putti mit Windrädchen und Tambourin
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk011_p015_img002.jpg|I<sub>1</sub>
+File:Band03-2_chunk011_p015_img003.jpg|I<sub>2</sub>
+File:Band03-2_chunk011_p015_img004.jpg|I<sub>3</sub>
+File:Band03-2_chunk011_p015_img005.jpg|I<sub>4</sub>
+</gallery>
+
+=== II Audienzzimmer ===
+
+Die Quadraturamalerei ist in zwei Zonen geteilt; über der geschnitzten Voute setzt ein gemalter bronzefarbener Rahmen mit grünen Akanthusblattranken und schlichten Festons an, darüber steigt ein scheinarchitektonisches Gesims mit vergoldeten Konsolen und Festons auf. Je eine bronzene Vase mit überquellenden grünen Pflanzen steht akzentuierend vor den ausschwingenden Mitten des Gesimses. Abschließend eine geißblattähnliche bronzefarbene Girlande. Die muschelartigen Eckkartuschen zeigen seitlich weibliche Mischwesen mit Flügeln und Bocksfüßen.
+
+{{Entität|II|rolle=Deckenbild|titel=Achill unter den Töchtern des Lykomedes|bild=Band03-2_chunk011_p016_img007.jpg|id=e4wmjdzw}} '''ACHILL UNTER DEN TÖCHTERN DES LYKOMEDES''' (Ovid, Metamorphosen XII, 162ff.) Schauplatz ist eine zweiläufige Treppenanlage; oberhalb der Brüstung am rechten Bildrand ragt ein säulenflankiertes Portal auf, an das sich, weiß und nur schwach sichtbar, eine die ganze Anlage halbkreisförmig abgrenzende Pergola anschließt. Auf der Mitte der Treppe steht, zum Betrachter gewendet, Achill, der ein Schwert aus der Scheide zieht. Ein älterer Mann in Kaufmannskleidern, Odysseus, geht in der Gebärde des Erkennens auf ihn zu. Die beiden Hauptfiguren werden von den Töchtern des Lykomedes umgeben, die aus bereitstehenden Truhen Schmuck und Kleider wählen; im Hintergrund weitere Begleitfiguren.
+
+Die Götter Jupiter (mit Adler, Krone und Zepter) und Mars (mit Rüstung und Speer) erscheinen auf einer Wolke und zwar, wie auch in anderen Fresken Amigonis, in umgekehrter Blickrichtung.
+
+Thetis hatte ihren Sohn Achill unter den Töchtern des Lykomedes versteckt in der Hoffnung, ihm den vorausgesagten Tod vor Troja ersparen zu können. Odysseus, als Kaufmann verkleidet, entdeckte ihn jedoch mit Hilfe einer List: Achill, in Mädchenkleidern, griff aus den angebotenen Waren nicht nach Gewändern und Schmuckstücken, sondern nach einem Schwert und verriet sich dadurch.
+
+[[File:Band03-2_chunk011_p016_img007.jpg|thumb|II Audienzzimmer des Kurfürsten Decke mit II Achill unter den Töchtern des Lykomedes]]
+
+{{Entität|II<sub>1–4</sub>|rolle=Deckenbild|titel=Jahreszeiten|id=pm051p7k}} '''JAHRESZEITEN''' Allegorische weibliche Gestalten in Landschaft; Szenen in graublauer Tonmalerei
+
+{{Entität|II<sub>1</sub>|rolle=Deckenbild|titel=Herbst|bild=Band03-2_chunk011_p016_img003.jpg|id=sstvn1gb}} Herbst Frau, Reben in einen Korb sammelnd
+
+{{Entität|II<sub>2</sub>|rolle=Deckenbild|titel=Winter|bild=Band03-2_chunk011_p016_img004.jpg|id=a0hzscyg}} Winter Ältere Frau am Kohlebecken
+
+{{Entität|II<sub>3</sub>|rolle=Deckenbild|titel=Sommer|bild=Band03-2_chunk011_p016_img005.jpg|id=uqa5les5}} Sommer Frau mit Ähren und Sichel
+
+{{Entität|II<sub>4</sub>|rolle=Deckenbild|titel=Frühling|bild=Band03-2_chunk011_p016_img006.jpg|id=t2trekny}} Frühling Mädchen mit Blumenkranz und -korb
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk011_p016_img003.jpg|II<sub>1</sub> Herbst
+File:Band03-2_chunk011_p016_img004.jpg|II<sub>2</sub> Winter
+File:Band03-2_chunk011_p016_img005.jpg|II<sub>3</sub> Sommer
+File:Band03-2_chunk011_p016_img006.jpg|II<sub>4</sub> Frühling
+</gallery>
+
+=== III Schlafzimmer ===
+
+Die Rahmenzone in diesem Raum zeigt im Gegensatz zu den vorhergehenden kaum architektonische Elemente, sondern – in Abstimmung auf die Deckendekoration des Schlafalkovens – überwiegend ornamentale und pflanzliche Motive. Hinter einer stark geschwungenen ornamentalen Rahmung, die sich in den Ecken zu Kartuschen erweitert, ragt eine glatte Sockelwand auf, die nur in den Ecken fensterförmige Öffnungen zeigt. Sie mündet in das von Konsolen gestützte Gesims, das mit dem Bildrahmen identisch ist. In den Ecken und an den Seitenmitten Ziervasen mit überquellenden Pflanzen und Blüten, flankiert von steinfarbenen hingelagerten Herkules-Figuren (die Figur rechts an der W-Seite ist irrtümlich als Frau rekonstruiert).
+
+{{Entität|III|rolle=Deckenbild|titel=Der ruhende Mars|bild=Band03-2_chunk011_p017_img001.jpg|id=jf5tqo47}} '''DER RUHENDE MARS''' Reine Himmelsszenerie, in der Hauptansicht von schweren graubraunen Wolken überzogen, die den Schauplatz abgeben. Mars liegt schlafend auf seinem ausgebreiteten roten Mantel, Putten halten eine imposante türkisfarbene Draperie über seinem Kopf, zahlreiche verstreute Putten spielen mit Helm, Schwert und Schild des Mars.
+
+Schräg links über Mars in den Wolken ein Zwitterwesen aus Frau und Raubvogel (Harpyie oder Stymphalide?), eine weibliche Gestalt, die sich eine Maske vor das Gesicht hält (Allegorie der Verstellung, des Betruges?), und dazwischen der Kopf eines Fauns. Rechts in der unteren Ecke, stark verschattet, ist eine Gruppe von vier nackten Männern und zwei Hunden (oder einem doppelköpfigen Hund-Cerberus?) sichtbar. Sie sind im Ausdruck der Verzweiflung dargestellt, einer von ihnen trägt Handfesseln, einer reckt hilfeheischend die Arme empor. Möglicherweise sind hier Gefährten des Mars gemeint: Paura, Terrore, Impeto, Furore oder Violenza, die Schrecken des Krieges.
+
+Am oberen Bildrand erscheint in umgekehrter Blickrichtung auf hellen zarten Wolken Venus mit Muschelwagen und Tauben, von Eroten umgaukelt.
+
+Der ruhende Mars ist keine mythologische Episode, sondern barocker Topos der Marsauslegung. Der kampfesmüde Krieger hat sich zur Ruhe begeben, hat seine Waffen abgelegt. In der Liebe zu Venus findet der Kriegsgott Ruhe und Befriedigung. Die gegensätzlichen Temperamente von Mars und Venus (aus deren Verbindung der thebanischen Legende zufolge die Tochter Harmonia hervorging) sind in Friedlichkeit vereint. Im Waffenstillstand erholt sich der Kriegsgott von seinen Taten.
+
+[[File:Band03-2_chunk011_p017_img001.jpg|thumb|III Schlafzimmer des Kurfürsten, Decke mit III Der ruhende Mars]]
+
+[[File:Band03-2_chunk011_p018_img002.jpg|thumb|III Schlafzimmer des Kurfürsten, Decke (Zustand 1945)]]
+
+=== Schlafalkoven ===
+
+'''{{Entität|GROTESKEN|rolle=Deckenbild|titel=Grotesken|bild=Band03-2_chunk011_p016_img001.jpg|id=nhi9zdpv}}''' Rosafarbene Ornamentfelder auf weißem Grund, Blattranken und Blumengirlanden mit chinesischen Figuren und Tierköpfen sind ornamental über die Bildfläche verteilt. In den Ecken Kartuschen mit Putten bzw. Muscheln.
+
+[[File:Band03-2_chunk011_p016_img001.jpg|thumb|Schlafalkoven des Kurfürsten, Teilansicht der Groteskendecke]]
+
+[[File:Band03-2_chunk011_p016_img002.jpg|thumb|Schlafalkoven des Kurfüsten, Teilansichten S- und N-Seite]]
+
+=== IV Wohnzimmer, sog. Grand Cabinet ===
+
+In diesem Raum ist die Decke um das Mittelfeld als unarchitektonische, dekorative, sehr buntfarbige und teilweise goldgrundige Groteskenmalerei mit Pflanzen, Ranken und naturalistisch aufgefaßten Köpfen und Satyrfiguren gestaltet. Dominierend ist der breite goldgrundige Ornamentrahmen um das Bildfeld. An den Mitten der Seiten befinden sich violette Kartuschen, die jeweils eine weibliche Gestalt in Landschaftsszenerie zeigen (D<sub>1–4</sub>). Die Bildbeschriftung konnte bei der Rekonstruktion nicht mehr lesbar gemacht werden.
+
+{{Entität|IV|rolle=Deckenbild|titel=Apoll und die Musen|bild=Band03-2_chunk011_p017_img002.jpg|id=b716q19k}} '''APOLL UND DIE MUSEN''' Landschaftsszenerie leicht am linken Bildrand herumgezogen, durch Palmen und Laubbäume begrenzt; ein felsiger ansteigender Geländestreifen und ein Fels stellen den Parnaß dar, auf dem Apoll thront; eine von einem Baum herabhängende Draperie fungiert als Würdeform für den Musenführer. Auf lichtumstrahltem Haupt trägt Apoll den Lorbeerkranz, mit der Rechten hält er die Kithara auf seinen Knien aufgestützt. Im Vordergrund, am Fuß des Parnaß, ein bärtiger Brunnengott, mit tönernem Gefäß, hütet die Quelle Kastalia, deren weisheitsbringendes Wasser er den Musen in einer Muschel darreicht. Diese scharen sich um den Felsen; sieben von ihnen davor, zu Füßen Apolls, zwei dahinter. Nur vier sind durch Attribute ausgewiesen: Polyhymnia (untraditionell) durch Baßgambe und Bogen (als dem zu dieser Zeit beliebtesten Basso-Continuo-Instrument), Klio mit der Posaune, Terpsichore durch ein Tambourin, Urania durch den Globus (vor der Rekonstruktion des Freskos trug sie Zirkel und Winkelmaß, wobei letzteres irrtümlich als Hammer wiederhergestellt wurde). Ob die fehlende Kennzeichnung der übrigen Musen auf Kriegsschäden bzw. ungenügende Rekonstruktion zurückgeht, oder auf ein summarisches Erfassen der Gruppe durch Amigoni, muß offenbleiben.
+
+In den Wolken blumenstreuende Frauengestalten, ein geflügelt und von einem kleinen Windgott gefolgt (vielleicht Aurora und Zephyr?). Auf Vorkriegsaufnahmen sind weitere Blumen sowie ein Zodiakus mit dem Symbol der Waage rechts über dem Windgott zu erkennen.
+
+[[File:Band03-2_chunk011_p017_img002.jpg|thumb|IV Wohnzimmer des Kurfürsten, Decke mit IV Apoll und die Musen]]
+
+[[File:Band03-2_chunk011_p018_img003.jpg|thumb|IV Wohnzimmer des Kurfürsten, Decke (Zustand 1945)]]
+
+{{Entität|IV<sub>1–4</sub>|rolle=Deckenbild|titel=Allegorien|bild=Band03-2_chunk011_p018_img001.jpg|id=iasxg1iy}} Vier weibliche Gestalten mit Attributen (vermutlich ursprünglich Darstellung der Künste)
+
+{{Entität|IV<sub>1</sub>|rolle=Deckenbild|titel=Frau, an einer Skulptur meißelnd|bild=Band03-2_chunk011_p018_img001.jpg|id=bp2lpe5n}} Frau, an einer Skulptur meißelnd; hier die einzige erhaltene Bildbeschriftung als »{{Inschrift|Sculptura|sprache=la|typ=Beischrift}}«
+
+{{Entität|IV<sub>2</sub>|rolle=Deckenbild|titel=Frau, sitzend mit Putto|bild=Band03-2_chunk011_p018_img001.jpg|id=tq3ln8lv}} Frau, sitzend mit Putto
+
+{{Entität|IV<sub>3</sub>|rolle=Deckenbild|titel=Frau, schreibend mit Papierbogen|bild=Band03-2_chunk011_p018_img001.jpg|id=mhllipa3}} Frau, schreibend mit Papierbogen (Dichtkunst?)
+
+{{Entität|IV<sub>4</sub>|rolle=Deckenbild|titel=Frau mit erhobenem Arm|bild=Band03-2_chunk011_p018_img001.jpg|id=x35q4xoe}} Frau mit erhobenem Arm, Putten bringen Fruchtschale
+
+[[File:Band03-2_chunk011_p018_img001.jpg|thumb|IV<sub>1–4</sub> Allegorien]]
+
+== Quellen und Literatur ==
+
+* Hauttmann 1913, S. 122.
+* Schmid 1980, S. 108–13.
+* Hojer/Schmid 1984, S. 42–46.
+* Holler 1986, S. 47–55, 207–210.
+
+== V Jagdkabinett oder Rotes Kabinett ==
+
+Kleiner rechteckiger Raum (3,10 × 6,80 m), zwei Fenster nach O, eins nach S. Zugang vom Wohnzimmer des Kurfürsten. Stuck von Johann Baptist Zimmermann (Thon S. 306), Boiserien von Johann Adam Pichler. Wandbespannung roter Damast mit Goldborten und Goldstickereien, eingesetzte Seidengobelinstreifen mit Grotesken (Raum 10).
+
+'''Autor und Entstehungszeit:''' Nikolaus Gottfried Stuber (*1688 München †1749 München), 1724.
+
+Im Bericht der Kommission von 1738 ({{Abk|BHStA}} I, HR 473/894, s.S. 490f.) heißt es: »Anno 1724 ist von Ihmo Stuber, zu Schleishaimb das Cabinet mit besten Farben, von underschidlichen Thieren, Figuren, und ornamenten ausgemacht, auch darzu all erforderliche farben: und anders herbeygeschafft worden, worfür er in allem 700 Gulden ins Verdienen gebracht.« In Schleißheim gelten zwei Kabinette als Arbeiten Stubers, neben dem Jagdkabinett auch das angrenzende Niederländische Malerei-Kabinett. In den diversen Aufzählungen der Arbeiten Stubers, in denen auch kleinste Arbeiten aufgeführt sind, ist jedoch nur ein Kabinett erwähnt. Aus Max Emanuels Planung für den Winter 1723/24 ({{Abk|BHStA}} I, FS 147 d, {{Abk|fol.}} 127 ff.): »Stuber fera la ploffon du petit cabinet de l'appartement denhaut... Avec Berthin de faire le ploffon du cabinet des petits tableaux« geht hervor, daß Stuber der Maler des Jagdkabinetts sein muß, während {{Entität|Nicolas Bertin|rolle=Person|id=llpaleqm}} für die Ausstattung des Niederländischen Malerei-Kabinetts (= cabinet des petit tableaux) vorgesehen war. Der stilistische Befund steht damit im Einklang: Der figürliche Stil stimmt mit gesicherten Werken Stubers überein.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Spiegeldecke
+
+'''Rahmen:''' über der stuckierten Hohlkehle ansetzender weißgoldener ornamentierter Stuckprofilrahmen
+
+'''Technik:''' Öl auf Putz; polychrom
+
+'''Maße:''' Höhe 5,50 m; 3,10 × 6,80
+
+'''Erhaltungszustand und Restaurierungen:''' Restaurierungen sind nicht bekannt. Die Decke scheint weitgehend original und ist bis auf Verschmutzungen gut erhalten.
+
+== Beschreibung und Ikonographie ==
+
+'''{{Entität|GROTESKEN|rolle=Deckenbild|titel=Grotesken|bild=Band03-2_chunk011_p018_img004.jpg}}''' Der Spiegel der Decke ist weißgrundig. Neben den Hauptfarben Rot und Gold im ornamentalen Bereich sind Blau und ein blasses Rosa in Form von auslaufenden Rankenornamenten eingesetzt. Die figürlichen und pflanzlichen Motive, Menschen, Tiere und Blumen, sind polychrom.
+
+C-Bogen und Bandwerk in Gold bilden am Rand der Decke eine umlaufende bewegte Rahmenzone, die auf rotem Grund goldene Ornamente zeigt. Aus der Rahmenzone wachsen im N und S goldgrundige Kartuschenfelder, die sich aus Bogen- und Stegwerk zusammensetzen. Ein kleines polychromes Bildfeld in der Deckenmitte, gerahmt von Bandwerk, das durch seine Verschlingungen rotgrundige Felder bildet, zeigt Diana und Endymion (Blickrichtung nach W). Das Thema der Jagd, das in der Diana-Darstellung anklingt, wird in zahlreichen Groteskenmotiven fortgesponnen.
+
+An den Längsseiten sitzen auf einem S-Bogen paarweise jeweils ein Mann und eine Frau mit Leine, Gewehr oder Jagdhorn. Sie sind begleitet von jeweils einem Jagdhund, der über das Ornament wie über eine Brüstung gelehnt ist. Zwischen ihnen ein muschelförmiges Ornament mit Frauen- bzw. Männerkopf, flankiert von Hirschen, bekrönt mit Jagdtrophäen. In den Kartuschen der Schmalseiten sitzen »indianische« Jäger mit Falken, flankiert von Jagdhunden und Hermen. Zur Mitte hin enden die Band- und Gitterornamente in bunten Blüten und Sträußen; im weißen Mittelfeld sind zahlreiche kleine und große Vögel, darunter Falke und Eule, verstreut.
+
+[[File:Band03-2_chunk011_p018_img004.jpg|thumb|Jagdkabinett oder Rotes Kabinett V Groteskenplafond]]
+
+== Quellen und Literatur ==
+
+* Thon 1977, S. 306.
+* Hojer/Schmid 1984, S. 46.
+
+== VI Niederländisches Malerei-Kabinett oder Braunes Kabinett ==
+
+Kleiner rechteckiger Raum (7,50 × 7,00 m), zwischen Jagdkabinett und Oratorium zur Maximilianskapelle gelegen. Zwei Fenster nach S. Zugang vom Wohnzimmer aus, Türe zum Oratorium. Der Raum war als Gemäldekabinett eingerichtet. Stuck von {{Entität|Charles Dubut|rolle=Stuckateur|id=umw5wp9q}}, Boiserien von {{Entität|Jakob Gerstens|rolle=Kistler|id=uzb3lcej}} (Schmid, S. 114). Braune Wandbespannung (Raum 11).
+
+'''Autor und Entstehungszeit:''' Die bisherige traditionelle Zuweisung der Deckenmalerei an Nikolaus Gottfried Stuber ist nicht haltbar. Stuber hat nachweislich von den beiden nebeneinanderliegenden Kabinetten nur das Jagdkabinett ausgemalt. Ursprünglich war für dieses Kabinett ein Leinwandplafond von dem in Paris lebenden Dekorationsmaler Nicolas Bertin vorgesehen: »Das Cabinet Von denen cleinen Gemählden soll alles holzfarb, undt goldt sein. Der Plafond solle zu Paris vom Berthen gemacht werdten. Der Grundt blau mit einem Grotesque von Goldt« ({{Abk|BHStA}} I, FS 147 d, {{Abk|fol.}} 156 v, Anfang des Jahres 1723). Im Winter 1723/24 ist noch von Bertin die Rede. Bertin hat den Auftrag offensichtlich jedoch nicht ausgeführt, da die jetzige Malerei in Öl auf Verputz nur von einem in München anwesenden Maler geschaffen sein kann. Vielleicht waren 1500 {{Abk|fl.}}, deren Bezahlung von der Badenburg her noch ausstand, Grund für eine Absage Bertins. Für Groteskenmalereien war in Schleißheim neben N. G. Stuber auch {{Entität|Johann Paul Waxschlunger|rolle=Maler|id=s49j86j8}} zuständig (Galerie und Schlafalkoven, s.S. 519f.). Es ist wahrscheinlich, daß er das Niederländische Kabinett ausgemalt hat.
+
+Bei der Planung für den Sommer 1724 ({{Abk|BHStA}} I, FS 147 d, {{Abk|fol.}} 123 ff.) ist von den Kabinetten im Appartement des Kurfürsten nicht mehr die Rede; die Entstehungszeit ist damit auf das Frühjahr 1724 eingegrenzt.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flachdecke über Hohlkehle
+
+'''Rahmen:''' ornamentiertes Stuckprofil, Gold auf braunem Grund, entsprechend dem Stuck der Hohlkehle
+
+'''Technik:''' Öl auf Putz; goldfarben, braun schattiert, auf braunem Grund
+
+'''Maße:''' Höhe 5,50 m; 7,50 × 7,00
+
+'''Erhaltungszustand und Restaurierungen:''' Die Decke wurde 1976 durch Wolfram Maier restauriert. Sie ist im wesentlichen gut erhalten, Fehlstelle im nordwestlichen Medaillon.
+
+== Beschreibung und Ikonographie ==
+
+'''{{Entität|GROTESKEN|rolle=Deckenbild|titel=Grotesken|bild=Band03-2_chunk011_p019_img001.jpg}}''' Die goldfarbene Groteskenmalerei auf braunem Grund nimmt den ganzen Deckenspiegel ein. Ein umlaufendes Rahmenfeld in Brokatmuster wird außen durch einen geschwungenen Bandstab, innen von stark bewegtem Band- und Akanthuswerk begrenzt. Bandwerk und zarte Akanthus- und Blütenranken setzen an der N- und S-Seite an und tragen je eine große gefiederte Muschel, welche die Dekoration der Bildmitte einfassen: zwei Brokatmusterfelder um ein Mittelmedaillon, das das Monogramm Max Emanuels {{Inschrift|ME|typ=Monogramm}} trägt (Blickrichtung nach W).
+
+Die O- und W-Seite zeigt jeweils auf konsolenartigen Ornamenten eine Vase, seitlich davon zwei Reliefmedaillons, die von je zwei Fabeltieren flankiert werden. Die Bekrönung der Vasen ist aus einer Muschel und zwei weiblichen Allegorien gebildet.
+
+Die figürlichen Bestandteile des Groteskenwerks entsprechen ikonographisch der Bestimmung des Raumes als Gemäldekabinett: sie zeigen als Attribute Handwerkszeug der Malerei, Bildhauerei und Architektur. Das linke der beiden westlichen Medaillons zeigt eine weibliche Figur mit Stechzirkel (das rechte ist zerstört). Eine männliche Figur im linken der östlichen Medaillons hält einen Zeichenblock, eine weibliche im rechten ein Füllhorn. Die weiblichen Figuren auf den Vasen halten im W Pinsel und Winkel, im O Farbgefäß (?) und Pinsel, Meißel und Zirkel. An den Akanthusranken des Mittelfeldes sind im SW und NO jeweils Paletten, Pinsel und Malstock, im NW und SO Winkel, Zirkel und Meißel aufgehängt. Im Bandwerk des Rahmenfelds tragen auf der N- und S-Seite je zwei Putti ebenfalls Palette, Pinsel, Meißel und Winkel.
+
+In den Ecken sitzt auf einer kleinen Anhöhe jeweils ein Vogel: Huhn, Gans, Ente, Truthahn.
+
+[[File:Band03-2_chunk011_p019_img001.jpg|thumb|Niederländisches Malerei-Kabinett oder Braunes Kabinett, VI Groteskenplafond]]
+
+== Quellen und Literatur ==
+
+* Schmid 1980, S. 114.
+* Hojer/Schmid 1984, S. 46–47.
+
+== VII-X Vor-, Audienz-, Schlaf- und Wohnzimmer der Kurfürstin ==
+
+VII Vorzimmer (10,00 × 10,70 m), je drei Fenster nach O (Raum 17)
+
+VIII Audienzzimmer (10,00 × 9,50 m), je drei Fenster nach O (Raum 18)
+
+IX Schlafzimmer (11,00 × 7,10 m), in zwei Raumteile getrennt, westlich Schlafalkoven mit Paradebett (Raum 19)
+
+X Wohnzimmer (10,00 × 11,50 m), drei Fenster nach O, eines nach S (Raum 20)
+
+'''Autor und Entstehungszeit:''' Jacopo Amigoni (*um 1685 Venedig? †1752 Madrid) 1724/25.
+
+Die Ausmalung der Kurfürstlichen Appartements entstand zwischen 1722 und 1725, die Räume der Kurfürstin wurden erst nach Vollendung der Räume des Kurfürsten in Angriff genommen (vgl. S. 525).
+
+== Entwurf ==
+
+Zum Deckenbild im Schlafzimmer existiert ein Entwurf, Öl auf Leinwand, 55 × 67,5 cm, in Bremen, Graph. Sammlung der Kunsthalle, {{Abk|Inv.}} Nr. 486–1938/8.
+
+== Schlafalkoven ==
+
+Die Groteskenmalerei im Schlafalkoven ist stilistisch der in der Großen Galerie nahestehend und dem Maler Waxschlunger zuzuschreiben (s. S. 519 f.), die Amoretten zeigen Amigonis Stil.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Vorzimmer, Audienzzimmer, Schlafzimmer (VII-IX) Flachdecke mit leicht gewölbtem Ansatz, Wohnzimmer (X) Spiegelgewölbe über vorspringendem Gesims
+
+'''Rahmen:''' In allen Räumen setzt die Malerei über einer teilversilberten Stuckhohlkehle an; im Vorzimmer und Audienzzimmer Gitterfelder und Trophäengehänge (J. G. Baader?), im Schlafzimmer durch Rankenspiralen verbundene Gitterfelder, Trophäengehänge, zum Alkoven hin Gurtbogen mit Rautengittern und Mittelrosette (J. B. Zimmermann), im Wohnzimmer Gitterfelder und Trophäengehänge (C. Dubut?)
+
+'''Technik:''' Fresko; VII-X polychrom, die Rahmenzonen grüngrau und elfenbeinfarben, VII<sub>1–4</sub> monochrom blau, VII<sub>a–d</sub> monochrom violett, VII<sub>1–4</sub> monochrom karmin, VIII<sub>a–d</sub> monochrom violett, IX<sub>a–d</sub> monochrom weinrot, X<sub>a–d</sub> monochrom blaugrün
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| Vorzimmer (VII) || 5,60 m || 9,90 × 10,70
+|-
+| Audienzzimmer (VIII) || 5,60 m || 10,00 × 9,60
+|-
+| Schlafzimmer (IX) || 5,60 m || vorderer Raumteil 7,10 × 7,10; Alkoven 3,90 × 7,10
+|-
+| Wohnzimmer (X) || 7,70 m || 10,00 × 11,50
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Schwere Schäden aus dem Zweiten Weltkrieg. Restaurierungen und teilweise Rekonstruktionen nach dem Krieg, Ergänzungen von Fehlstellen. Die Kartuschbilder wurden dabei summarisch übergangen. Die Deckenbilder von Vor- und Audienzzimmer sind weitgehend original erhalten und in gutem Zustand, die von Schlaf- und Wohnzimmer sind großenteils erneuert.
+
+Vorzimmer: VII ergänzte Fehlstellen auf der S-Seite (Mann mit Waffen) und Feuchtigkeitsschaden (VII<sub>d</sub>), zahlreiche gekittete und verschraubte Risse, Zustand im wesentlichen original.
+
+Audienzzimmer: VIII zahlreiche große gekittete und verschraubte Risse, Ergänzungen (Putto links beim Blumenkorb), Übermalungen in VIII<sub>1–4</sub> und VIII<sub>a–d</sub>, Zustand im wesentlichen original.
+
+Schlafzimmer: Das Deckenbild IX ist fast vollständig erneuert, einzige originale Partie ist der Satyr mit den Putten und die Gruppe der Bacchanten, IX<sub>1–4</sub> stark übermalt.
+
+Wohnzimmer: Das Mittelbild X zeigt kaum mehr originale Substanz (Ausnahme die nackten stürzenden Frauen rechts unten; vgl. photographische Aufnahmen vom Zustand der Zerstörung BSV, Nr. SNS 176); die Rahmenzone scheint im wesentlichen erhalten, großflächige Feuchtigkeitsschäden auf der S-Seite, X<sub>a–d</sub> Übermalungen, X<sub>c</sub> teilweise zerstört.
+
+== Beschreibung und Ikonographie ==
+
+Die von Amigoni ausgemalten Räume im Appartement der Kurfürstin folgen im wesentlichen dem Kompositionsschema der Räume des Kurfürsten (s. S. 527). Daneben sind aber Unterschiede zu erkennen, die innerhalb der Ausmalung eine Entwicklung hin zu einer anderen Auffassung der Deckengestaltung bzw. der Bildthemen zeigen. Das Wohnzimmer der Kurfürstin knüpft mit einer stark architektonisch gestalteten Rahmenzone unmittelbar an die Räume des Kurfürsten an; sie wirkt durch die polychromen Putti, die innerhalb der Rahmenzone agieren, jedoch belebt und setzt dadurch Rahmenzone und Mittelfeld inhaltlich und räumlich in Beziehung zueinander. Im Schlafzimmer ist die Rahmenzone flächig-ornamental gestaltet, behauptet durch die steinfarbenen Nereiden und die Ziervasen aber doch eine gewisse Selbständigkeit. Erst im Audienz- und im Vorzimmer ist die Rahmenzone rein dekorativ im Formengut der Régence aus Felderteilungen und zartem Rankenwerk gebildet. Zum ersten Mal scheint sie Bezug zu nehmen auf die Stuckdekoration Johann Baptist Zimmermanns, der sie sich auch farblich in fast bis zu Weiß aufgehelltem Grüngrau anpaßt. Das Mittelfeld ist in beiden Räumen von einem bronzefarbenen profilierten Bilderrahmen umgeben.
+
+Die Mittelfelder zeigen durchweg reine Himmelsszenerien; Amigoni scheint sich auf die notwendigen thematischen Angaben zu beschränken und verzichtet, von einigen Putten abgesehen, auf Staffagefiguren. Die Lokalfarben Gelb, Grün, Rot, Blau sind in zarten hellen Farbwerten gegen den lichtblauen Himmelsgrund gesetzt, sie ergeben nicht die Buntheit der Fresken in den Räumen des Kurfürsten: einzig ein leuchtendes Kobaltblau ist in den Fresken VII, IX, X effektvoll als kontrastierende Farbe verwendet.
+
+Geringe Untersichten und Verkürzungen vermitteln kaum illusionistische Effekte, Höhenillusion wird hauptsächlich durch die lichte Weite des Himmels geschaffen. Betrachterstandpunkt etwas östlich unterhalb der Bildmitte, Blickrichtung in allen Räumen gegen Westen. Planskizze S. 526.
+
+=== VII Vorzimmer ===
+
+Auf einem schmalen äußeren, goldockerfarbenen Gesims liegt ein zweites, inneres Gesims, grüngrau und elfenbeinfarben. Dieses ist, bei völligem Verzicht auf perspektivisch architektonische Wirkung, rein flächig durch Felderungen mit umgebenden oder einbeschriebenen Ranken dekoriert. Die Achsen und Diagonalen werden durch Kartuschen (VII<sub>1–4</sub> bzw. VII<sub>a–d</sub>) betont. Das mittlere Bildfeld begrenzt eine goldfarbene Profilleiste; durch vier Agraffenkartuschen wird das Bildfeld mit den Medaillons (VII<sub>1–4</sub>) verklammert.
+
+{{Entität|VII|rolle=Deckenbild|titel=Allegorie des Friedens|bild=Band03-2_chunk011_p020_img005.jpg|id=kotz79sz}} '''ALLEGORIE DES FRIEDENS''' Wolkenstreifen bedecken in mehreren Schichten den blauen Himmel und lichten sich nach oben zu bis zu reinem Weiß auf. Eine dunkle graubraune Wolke im Vordergrund mit zwei Stürzenden ist repoussoirartig aufgefaßt. Im Zentrum steht Pax, die Göttin des Friedens, gefolgt von Gefährtinnen, die ihr ein Füllhorn – Symbol der reichen Schätze und des Überflusses im Frieden – darreichen, aus dem sie einen Ölzweig greift. Drei Männer, die wohl die Drei Lebensalter vertreten, bezeugen ihr kniend Dankbarkeit für die von ihr gestiftete Eintracht. Darüber Iris, die geflügelte Götterbotin, auf dem Regenbogen als dem Sinnbild der Versöhnung. Drei weitere Szenen sind halbkreisförmig um die zentrale Gestalt der Pax angeordnet und veranschaulichen die Erhaltung des Friedens: links ein Mann (in Rückenansicht) und ein Putto, die – als Friedenszeichen – mit Fackeln Waffen in Brand setzen (Ripa, s. v. pace), daneben stürzt ein Putto mit einem Speer zwei gestikulierende Männer in die Tiefe, deren einer den Zankapfel der Eris in der Hand hält – die Zwietracht wird verbannt. Rechts schließlich lagern Löwe und Lamm einträchtig beisammen, sie von Putten geführt und stehen als Sinnbild für das friedliche Auskommen gegensätzlicher Charaktere unter der Herrschaft des Friedens.
+
+[[File:Band03-2_chunk011_p020_img005.jpg|thumb|Vorzimmer der Kurfürstin Decke mit VII Allegorie des Friedens und VII<sub>1–4</sub> Christliche Tugenden]]
+
+{{Entität|VII<sub>1–4</sub>|rolle=Deckenbild|titel=Christliche Tugenden|bild=Band03-2_chunk011_p020_img005.jpg|id=z3yk59px}} '''CHRISTLICHE TUGENDEN'''
+
+Monochrom blaue Medaillons, unten vom Gesims beschnitten, die Rahmen mit Fruchtgehänge geschmückt. Die Szenen zeigen weibliche Tugendpersonifikationen in angedeuteten Räumen
+
+{{Entität|VII<sub>1</sub>|rolle=Deckenbild|titel=Spes|bild=Band03-2_chunk011_p020_img001.jpg|id=cfnkia4j}} '''SPES''' Frau mit Anker, im Hintergrund ein Segelschiff
+
+{{Entität|VII<sub>2</sub>|rolle=Deckenbild|titel=Devotio|bild=Band03-2_chunk011_p020_img002.jpg|id=vy6gnnzn}} '''DEVOTIO''' Betende Frau in einer Hütte (?)
+
+{{Entität|VII<sub>3</sub>|rolle=Deckenbild|titel=Fides|bild=Band03-2_chunk011_p020_img003.jpg|id=uccdzwt0}} '''FIDES''' Verschleierte Frau mit Kreuz und Kelch
+
+{{Entität|VII<sub>4</sub>|rolle=Deckenbild|titel=Caritas|bild=Band03-2_chunk011_p020_img004.jpg|id=mygc5sri}} '''CARITAS''' Junge Frau mit Kindern auf dem Schoß, am Boden eine Wiege
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk011_p020_img001.jpg|VII<sub>1</sub> Spes
+File:Band03-2_chunk011_p020_img002.jpg|VII<sub>2</sub> Devotio
+File:Band03-2_chunk011_p020_img003.jpg|VII<sub>3</sub> Fides
+File:Band03-2_chunk011_p020_img004.jpg|VII<sub>4</sub> Caritas
+</gallery>
+
+{{Entität|VII<sub>a–d</sub>|rolle=Deckenbild|titel=Landschaften|id=kik2n12e}} '''LANDSCHAFTEN''' Monochrom violette Eckkartuschen
+
+{{Entität|VII<sub>a</sub>|rolle=Deckenbild|titel=Bergige Landschaft|bild=Band03-2_chunk011_p020_img006.jpg|id=gbob5ee9}} Bergige Landschaft, links ein Baum, vorne ein Angler
+
+{{Entität|VII<sub>b</sub>|rolle=Deckenbild|titel=Landschaft mit Bäumen und Baumstrunk|bild=Band03-2_chunk011_p020_img101.jpg|id=ekzbdmst}} Landschaft mit Bäumen und Baumstrunk
+
+{{Entität|VII<sub>c</sub>|rolle=Deckenbild|titel=Landschaft mit zerklüfteten Bergen|bild=Band03-2_chunk011_p020_img007.jpg|id=nueh4ig7}} Landschaft mit zerklüfteten Bergen und nach links wachsenden Bäumen
+
+{{Entität|VII<sub>d</sub>|rolle=Deckenbild|titel=Landschaft mit Mond|bild=Band03-2_chunk011_p020_img008.jpg|id=x69kmg9m}} Landschaft mit Mond
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk011_p020_img006.jpg|VII<sub>a</sub>
+File:Band03-2_chunk011_p020_img101.jpg|VII<sub>b</sub>
+File:Band03-2_chunk011_p020_img007.jpg|VII<sub>c</sub>
+File:Band03-2_chunk011_p020_img008.jpg|VII<sub>d</sub>
+</gallery>
+
+=== VIII Audienzzimmer ===
+
+Zwischen die äußere, ockerfarbene Profilrahmung und den quadratischen, konvex geschwungenen Bildrahmen ist wie im Vorzimmer eine ornamentale, grüngrau-weißliche Rahmenzone eingesetzt. Diese ist in Ornament- und Kartuschenfelder, in den Achsen VII<sub>1–4</sub>, in den Diagonalen VIII<sub>a–a</sub> gegliedert und mit zarten Ranken dekoriert.
+
+{{Entität|VIII|rolle=Deckenbild|titel=Drei Grazien als Allegorie der Eintracht|bild=Band03-2_chunk011_p021_img102.jpg|id=ecb2ecvr}} '''DIE DREI GRAZIEN ALS ALLEGORIE DER EINTRACHT''' Vor dem lichtblauen Himmelsgrund thronen auf einer Wolkenbank die Drei Grazien. Die mittlere in goldgelbem Gewand legt der rechten, in Flieder und Grün ihren Arm um die Schultern, während sie auf der anderen Seite das Handgelenk der rosagekleideten dritten umfaßt. Putti halten schwebend Kränze aus Ölzweigen über ihre Häupter, und, auf der Wolkenbank unten und im Himmelsblau oben, Girlanden. Links im Vordergrund sitzt wiederum auf einer Wolke, ein Mädchen, das auf seinem Kopf einen Korb trägt, den ein Putto mit Blumen gefüllt hat. Oben rechts verkündet Fama den Ruhm und die Tugenden der Grazien. Euphrosyne (Frohsinn), Aglaia (Festglanz) und Thalia (blühendes Glück) sind Sinnbild der Anmut, der Eintracht und Freundschaft, sie stehen für Wohltätigkeit, Gedeihen und Festfreude.
+
+Als Dienerin der Venus gehören sie mit zum Bild der Schönheit.
+
+[[File:Band03-2_chunk011_p021_img102.jpg|thumb|Audienzzimmer der Kurfürstin Decke mit VIII Drei Grazien als Allegorie der Eintracht und VIII<sub>1–4</sub> Landschaften]]
+
+{{Entität|VIII<sub>1–4</sub>|rolle=Deckenbild|titel=Landschaften|bild=Band03-2_chunk011_p021_img102.jpg|id=a0bsy6vq}} '''LANDSCHAFTEN'''
+
+{{Entität|VIII<sub>1</sub>|rolle=Deckenbild|titel=Landschaft mit abgestorbenem Baum|bild=Band03-2_chunk011_p021_img001.jpg|id=snrx0lpm}} Landschaft mit abgestorbenem Baum
+
+{{Entität|VIII<sub>2</sub>|rolle=Deckenbild|titel=Landschaft mit Weiden?|bild=Band03-2_chunk011_p021_img101.jpg|id=hg8o45jg}} Landschaft mit Weiden?
+
+{{Entität|VIII<sub>3</sub>|rolle=Deckenbild|titel=Landschaft mit Bäumen und rechts einem Hügel mit Haus|bild=Band03-2_chunk011_p021_img002.jpg|id=sq5ddmk5}} Landschaft mit Bäumen und rechts einem Hügel mit Haus
+
+{{Entität|VIII<sub>4</sub>|rolle=Deckenbild|titel=Landschaft mit nach rechts wachsendem Baum|bild=Band03-2_chunk011_p021_img003.jpg|id=dwfp4ncr}} Landschaft mit nach rechts wachsendem Baum und Bergen im Hintergrund
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk011_p021_img001.jpg|VIII<sub>1</sub>
+File:Band03-2_chunk011_p021_img101.jpg|VIII<sub>2</sub>
+File:Band03-2_chunk011_p021_img002.jpg|VIII<sub>3</sub>
+File:Band03-2_chunk011_p021_img003.jpg|VIII<sub>4</sub>
+</gallery>
+
+{{Entität|VIII<sub>a–d</sub>|rolle=Deckenbild|titel=Putti|id=phbh9mdm}} '''PUTTI'''
+
+{{Entität|VIII<sub>a</sub>|rolle=Deckenbild|titel=Putti mit einem Ziegenbock|bild=Band03-2_chunk011_p021_img007.jpg|id=c3y92mko}} Putti mit einem Ziegenbock
+
+{{Entität|VIII<sub>b</sub>|rolle=Deckenbild|titel=Putti auf einer Schaukel|bild=Band03-2_chunk011_p021_img008.jpg|id=agsip9y6}} Putti auf einer Schaukel
+
+{{Entität|VIII<sub>c</sub>|rolle=Deckenbild|titel=Putti mit Vogel|bild=Band03-2_chunk011_p021_img009.jpg|id=eexgfa22}} Putti mit Vogel
+
+{{Entität|VIII<sub>d</sub>|rolle=Deckenbild|titel=Putti mit Kriegsgerät|bild=Band03-2_chunk011_p021_img006.jpg|id=tqn98ius}} Putti mit Kriegsgerät
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk011_p021_img007.jpg|VIII<sub>a</sub>
+File:Band03-2_chunk011_p021_img008.jpg|VIII<sub>b</sub>
+File:Band03-2_chunk011_p021_img009.jpg|VIII<sub>c</sub>
+File:Band03-2_chunk011_p021_img006.jpg|VIII<sub>d</sub>
+</gallery>
+
+[[File:Band03-2_chunk011_p021_img004.jpg|thumb]]
+
+[[File:Band03-2_chunk011_p021_img005.jpg|thumb]]
+
+=== IX Schlafzimmer ===
+
+Ein glatter, steingrauer, wellig geschwungener Rahmen setzt über der Gesimszone an. Er ist mit Blumengirlanden dekoriert. Die Achsen und die Diagonalen sind durch steingraue Ziervasen akzentuiert, die ins mittlere Bildfeld hineinragen. Aus allen Vasen quellen üppige grüne, blühende Pflanzen, die sich zu einer Girlande vereinen und das Bildfeld umschließen. In den Ecken weinrote Kartuschen (IX<sub>a–d</sub>), die Kartuschenform ist aus jeweils zwei Nereiden, die die Vasen halten, und Blattranken komponiert.
+
+{{Entität|IX|rolle=Deckenbild|titel=Ceres als Allegorie des Sommers|bild=Band03-2_chunk011_p022_img002.jpg|id=hcf12p5x}} '''CERES ALS ALLEGORIE DES SOMMERS''' Im Deckenfresko des Schlafzimmers der Kurfürstin werden die Gedanken der beiden vorhergehenden Räume weiterverfolgt. Dem Frieden und der Eintracht folgen nun die allegorisierten Vorstellungen von Wohlergehen, Fruchtbarkeit und Gedeihen.
+
+Im Zentrum des Himmelsfeldes thront, auf einer gelblichgrauen Wolke, Ceres, in Rosa und Gelb gekleidet. In der rechten Hand hält sie drei Ähren, mit der linken umfaßt sie ein Architekturmodell. Unter ihr kniet ein Satyr (Priapus, Gott der Gärten?) in einem leuchtend kobaltblauen Gewand. Wie die beigesellten Putti hält er Blumen und Blüten, die er Apollo darreicht. Weiter rechts sitzen, einander umarmend, Zephyr und Flora. Rechts von diesen, in den Bildhintergrund gerückt, nähert sich ein bacchantischer Zug. Eine der weinlaubbekränzten, bärtigen Gestalten trägt einen weinlaubumwundenen Stab; eine andere der teilweise am rechten Bildrand verschwindenden Figuren schlägt ein Becken. Oberhalb, neben Ceres tauchen zwei Windgötter auf.
+
+Auf der linken Seite des Freskos erkennt man oben Phosphorus und Aurora, gefolgt von Apollo auf dem Sonnenwagen. Die drei Figuren verblassen im Hintergrund und sind nur undeutlich zu erkennen. Auffallend herausgehoben dagegen ist, ganz am linken Bildrand, Saturn, der ein Stundenglas in Händen hält. Vor ihm sitzen zwei weibliche Figuren, eine davon mit prächtigen, bunten Flügeln. Diesen gegenüber, direkt neben Ceres, sieht man zwei ähnlich dargestellte Frauen. Vermutlich handelt es sich um die Vier Horen.
+
+Faßmann beschreibt in seinem Inventar von 1765 ({{Abk|BHStA}} I, HR 210/19, fol 7 und 7 v) die Szene als »... die Annehmlichkeit des Sommers ...«, wobei Saturn die Sanduhr umwendet, zum Zeichen, daß die Sonne den höchsten Stand erreicht und der Sommer begonnen hat.
+
+Obwohl das Architekturmodell in der linken Hand der zentral plazierten Hauptfigur ungewöhnlich und ikonographisch nicht eindeutig ist, handelt es sich in erster Linie um die Personifikation des Sommers, wie Faßmann schreibt und wie es der Ikonologie des 17. und 18. Jh. traditionell entspricht. Jedoch ist mit dieser Allegorie ein ganzer Assoziationskreis angesprochen. Ceres gilt seit der Antike als Beschützerin des Ackerbaus, als Göttin der Fruchtbarkeit und des üppigen Gedeihens. Wie Rhea, Cybele oder Vesta übernahm Ceres damit, besonders seit dem ausgehenden 16. Jh., Funktionen und Eigenschaften, die in der Antike noch Tellus, der mythologischen Personifikation der Mutter Erde, zukamen. Im 17. und 18. Jh. reduzierte sich der ›Erde‹-Begriff aber weitgehend auf die veräußerlichte und materialisierte Vorstellung der ›Erde‹, wie sie z. B. in der Darstellung der Vier Elemente sehr häufig genutzt wurde. Die ursprünglich mit Tellus in Zusammenhang gebrachten Vorstellungen charakterisierten nun spezialisierte Personifikationen. In diesem Zusammenhang weisen die drei Ähren in der Hand der Ceres, ihr geläufiges Attribut, auf das reife Getreide, zugleich aber auch auf die Jahreszeit des Sommers. Ähnlich attributiv ist das Gelb des Gewandes der Ceres verstanden. Die Zwischenstellung des Sommers wird durch die bacchantischen Gestalten angedeutet, die auf den Herbst vorausweisen, und durch Zephyr und Flora, die den vergangenen Frühling personifizieren. Die Blüten in den Händen des Satyrs, mit dem vielleicht der oft bei Ceres erscheinende ländliche Gott Pan gemeint ist, stellen einen weiteren Hinweis auf Wachstum und Gedeihen dar.
+
+Die Szene auf der linken Seite spielt stärker auf die zeitliche Dimension an. Phosphorus und Aurora, die eigentlich die Morgenröte versinnbildlichen, stehen für das Anbrechen, den Beginn der schönen Jahreszeit. Saturns Stundenglas ist ein ebensolcher Hinweis. Apollo als Sonnengott verkörpert die wärmende Kraft, die die Sonne allem Lebendigen einflößt und die im Sommer am intensivsten ist. Die Vier Horen lassen sich in Zusammenhang sowohl mit Apoll, dessen Sonnenrosse sie anschirren und dem sie die Himmelspforten öffnen (Ovid, Metamorphosen, II, 118f.), als auch mit Saturn und Ceres bringen. Hier ist es vor allem der jahreszeitliche Kontext und der Hinweis auf das Wachstum des Getreides und der Früchte.
+
+[[File:Band03-2_chunk011_p022_img002.jpg|thumb|Schlafzimmer der Kurfürstin, Decke mit IX Ceres als Allegorie des Sommers und IX<sub>a–d</sub> Putti in Landschaften]]
+
+{{Entität|IX<sub>a–d</sub>|rolle=Deckenbild|titel=Putti in Landschaften|bild=Band03-2_chunk011_p022_img002.jpg|id=yaj1fmn9}} '''PUTTI''' in landschaftlicher Szenerie
+
+{{Entität|IX<sub>a</sub>|rolle=Deckenbild|titel=Zwei Putti unter einem Baum|bild=Band03-2_chunk011_p023_img001.jpg|id=w8n2zuk0}} Zwei Putti unter einem Baum
+
+{{Entität|IX<sub>b</sub>|rolle=Deckenbild|titel=Putti vor einer Sockelarchitektur|bild=Band03-2_chunk011_p023_img003.jpg|id=nqzt2b7q}} Putti vor einer Sockelarchitektur
+
+{{Entität|IX<sub>c</sub>|rolle=Deckenbild|titel=Putti mit einem im Wind flatternden Tuch|bild=Band03-2_chunk011_p023_img002.jpg|id=pf00pp3a}} Putti mit einem im Wind flatternden Tuch
+
+{{Entität|IX<sub>d</sub>|rolle=Deckenbild|titel=Putti vor einer Säulenarchitektur|bild=Band03-2_chunk011_p023_img004.jpg|id=chp36h28}} Putti vor einer Säulenarchitektur
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk011_p023_img001.jpg|IX<sub>a</sub>
+File:Band03-2_chunk011_p023_img003.jpg|IX<sub>b</sub>
+File:Band03-2_chunk011_p023_img002.jpg|IX<sub>c</sub>
+File:Band03-2_chunk011_p023_img004.jpg|IX<sub>d</sub>
+</gallery>
+
+=== Schlafalkoven ===
+
+'''{{Entität|GROTESKEN|rolle=Deckenbild|titel=Grotesken|bild=Band03-2_chunk011_p022_img001.jpg}}''' Blattranken bilden Ornamente, Girlanden bzw. Füllhörner, dazwischen Ornament- und Gitterfelder, Muscheln und Masken. Vögel und Amoretten sind als lebendig wirkende Wesen eingesetzt.
+
+[[File:Band03-2_chunk011_p022_img001.jpg|thumb|Schlafalkoven der Kurfürstin, Groteskenplafond]]
+
+=== X Wohnzimmer, Grand Cabinet ===
+
+Die Rahmenzone in diesem Raum ist perspektivisch-architektonisch aufgefaßt. Sie stellt eine hochaufragende Gartenmauer vor, abgeschlossen durch ein umlaufendes Gesims, das aber nicht, wie in den anderen Räumen, gleichzeitig einem Bilderrahmen gleicht, sondern die architektonische Wirkung beibehält. Die Ecken sind zu hohen offenen, halbrund geschwungenen Exedren ausgebildet und mit monochromen blaugrünen Bildfeldern geschmückt (X<sub>a–d</sub>). Diese wirken zugleich wie offene Portale, die Ausblick in eine Gartenlandschaft geben. An den Pfosten sitzen bronzefarbene weibliche Mischwesen, ihre Flügel und Bocksfüße wachsen in Rankenornamente aus. An den Mauerseiten sind muschelähnlich gerahmte ovale Öffnungen ausgespart, aus denen blühende Pflanzen hervorquellen. Polychrome, d.h. lebendig wirkende Putten klettern zwischen den Pflanzen heraus und schwingen sich auf das Gesims. Sie ziehen Blumengirlanden hinter sich her und legen die umlaufende Girlande auf dem Gesims zurecht.
+
+{{Entität|X|rolle=Deckenbild|titel=Triumph der Tugend über das Laster|bild=Band03-2_chunk011_p024_img001.jpg|id=mmud1fjn}} '''TRIUMPH DER TUGEND ÜBER DAS LASTER''' Faßmann beschreibt die Szene in seinem Inventar: »... Der Triumph der Tugend und deren immerwährende Gedächtniß, deren Namen von Apollo in eine Pyramide eigenhändig getrieben, und von Hercule und Saturno durch Stürzung ihrer Feinde beschützet wird...« ({{Abk|BHStA}} I, HR 210/19, Inventar 1765, {{Abk|fol.}} 8).
+
+In einem dichtbevölkerten Himmelsfeld hat sich etwas links eine Gruppe allegorischer Figuren um eine Pyramide versammelt. Eine männliche Gestalt in einem grünen Gewand mit weißem Untergewand, nach Faßmann Apoll, graviert die Buchstaben {{Inschrift|VIRT|sprache=la|typ=Beischrift}}, zu ergänzen als Virtus, in die Pyramide. Über ihm schwebt Fama, die Ruhmeskünderin. Rechts von Apoll lagern drei Frauen. Die unbekleidete Figur, die einen Spiegel hält oder der ein Spiegel von der dahinter kauernden Frau vorgehalten wird, ist wahrscheinlich eine Allegorie der Prudentia. Deutlicher zu erkennen sind die anderen Kardinaltugenden, Temperantia, die Wasser mit Wein mischt, Justitia mit Waage und Schwert und Fortitudo mit Säule. Diese Tugendpersonifikationen haben sich links vor der Pyramide niedergelassen.
+
+Von links nähern sich zwei Männer. Der vordere ist alt und weißbärtig und trägt ein antikisierendes Gewand. In der ausgestreckten rechten Hand hält er einen Ölzweig- oder Lorbeerkranz, eine Krone und zwei Zepter. Ihm folgt der zweite Mann in kriegerischem Aufzug mit einem Helm auf dem Kopf. Auch er trägt Zepter und Krone, dazu eine Waagschale.
+
+Neben und links von diesen beiden Männern sind weitere Gestalten sichtbar, die aber nicht näher gekennzeichnet sind. Auf der rechten Seite des Deckenfeldes ist die Gruppe, die sich um die Pyramide geschart hat, eine zweite Szene antithetisch gegenübergestellt. Deutlich erkennbar ist Herkules, mit dem Löwenfell bekleidet. Mit seiner Keule holt er weit aus, um auf eine Gruppe von vier jüngeren Frauen einzuschlagen, die mit verzweifelten Gesten vor ihm auf den Wolken liegen. Die linke, bekleidete Frau mit einem Kopftuch ist durch den unter ihr zusammengebrochenen Esel als Personifikation der Pigritia gekennzeichnet. Auch die anderen, nur teilweise bekleideten, Frauen stellen wohl Laster dar; der Bezug auf Lascivia liegt nahe.
+
+Zu dieser Szene gehört auch Saturn, der weiter oben eine Frau davonträgt. Von ihrem Gewand hat sich eine lang herabhängende Stoffbahn gelöst, an die sich die rechte der Frauen unten klammert. Die Bedeutung der rechten Bildseite ist eindeutig: Herkules, der Held großer Taten, steht im Gegensatz zur Tatenlosigkeit, die Tugend triumphiert über das Laster. Auch Saturn ist in diesem Sinne zu verstehen: Der tatenlose und lasterhafte Mensch fällt der Ruhelosigkeit und dem Vergessen anheim. Erweitert wird der Bedeutungszusammenhang durch die antithetisch aufgefaßte Figurengruppe mit der Pyramide. Der Vergänglichkeit des Bösen steht der fortdauernde Ruhm und die Beständigkeit der Tugend gegenüber. Dabei spielen die beiden Männer wohl auf den Fürsten an, der sich als Kriegsheld und als weiser Regent im Frieden den Tugenden verpflichtet hat und so bleibenden Ruhm erwirbt. In diesem Sinne sind die beigegebenen Attribute zu verstehen, die nicht nur Herrschaft und Macht, sondern auch das glückliche Geschick der Menschen symbolisieren (Fortuna ist durch die gleichen Attribute ausgezeichnet).
+
+Die Darstellung Apolls an dieser Stelle ist ungewöhnlich. Üblicherweise ist neben der Pyramide die Personifikation der Tugend zu finden. Auch die ikonographische Verwandtschaft zu einer ähnlich interpretierten Allegorie, der Gloria dei Principi, ist auffallend. Die Darstellung der Gloria dei Principi verbindet die Tugendallegorese mit dem Ruhm des Fürsten, sie war der venezianischen Kunst geläufig (vgl. M. Santifaller, Die Gruppe mit der Pyramide in Giambattista Tiepolos Treppenhausfresko der Residenz zu Würzburg, in: Münchner Jahrbuch der Bildenden Kunst 26, 1975, S. 193 ff.)
+
+[[File:Band03-2_chunk011_p024_img001.jpg|thumb|Wohnzimmer der Kurfürstin, Decke mit X Triumph der Tugend über das Laster und X<sub>a–d</sub> Mythologische Szenen]]
+
+[[File:Band03-2_chunk011_p023_img005.jpg|thumb|Wohnzimmer der Kurfürstin, Decke (Zustand 1945)]]
+
+{{Entität|X<sub>a–d</sub>|rolle=Deckenbild|titel=Mythologische Szenen|bild=Band03-2_chunk011_p024_img001.jpg|id=znyzwau3}} '''MYTHOLOGISCHE SZENEN''' In freier Landschaft; wegen des schlechten Erhaltungszustandes nicht eindeutig zu erkennen
+
+{{Entität|X<sub>a</sub>|rolle=Deckenbild|titel=Zentaurenkampf|bild=Band03-2_chunk011_p024_img002.jpg|id=tlk9yxs5}} Zentaurenkampf
+
+{{Entität|X<sub>b</sub>|rolle=Deckenbild|titel=Apoll und Daphne|bild=Band03-2_chunk011_p024_img003.jpg|id=zo097acy}} Apoll und Daphne
+
+{{Entität|X<sub>c</sub>|rolle=Deckenbild|titel=Mythologische Szene|bild=Band03-2_chunk011_p024_img004.jpg|id=hh5bvzun}} Zwei weibliche Figuren unter einem Baum, rechte Bildhälfte zerstört.
+
+{{Entität|X<sub>d</sub>|rolle=Deckenbild|titel=Apoll und Pan|bild=Band03-2_chunk011_p024_img005.jpg|id=opmlhxl2}} Wettstreit zwischen Apoll und Pan
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk011_p024_img002.jpg|X<sub>a</sub> Zentaurenkampf
+File:Band03-2_chunk011_p024_img003.jpg|X<sub>b</sub> Apoll und Daphne
+File:Band03-2_chunk011_p024_img004.jpg|X<sub>c</sub> Mythologische Szene
+File:Band03-2_chunk011_p024_img005.jpg|X<sub>d</sub> Apoll und Pan
+</gallery>
+
+== Quellen und Literatur ==
+
+* Faßmann 1765.
+* Schmid 1980, S. 114f.
+* Hojer/Schmid 1984, S. 48–50.
+* Holler 1986, S. 56–67, 210–213.
+
+== XI Kammerkapelle der Kurfürstin ==
+
+Rechteckiger Raum (6,90 × 3,90 m), seichte Altarnische im N, Fenster nach O (Raum 21). Die Spiegeldecke ist in der Raummitte in der Form eines gelängten Vierpasses durchbrochen. Darüber bilden kleine Pfeiler, die Arkadenbogen tragen, eine Laterne. An den Brüstungen der Arkaden sitzen seitlich Stuckfiguren, weibliche Tugendpersonifikationen in der nördlichen und südlichen Öffnung, Putten im O und W. Die Bogen geben Durchblick auf eine äußere Raumschale, die freskiert und von O beleuchtet ist. Nach N gerichtet. 1725 Verkleidung mit Scagliolaplatten aus der Residenz ({{Abk|BHStA}} I HR II, fasc. 23; Hager, S. 47). Deckenstuck und Figuren von Johann Baptist Zimmermann (Thon, S. 307), Vergoldung von Johann Adam Pichler ({{Abk|BHStA}} I HR I, 110 Nr. 63, {{Abk|fol.}} 63 {{Abk|v.}}).
+
+'''Autor und Entstehungszeit:''' Nikolaus Gottfried Stuber (*1688 München †1749 München), 1726. Der Kommissionsbericht von 1738 ({{Abk|BHStA}} I, HR I, 473/894, s.S. 490 f.) vermerkt: »ao. 1726 Ist von Ihmo Stuber, die Claine Capelle ausgemahlt: auch zu solcher all erforderliche farben, und andere beygeschafft, mithin für alles zusammen zwayhundert Gulden ins Verdienen gebracht worden, Id est 200,-« Die Ausmalung der Kammerkapelle war Stubers letzte Arbeit für Schloß Schleißheim.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Äußere Raumschale um die Laterne, durch die Arkaden der Laterne in Ausschnitten sichtbar
+
+'''Rahmen:''' Die Freskomalerei ist ohne Rahmung, einen illusionistischen Rahmen ergeben die Arkadenöffnungen.
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:''' Höhe des Raums 5,60 m; Höhe der Laterne 2,40 m, Ausschnitt der Laterne ca. 3,80 × 1,80
+
+'''Erhaltungszustand und Restaurierungen:''' Die Bombardierungen im April 1945 trafen u.a. die NO-Ecke des Corps de Logis; die Fresken wurden schwer beschädigt. Große Fehlstellen im nördlichen und südlichen und östlichen Bildausschnitt: Risse. Die erhaltenen Freskopartien scheinen original.
+
+{{Entität|XI|rolle=Deckenbild|titel=Dreifaltigkeit|bild=Band03-2_chunk011_p024_img006.jpg|id=gqavkx0s}} '''DREIFALTIGKEIT''' Ansicht nach N In der Laternenöffnung über der Altarnische ist Gottvater an der Weltkugel thronend dargestellt, zu Füßen zwei Putti, neben ihm Christus (kaum zu erkennen; die Geisttaube fehlt). Die Gruppe ist inhaltlich auf das Altarbild bezogen, das die Himmelfahrt Mariens zeigt.
+
+Durch den gegenüberliegenden Arkadenbogen (Ansicht nach S) sieht man einen großen Engel (Kopf und Oberkörper zerstört), den rechten Arm in Zeigegestus erhoben.
+
+In der Ansicht nach W zwei Putti (die Darstellung im östlichen Raumteil zerstört). In der Ansicht nach O sind Reste einer Figurengruppe zu erkennen (keine Abbildung).
+
+[[File:Band03-2_chunk011_p024_img006.jpg|thumb|Dreifaltigkeit]]
+
+[[File:Band03-2_chunk011_p024_img007.jpg|thumb|Engel]]
+
+[[File:Band03-2_chunk011_p024_img008.jpg|thumb|Putti; Kammerkapelle der Kurfürstin, Durchblicke in den Raum um die Kuppellaterne]]
+
+Die mit vielen figürlichen Motiven gestaltete Stuckdekoration erweitert die religiöse Thematik: In der Deckenmitte das Dreifaltigkeitssymbol, umgeben von den Büsten der Vier Evangelisten. Über der Altarnische ist als eucharistisches Symbol ein Kelch mit Hostie angebracht, an den Seiten die Bundeslade, der siebenarmige Leuchter und ein Ziborium. Putti halten lauretanische Mariensymbole. Die Tugendpersonifikationen auf der Laternenbrüstung halten südlich ein Weihrauchgefäß und ein flammendes Herz. Attribute der Oratio, nördlich Herz und Hostienkelch und ein Buch, Attribute der Fides (Ripa, s. v. fede cattolica). Beide Tugenden werden von je zwei Figuren personifiziert.
+
+== Quellen und Literatur ==
+
+* Thon 1977, Kat. Nr. 33, S. 87 f.
+* Schmid 1980, S. 115 f.
+* Hojer/Schmid 1984, S. 50–51.

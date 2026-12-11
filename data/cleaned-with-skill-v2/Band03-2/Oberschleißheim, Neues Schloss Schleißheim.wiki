@@ -1,0 +1,19 @@
+{{Artikel
+|Band=32
+|Chunk=10
+|Chunkseite=19
+|Originalseitenvon=488
+|Originalseitenbis=488
+|Lemma=Oberschleißheim, Neues Schloss Schleißheim
+|Meta=
+|Typ=Profan
+|Ort=Oberschleißheim
+|davor=Oberschleißheim, Schloss Lustheim, Sog. Schöner Stall
+|danach=Oberschleißheim, Neues Schloss Schleißheim, Salle des Colonnes
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Holler, Wolfgang
+}}
+
+'''Baugeschichte:''' Das {{Entität|neue Schloß|rolle=Bauwerk|id=lo17uy4v}}, im Rohbau von 1701–04 errichtet, war konzipiert als O-Flügel einer größeren Anlage, die schließlich nicht realisiert wurde. Diese bezog sich auf das bereits vorhandene Alte Schloß im W, mit dem sie zu einer Einheit zusammengefaßt werden sollte, und das im O gelegene Jagdschloß Lustheim am Ende einer von Kanälen begrenzten Gartenanlage, deren Breite für die enorme Breitenausdehnung des neuen Projekts maßgebend war. Beim Tode des Bauherrn {{Entität|Max Emanuel|rolle=Auftraggeber|id=ultvrska}} 1726 war die Ausstattung des Baus noch nicht vollendet, von den Nachfolgern wurde er kaum benutzt.
+
+An ein langgestrecktes Corps de logis, das durch einen erhöhten, elfachsigen Mittelbau betont ist, fügen sich seitlich Galerietrakte mit Eckpavillons an. Im Innern des Mittelbaus liegt die {{Entität|Eingangshalle|rolle=Raum|id=jvk7vlgc}}, im S schließt sich ein {{Entität|Treppenhaus|rolle=Raum|id=r4zu86uk}} an, das zu zwei {{Entität|Festsälen|rolle=Raum|id=jr36omu8}} im Obergeschoß führt; diesen ist gegen den Garten eine lange {{Entität|Galerie|rolle=Raum|id=zzk34x6q}} vorgelagert. Auf den Mittelbau folgen rechts und links Flügel mit den Appartements, im S, auf der »Herkules«-Seite das des Kurfürsten, im N, auf der »Pallas«-Seite das seiner Gemahlin. Im SW liegt die durch alle Geschosse gehende {{Entität|Maximilianskapelle|rolle=Raum|id=uate5s2c}}. 1945 wurde das Schloß durch zwei Sprengbombenvolltreffer beschädigt, seine Wiederherstellung ist nahezu abgeschlossen.
