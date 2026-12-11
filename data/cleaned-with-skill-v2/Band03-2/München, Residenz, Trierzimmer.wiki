@@ -1,0 +1,564 @@
+{{Artikel
+|Band=32
+|Chunk=3
+|Chunkseite=20
+|Originalseitenvon=137
+|Originalseitenbis=168
+|Lemma=München, Residenz, Trierzimmer
+|Meta=
+|Typ=Profan
+|Ort=München
+|davor=München, Residenz, Ehemalige Appartements im sog. Charlottentrakt
+|danach=München, Residenz, Halle zu den Vier Schäften und Kaisertreppe
+|AutorIn1=Volk-Knüttel, Brigitte
+}}
+
+'''{{Entität|Zwei Appartements|rolle=Bauwerk|id=v9ysp688}}''' (Räume 47–53) von 1614/15 im ersten Geschoß des Kaiserhof-Osttrakts. Die Räume dienten der Unterbringung von Gästen, ihre heutige Bezeichnung bezieht sich auf {{Entität|Clemens Wenzeslaus von Sachsen|rolle=Person|id=rej3vvsh}}, Kurfürst und Erzbischof von Trier (1739–1812), der mehrfach hier wohnte.
+
+'''Zum Bauwerk:''' Für die geplante Vierflügelanlage um den Kaiserhof wurden im N und W Neubauten errichtet (Stein- und Zimmertrakt), die in den Baurechnungen gut belegt sind. Keine Daten hatte man bisher über die Errichtung des Triertrakts, abgesehen von einer Rechnung von 1620 über die Herstellung der beiden großen Majolika-Öfen für die Kabinette: »Item hat er Rauch (= Hafner) auf die schöne Öfen in beeden frl. Schreibstiblen des Kuchenstockhs den Mercurium auf dem Roß sitzend (fälschlich für Marcus Curtius, s. u.) und dann auf dem ainen den Jupiter auf dem Adler sambt ainer Kugl (s.u.) alles von Erden possirt vnd außgetruckht, dann von Gips abgefirmbt, auch etlichen farben geschmelzt und prent... 125 fl.« ({{Abk|BHStA}} I, HR II, 1, 1620, Hafner, ohne Nr.; abgedr. bei Schalkhaußer, Anm. 101). Da die beiden Öfen von Pistorini in den Trierzimmern genau beschrieben werden, muß der Trakt mit dem Küchenstock identisch sein. Dieser kommt in den Hofbauamtsrechnungen mehrfach vor, 1614/15 wird er „neu aufgeführt“, nach anderer Angabe nur „verändert“, arbeiten die Steinmetzen „im Neuen stock, wo vor(her) die Khuchen gewest“ ({{Abk|BHStA}} I, HR II, 1614, Maurer Nr. 68 Steinmetzen Nr. 136; 1615, Maurer, Nr. 16, 72, 82, Fürgeding und Nacharbeit Nr. 33).
+
+Auf dem Gelände stand schon im 1. Jahrzehnt des 17. Jh. ein größeres Gebäude. Es ist auf dem Plan von München von Hollar nach Volkmer zu sehen, auf dem die Residenz im Zustand von etwa 1605 wiedergegeben ist (s. S. 29).
+
+Dieses Gebäude ist bereits der Küchenstock (vgl. zu den verschiedenen Meinungen über die Bestimmung des Gebäudes Knüttel 1967, S. 201 und Anm. 81, Abb. 1), wie aus der Schätzung eines an der Schwabinger Gasse (Residenzstraße) gelegenen Anwesens von 1606 hervorgeht, wo es heißt, daß der hinter dem Haus gelegene Garten »gar an die new groß Haubtkhuchen und zörgaden (= Vorratsraum) hinan geet« ({{Abk|BHStA}} I, {{Abk|GL}} 2746, Nr. 850, Schätzung des zum Verkauf angebotenen Eisenreichischen Hauses am 18. Juli 1606 durch Hans Reiffenstuel). Das Gebäude war kürzer als der heutige Triertrakt, da das im N zur Verfügung stehende Gelände nur bis zum Graben hinter der Stadtmauer reichte. Für die großen Baumaßnahmen Maximilians 1614/15 wurde ein Teil der Stadtmauer niedergelegt und der Nordflügel mit dem geplanten Kaisersaal in deren Bereich vorgeschoben. Um hier anschließen zu können, mußte man auch den Küchenstock nach N erweitern. Im Rahmen der großen Arrondierungsarbeiten wurde ihm außerdem im O ein schmaler Gang vorgelagert, um die Kommunikation vor allem mit der Neuveste zu ermöglichen (heute Triergang). Daß es sich um eine spätere Hinzufügung handelt, läßt sich belegen durch einen Kellerraum im Bereich des 2. Trierzimmers von N, der nur so breit ist wie das Gebäude ohne Gang (zu sehen auf dem Verschaffelt-Plan der Münchner Residenz von 1799; GHA, Handschriften Nr. 64 b, Kellergeschoß). Dieser Keller bezeichnet vielleicht auch die nördliche Begrenzung des ehemaligen Küchengebäudes. Den Nachweis für die spätere Hinzufügung des Gangs gibt außerdem eine Maurerabrechnung vom Dezember 1615: »...das gemeur zu ainem neuen gang neben dem verenderten Khuchenstock von grund aufgefierth« ({{Abk|BHStA}} I, HR II, 1615, Maurer Nr. 84, 14.–19. Dezember). Es handelt sich dabei um die letzte von mehreren Baumaßnahmen im O und an der NO-Ecke des Karrees. Dazu gehörte das Hochziehen der Giebelfront über dem östlichen Risalit des Kaisersaaltrakts, die Wölbung des Kellereingangs in diesem Flügel und der Abbruch von dort vorhandenem (älterem?) Mauerwerk, die Aufmauerung von vier Pfeilern für den Küchenherd mit Abzug und andere Wölbungsarbeiten. Die neue Küche, die in dem umgeänderten Gebäude ebenfalls wieder eingerichtet wurde, lag unter dem sog. Weißen Saal. Der Küchenstock hatte insgesamt 14 Kamine, davon zwei, die über den First hinausgingen ({{Abk|BHStA}} I, HR II, 1615, Maurer, Nr. 90, 21.–14. Dezember). Das stimmt mit einer Angabe Haeutles (S. 68) überein, der ohne Nennung von Quellen berichtet, am 16. Dezember 1615 sei vom beteiligten Baupersonal der Richtfest, der sog. Hebwein, für das mit 14 Kaminen versehene Küchengebäude gefeiert worden (das er allerdings mit der neben dem Ballhaus gelegenen Küche identifiziert).
+
+Über diese aus den schriftlichen Quellen zu erschließenden früheren Bauzustände des Triertrakts können sicher Untersuchungen des architektonischen Befunds weitere Klärung bringen. Die Angabe in den KDB (S. 1148), wonach im Mezzanin zwischen Erd- und Hauptgeschoß das Gewölbe eines ursprünglich höheren Geschoßes sichtbar ist, muß ebenso geprüft werden wie das im Keller des Kaisersaaltrakts vorhandene Mauerwerk, vielleicht Außenstützmauern gegen den ehemaligen Graben. Zu untersuchen sind auch die Fundamente, die man im Geviert des Kaiserhofs von Vorgängerbauten fand (vgl. zu diesen Stierhof, in: Kat. Wittelsbach II/1, Abb. 121).
+
+Für die Vierflügelanlage um den Kaiserhof hat Maximilian somit stärker noch als man bisher angenommen hat, bestehende Bauten benutzt und umgeändert, im S den Alten Herkulessaal, im O den Küchenstock. Durch sie wurde die Residenzerweiterung in ihren Maßen weitgehend festgelegt. Die Bedeutung der neuen Anlage liegt also vor allem in der Gliederung der Fassaden und in der Disposition des Innern. Die Möglichkeit, ein architektonisches Konzept frei zu entwickeln, bestand nicht.
+
+== Heutige Raumaufteilung ==
+
+Der Triertrakt besteht heute aus sieben Zimmern, einem gewölbten Raum in der Mitte der Flucht (Raum 50), für den keine Deckenbilder nachweisbar sind (daher in unsere Zählung nicht aufgenommen), und nach N und S anschließend aus jeweils drei Räumen, in denen Deckenbilder sind (I, II, V, VI) bzw. waren (III, IV). Sie werden auf der O-Seite von einem Gang begleitet (Triergang, Raum 46). Fenster nach W auf den Kaiserhof, teilweise auch nach O auf den Triergang, Raum I und VI zu je zwei Fensterachsen, Raum II-V zu je einer. Verbindung der Zimmer untereinander mit korrespondierenden Türen an der W-Seite. Zugang von SO vom Triergang, von N von einem Vestibül; Zählung von S nach N.
+
+== Frühere Raumaufteilung ==
+
+Nach dem Pariser Plan (s. S. 24f.) und nach der Beschreibung Pistorinis von 1644 waren die Trierzimmer ursprünglich in zwei spiegelbildlich angeordnete Appartements von jeweils vier Räumen aufgeteilt, von denen je drei eine Enfilade bildeten: {{Entität|Vorzimmer|rolle=Raum|id=trkih4wq}}, {{Entität|Audienzzimmer|rolle=Raum|id=mj7cjn4c}}, {{Entität|Kabinett|rolle=Raum|id=ogbhpmo0}}. Sie nahmen von außen nach innen an Größe ab; das südliche wurde vom Herkulessaal im S, das nördliche von einem Vorsaal im N betreten. Östlich vom Kabinett lag jeweils außerhalb der Enfilade das Schlafzimmer, zugänglich vom Audienzzimmer und dem gewölbten Raum in der Mitte des Trakts, der als einziger auch vom Triergang aus betreten werden konnte. Alle Zimmer außer diesem waren ursprünglich zu dem ehemals mit Arkaden nach außen geöffneten Triergang hin durchfenstert.
+
+Vorzimmer und Audienzzimmer hatten Holzkassettendecken und Stuckfriese. Das Aussehen der Schlafzimmer im ersten Zustand ist nicht bekannt; der Mittelraum war gewölbt und stuckiert, die Kabinette wohl auch. Diese Kabinette wurden um 1730 aufgelöst und jeweils mit dem angrenzenden Schlafzimmer zu einem neuen, etwa quadratischen Schlafzimmer vereinigt (Raum 49 und 51). In dessen Flucht entstand ein jeweils vom Mittelraum abgeteiltes neues Kabinett (Thoma/Kreisel, Raum 29 und 30) in der Enfilade der übrigen Räume. Diese neue Aufteilung zeigt erstmals der Residenzplan von François Cuvilliés von 1764/65.
+
+Die Darstellungen an den Decken der ursprünglichen Kabinette III und IV, die möglicherweise direkt auf den Putz gemalt waren, gingen bei der Auflösung der Kabinette um 1730 verloren. Bis etwa 1800 blieben die Friese im originalen Zustand erhalten (Erwähnung im revidierten Faßmann-Inventar, um 1800, GHA, Hs. 69, {{Abk|fol.}} 9-11). Zwischen ca. 1800 und 1804 (s.u.) wurden in den Räumen II und V die in die Friese einschneidenden Kaminaufbauten verändert oder völlig abgebrochen. Die bis dahin in der Umrahmung jedes Kamins integrierten drei Leinwandbilder, ein rundes in der Bekrönung und zwei schmale Hochformate an den Seiten, wurden entfernt. Für die dadurch im Fries entstandenen Lücken wurden neue Bilder gemalt.
+
+Wohl im Zusammenhang mit diesen Veränderungen wurde in den Räumen I, II und V auf der O-Seite gegen den Triergang die ebenfalls in die Frieszone einschneidende Fensterumrahmung beseitigt, die Wand geschlossen und der Fries durchgezogen. Die Fenster selbst waren in Raum II und V schon früher zugesetzt worden (bereits zu sehen auf dem Cuvilliés-Plan von 1764/65 und dem Verschaffelt-Plan von 1799; Abb. S. 28). Infolge dieser Veränderungen gab es in den Friesen Platz für weitere Gemälde
+
+=== I Vorzimmer. Erstes Zimmer von S (Raum 47), 13,20 × 9,60 m ===
+
+Raum zu zwei Fensterachsen, zwei Fenster nach W auf den Kaiserhof, ursprünglich ein Fenster gegen den Triergang im nördlichen Teil der O-Wand, während der südliche Teil der Wand wegen des Anschlusses des Triertrakts an den Charlottengang (Raum 42) nicht durchfenstert war (vgl Plan IIa+b). In der SO-Ecke befand sich ein Kachelofen. – Zu Anfang des 19. Jh. wurde das Fenster gegen den Triergang geschlossen und in der Frieszone ein Bild (I-Fr<sub>2</sub>) eingefügt.
+
+=== II Audienzzimmer. Zweites Zimmer von S (Raum 48), 6,93 × 9,57 m ===
+
+Raum zu einer Fensterachse, ein Fenster nach W auf den Kaiserhof, ursprünglich ein Fenster nach O gegen den Triergang. An der S-Wand befand sich ein Kamin. – Zu Anfang des 19. Jh. wurde der Kaminaufbau verändert oder völlig abgebrochen und auf der O-Seite gegen den Triergang die ebenfalls in die Frieszone einschneidende Fensterumrahmung beseitigt. Die ursprünglich in die Umrahmung des Kamins eingelassenen Bilder wurden deponiert (s. u.). Infolge der Veränderungen der Frieszone wurde der Platz über dem ehemaligen Kamin und die ganze O-Seite, auf der man die Fenstergliederung beseitigt hatte, neu mit Gemälden besetzt (II-Fr<sub>6-8, 10</sub>).
+
+=== III, IV Kabinette. Die Räume sind nicht erhalten. Sie waren im dritten Zimmer von S bzw. N (Raum 49 bzw. 51) eingebaut und umfaßten etwas mehr als das westliche Drittel des Raums, ca. 6,90 × 3,20 m ===
+
+Räume zu einer Fensterachse, Fenster nach W auf den Kaiserhof. An der N-Wand bzw. S-Wand befanden sich Kachelöfen als point de vue der Enfilade. – Bei der Auflösung der beiden Kabinette um 1730 gingen die Darstellungen an den Decken verloren. Die sechs Wandbilder (III-W<sub>1–3</sub> und IV-W<sub>1–3</sub>) wurden in den neuen Kabinetten zunächst als Supraporten verwendet. Dort wurden sie von Faßmann 1770 und im revidierten Faßmann-Inventar um 1800 beschrieben. Bei einer weiteren Umgestaltung zu Beginn des 19. Jh. wurden sie von dort entfernt. Erhalten haben sich vier dieser Bilder, III-W<sub>1</sub> und IV-W<sub>1</sub> im Besitz der BSGS, {{Abk|Inv.}} Nr. 2914 und 2918, sowie III-W<sub>3</sub> und IV-W<sub>3</sub> im Besitz der BSV, {{Abk|Inv.}} Nr. G 38 und G 39.
+
+=== V Audienzzimmer. Zweites Zimmer von N (Raum 52), 7,00 × 9,55 m ===
+
+Raum zu einer Fensterachse, ein Fenster nach W auf den Kaiserhof, ursprünglich ein Fenster nach O gegen den Triergang. An der N-Wand befand sich ein Kamin. – Zu Anfang des 19. Jh. wurde der Kaminaufbau verändert oder völlig abgebrochen und auf der O-Seite gegen den Triergang die ebenfalls in die Frieszone einschneidende Fensterumrahmung beseitigt. Die ursprünglich in die Umrahmung des Kamins eingelassenen Bilder wurden deponiert (s. u.). Bei der Veränderung der Frieszone hat man in diesem Raum alle Darstellungen im Fries gegen neue Darstellungen ausgetauscht (V-Fr<sub>1–11</sub>).
+
+=== VI Vorzimmer. Erstes Zimmer von N (Raum 53), 13,20 × 9,58 m ===
+
+Raum zu zwei Fensterachsen, zwei Fenster nach W auf den Kaiserhof, ursprünglich zwei Fenster nach O gegen den Triergang (heute Blindfenster). In der NO-Ecke befand sich ein Kachelofen.
+
+'''Auftraggeber:''' Herzog {{Entität|Maximilian I. von Bayern|rolle=Auftraggeber|id=ah0pwtzt}} (1598–1651; Kurfürst ab 1623).
+
+'''Autor und Entstehungszeit:''' {{Entität|Peter Candid|rolle=Maler|id=vsp73zg0}}, wohl 1615/20, und unbekannte Maler aus dem Beginn des 19. Jh. Außer der Abrechnung für die Kachelöfen (s.o.) sind keine Quellen für die Ausstattung der Räume bekannt (HBR 1616–19 fehlen). Die Stuckdekoration wird {{Entität|Hans Krumper|rolle=Stuckateur|id=zawnbuap}} zugeschrieben.
+
+Peter Candid zeichnete die Entwürfe für die Decken- und Friesbilder, die überwiegend von seinen Mitarbeitern ausgeführt wurden. Die infolge der baulichen Umänderungen zu Beginn des 19. Jh. hinzugefügten Gemälde sind von ihrem Stil her um 1800–1810 zu datieren und stammen wahrscheinlich von zwei verschiedenen Künstlern; die Stillleben (V-Fr<sub>1</sub>, <sub>2</sub>, <sub>6</sub>, <sub>8</sub>) ähneln den Werken von {{Entität|Johann Amandus Wink|rolle=Person|id=vtvigh6w}} (*1754 †1817), die Figurenbilder (I-Fr<sub>2</sub>; II-Fr<sub>6–8</sub>, 10; V-Fr<sub>3–5</sub>, 7, 9-11) denen von {{Entität|Robert von Langer|rolle=Person|id=a070meqc}} (*1783 †1843) (frdl. Hinweise Dr. Barbara Hardtwig und Dr. Steffi Röttgen).
+
+Peter Candid (*um 1548 in Brügge †1628 in München) ist der bedeutendste Maler in München an der Wende zum 17. Jh. Gebürtiger Niederländer, in Florenz aufgewachsen und ausgebildet, wo sein Vater als Teppichwirker für die Medici tätig war, wurde seine Kunst vom italienischen Manierismus der Michelangelo-Schule und von Stradanus geprägt. 1586 berief ihn Wilhelm V. als Hofmaler nach München. Aus den ersten Jahren seiner Tätigkeit in Italien und Deutschland haben sich hauptsächlich Altarbilder erhalten. Er schuf aber auch Porträts und Landschaften und beteiligte sich an der Ausmalung der Münchner Residenz unter der Leitung von Friedrich Sustris (†1599). Herzog Maximilian beauftragte den Künstler bald nach seinem Regierungsantritt mit der Gestaltung großer Wandteppichserien, die ihn als Entwerfer und Kartonmaler jahrelang beschäftigten und die sein Hauptwerk bilden. Daneben unterstand ihm die gesamte malerische Ausstattung der von Maximilian aufgeführten Residenzbauten. Diese Aufgabe bewältigte er mit Hilfe eines Stabes von zum Teil selbständig tätigen Mitarbeitern, die nach seinen Skizzen eigene Zeichnungen für die Kompositionen anfertigten. In welchem Umfang sich der Meister jeweils selbst an den Arbeiten beteiligte, kann nur aufgrund von Qualitätsunterschieden vermutet werden. Aber selbst in den für Käppler, Brüderl und andere Maler bezeugten Bildern ist Candids Stil noch faßbar, so daß die unter seiner Leitung entstandene Bildausstattung der Residenz die Einheitlichkeit des »großen Wurfs« besitzt. Den besten Eindruck seiner Fähigkeiten auf diesem Gebiet vermitteln die Bilder des ersten Trierzimmers (Raum 47). Hier zeigen sich die an der Hochrenaissance orientierte ruhige Komposition, der kraftvolle, monumentale Figurenstil, niederländische Freude am Detail, eine ausgesprochen schöne, warme Farbigkeit, in der die etwas schrillen Changeants seiner früheren Zeit zu lebhaft schimmernder Oberflächenwirkung gemildert sind, und eine Begabung für die Landschaftsschilderung.
+
+Zeichnungen, alle von Peter Candid
+
+Zu I-Fr<sub>4</sub> Nächtlicher Angriff. Detailskizze für den Fähnrich. Feder in Schwarz, weiß gehöht, etwas Rötel, auf braunem Papier, 13,6 × 14,2 cm. SGS Mü, {{Abk|Inv.}} Nr. 29876 (Kat. Candid-Zeichnungen, Nr. 29 und Abb. 104).
+
+Zu III-W<sub>1</sub> Minerva. Gesamtentwurf mit leichten Varianten gegenüber der Ausführung. Feder in Schwarz, grau laviert, stellenweise weiß gehöht mit dem Stift quadriert, 8 × 13 cm. Privatbesitz (Kat. Galerie Grünwald München, Winter 1980/81, Nr. 3, mit Abb.).
+
+Zu V<sub>A</sub> Diiudicatio. Das doppelseitig bezeichnete Blatt enthält Studien für die Hauptfigur und für einzelne Details. Es sind möglicherweise zeitgenössische Kopien nach einem Original Candids. Feder in Schwarz, weiß gehöht, mit schwarzem Stift quadriert, auf gelb-braun getöntem Papier. Beschriftet unten rechts mit schwarzem Stift 28. Maße: 27 × 17 cm. SGS Mü, {{Abk|Inv.}} Nr. 93 (Kat. Candid-Zeichnungen, Nr. 30 und Abb. 23, 105).
+
+Zu VI<sub>A</sub> Studie für eine Constantia-Allegorie. Möglicherweise Entwurf für die in der Gestaltung jedoch abweichende Personifikation der Constantia auf VI<sub>A</sub>. Feder in Schwarz, weiß gehöht, auf rauhem, grauen Papier, 21,4 × 16,3 cm, SGS Mü, {{Abk|Inv.}} Nr. 1922: 158 (Kat. Candid-Zeichnungen, Nr. 31 und Abb. 108).
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk003_p021_img001.jpg|P. Candid, Studien zu I-Fr<sub>4</sub> Fähnrich, München, und zu VI<sub>A</sub> Constantia, München
+File:Band03-2_chunk003_p021_img002.jpg|P. Candid, Studien zu I-Fr<sub>4</sub> Fähnrich, München, und zu VI<sub>A</sub> Constantia, München
+File:Band03-2_chunk003_p021_img003.jpg|P. Candid, Entwurf zu III-W<sub>1</sub> Minerva, Privatbesitz
+File:Band03-2_chunk003_p021_img004.jpg|P. Candid (Kopie?), Studien zu V<sub>A</sub> Diiudicatio, München
+</gallery>
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flache Holzkassettendecken (im Zweiten Weltkrieg zerstört; rekonstruiert)
+
+'''Rahmen:''' Kassettenwerk; die Friesbilder sind in vergoldete Stuckrahmen eingelassen
+
+'''Technik:''' Deckenbilder Öl auf Holz; Friesbilder Öl auf Leinwand; alle Bilder polychrom
+
+'''Maße:''' (Soweit keine Bildmaße der BSV vorliegen, sind die Maße des Rahmenausschnitts angegeben. Dafür zugrunde gelegt wurde eine Wandabwicklung der Trierzimmer vom Oktober 1944):
+
+Höhe der Räume I, II, V, VI 5,95 m
+
+{| class="wikitable"
+|-
+! Bereich !! Maße !! Bemerkung
+|-
+! colspan="3" | I Erstes Zimmer von S
+|-
+| I || 3,03 × 1,87 ||
+|-
+| I<sub>A–D</sub> || Ø 2,00 ||
+|-
+| I-Fr<sub>1, 5, 7, 9</sub> || 0,76 × 1,55 ||
+|-
+| I-Fr<sub>2, 4</sub> || 0,76 × 2,20 || Schmalseiten rundbogig
+|-
+| I-Fr<sub>6, 10</sub> || 0,76 × 2,00 || Schmalseiten rundbogig
+|-
+| I-Fr<sub>3</sub> || 0,76 × 1,80 ||
+|-
+| I-Fr<sub>8</sub> || 0,76 × 1,84 ||
+|-
+! colspan="3" | II Zweites Zimmer von S
+|-
+| II<sub>A–B</sub> || 2,55 × 1,93 || oval
+|-
+| II-Fr<sub>1, 2, 6, 8</sub> || 0,75 × 0,85 ||
+|-
+| II-Fr<sub>3, 5, 9, 11</sub> || 0,75 × 1,25 || mit ausgebuchteten Ecken
+|-
+| II-Fr<sub>4, 7, 10</sub> || 0,75 × 2,10 || mit ausgeschnittenen Ecken
+|-
+! colspan="3" | III Kabinett (Der Raum ist nicht erhalten)
+|-
+| III || nicht erhalten, Maße nicht überliefert ||
+|-
+| III-W<sub>1</sub> (BSGS, {{Abk|Inv.}} Nr. 2914) || 0,95 × 1,60 ||
+|-
+| III-W<sub>2</sub> (verschollen) || 0,95 × 1,60 ||
+|-
+| III-W<sub>3</sub> (BSV, {{Abk|Inv.}} Nr. G 38) || 0,92 × 0,88 ||
+|-
+! colspan="3" | IV Kabinett (Der Raum ist nicht erhalten)
+|-
+| IV || nicht erhalten, Maße nicht überliefert ||
+|-
+| IV-W<sub>1</sub> (BSGS, {{Abk|Inv.}} Nr. 2918) || 0,95 × 1,60 ||
+|-
+| IV-W<sub>2</sub> (verschollen) || 0,95 × 1,60 ||
+|-
+| IV-W<sub>3</sub> (BSV, {{Abk|Inv.}} Nr. G 39) || 0,92 × 0,88 ||
+|-
+! colspan="3" | V Zweites Zimmer von N
+|-
+| V<sub>A–B</sub> || 2,55 × 1,93 || oval
+|-
+| V-Fr<sub>1, 2, 6, 8</sub> || 0,75 × 0,85 ||
+|-
+| V-Fr<sub>3, 5, 9, 11</sub> || 0,75 × 1,25 || mit ausgebuchteten Ecken
+|-
+| V-Fr<sub>4, 7, 10</sub> || 0,75 × 2,10 || mit ausgeschnittenen Ecken
+|-
+! colspan="3" | VI Erstes Zimmer von N
+|-
+| VI || 3,03 × 1,87 ||
+|-
+| VI<sub>A–D</sub> || Ø 2,00 ||
+|-
+| VI-Fr<sub>2, 4, 6, 8</sub> || 0,75 × 1,50 || Maße des Rahmenausschnitts
+|-
+| VI-Fr<sub>3, 7</sub> || 0,75 × 1,80 || Schmalseiten rundbogig
+|-
+| VI-Fr<sub>1, 5</sub> || 0,75 × 1,75 ||
+|}
+
+'''Verbleib, Erhaltungszustand, Restaurierungen:''' Von den sechs Bildern, die in den Räumen II und V ursprünglich in der Umrahmung der beiden Kamine saßen, waren 1804 fünf Bilder deponiert, zwei runde und drei hochformatige (Rée, S. 175). Sie werden 1804 im Inventar des Gemäldedepots im Hofgarten aufgeführt ({{Abk|BHStA}} I, HRI, 280/24/8; BSGS {{Abk|Inv.}} Mü 802/1 und 2): Die Enthaltsamkeit, Nr. 1070, und Die Basiliken, Nr. 1071, waren rund, Ø ca. 0,65 m. Die Tugend, Nr. 1141, Das Glück, Nr. 1142, und Die Kriegskunst, Nr. 1143, waren rechteckig, ca. 1,28 × 0,46 m. Das vierte Rechteckbild, Die Wissenschaft (ARTE, s. S. 152), ist in den Inventaren nicht erwähnt. Die drei Hochformate wurden 1851 versteigert (BSGS, Dillis-Inventar von 1822, Nr. 2059, 2060, 2052; BSGS {{Abk|Inv.}} Sch. B 851/1: Versteigerungsprotokoll Schleißheim 1851, Nr. 288, 292, 293); sie sind, wie auch die anderen Bilder, nicht mehr nachweisbar.
+
+Für das 19. Jh. sind zwei Renovierungen der Trierzimmer bezeugt. 1824/25 wurden Decke, Wände und Vergoldungen im Geschmack der Zeit grau-weiß überstrichen (BSV, Akt des Obersthofmeister-Stabes 241/6 [alte Nummer 206] Nr. 3). Eine Renovierung unter Ludwig II., 1865–68, unter Leitung des Hofbaudirektors Eduard von Riedel, versuchte, den Räumen ihren ursprünglichen Charakter wiederzugeben. Die Überstreichungen wurden entfernt, die Vergoldungen wieder angebracht, die Decken- und Friesbilder restauriert. Im Kostenvoranschlag sind für Gemälderestaurierung 1098 {{Abk|fl.}} vorgesehen. Dazu wird bemerkt: »Die Prämie für das patentierte Verfahren des derzeitigen Rektors und Professors Dr. Pettenkofer ist hierin nicht inbegriffen« (ebd. Nr. 20). Die Bilder wurden also wahrscheinlich nach dem schädlichen Pettenkoferschen Verfahren restauriert.
+
+Ihr Erhaltungszustand wird, allerdings ohne Erwähnung Pettenkofers, um 1900 nicht günstig beurteilt. Die Bilder seien »in neuerer Zeit zu stark geputzt worden, so daß manche Feinheiten verlorengingen und alle Gemälde ein zu neues Aussehen bekamen« (Bassermann-Jordan S. 115). Nach den KDB (S. 1149f.) sind die Bilder durch Übermalungen entstellt, die Deckenbilder von Raum VI seien nach einer Restaurierung fast ganz neu gemalt worden.
+
+Während des Zweiten Weltkrieges waren die Gemälde ausgelagert. Sie wurden zuletzt vor dem Wiedereinbau, um 1963, durch Albert Hunnemann gereinigt, retuschiert und gefirnißt.
+
+== Rekonstruierende Beschreibung und Ikonographie ==
+
+Die beiden Appartements waren ursprünglich nicht nur in Bezug auf Anordnung und Größe der Räume, sondern auch bis in die Einzelheiten der Ausstattung und Dekoration symmetrisch; auch die ikonographischen Programme sind aufeinander bezogen. Die Residenzpläne und die Beschreibung von Pistorini erlauben es, hier außer dem jetzigen Zustand auch die durch die Umbauten verlorenen Partien zu beschreiben.
+
+Die beiden Vor- und Audienzzimmer (I, II und V, VI), bei denen das Aussehen des 17. Jh. weitgehend bewahrt blieb, haben eine in geometrische Felder aufgeteilte Holzdecke, in die Gemälde eingelassen sind, in I und VI jeweils in der Mitte ein großes Rechteck, auf vier Seiten von kleineren Rundbildern umgeben, in II und V jeweils zwei ovale Bilder. Im vergoldeten Stuckfries unter der Decke alternieren Ornamentfelder mit gerahmten Gemälden. Die ehemaligen, mit Scagliola verkleideten Kabinette III und IV, die jeweils etwas mehr als ein Drittel der heutigen Räume 49 bzw. 51 einnahmen, waren gewölbt. Im Scheitel ihrer stukkierten, vergoldeten Decke saß eine vielleicht direkt auf den Putz gemalte achteckige Komposition, an den Wänden waren jeweils drei Leinwandbilder eingelassen, davon eins über der Tür.
+
+Für den Sinnzusammenhang der Decken- und Friesbilder sind auch die Kamine und Öfen zu berücksichtigen, denn die in die Kaminaufbauten eingelassenen Gemälde und die figürlichen plastischen Aufsätze der Kachelöfen waren durch ihre Thematik in das Gesamtprogramm integriert. Hervorzuheben ist, daß die besonders reich geschmückten Öfen der Kabinette den »point de vue« der Enfilade bildeten. Der Forderung der Architekturtheorie des 17. Jh., die Enfilade möge dem eintretenden Gast im Durchblick die Pracht der Ausstattung vor Augen führen, entspricht dies in einem sehr frühen Beispiel. Die außerhalb der Reihung gelegenen Schlafzimmer hatten, worauf schon Pistorini ausdrücklich hinweist, keine Inschriften und wurden von ihm und den späteren Berichterstattern nicht beschrieben. Wening spricht nur von »Schildtereyen von hohen Gaben, Tugenden und Sitten, die man hier alle zu melden underlasset« (S. 3).
+
+Die Deckenbilder der Trierzimmer sind analog der Enfilade längs gerichtet. Obwohl die Zimmerabfolge nach dem Zeremoniell jeweils von außen nach innen verläuft, präsentieren sich die Darstellungen dem Betrachter nur dann richtig, und die Inschriften sind für ihn nur dann lesbar, wenn er jeweils von innen nach außen geht. Der ideale Betrachterstandpunkt wäre demnach in den Kabinetten, mit dem Rücken zu den Kachelöfen.
+
+Jedes Deckenbild zeigt eine einzige, monumental wirkende allegorische Sitzfigur in leichter Untersicht vor einem landschaftlichen oder architektonischen Hintergrund. Zu ihrem Verständnis sind Attribute beigegeben und auf einem Sockelstreifen am unteren Bildrand eine lateinische Inschrift. Näher erläutert wird die Aussage der Deckenbilder durch szenische allegorische Darstellungen in den Friesen. Diese stehen häufig für Begriffe, die sich der konkreten Anschauung entziehen, so daß der Inhalt der Erklärung durch lateinische Sentenzen auf Tafeln, Büchern und Sockelstreifen bedarf. Von diesem Schema weicht nur das erste südliche Trierzimmer (I) ab, bei dem mit einer Ausnahme die Inschriften in den Friesen fehlen und die Deckenbilder mehr als eine Figur zeigen. Hervorzuheben ist vor allem die gegenüber den anderen Räumen besonders hohe Qualität der Malerei. In dem ausgesprochen flämisch wirkenden Kolorit verbinden sich lebhafte Farben – Gelb, Hellgrün, das Schwarz-glänzende des Metalls, mittleres Blau, sparsam verwendetes Hochrot – harmonisch mit den zart abgestuften Tönen bei den Landschaften, die von Grün über Blau bis zur atmosphärischen Auflösung in Grau und Rosa reichen. Die allegorischen Darstellungen der Friese, mit einzelnen starken Farbakzenten, vor allem in Gelb und Rot, wirken zum Teil wie Genrebilder und besitzen eine weit größere Anschaulichkeit als die Exempla in den anderen Räumen. Es ist zu vermuten, daß die auffallend hohe Qualität auf eine stärkere persönliche Beteiligung Candids zurückzuführen ist gegenüber einer weitgehenden Gehilfenausführung in den anderen Räumen. Die Beurteilung wird jedoch durch den nicht immer guten Erhaltungszustand erschwert.
+
+=== I Erstes Zimmer von S, sog. Saal des Fürsten (Raum 47) ===
+
+[[File:Band03-2_chunk003_p023_img001.jpg|thumb|Trierzimmer, I Erstes Zimmer von S, sog. Saal des Fürsten]]
+
+I, I<sub>A–D</sub> '''DER FÜRST REGIERT MIT WAFFEN UND GESETZEN'''
+
+{{Entität|I|rolle=Deckenbild|titel=Princeps – Der Fürst|bild=Band03-2_chunk003_p020_img001.jpg|id=ztp8rtse}} '''PRINCEPS – DER FÜRST''' Der unter einem Baldachin thronende Fürst trägt einen Fußkampf-Harnisch mit Rankendekor, darüber Feldbinde und Schultermantel. Er ist mit Lorbeer bekränzt und hält in der nach unten weisenden Rechten den Kommandostab, in der erhobenen Linken das Gesetzbuch. Im Hintergrund, durch eine Balustrade abgetrennt, sieht man links Soldaten, rechts Juristen. Die Farbskala reicht bei der Hauptperson von Braun über Rot zu Gelb, dazu tritt das Grau der Rüstung; die Juristen tragen zartblaue Talare, die Soldaten erscheinen in Grau und Rot. Inschrift auf den Stufen {{Inschrift|PRINCEPS|sprache=la}}
+
+[[File:Band03-2_chunk003_p020_img001.jpg|thumb|I Princeps – Der Fürst]]
+
+{{Entität|I<sub>A</sub>|rolle=Deckenbild|titel=Arma – Waffen|bild=Band03-2_chunk003_p022_img001.jpg|id=suo5k08x}} '''ARMA – WAFFEN''' Auf einer Kanone sitzt inmitten von Waffen und Fahnen ein Truppenführer, den Streitkolben in der erhobenen Rechten, auf dem Haupt die Sturmhaube. Er trägt eine Halbrüstung mit Armzeug aus schwarz glänzendem Metall, rote Hosen sowie gelbe Feldbinde und Strümpfe. Diese Farben werden von den ihn umgebenden Trophäen aufgenommen. Inschrift {{Inschrift|ARMIS DECORATVS S|sprache=la}}/
+
+[[File:Band03-2_chunk003_p022_img001.jpg|thumb|I<sub>A</sub> Arma – Waffen]]
+
+{{Entität|I<sub>B</sub>|rolle=Deckenbild|titel=Leges – Gesetze|bild=Band03-2_chunk003_p022_img002.jpg|id=mp0c2x64}} '''LEGES – GESETZE''' Ein Jurist, der einen grauen, pelzverbrämten Mantel über violettem Gewand trägt, sitzt, von Büchern umgeben, in seiner Studierstube und hält das Gesetzbuch in der erhobenen Rechten. Inschrift {{Inschrift|ETIAM LEGIBVS/ARMATVS|sprache=la}}
+
+[[File:Band03-2_chunk003_p022_img002.jpg|thumb|I<sub>B</sub> Leges – Gesetze]]
+
+{{Entität|I<sub>C</sub>|rolle=Deckenbild|titel=Bellum – Krieg|bild=Band03-2_chunk003_p022_img003.jpg|id=rt9y084g}} '''BELLUM – KRIEG''' Zwei feindliche Heere, in Schlachtformation einander gegenüberstehend, eröffnen den Kampf. Von den stark farbigen Repoussoirfiguren in Gelb und Rot ist das Kolorit abgestuft bis zu zartem Graugrün im Hintergrund. Inschrift {{Inschrift|ET BELLORVM|sprache=la}}
+
+[[File:Band03-2_chunk003_p022_img003.jpg|thumb|I<sub>C</sub> Bellum – Krieg]]
+
+{{Entität|I<sub>D</sub>|rolle=Deckenbild|titel=Pax – Frieden|bild=Band03-2_chunk003_p022_img004.jpg|id=bpxckuh7}} '''PAX – FRIEDEN''' Zentrum der Komposition ist ein vornehmes Liebespaar in reicher höfischer Kleidung, die außer Gelb und Rot vor allem durch sanftes Hellblau akzentuiert ist. Dem etwas erhöht sitzenden Herrn reicht die inmitten von Blumen kniende Dame rosa Rosen. Der hinter ihnen liegende kleine Garten öffnet sich zu einer baumbestandenen Landschaft mit musizierenden und lustwandelnden Paaren; weiter hinten eine Hirschjagd, pflügende Bauern und weidende Tiere, links eine Palastfassade. Inschrift {{Inschrift|ET PACIS|sprache=la}}
+
+[[File:Band03-2_chunk003_p022_img004.jpg|thumb|I<sub>D</sub> Pax – Frieden]]
+
+Die teils auf den Gemälden, teils ehemals auf der Holzdecke angebrachte Inschrift, die auf der Decke bereits im Jahre 1900 nicht mehr vorhanden war (Bassermann-Jordan, S. 106), wird von Pistorini zusammenhängend überliefert ({{Abk|fol.}} 51 r). Sie lautet {{Inschrift|PRINCEPS DEBET ESSE / NON SOLUM ARMIS DECORATVS / SED / ETIAM LEGIBVS / ARMATVS / UT UTRUMQUE TEMPUS / RECTE POSSIT GUBERNARE / ET BELLORVM / ET PACIS|sprache=la}} (Corpus Iuris, Institutiones, Praefatio, Initium). (Der Fürst soll nicht nur mit Waffen geschmückt, sondern auch mit Gesetzen bewehrt sein, um sowohl in Kriegs- als in Friedenszeiten richtig regieren zu können.)
+
+I-Fr<sub>1–10</sub> '''WAFFEN UND GESETZE, KRIEG UND FRIEDEN''' Die Friesbilder zeigen Landschaften mit halbfigurigen allegorischen Darstellungen, die auf Waffen und Gesetze, auf Krieg und Frieden bezogen sind.
+
+Im ursprünglichen Zustand besaß der Raum nur neun Friesbilder, die in drei Themengruppen aufgeteilt waren gegenüber vier Themengruppen an der Decke. I–Fr<sub>5–7</sub> beziehen sich auf den Frieden und I-Fr<sub>8–10</sub> auf die Gesetze, I-Fr<sub>1</sub>, 3, 4 sowohl auf die Waffen als auch auf den Krieg. Durch die spätere Schließung des Fensters gegen den Triergang wurde Platz für ein zehntes Gemälde gewonnen, I-Fr<sub>2</sub>, und dieses thematisch dem Gebiet Krieg und Waffen zugeordnet.
+
+{{Entität|I-Fr<sub>1</sub>|rolle=Deckenbild|titel=Leutnant|bild=Band03-2_chunk003_p023_img002.jpg|id=olv337dn}} '''LEUTNANT''' Der Soldat, dessen dunkle Rüstung durch rosa Feldbinde und Helmbusch farbig belebt ist, trägt die Ausrüstung eines Leutnants: Sturmhaube und Rondartsche (Schild), Kurzschwert und Degen.
+
+{{Entität|I-Fr<sub>2</sub>|rolle=Deckenbild|titel=Vorbeiziehende Soldaten|bild=Band03-2_chunk003_p023_img003.jpg|id=rfu186vq}} '''VORBEIZIEHENDE SOLDATEN''' Soldaten mit Schilden, Fahnen und geschulterten Gewehren ziehen paarweise von links nach rechts. Im Hintergrund eine Festung. – Das zu Beginn des 19. Jh. hinzugefügte Bild geht zurück auf einen Stich zum Leben des hl. Johannes Capestranus von Raphael Sadeler d. Ä. nach Johann Matthias Kager im ersten Band der ›Bavaria Sancta‹ des Raderus, erschienen 1615. Aus dieser Illustration ist die Soldatengruppe im Vordergrund fast wörtlich übernommen.
+
+{{Entität|I-Fr<sub>3</sub>|rolle=Deckenbild|titel=Truppenanwerbung|bild=Band03-2_chunk003_p023_img004.jpg|id=oxwg0xdm}} '''TRUPPENANWERBUNG''' Zwei Männer ziehen durch eine waldige Gegend, der rechte von ihnen, mit Feldbinde, Hellebarde und Degen, ist ein Truppenanwerber.
+
+{{Entität|I-Fr<sub>4</sub>|rolle=Deckenbild|titel=Nächtlicher Angriff|bild=Band03-2_chunk003_p023_img005.jpg|id=pwd0xfqd}} '''NÄCHTLICHER ANGRIFF AUF EINE STADT''' Vorne links sieht man eine Gruppe von Soldaten, darunter einen aus dem Bild blickenden Fähnrich mit einer großen roten Fahne. Rechts marschiert weiter unten das Heer, von Fackeln beleuchtet, auf eine tiefer gelegene befestigte Stadt zu und beginnt den Angriff (Vorzeichnung s. S. 140f.).
+
+{{Entität|I-Fr<sub>5</sub>|rolle=Deckenbild|titel=Landsknecht und Bäuerin|bild=Band03-2_chunk003_p023_img007.jpg|id=td4liv1a}} '''LANDSKNECHT UND BÄUERIN''' Die beiden haben sich zwischen Bäumen niedergelassen und rasten. Der Soldat trägt geschlitzte Pluderhosen, Federbarett und eine Pulverflasche am Gürtel, das Schwert hat er abgelegt. Sie hält auf dem Schoß einen Korb mit einem Hahn, zu ihren Füßen liegt ein Hund. Im Hintergrund sieht man in einer Berglandschaft eine Stadt liegen.
+
+{{Entität|I-Fr<sub>6</sub>|rolle=Deckenbild|titel=Mann mit Hund|bild=Band03-2_chunk003_p023_img008.jpg|id=rxu0qw60}} '''AUSRUHENDER MANN MIT HUND''' Der bequem im Gras ausgestreckte Mann rastet im Schatten von Lorbeerbäumen, einen Lorbeerzweig hat er an den Hut gesteckt. Neben ihm liegt ein Hund, der zu ihm aufblickt und sich streicheln läßt. Auch hier wiederum eine reich abgestufte Landschaft mit einer Stadtansicht vor einer Bergkulisse.
+
+{{Entität|I-Fr<sub>7</sub>|rolle=Deckenbild|titel=Entenjagd|bild=Band03-2_chunk003_p024_img001.jpg|id=zazibao8}} '''ENTENJAGD''' Zwei zur Jagd gerüstete Männer treten links aus einem Wald und wenden sich dem rechts gelegenen Fluß zu, wo ein dritter Jäger mit seinem Hund Enten aus dem Schilf aufstöbert. Im Hintergrund vor Bergen eine Stadtansicht.
+
+{{Entität|I-Fr<sub>8</sub>|rolle=Deckenbild|titel=Zwei Juristen, einer schreibend|bild=Band03-2_chunk003_p024_img002.jpg|id=t2troius}} '''ZWEI JURISTEN, EINER SCHREIBEND''' An einem Tisch stehen die beiden durch das Barett gekennzeichneten Rechtsgelehrten einander gegenüber, der eine verweist auf seinen Kollegen, der in ein Buch schreibt. Aus dem durch Pilastergliederung und Vorhandraperie angedeuteten Innenraum sieht man in der Mitte in eine weite Landschaft hinaus.
+
+{{Entität|I-Fr<sub>9</sub>|rolle=Deckenbild|titel=Disputierende Juristen|bild=Band03-2_chunk003_p024_img003.jpg|id=c0y63tfm}} '''DISPUTIERENDE JURISTEN''' An einem mit Büchern und Schreibzeug bedeckten Tisch disputieren zwei Juristen, jeder von ihnen hält ein aufgeschlagenes Buch. Sie tragen Barett und Talar.
+
+{{Entität|I-Fr<sub>10</sub>|rolle=Deckenbild|titel=Zwei Juristen mit Rechtsregel|bild=Band03-2_chunk003_p024_img004.jpg|id=kli82jbt}} '''ZWEI JURISTEN MIT RECHTSREGEL''' In einer offenen Halle, die den Blick in die Landschaft freigibt, stehen sich die beiden mit Barett und Talar bekleideten Juristen gegenüber. Der rechts Stehende verweist auf ein von seinem Gegenüber hochgehaltenes Blatt mit der Inschrift {{Inschrift|1=NEMO QVI CON= / DEMNARE POTEST. / ABSOLVERE / NON POTEST|sprache=la}} (Niemand, der verurteilen kann, kann nicht auch freisprechen).
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk003_p023_img002.jpg|I-Fr<sub>1</sub> Leutnant
+File:Band03-2_chunk003_p023_img003.jpg|I-Fr<sub>2</sub> Vorbeiziehende Soldaten (19. Jh.)
+File:Band03-2_chunk003_p023_img004.jpg|I-Fr<sub>3</sub> Truppenanwerbung
+File:Band03-2_chunk003_p023_img005.jpg|I-Fr<sub>4</sub> Nächtlicher Angriff
+File:Band03-2_chunk003_p023_img007.jpg|I-Fr<sub>5</sub> Landsknecht und Bäuerin
+File:Band03-2_chunk003_p023_img008.jpg|I-Fr<sub>6</sub> Mann mit Hund
+File:Band03-2_chunk003_p024_img001.jpg|I-Fr<sub>7</sub> Entenjagd
+File:Band03-2_chunk003_p024_img002.jpg|I-Fr<sub>8</sub> Zwei Juristen, einer schreibend
+File:Band03-2_chunk003_p024_img003.jpg|I-Fr<sub>9</sub> Disputierende Juristen
+File:Band03-2_chunk003_p024_img004.jpg|I-Fr<sub>10</sub> Zwei Juristen mit Rechtsregel
+</gallery>
+
+[[File:Band03-2_chunk003_p023_img006.jpg|thumb]]
+
+Ergänzungen zur Ikonographie: Die Deckenbilder veranschaulichen den geläufigen, aus dem Prolog zu den »Institutionen« des Corpus juris stammenden Grundsatz, daß der ideale Herrscher nicht nur mit Waffen geschmückt, sondern auch mit Gesetzen bewehrt sein müsse, um sowohl in Kriegs- als auch in Friedenszeiten richtig regieren zu können. Im Krieg bedient er sich der Waffen zur Überwindung seiner Feinde, im Frieden leitet er das Gemeinwesen mittels der Gesetze nach dem Grundsatz der Gerechtigkeit. Nach römischem Denken bezieht sich der Friedensbegriff auf ein rechtlich geordnetes menschliches Zusammenleben im Inneren des Staates. Die Segnungen dieser Rechtsordnung werden nach einem Krieg auch dem besiegten Feind als Pax Romana zuteil und er damit dem römischen Machtbereich eingegliedert. Mit dieser Auffassung steht der bis in die Zeit Maximilians I. tradierte Gedanke in Zusammenhang, daß es das Ziel und die Rechtfertigung des Krieges sei, den Frieden zu sichern oder wieder herzustellen (bellum iustum). Der Begriff des Friedens ist mit dem des Rechts also eng verbunden, die Wahrung von Pax und Iustitia gilt dem Gemeinwohl, das Ziel und Zweck des Staates ist. Sowohl die einzelnen Machtmittel, auf die sich das Amt des Princeps gründet, als auch die verschiedenen Zeiten, in denen er sie einsetzt, sind an der Decke in den vier Rundbildern, deren höfischer Charakter den Bezug zum Fürsten herstellt, gleich stark akzentuiert. Im Gegensatz dazu befassen sich die Friesbilder mit den Untertanen, wobei Krieg und Waffen in drei, Frieden und Gesetze hingegen in sechs Allegorien repräsentiert sind. Die Abfassung und Diskussion der Gesetze und die Bezugnahme auf den Grundsatz, der Richter habe den Beklagten nach Befund der Sache entweder zu verurteilen oder freizusprechen (aus den »Regulae« des Ulpian), verweisen auf die fürstliche Gerechtigkeit zum Wohl der Untertanen. Der Friede wird durch die Jagd repräsentiert, die als Erquickung des Gemütes gilt, aber auch als Feindin des Müßiggangs, denn sie ist bereits Vorspiel und Übung für den Krieg. Den Frieden als eine Zeit der Muße zeigen hingegen die beiden idyllischen Szenen der Rast. Der Hahn im Korb und der Hund sind keine reinen Genremotive, vielmehr gemahnen sie als Zeichen der Wachsamkeit daran, auch im entspannten Zustand auf der Hut zu sein. Lorbeerzweig und Lorbeerbäume schließlich symbolisieren die Regentschaft des Friedensfürsten und verweisen speziell auf Augustus. Mit der Konzeption des Friedensherrschertums verbindet sich die Hoffnung auf glückliche Zeiten, auf die im ersten Trierzimmer Bezug genommen ist durch die Bekrönung des Kachelofens mit dem Vogel Phoenix, der im Feuer wiedergeboren wird. Die Deckenbilder, die scheinbar ein ausgewogenes, auf Waffen und Gesetze begründetes Fürstenideal vor Augen führen, werden durch die Praedominanz des Friedens in ihrer Aussage modifiziert. (Zur Thematik: Dora und Erwin Panofsky, Pandora’s Box. The Changing Aspects of a Mythical Symbol, London 1956, S. 40f. – Ernst H. Kantorowicz, On transformations of Apolline ethics. In: Charites, Studien zur Altertumswissenschaft, Bonn 1957, S. 265–274. Tonio Hölscher, Victoria Romana, Mainz 1967, vor allem S. 94. – Johannes Erichsen, Princeps Armis Decoratus. Zur Ikonographie Kurfürst Maximilians I., in: Kat. Wittelsbach II/1, S. 196–224.)
+
+=== II Zweites Zimmer von S, sog. Saal des Rechts (Raum 48) ===
+
+[[File:Band03-2_chunk003_p024_img005.jpg|thumb|Trierzimmer II Zweites Zimmer von S, sog. Saal des Rechts. Grundriß nach Plan II. Rekonstruktion der Bildanordnung des Zustands von 1615/20]]
+
+[[File:Band03-2_chunk003_p024_img006.jpg|thumb|Trierzimmer II Zweites Zimmer von S, sog. Saal des Rechts. Heutiger Zustand]]
+
+II<sub>A–B</sub> '''DAS WESEN DES RECHTS'''
+
+{{Entität|II<sub>A</sub>|rolle=Deckenbild|titel=Ius naturale aut divinum|bild=Band03-2_chunk003_p025_img001.jpg|id=myw2o9sd}} '''IUS NATURALE AUT DIVINUM''' Auf steinigem Boden kniet eine Frau in hellem Gewand und blauem Mantel. Sie erhebt demütig den Blick und erhält von oben aus einer himmlischen Gloriole zwei Tafeln mit der ›Goldenen Regel‹, einmal in positiver und einmal in negativer Fassung {{Inschrift|QVOD / TIBI / NON VIS FIERI / ALTERI / NE / FECERIS|sprache=la|typ=Bibelzitat}} (nach {{Abk|Tob}} 4, 16) und {{Inschrift|QVOD / TIBI / VIS / FIERI / ALTERI / FECERIS|sprache=la|typ=Bibelzitat}} ({{Abk|Mt}} 7,12; {{Abk|Lc}} 6, 31; Was du dir nicht wünschst, das tu keinem andern; was du dir selbst wünschst, das tu andern).
+
+[[File:Band03-2_chunk003_p025_img001.jpg|thumb|II<sub>A</sub> Ius naturale aut divinum]]
+
+{{Entität|II<sub>B</sub>|rolle=Deckenbild|titel=Ius humanum|bild=Band03-2_chunk003_p025_img002.jpg|id=oa26ki69}} '''IUS HUMANUM''' In einer Palastarchitektur mit olivgrüner Vorhangdraperie sitzt über Stufen eine Frau in hellem Gewand mit gold-braun glänzendem Mantel über den Knien vor einer offenen Arkade. Sie trägt einen Helm mit rotem Federbusch und hält in der Linken eine Waage, deren eine Schale durch ein Schwert und andere Waffen nach unten gezogen ist. Ihr Blick folgt ihrem ausgestreckten rechten Arm. Zwischen beiden Bildern befand sich ursprünglich auf einer Tafel in goldenen Lettern auf blauem Grund die Inschrift {{Inschrift|IN SANCTITATE ET IVSTITIA|sprache=la}} (Pistorini, {{Abk|fol.}} 52 r).
+
+[[File:Band03-2_chunk003_p025_img002.jpg|thumb|II<sub>B</sub> Ius humanum]]
+
+Die wechselseitige Bezogenheit der Inhalte der beiden Bilder wird durch die Komposition sinnfällig. Für das Christentum, vor allem nach neuscholastischer Anschauung, ist das Naturrecht Ausdruck des von Gott in die menschliche Natur gepflanzten Gemeinwillens und sittlichen Verhaltens. Dafür steht im Bild die vom Himmel gesandte ›Goldene Regel‹, ein allgemeines Moralprinzip für die Gestaltung des Gemeinschaftslebens, das in allen Kulturen Gültigkeit besitzt (Hans Ulrich Hoche, Die ›Goldene Regel‹, in Zeitschrift f. Philisoph. Forschung 1978, S. 355 f.). Die ius humanum-Personifikation ist der des Naturrechts zugewandt, als wolle sie aus ihren Händen die ›Goldene Regel‹ empfangen. In der Zurückführung des Naturrechts auf den göttlichen Willen erfährt so auch die Rechtsausübung der Obrigkeit ihre Beglaubigung (Christoph Link, Herrschaftsordnung und bürgerliche Freiheit. Grenzen der Staatsgewalt in der älteren deutschen Staatslehre, Wien-Köln-Graz 1979, S. 93 ff., 206 ff.).
+
+II-Fr<sub>1–11</sub> '''DIE RECHTSORDNUNG''' Friesbilder mit halbfigurigen Darstellungen, bezogen auf Gesetzeskodifikationen, auf einzelne Rechtsbereiche und Rechtsregeln.
+
+Im ursprünglichen Zustand besaß der Raum neun Friesbilder, je zwei auf den Schmalseiten, an der N-Wand drei und an der S-Wand zwei. Nach einer Umgestaltung zu Beginn des 19. Jh. wurden II-Fr<sub>7 und 10</sub> hinzugefügt und II-Fr<sub>6 und 8</sub> ausgetauscht.
+
+{{Entität|II-Fr<sub>1</sub>|rolle=Deckenbild|titel=Ius civile|bild=Band03-2_chunk004_p001_img001.jpg|id=po50ykue}} '''IUS CIVILE''' Ein junger Mann in Renaissancegewand, das erhobene Schwert in der Rechten, hält im linken Arm ein Buch mit der Aufschrift {{Inschrift|IVS / CIVILE|sprache=la|typ=Beischrift}}. Vor ihm auf einem Kissen Kaiserkrone und Zepter.
+
+{{Entität|II-Fr<sub>2</sub>|rolle=Deckenbild|titel=Ius bellicum|bild=Band03-2_chunk004_p001_img003.jpg|id=wwqrrpdb}} '''IUS BELLICUM''' Neben einer mit einem Vorhang drapierten Säule steht ein älterer Mann im Harnisch. Er hält in der Rechten das erhobene Schwert. Auf einem Tisch vor ihm liegen ein geöffnetes Buch mit der Inschrift {{Inschrift|IVS / BELLICUM|sprache=la|typ=Beischrift}} und daneben ein weiteres, geschlossenes Buch sowie Herzogshut und ein Helm; im Hintergrund sieht man Zelte.
+
+{{Entität|II-Fr<sub>3</sub>|rolle=Deckenbild|titel=Qui tacet, non negat|bild=Band03-2_chunk004_p001_img002.jpg|id=hmvkdfsn}} '''QUI TACET, NON NEGAT''' Ein Jurist in seiner Studierstube legt beide Hände auf ein geschlossenes, aufrecht stehendes Buch. Auf einem aufgeschlagenen Buch daneben steht {{Inschrift|QVI / TACET / NON / NEGAT|sprache=la}} (Wer schweigt, verneint nicht). Die Regel entstammt dem kanonischen Recht und ist im 6. Buch der ›Dekretalen‹ als Grundsatz Papst Bonifaz VIII. in der Form »Qui tacet, consentire videtur« (Wer schweigt, scheint zuzustimmen) überliefert.
+
+{{Entität|II-Fr<sub>4</sub>|rolle=Deckenbild|titel=Leges Boiaricae|bild=Band03-2_chunk004_p001_img004.jpg|id=p8uk848y}} '''LEGES BOIARICAE''' In einer Architektur mit Säulen und einer Vorhangdraperie steht in der Mitte ein König mit seinen Insignien, begleitet von zwei Männern in Renaissancegewändern. Der zu seiner Rechten in Weiß-Blau Gekleidete legt seine linke Hand auf ein bayerisches Wappen, in der rechten hingegen hält er ein Buch mit der Inschrift {{Inschrift|LE / GES / BOIARICAE|sprache=la|typ=Beischrift}}. Der andere Mann, in Gelb und Blau gekleidet, der ein Barett auf dem Kopf trägt, stützt seine rechte Hand auf eine Tafel mit der gleichen Inschrift <i>{{Inschrift|LEGES / BOIARICAE|sprache=la|typ=Beischrift}}</i>. Seine Linke hat er auf ein Wappen mit goldenen Lilien auf blauem Grund gelegt.
+
+{{Entität|II-Fr<sub>5</sub>|rolle=Deckenbild|titel=Invito beneficium non datur|bild=Band03-2_chunk004_p001_img006.jpg|id=uyawakx9}} '''INVITO BENEFICIUM NON DATUR''' In einem Innenraum, durch dessen Fenster man in eine Berglandschaft blickt, sitzt ein lesender Jurist. In dem neben ihm aufgeschlagenen Buch ist die aus dem Corpus Juris (Dig. I. 17, 69) stammende Regel verzeichnet {{Inschrift|INVITO / BENEFICIVM / NON / DATVR|sprache=la}} (Wer nicht will, bekommt die Vergünstigung nicht).
+
+{{Entität|II-Fr<sub>6</sub>|rolle=Deckenbild|titel=Philosophie|bild=Band03-2_chunk004_p001_img005.jpg|id=pz22elkf}} '''PHILOSOPHIE''' Ein Mann, das Haupt von Sternen umgeben, deutet mit der rechten Hand nach vorn, in der Linken hält er ein Zepter. Dahinter sieht man eine Tafel mit der Inschrift {{Inschrift|PHILOSO/PHIE|sprache=de|typ=Beischrift}}. – Darstellung aus dem beginnenden 19. Jh.
+
+An dieser Stelle befand sich ursprünglich die Personifikation des DECRETUM (nicht erhalten, Beschreibung nach Pistorini, {{Abk|fol.}} 53 r) »... è delineata Figura rappresentante un Monaco Benedettino di reverendo aspetto, che nella Destra tiene la Penna in atto di voler scrivere, ma quasi pensieroso tiene fisse le luci sù gran Libro nel quale stanno espresse le seguenti parole {{Inschrift|DECRETVM|sprache=la|typ=Beischrift}}«.
+
+{{Entität|II-Fr<sub>7</sub>|rolle=Deckenbild|titel=Iustitia und Concordia|bild=Band03-2_chunk004_p001_img008.jpg|id=u0csiaky}} '''IUSTITIA – CONCORDIA''' In der Mitte ein großer geflügelter Genius, die Linke auf eine Tafel mit der Inschrift {{Inschrift|1=CONCOR = / DIA|sprache=la|typ=Beischrift}} gelegt, die Rechte auf eine weitere Tafel mit der Inschrift {{Inschrift|1=IVSTI = / TIA|sprache=la|typ=Beischrift}}. Links, bei Iustitia, ein Knabe mit Schwert, rechts einer mit einem Liktorenbündel. – Zu Beginn des 19. Jh. hinzugefügtes Bild.
+
+{{Entität|II-Fr<sub>8</sub>|rolle=Deckenbild|titel=Theologie|bild=Band03-2_chunk004_p001_img007.jpg|id=v39t2e2a}} '''THEOLOGIE''' Ein älterer Mann legt die Rechte auf ein Buch mit der Inschrift {{Inschrift|THEOLOGIE|sprache=de|typ=Beischrift}}, vor ihm liegt ein Kreuz. – Darstellung aus dem beginnenden 19. Jh.
+
+An dieser Stelle befand sich ursprünglich die Personifikation des IUS PONTIFICIUM (nicht erhalten, Beschreibung nach Pistorini {{Abk|fol.}} 53 r) »... stà effiggiato giovane adulto Vestito d'habito bianco e Manto Turchino; Con ambe le mani sostiene un gran Libro, nel quale stà caratterizzata L'Inscrittione seguente: {{Inschrift|IVS PONTIFICIVM|sprache=la|typ=Beischrift}}. À banda stà una tonda mensa su la quale stà Coscino di colore Celeste, sú quale stà depositata la Mitra Pontificia, con le due Chiavi, l'una d'oro, e l'altra d'argento«.
+
+{{Entität|II-Fr<sub>9</sub>|rolle=Deckenbild|titel=Codex Theodosianus|bild=Band03-2_chunk004_p002_img001.jpg|id=bqk537r5}} '''CODEX THEODOSIANUS''' Vor einer Balustrade steht Kaiser Theodosius, mit Lorbeer bekränzt, über dem Muskelpanzer das Paludamentum und in der rechten Hand den Kommandostab, die linke liegt auf einer Tafel mit der Inschrift {{Inschrift|CODEX / THEODO/SIANVS|sprache=la|typ=Beischrift}}.
+
+{{Entität|II-Fr<sub>10</sub>|rolle=Deckenbild|titel=Patria|bild=Band03-2_chunk004_p002_img002.jpg|id=vw6uis2g}} '''PATRIA''' Ein alter, bekränzter Mann in roter Toga, die Linke auf eine Tafel gestützt mit der Aufschrift {{Inschrift|STRENVE / ET / PRVDENTER|sprache=la}}, ermahnt zwei vor ihm stehende gerüstete Krieger, die ein Schild mit der Aufschrift {{Inschrift|PATRIA|sprache=la|typ=Beischrift}} halten, für das Vaterland mit Tapferkeit und Umsicht zu kämpfen. Links ein von einem Diener gehaltenes Pferd, im Hintergrund eine Festung. – Zu Beginn des 19. Jh. hinzugefügtes Bild an der Stelle, an der ehemals der Kamin in die Frieszone einschnitt.
+
+{{Entität|II-Fr<sub>11</sub>|rolle=Deckenbild|titel=Institutiones Iustiniani|bild=Band03-2_chunk004_p002_img003.jpg|id=qaecpy3o}} '''INSTITUTIONES IUSTINIANI''' Kaiser Justinian, mit Lorbeer bekränzt, im Körperpanzer und Mantel, hält ein Buch im Arm mit der Inschrift {{Inschrift|INSTI / TVTI / ONES / IVSTI/NIA/NI|sprache=la|typ=Beischrift}}.
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk004_p001_img001.jpg|II-Fr<sub>1</sub> Ius civile
+File:Band03-2_chunk004_p001_img003.jpg|II-Fr<sub>2</sub> Ius bellicum
+File:Band03-2_chunk004_p001_img002.jpg|II-Fr<sub>3</sub> Qui tacet, non negat
+File:Band03-2_chunk004_p001_img004.jpg|II-Fr<sub>4</sub> Leges Boiaricae
+File:Band03-2_chunk004_p001_img006.jpg|II-Fr<sub>5</sub> Invito beneficium non datur
+File:Band03-2_chunk004_p001_img005.jpg|II-Fr<sub>6</sub> Philosophie (19. Jh.)
+File:Band03-2_chunk004_p001_img008.jpg|II-Fr<sub>7</sub> Iustitia und Concordia (19. Jh.)
+File:Band03-2_chunk004_p001_img007.jpg|II-Fr<sub>8</sub> Theologie (19. Jh.)
+File:Band03-2_chunk004_p002_img001.jpg|II-Fr<sub>9</sub> Codex Theodosianus
+File:Band03-2_chunk004_p002_img002.jpg|II-Fr<sub>10</sub> Patria (19. Jh.)
+File:Band03-2_chunk004_p002_img003.jpg|II-Fr<sub>11</sub> Institutiones Iustiniani
+</gallery>
+
+Ergänzungen zur Ikonographie: In das ikonographische Programm war der große, auf Säulen ruhende Marmorkamin an der Südseite mit einbezogen. Er trug eine Marmorbüste Karls des Großen auf dem Gesims. Außerhalb der Säulenordnung saßen in flachen Nischen zwei schmale Gemälde, rechts mit der Darstellung eines Jünglings mit einem Buch und der Inschrift {{Inschrift|ARTE|sprache=la|typ=Beischrift}}, links mit der eines Kriegers mit Schild und Spieß und der Inschrift {{Inschrift|MARTE|sprache=la|typ=Beischrift}}. Das Ideal des sowohl durch Kriegskunst als durch gelehrte Bildung sich auszeichnenden Herrschers, für das die Allegorik des 16. Jh. in Bezug auf Julius Caesar die Formulierung ›Ex utroque Caesar‹ gefunden hat, ist hier auf Karl den Großen bezogen, der als Stammvater der Dynastie angesehen wurde. Etwa in Höhe der Friesbilder umschloß die Kaminbekrönung ein Rundbild mit der Darstellung eines römischen Kaisers, mit einem vom Kreuz bekrönten Zepter und einem Buch mit der Inschrift {{Inschrift|BASILICA NOVELLAE|sprache=la|typ=Beischrift}} (Pistorini, {{Abk|fol.}} 54 r u.v.; Faßmann, vor Nr. 482. Zum Verbleib der drei Bilder s. S. 142).
+
+Die Aufteilung der Friesbilder bezieht sich auf den Gedanken des Ius utrumque, wonach seit dem Mittelalter innerhalb des christlichen Staates die beiden Bereiche des Ius civile und des Ius canonicum einander zugeordnet sind. Zum kanonischen Recht gehören die verlorenen Gemälde mit dem Ius pontificium (zu II-Fr<sub>8</sub>) und Decretum (zu II-Fr<sub>6</sub>). Letzteres stellte den eigentlichen Schöpfer der kirchlichen Rechtswissenschaft dar, den Kamaldulensermönch Gratian, dessen um 1140 geschaffenes Werk, das ›Decretum‹ [Gratiani], die Grundlage des kirchlich gesetzten Rechts bildet, das im Ius pontificium von den Päpsten weitergeführt wurde. Beide Werke wurden im 16. Jh. zu einem Codex, dem ›Corpus iuris canonici‹, vereint.
+
+Das aus verschiedenen Quellen, vor allem aus dem römischen Recht geschöpfte Ius civile wird auf den Kaiser als den Nachfolger der römischen Imperatoren zurückgeführt (Kaiserrecht). Die zugehörige Allegorie (II-Fr<sub>1</sub>) zeigt einen Mann in für damalige Zeit altertümlicher Renaissancekleidung, die wohl, in Analogie zu sonstiger Schilderung historischer Gestaltung durch Peter Candid (Volk-Knüttel 1976, S. 58), ein zeitlich noch weiter zurückliegendes Ereignis meint, vielleicht die Inkraftsetzung des römischen Rechts im Mittelalter, die man Kaiser Lothar von Supplinburg zuschrieb (Lotharingische Legende).
+
+Gegenüber dem innerstaatlichen Ius civile vertritt das Ius bellicum (II-F<sub>2</sub>) die zwischenstaatlichen Rechtsbeziehungen. Es ist Bestandteil des aus dem römischen Recht herkommenden Ius gentium, aus dem sich später das Völkerrecht entwickelt hat, und bezieht sich auf die im Krieg zwischen den einzelnen Parteien geltenden Rechtsnormen, die sich an der in den einzelnen Territorien geübten Praxis ausrichteten.
+
+Die zu Beginn des 17. Jh. in Europa bestehende Rechtsordnung hatte sich aus einer Vereinigung römischen, kanonischen und germanischen Rechts gebildet. Drei Darstellungen beziehen sich auf wichtige Kodifizierungen des römischen Rechts. Dem Codex des Kaisers Theodosius (II–Fr<sub>9</sub>) folgen die ›Institutiones‹ Justinians (II–Fr<sub>11</sub>), das amtliche Einführungsbuch des ›Corpus iuris civilis‹. Das Rundbild, das sich ehemals über dem heute verschwundenen Kamin befand, schließlich verwies auf die ›Basilica‹ und ›Novellae‹ des Kaisers Leo VI., des Weisen (886-911). An betonter Stelle, gegenüber dem Kamin mit der Büste Karls des Großen, war die ›Lex Baiuvariorum‹ (II–Fr<sub>4</sub>), eine Gesetzeskompilation aus bayerischem Volksrecht und fränkischem Königsrecht, besonders hervorgehoben. Sie wird repräsentiert durch den fränkischen König Dagobert (†638) und zwei Begleiter mit bayerischem bzw. fränkischem (französischem) Wappen, wobei wohl dem Franken, der das Barett trägt, die im Prolog erwähnte Funktion des gesetzgeberischen Beraters zufällt. Dieses Gesetz wurde unter Karl dem Großen ergänzt und neu herausgegeben. Auf den beiden verbleibenden Friesbildern, die die ›Lex Baiuvariorum‹ flankieren, sind jeweils eine Maxime des ›Corpus iuris‹ (II-Fr<sub>5</sub>) und eine des ›Decretum‹ (II-Fr<sub>3</sub>) veranschaulicht.
+
+Die ikonographische Einheit des sehr präzise gefaßten Programms dieses Raums ist zu Beginn des 19. Jh. durch die Auswechslung und Hinzufügung von Gemälden zerstört worden. Diese suchen sich zwar in der Thematik anzupassen, bleiben in ihrer Aussage jedoch unverbindlich. Es ist zu vermuten, daß die kirchenrechtlichen Darstellungen nicht allein aufgrund baulicher Veränderungen ausgewechselt wurden, sondern auch aus inhaltlichen Erwägungen.
+
+=== III Kabinett. Der Raum ist nicht erhalten. Er war eingebaut im dritten Zimmer von S (Raum 49) ===
+
+[[File:Band03-2_chunk004_p002_img004.jpg|thumb|Trierzimmer III Kabinett. Der Raum ist nicht erhalten. Er war eingebaut im dritten Zimmer von S (Raum 49). Grundriß nach Plan II. Rekonstruktion der Bildanordnung]]
+
+Die ursprüngliche Ausmalung umfaßte ein achteckiges Deckenbild im Gewölbe (III) und drei Wandbilder, davon zwei breitere an der Längswand und über dem Fenster (III-W<sub>1–2</sub>) sowie ein schmäleres über der Eingangstür (III-W<sub>3</sub>). III-W<sub>1 und 3</sub> sind erhalten, die übrigen, wie auch der Ofen, werden nach Pistorini beschrieben.
+
+{{Entität|III|rolle=Deckenbild|titel=Concordia|id=h8p1iya8}} '''CONCORDIA''' (nicht erhalten, keine Abbildung) »... Figura di Donna, che siede sú gran fascio d'Haste ne le parti estreme superiori armati d'acuti e pungentissimi ferri; Ne la sinistra stringe il Caduceo di Mercurio, nel estrema parte di quello invece delle due alette stanno due mani l'una à l'altra congiunte. A sinistra stà adaggiato Lupo rapace, e vicino a quello una loquace Gazza, attorno del lungo collo della quale sta invogliato lungo striscio di Carta nella quale mirasi l'inscrittione seguente: {{Inschrift|HOSTIS IN EXITIVM COEVNT ET FAEDERA IVNGVNT|sprache=la}} (Um den Feind zu vernichten, kommen sie zusammen und schließen ein Bündnis). A sinistra stanno sul suolo negletti un elmo et un scudo« (Pistorini, {{Abk|fol.}} 56 v). Pallavicino (S. 109) und Schmid (S. 142) erwähnen unter den Tieren außer dem Wolf und der Elster auch noch einen Kranich.
+
+{{Entität|III-W<sub>1</sub>|rolle=Deckenbild|titel=Minerva als Friedensbringerin|bild=Band03-2_chunk004_p003_img002.jpg|id=impme8n1}} '''MINERVA ALS FRIEDENSBRINGERIN''' (nicht in situ, BSGS {{Abk|Inv.}} Nr. 2914) Minerva-Athena, mit Helm und Brustwehr, sitzt vor einer Landschaft, die Lanze in der Rechten, mit der Linken weist sie auf den Ölbaum, an den sie ihren Panzer und ihre Waffen gehängt hat, zu Füßen des Baumes ihre Attribute, die Eule und Bücher. Links im Bild die Inschrift {{Inschrift|ARMA OLEAMQVE VIDES? / HOMINVM O SI PECTORA QVANTVM / VRIT AMOR BELLI, / PACIS ET VRAT AMOR!|sprache=la}} (Siehst du Waffen und Ölbaum? O wenn doch die Herzen der Menschen ebensosehr wie von Kriegslust von Liebe zum Frieden erglühten!) (Vorzeichnung von Candid mit leichten Varianten gegenüber der Ausführung s. S. 140 f.).
+
+[[File:Band03-2_chunk004_p003_img002.jpg|thumb|III-W<sub>1</sub> Minerva als Friedensbringerin, BSGS]]
+
+{{Entität|III-W<sub>2</sub>|rolle=Deckenbild|titel=Neptun bringt das Streitroß hervor|id=gec3y2yn}} '''NEPTUN BRINGT DAS STREITROSS HERVOR''' (nicht erhalten, keine Abb.) »... Vecchio rozzo, e nudo, e solo coperto à luogo à luogo d'un Cendale Azzurro Siede sù l'inneguale suolo; Tiene impugnato con la Destra un gran Tridente, col quale à tutto potere percotì la terra; da la quale poderosa percossa di subito n'esce un bellicoso Cavallo. Questo è NETVNNO. Si mirano nel medemo Quadro Mari conseggiati da Galere, e Navi; e sù un pezzo di Murigno stanno le seguenti parole: {{Inschrift|EN QVEM VASTA TREMVNT MARIA: EN CVI PRIMA FREMENTEM FVDIT EQVVM MAGNO TELLVS PERCVSSA TRIDENTI|sprache=la}}« (Pistorini, {{Abk|fol.}} 55 v f.) (Schau, vor wem die weiten Meere erzittern, schau, wem als ersten die mit dem großen Trident erschütterte Erde das schnaubende Roß entließ. – Nach Vergil, Georgica I, 12 ff.).
+
+{{Entität|III-W<sub>3</sub>|rolle=Deckenbild|titel=Die Schließung des Janustempels|bild=Band03-2_chunk004_p003_img001.jpg|id=cu09w84f}} '''DIE SCHLIESSUNG DES JANUSTEMPELS''' (nicht in situ, BSV {{Abk|Inv.}} Nr. G 38) Ein Herrscher im Körperpanzer, Mantel und Lorbeerkranz schließt mit der rechten Hand die Tür des Janustempels zum Zeichen des Friedens; im Hintergrund ein Rundtempel, bekrönt von Jupiter auf dem Adler. Vorn die Inschrift {{Inschrift|ASPERA IAM POSITIS / MITESCANT SECVLA BELLIS|sprache=la}} (Nun mögen sich die harten Zeiten mildern, da die Kriege beendet sind. – Nach Vergil, Aeneis I, 291).
+
+[[File:Band03-2_chunk004_p003_img001.jpg|thumb|III-W<sub>3</sub> Die Schließung des Janustempels, BSV]]
+
+Ergänzungen zur Ikonographie: Die Darstellungen von Minerva-Athena und Neptun-Poseidon beziehen sich auf ihren Streit um das attische Land, aus dem Athena mit dem Ölbaum gegenüber Poseidon mit dem Schlachtroß als Siegerin hervorging. Mit dem Herrscher, der den Janustempel schließt, ist Augustus gemeint, wie sich aus dem Zitat aus Vergils ›Aeneis‹ ergibt. Es bezieht sich auf die Ankündigung friedlicher Zeiten unter Augustus, die durch Jupiter ausgesprochen wird, der im Hintergrund des Bildes erscheint. Zu der Friedensverheißung gehört auch Concordia, ebenso wie Pax eine Personifikation der neuen augusteischen Glückszeit. Die Inschrift bezeichnet die Concordia-Darstellung als ein gegen den Feind gerichtetes Bündnis, womit eine Voraussetzung für den Frieden erfüllt ist, denn dieser wird nach römischem Verständnis nach einem Sieg über alle Feinde erreicht.
+
+Mit in das Programm einbezogen war der große Kachelofen, den eine plastische Gruppe bekrönte. Über einem Erdglobus mit Darstellung der einzelnen Länder, Flüsse und Meere saß ein großer Adler mit ausgebreiteten Schwingen, das Blitzbündel Jupiters in den Fängen. Auf dem Rücken trug er den Göttervater selbst, »vestito alla Reggia il Capo adornato di Corona aurea« (Pistorini, {{Abk|fol.}} 55 r u. v.). Jupiter, dem Beherrscher des Weltalls, wird in der augusteischen Dichtung Augustus als Herr der Erde gegenübergestellt. Wenn hier Jupiter auf der Erdkugel thront, bedeutet das eine Anspielung auf diesen Herrschaftsanspruch: Augustus ist über die Erde gesetzt, wie Jupiter über das Weltall, und beide werden gleichermaßen Herrscher und Vater genannt (Ovid, Metamorphosen XV, 858).
+
+=== IV Kabinett. Der Raum ist nicht erhalten. Er war eingebaut im dritten Zimmer von N (Raum 51) ===
+
+[[File:Band03-2_chunk004_p002_img005.jpg|thumb|Trierzimmer IV Kabinett. Der Raum ist nicht erhalten. Er war eingebaut im dritten Zimmer von N (Raum 51). Grundriß nach Plan II. Rekonstruktion der Bildanordnung]]
+
+Die ursprüngliche Ausmalung umfaßte ein achteckiges Deckenbild im Gewölbe (IV) und drei Wandbilder, davon zwei breitere an der Längswand bzw. über dem Fenster (IV-W<sub>1–2</sub>) und ein schmäleres über der Eingangstür (IV-W<sub>3</sub>). IV-W<sub>1,3</sub> sind erhalten, die übrigen, wie auch der Ofen, werden nach Pistorini beschrieben.
+
+{{Entität|IV|rolle=Deckenbild|titel=Bonus Eventus|id=sph6ib9e}} '''BONUS EVENTUS''' (nicht erhalten, keine Abbildung) »... Figura di Giovanetto sopra nubbe sedente, Vestito di Veste verde; Nella Destra tiene aurea Tazza piena di liquore di Bacco; Stringe con la Sinistra un mazzo di sucche spiche, intramezzate con sonnocchiosi Papaveri; Su una nubbe à Destra stà appoggiato e situato un Cornucopia, dal quale due Puttini cavano à garra Grappe di negre Uve; A sinistra stà sú altra nubbe altro Cornucopia, quale parimente viene impoverito di spiche, e Papaveri; Sopra il di lui capo, e nel Cielo per dritto diametro stá lucida stella; Sú la nubbe dove posa si vede la seguente Inscrittione: {{Inschrift|BONVS EVENTVS|sprache=la|typ=Beischrift}}« (Pistorini, {{Abk|fol.}} 61 r).
+
+{{Entität|IV-W<sub>1</sub>|rolle=Deckenbild|titel=Securitas Publica|bild=Band03-2_chunk004_p003_img003.jpg|id=me40apdu}} '''SECURITAS PUBLICA''' (nicht in situ, BSGS {{Abk|Inv.}} Nr. 2918) Eine vor einer Landschaft sitzende Frau stützt den linken Arm auf eine Säule, in der rechten Hand hält sie einen Palmzweig. Auf ihrem Kopf sitzt eine Taube mit einem Ölzweig im Schnabel. Unten rechts die Inschrift {{Inschrift|SECVRITAS PVB|sprache=la|typ=Beischrift}}. [lica]
+
+[[File:Band03-2_chunk004_p003_img003.jpg|thumb|IV-W<sub>1</sub> Securitas Publica, BSGS]]
+
+{{Entität|IV-W<sub>2</sub>|rolle=Deckenbild|titel=Felicitas Publica|id=k5jxhfd0}} '''FELICITAS PUBLICA''' (nicht erhalten, keine Abbildung) »... Figura di Donna giovane, che siede sopra una Cattedra; e sostiene con La Destra il Caduceo di Mercurio, e con la sinistra e braccio detto abbraccia un grande Cornucopia pieno di frondi e variati frutti; Sù una colonna situata à destra stanno intagliati caratteri del seguente tenore: {{Inschrift|FAELICITAS PVBLICA|sprache=la|typ=Beischrift}}« (Pistorini, {{Abk|fol.}} 60 v).
+
+{{Entität|IV-W<sub>3</sub>|rolle=Deckenbild|titel=Salus Publica|bild=Band03-2_chunk004_p003_img004.jpg|id=fyzx5j3m}} '''SALUS PUBLICA''' (nicht in situ, BSV {{Abk|Inv.}} Nr. G39) Eine Frau sitzt neben einem Opferaltar und hält in der Rechten eine Schale, aus der sie eine Schlange tränkt, die sich um den Altar ringelt. Im Vordergrund links die Inschrift {{Inschrift|SALVS PVB|sprache=la|typ=Beischrift}}. [lica]
+
+[[File:Band03-2_chunk004_p003_img004.jpg|thumb|IV-W<sub>3</sub> Salus Publica, BSV]]
+
+Ergänzungen zur Ikonographie: Das Wirken der in diesem Kabinett dargestellten Gottheiten des guten Gedeihens, der öffentlichen Sicherheit, des Glücks und der Wohlfahrt richtet sich auf das Wohl der Allgemeinheit. Auf diese Thematik war auch die Darstellung auf dem Kachelofen bezogen, die Marcus Curtius auf steigendem Pferd zeigte, mit dem er sich in den Abgrund stürzte, um das Vaterland zu retten.
+
+=== V Zweites Zimmer von N, sog. Saal der Entscheidung (Raum 52) ===
+
+[[File:Band03-2_chunk004_p006_img002.jpg|thumb|Trierzimmer V Zweites Zimmer von N, sog. Saal der Entscheidung. Heutiger Zustand]]
+
+[[File:Band03-2_chunk004_p006_img004.jpg|thumb|Trierzimmer V Zweites Zimmer von N, sog. Saal der Entscheidung. Grundriß nach Plan II. Rekonstruktion der Bildanordnung des Zustands von 1615/20]]
+
+V<sub>A–B</sub> '''WAHL UND ENTSCHEIDUNG'''
+
+{{Entität|V<sub>A</sub>|rolle=Deckenbild|titel=Diiudicatio|bild=Band03-2_chunk004_p004_img001.jpg|id=duramy23}} '''DIIVDICATIO – ENTSCHEIDUNG''' Auf Stufen vor einem Gebäude sitzt ein bärtiger Mann in grün-rosa changierendem Untergewand und hellblauem, rosa gefütterten Mantel. Er hält in der erhobenen Linken eine ausbalancierte Waage, mit der Rechten umfaßt er Richtscheit, Winkelmaß, Zirkel und Bleiwaage. (Zeichnung mit Studien zur Figur, möglicherweise Kopie nach einem Original Candids s. S. 141).
+
+[[File:Band03-2_chunk004_p004_img001.jpg|thumb|V<sub>A</sub> Diiudicatio]]
+
+{{Entität|V<sub>B</sub>|rolle=Deckenbild|titel=Delectus|bild=Band03-2_chunk004_p004_img002.jpg|id=rhmj2z9a}} '''DELECTVS – WAHL''' Ein unter einer Eiche auf Ährenbündeln sitzender bärtiger Mann hält in der Linken einen Rechen, den rechten Arm legt er auf ein rundes Sieb. Zu seinen Füßen links auf zwei getrennten Haufen Spreu und Weizen. Seine Kleidung ist ohne starke farbige Akzente in Rosa, Gelb und Weiß gehalten.
+
+[[File:Band03-2_chunk004_p004_img002.jpg|thumb|V<sub>B</sub> Delectus]]
+
+Zwischen beiden Bildern befand sich ursprünglich in der Mitte der Decke auf einer achteckigen Tafel in goldenen Lettern auf blauem Grund die Inschrift: {{Inschrift|EXPENDIT AC SELIGIT|sprache=la}} (Pistorini, {{Abk|fol.}} 57 c).
+
+V-Fr<sub>1–11</sub> Friesbilder Der Raum hatte, wie das zweite Zimmer von Süden, ursprünglich neun Friesbilder, je zwei an den Schmalseiten, zwei an der Nordwand und drei an der Südwand. Sie sind alle zu Beginn des 19. Jh. gegen neue Bilder ausgetauscht worden; das ursprüngliche Programm ist dadurch zerstört worden. Zu diesem Zeitpunkt gewann man als Folge baulicher Veränderung (s. S. 140) auch Platz für zwei neue Friesbilder, V-Fr<sub>4 und 7</sub>. Das Programm der verlorenen Gemälde überliefert Pistorini ({{Abk|fol.}} 57 vff.). (Planskizzen S. 160)
+
+Jetzige Folge
+
+{{Entität|V-Fr<sub>1</sub>|rolle=Deckenbild|titel=Schwert und Schild|bild=Band03-2_chunk004_p005_img001.jpg|id=vgw4kh6o}} '''SCHWERT UND SCHILD''' Stilleben mit einem großen Rundschild, der an den Stumpf eines Baumes gelehnt ist. An einem Zweig hängen ein Eichenkranz und ein Schwert, auf dem Boden liegt ein Helm.
+
+{{Entität|V-Fr<sub>2</sub>|rolle=Deckenbild|titel=Rundsockel und Musikinstrumente|bild=Band03-2_chunk004_p005_img003.jpg|id=ef88scd0}} '''RUNDSOCKEL UND MUSIKINSTRUMENTE''' An einen mit Efeu bewachsenen Rundsockel ist eine Lyra gelehnt, auf dem Boden liegen eine Trompete und zwei Tambourins.
+
+{{Entität|V-Fr<sub>3</sub>|rolle=Deckenbild|titel=Genius mit Lorbeerkranz|bild=Band03-2_chunk004_p005_img002.jpg|id=yxoe2esu}} '''GENIUS MIT LORBEERKRANZ''' Nach rechts fliegender Genius, in der linken Hand einen Lorbeerkranz, in der rechten eine Fackel
+
+{{Entität|V-Fr<sub>4</sub>|rolle=Deckenbild|titel=Opferszene|bild=Band03-2_chunk004_p005_img004.jpg|id=mbrgc75m}} '''OPFERSZENE''' Bei einem Altar, auf dem ein Feuer brennt, stehen drei Frauen; eine von ihnen gießt eine Flüssigkeit ins Feuer, die andere spielt die Lyra, die dritte breitet die Arme zur Seite. – Diese Darstellung ist an der Stelle eingefügt, an der ehemals der Kamin in die Frieszone einschnitt.
+
+{{Entität|V-Fr<sub>5</sub>|rolle=Deckenbild|titel=Genius mit Blumengirlande|bild=Band03-2_chunk004_p005_img006.jpg|id=unc3t59e}} '''GENIUS MIT BLUMENGIRLANDE''' Nach links fliegender Genius mit Schmetterlingsflügeln, der vor den Körper eine Blumengirlande hält.
+
+{{Entität|V-Fr<sub>6</sub>|rolle=Deckenbild|titel=Blumenkranz und Sichel|bild=Band03-2_chunk004_p005_img005.jpg|id=gmmp4tzu}} '''BLUMENKRANZ UND SICHEL''' An einem Baum im Vordergrund hängt ein Kranz aus weißen und rosa Rosen. Auf dem Boden davor Sichel und Wasserflasche, im Hintergrund eine bergige Landschaft, davor Kornfelder. – Allegorie des Frühlings und des Sommers
+
+{{Entität|V-Fr<sub>7</sub>|rolle=Deckenbild|titel=Reigen der Vier Jahreszeiten|bild=Band03-2_chunk004_p005_img008.jpg|id=gdtotnj1}} '''REIGEN DER VIER JAHRESZEITEN''' Zwei Frauen, das Haar mit Blumen bzw. Ähren geschmückt, ein Jüngling als Bacchus mit Weinlaub im Haar und eine Frau mit halb verhülltem Kopf tanzen im Reigen. – Die Darstellung ist an der Stelle eingefügt, an der ursprünglich das Fenster zum Triergang in die Frieszone einschnitt.
+
+{{Entität|V-Fr<sub>8</sub>|rolle=Deckenbild|titel=Früchte und Kohlebecken|bild=Band03-2_chunk004_p005_img007.jpg|id=ts8un79x}} '''FRÜCHTE UND KOHLEBECKEN''' Vor einem Baumstamm sind rote und weiße Weintrauben und andere Früchte zu sehen, daneben steht ein Becken mit brennenden Kohlen; im Hintergrund eine Waldlandschaft. – Allegorie des Herbstes und des Winters
+
+{{Entität|V-Fr<sub>9</sub>|rolle=Deckenbild|titel=Genius mit Sternen|bild=Band03-2_chunk004_p006_img001.jpg|id=o3ebfj1a}} '''GENIUS MIT STERNEN''' Fliegender Genius vor dem Sternenhimmel, aufblickend und mit erhobener Hand
+
+{{Entität|V-Fr<sub>10</sub>|rolle=Deckenbild|titel=Römischer Herrscher mit Gelehrten|bild=Band03-2_chunk004_p006_img003.jpg|id=zqp01b50}} '''RÖMISCHER HERRSCHER MIT GELEHRTEN''' Ein lorbeerbekränzter römischer Herrscher in Körperpanzer und Paludamentum ist von drei Männern umgeben, von denen einer auf seine Anweisung hin schreibt, während die beiden anderen einen Himmelsglobus betrachten. Im Hintergrund zwei Reliefs.
+
+{{Entität|V-Fr<sub>11</sub>|rolle=Deckenbild|titel=Genius mit Schreibtafel|bild=Band03-2_chunk004_p006_img005.jpg|id=vhdd0xgr}} '''GENIUS MIT SCHREIBTAFEL''' Ein nach links fliegender Genius hält mit der linken Hand drei Pinsel und eine Tafel, auf die er schreibt.
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk004_p005_img001.jpg|V-Fr<sub>1</sub> Schwert und Schild (19. Jh.)
+File:Band03-2_chunk004_p005_img003.jpg|V-Fr<sub>2</sub> Rundsockel und Musikinstrumente (19. Jh.)
+File:Band03-2_chunk004_p005_img002.jpg|V-Fr<sub>3</sub> Genius mit Lorbeerkranz (19. Jh.)
+File:Band03-2_chunk004_p005_img004.jpg|V-Fr<sub>4</sub> Opferszene (19. Jh.)
+File:Band03-2_chunk004_p005_img006.jpg|V-Fr<sub>5</sub> Genius mit Blumengirlande (19. Jh.)
+File:Band03-2_chunk004_p005_img005.jpg|V-Fr<sub>6</sub> Blumenkranz und Sichel (19. Jh.)
+File:Band03-2_chunk004_p005_img008.jpg|V-Fr<sub>7</sub> Reigen der Vier Jahreszeiten (19. Jh.)
+File:Band03-2_chunk004_p005_img007.jpg|V-Fr<sub>8</sub> Früchte und Kohlebecken (19. Jh.)
+File:Band03-2_chunk004_p006_img001.jpg|V-Fr<sub>9</sub> Genius mit Sternen (19. Jh.)
+File:Band03-2_chunk004_p006_img003.jpg|V-Fr<sub>10</sub> Römischer Herrscher mit Gelehrten (19. Jh.)
+File:Band03-2_chunk004_p006_img005.jpg|V-Fr<sub>11</sub> Genius mit Schreibtafel (19. Jh.)
+</gallery>
+
+Ursprüngliche Friesfolge (nicht erhalten, keine Abbildungen, Beschreibungen nach Pistorini, {{Abk|fol.}} 57 vff.)
+
+Anstelle von V-Fr<sub>1</sub>: SOBRIETAS »... è situata una mensa coperta di Tapeto (fol. 59 r) rosso, sul quale sta apprestata Pane, e diverse sorti di fruttarelli et un Amfora piena d'acqua, et in altra parte sul sudetto (= quadretto) è locato Horologgio da polvere. Nel mezzo di detto Tapeto cioè sù la parte che anteriormente pende, e che fà progredo vedonsi lettere che dicono {{Inschrift|sobrietatem|sprache=la}}« (Pistorini, fol 58 v-59 r).
+
+Anstelle von V-Fr<sub>2</sub>: FIDES »Mirasi in quadretto simil uscire da un groppo di nubbi una Mano, che nel strette pugno tiene un grande invoglio di catene pendenti; dilungato sopra fuoco d'accesi carboni che intromess stanno in Vaso di rame posto sù un Macigno nel mezzo d'una verde campagna; con l'Inscrittione à suo luogo {{Inschrift|FIDEM|sprache=la}}. « (Pistorini, {{Abk|fol.}} 58 v).
+
+Anstelle von V-Fr<sub>3</sub>: GENUS »... stà dipinto il busto d'Huomo, posto sù un Piedestallo, e situato sù una tavola; à destra della quale Figura stà appesa sù la muraglia grossa Colana d'oro; à sinistra sù la detta tavola stanno Speroni da cavalcare, con l'Inscrittione sul Piedestallo. {{Inschrift|GENVS|sprache=la}}.« (Pistorini, {{Abk|fol.}} 57 v).
+
+Anstelle von V-Fr<sub>5</sub>: RELIGIO »...si vede architettato bellissimo Altare, sul quale campeggia Christo crocefisso, e due altre Figure lateralmente locate, con sei Luminarij ò Candellieri, con Candelle accese; Nel mezzo del Palio in uno scudetto ivi locato stà l'Inscrittione seguente. {{Inschrift|RELIGIONEM|sprache=la}}.« (Pistorini, {{Abk|fol.}} 58 v).
+
+Anstelle von V-Fr<sub>6</sub>: MORES »... stà pennelleggiato Arbore innestato di Peri e Pomi che sù quello in comunanza si vedono; Sul quale parimente viene appoggiata e maritata la pampinosa Vite, quale meschia con gl'altri frutti li suoi aurei e nectarei Grappoli. Sul tronco del detto arbore stà avvolto striscio di Carta con l'Inscrittione {{Inschrift|mores|sprache=la}}« (Pistorini, {{Abk|fol.}} 58 v).
+
+Anstelle von V-Fr<sub>8</sub>: INGENIUM »... stanno dipinti due Arbori, cioè verde Palma à Destra et altro frondoso e verdeggiante à sinistra; Frà l'uno e l'altro (fol. 58 v) stà appesa ghirlanda d'intrecciati ramicelli; Viene allonciata [?] la Palma da lungo striscio di bianca carta nella quale appariscono lettere che dicono. {{Inschrift|INGENIVM|sprache=la}}.« (Pistorini, {{Abk|fol.}} 58 v).
+
+Anstelle von V-Fr<sub>9</sub>: DOCTRINA »... bellissima Libraria ò Studio pieno d'innumerabile quantità di libri; Sù una Tavola stà un Mapamondo et altre appartenenze per un Studio; Sù una Cartella che pende dal soffitto, appesa à bindelli serici, stà scritto. {{Inschrift|DOCTRINAM|sprache=la}}.« (Pistorini, {{Abk|fol.}} 58 r)
+
+Anstelle von V-Fr<sub>10</sub>: SAPIENTIA »... il Giuditio delle due Donne, che porterano li due figlioletti, l'uno vivo e l'altro morto avanti il sapientissimo Salomone, con l'Inscrittine à la Base dove posa il detto. {{Inschrift|SAPIENTIAM|sprache=la}}« (Pistorini, {{Abk|fol.}} 58 r).
+
+Anstelle von V-Fr<sub>11</sub>: FAMA »... si vedono groppi di nuvole torbide e negre à Sinistra; et à Destra chiare e bianche; Fuori da le bianche spunta Capo di biondo Fanciullo con Tromba à le labra, sù la quale stà allacciato Cendale bianco (fol. 58 r) con lettere auree e inscrittioni che dicono {{Inschrift|CANDIDAM|sprache=la}}. A sinistra apparisce fuori dalle negre Capo di Fanciullo negrissimo con Tromba à la bocca parimente negra; Cendale allacciato à quella di colore eguale al resto; Inscrittione anco più negra sù quello, che dice {{Inschrift|NIGRAM|sprache=la}}: Frà queste due trombe e cendali, e bianco e negro è situata Cartella bianca con l'Inscrittione in lettere rosse che dice {{Inschrift|famam|sprache=la}}. E però famam nigram et famam candidam« (Pistorini, {{Abk|fol.}} 57 v-58 r).
+
+Ergänzungen zur Ikonographie: In das ikonographische Programm des ursprünglichen Zustands war der große, auf Säulen ruhende Marmorkamin mit einbezogen. Er stand in diesem Zimmer an der N-Wand und trug auf dem Gesims eine Marmorbüste des Kaisers Augustus. Außerhalb der Säulenordnung saßen in flachen Nischen zwei schmale Gemälde, rechts die Tugend, eine Frau auf einem Globus, mit der Inschrift {{Inschrift|FAVEO|sprache=la}}, links das Glück, eine auf einem Rad kniende Frau, mit der Inschrift {{Inschrift|SERVIO|sprache=la}}. Etwa in Höhe der Friesbilder umschloß die Kaminbekrönung ein Rundbild mit einer Allegorie der Uneigennützigkeit, repräsentiert durch eine Schmuck und Goldgefäße zurückweisende Frau, mit den Inschriften {{Inschrift|FIDEM NON VENDO|sprache=la}} (Die Treue verkaufe ich nicht) und {{Inschrift|ABSTINENTIAM|sprache=la}} (Pistorini, {{Abk|fol.}} 59 r u. v., Faßmann, vor Nr. 512. – Zum Verbleib der Bilder s. S. 142).
+
+In der ursprünglichen Ausstattung fügten sich die Inschriften der Gemälde sowohl der Decke als auch der Friese zu einem fortlaufenden Text zusammen, der von Pistorini ({{Abk|fol.}} 59 r) folgendermaßen interpretiert wird: DIIUDICATIO EXPENDIT FAMAM CANDIDAM ET NIGRAM, SAPIENTIAM, DOCTRINAM INGENIUM, ET MORES. DELECTUS SELIGIT RELIGIONEM. FIDEM SOBRIETATEM, ABSTINENTIAM ET GENUS« (Die Unterscheidung beurteilt den guten und den schlechten Ruf, die Weisheit, die Gelehrsamkeit, den Geist, den Charakter. Die Wahl wählt aus die Religion, das Vertrauen, die Nüchternheit, die Uneigennützigkeit, die Herkunft). Hieraus geht hervor, daß die Allegorie der Abstinentia über dem Kamin mit den Darstellungen in den Friesen gleichgestellt war.
+
+Die beiden Personifikationen der Wahl und der Entscheidung sind ausgestattet mit Attributen des Messens, Abwägens und des Unterscheidungsvermögens wie Sieb und Rechen (Ripa s. v. distintione del bene e del male), und ihre Beurteilung richtet sich auf persönliche Eigenschaften und Lebensumstände, die bei der Auswahl fürstlicher Ratgeber in Betracht zu ziehen waren und die in den Friesen symbolisiert sind. Diese Deutung gibt der Jesuit Vervaux 1662 in seiner Vorrede der von ihm edierten ›Monita paterna‹ Maximilians I., wo er die Ikonographie des Kaisersaals und der Trierzimmer mit diesen Regierungsanweisungen des Kurfürsten in Verbindung bringt (S. 612 ff.): »Vernünfftige Wahl der Personen. Man muß bey Erwehlung der Personen den guten Ruhm und Nahmen, die Nüchternheit, die Treue, das Herkommen, die Unpartheylichkeit, die Religion, die Sitten, den Verstandt, die Geschicklichkeit und die Vernunfft oder Gelehrsamkeit vor allen andern ansehen und bedenken« (Adlzreiter [Vervaux], Annales gentis boicae, III, München 1662, S. 613; Die Übersetzung entstammt der viersprachigen Ausgabe der ›Monita paterna‹ von Du Crest, 1729).
+
+Unter den Tugenden guter Ratgeber nimmt Sapientia, hier durch das salomonische Urteil als Weisheit in der Rechtssprechung akzentuiert, einen bevorzugten Platz ein. Die Darstellung befand sich gegenüber dem Kamin mit der Büste des Kaisers Augustus, dem nachgerühmt wird, daß er »in der Gelehrten Rat« zu erscheinen pflegte (F. Matsche, Die Kunst im Dienst der Staatsidee Kaiser Karls IV. Berlin- New York 1981, S. 273 ff.). Die Abstinentia oberhalb des Kamins wendet sich gegen die Käuflichkeit der Ämter.
+
+V-Fr<sub>1–11</sub> Die Friesbilder des 19. Jh. sind im Stil nicht einheitlich. Die figürlichen Darstellungen stammen von derselben Hand wie die Neuschöpfungen im ersten und zweiten Trierzimmer (I-Fr<sub>2</sub>, II-Fr<sub>6–8</sub>, <sub>10</sub>) und ähneln durch die ausgemergelten Gesichter und übergroßen Augen vor allem Bildern von Robert von Langer. Die pastos gemalten Stilleben zeigen dagegen in der Komposition eine gewisse Verwandtschaft zu Werken des Stillebenmalers Johann Amandus Wink, die jedoch eher eine porzellanhaft glatte Oberfläche haben. Warum in diesem Raum alle Friesbilder ausgewechselt wurden, ist nicht bekannt, doch kann man vermuten, daß die Symbolik in ihrem Zusammenhang nicht mehr verstanden wurde, wie das bereits bei Pallavicino der Fall war. Während er die attributiones personae panegyrisch auf Ferdinand Maria bezieht (S. 112 ff.), sprechen Schmid (S. 142) und Kalmbach (S. 145) übereinstimmend nur von »lauter schöne Tugenden vnd natürliche Gaben mit welchen das hohe Churfürstliche Hauß Bayrn immerzu geglantzet«. Man gewinnt den Eindruck, daß die Künstler des 19. Jh. sich von den entfernten Gemälden zu einzelnen Motiven haben anregen lassen, die sie dann in neuen Zusammenhängen verwendeten. Auch thematische Anregungen sind möglich. Der antike Kaiser als Feldherr, der die Wissenschaftler um sich versammelt hat (V-Fr<sub>10</sub>), entspricht dem Ideal des gelehrten Herrschers, das zuvor im Raum durch die Augustusbüste auf dem Kamin repräsentiert war. Die Waffen bzw. Musikinstrumente auf den beiden Stilleben könnten ebenfalls auf diesen Gedanken anspielen. An der Ostwand des Raums sind im Mittelbild die vier Jahreszeiten verkörpert, auf die in den flankierenden Stilleben noch einmal verwiesen wird. Ob der Opferszene eine spezifische Bedeutung zukommt, bleibt unklar.
+
+=== VI Erstes Zimmer von N, sog. Saal des Rats (Raum 53) ===
+
+[[File:Band03-2_chunk004_p006_img006.jpg|thumb|Trierzimmer VI Erstes Zimmer von N, sog. Saal des Rats]]
+
+[[File:Band03-2_chunk004_p007_img001.jpg|thumb|VI Erstes Trierzimmer von N, sog. Saal des Rats (Vorkriegszustand)]]
+
+VI, VI<sub>A–D</sub> '''DER RAT UND SEINE EIGENSCHAFTEN'''
+
+{{Entität|VI|rolle=Deckenbild|titel=Consilium – Rat|bild=Band03-2_chunk004_p007_img002.jpg|id=wvzoz7qo}} '''CONSILIVM – RAT''' Ein alter Mann mit ergrautem Vollbart, der ein langes und stoffreiches orangerotes Gewand trägt, sitzt über teppichbelegten Stufen vor einer Balustrade, links Säulen und eine Vorhangdraperie, im Hintergrund rechts ein Rundtempel. Das Haupt des Alten ist mit Maulbeerlaub und -früchten bekränzt, um die Schultern liegt eine schwere goldene Kette mit einem Herz als Anhänger. Während er auf der flachen rechten Hand ein Buch trägt, auf dem eine Eule sitzt, umfaßt er mit der erhobenen linken einen Spiegel, in dem drei menschliche Gesichter als Symbole von Vergangenheit, Gegenwart und Zukunft zu sehen sind. An seiner linken Schulter lehnt ein großer Anker, um den sich ein Delphin windet.
+
+[[File:Band03-2_chunk004_p007_img002.jpg|thumb|VI Consilium – Rat]]
+
+Zu den Kennzeichen des Rats gehören vor allem Alter und damit Erfahrung, vielleicht der berühmteste Topos, auf den auch die Allegorie von Rehabeam und seinen Ratgebern verweist (VI-Fr<sub>7</sub>), dann Weisheit (Buch und Eule), wozu das dem Ratgeber wie dem Fürsten anstehende nächtliche Nachdenken gehört, schließlich die Empfehlung, der Rat möge von Herzen kommen (Anhänger). Die drei Gesichter in verschiedenen Lebensaltern symbolisieren die von der Klugheit beherrschte Zeit und beziehen sich damit zugleich auf eine Plato zugeschriebene Definition des Consilium, dessen Aufgabe es sei, das Vergangene zu bewahren, das Gegenwärtige zu erkennen und in die Zukunft vorauszuschauen (Ripa s. v. consiglio; Erwin Panofsky, Hercules am Scheidewege und andere antike Bildstoffe in der neueren Kunst, Leipzig-Berlin 1930, S. 1–9). Für Ausgewogenheit und Sorgfalt des Rats stehen Anker und Delphin, die den Wahlspruch von Augustus und Titus ›Festina tarde‹ symbolisieren. Der Delphin steht für die Eile, der Anker für die Ruhe. Auch der Kranz aus den Blättern des spät blühenden und deshalb klugen, weil vor Frost bewahrten Maulbeerbaums verdeutlicht diesen Gedanken von Ausgleich zwischen Zurückhaltung und Entscheidungsfreudigkeit (Ripa s. v. diligenza).
+
+{{Entität|VI<sub>A</sub>|rolle=Deckenbild|titel=Constans – Standhaft|bild=Band03-2_chunk004_p008_img001.jpg|id=pdj51fe0}} '''CONSTANS – STANDHAFT''' Vor einer Palastarchitektur, belebt durch einen zur Seite gerafften roten Vorhang, sitzt ein Mann, gekleidet in einen mit Sternen übersäten blauen Mantel, dessen gelb leuchtendes Futter stellenweise nach außen umgeschlagen ist. Er umfaßt mit dem rechten Arm eine große Säule, das Zeichen der Standhaftigkeit, und stellt den Fuß auf einen Krebs. Zu dem traditionellen Attribut der Säule treten bekräftigend die Sterne als Zeichen der Festigkeit und Unbestechlichkeit (Ripa s. v. cielo), während der niedergetretene Krebs die Unbeständigkeit symbolisiert (Ripa s. v. incostanza). (Studie von Candid für eine in der Gestaltung jedoch stark abweichende Allegorie der Constantia s. S. 140 f.).
+
+[[File:Band03-2_chunk004_p008_img001.jpg|thumb|VI<sub>A</sub> Constans – Standhaft]]
+
+{{Entität|VI<sub>B</sub>|rolle=Deckenbild|titel=Tacitum – Verschwiegen|bild=Band03-2_chunk004_p008_img002.jpg|id=bjdlzw8x}} '''TACITVM – VERSCHWIEGEN''' Im Freien sitzt auf einem Felsbrocken ein Mann, in einen halb über den Kopf gezogenen Mantel gehüllt, dessen düstere Farbe von Grün-Blau bis Grau reicht. An seinen Mund hält er einen Ring, den rechten Fuß stellt er auf eine Urne, aus der Wasser fließt. Zu seiner Rechten steht ein großer Kranich mit einem Stein im Schnabel. Der Verschwiegenheit als einer der wichtigsten Eigenschaften des Rats sind sprechende Attribute beigegeben, das Sich-bedeckt-Halten, der Kranich, der durch den Stein gehindert wird, den Schnabel zu bewegen, schließlich das Gefäß, dessen Inhalt ausläuft und das der Mann mit Füßen tritt. Der Ring bezieht sich auf die Anekdote, Alexander der Große habe seinem Sekretär, nachdem dieser Zeuge von Geheimnissen geworden war, einen Siegelring an den Mund gedrückt und ihn damit zum Schweigen aufgefordert (Ripa s.v. secretezza; M. Mende, Das alte Nürnberger Rathaus, Nürnberg 1979, Kat. Nr. 411, verweist in diesem Zusammenhang auf ein Emblem mit dem Lemma ANIMA CONSILII SILENTIUM).
+
+[[File:Band03-2_chunk004_p008_img002.jpg|thumb|VI<sub>B</sub> Tacitum – Verschwiegen]]
+
+{{Entität|VI<sub>C</sub>|rolle=Deckenbild|titel=Liberum – Frei|bild=Band03-2_chunk004_p008_img003.jpg|id=jvzld9yf}} '''LIBERVM – AUFRICHTIG''' Die Freimütigkeit und Aufrichtigkeit des Rats symbolisiert ein vor einer Landschaft sitzender Mann, dessen hellgelbes Gewand am Oberkörper durchsichtig ist und zudem einen großen Teil der Brust freiläßt. Er legt seine linke Hand auf eine Tafel mit der Inschrift {{Inschrift|EST EST, / NON NON|sprache=la|typ=Bibelzitat}} (8 {{Abk|Mt}} 5,37), in der erhobenen Rechten hält er eine herzförmige Frucht mit zungenförmigem Blatt. Sie stammt von dem in Ägypten heiligen Perseabaum, der rechts im Bild zu sehen ist, und symbolisiert die Übereinstimmung von Herz und Mund ({{Abk|Henkel-Schöne}}, Sp. 236f.). Das Chamäleon, wegen schnell wechselnder Farbe ein Muster der Anpassungsfähigkeit und Sinnbild der Schmeichelei ({{Abk|Henkel-Schöne}}, Sp. 236f. und 664 ff.), wird von ihm mit Füßen getreten.
+
+[[File:Band03-2_chunk004_p008_img003.jpg|thumb|VI<sub>C</sub> Liberum – Frei]]
+
+{{Entität|VI<sub>D</sub>|rolle=Deckenbild|titel=Fidele – Treu|bild=Band03-2_chunk004_p008_img004.jpg|id=fmcsi69e}} '''FIDELE – TREU''' Als der treue, ehrliche Rat figuriert ein Mann in grau-weißem Kleid und rosa Mantel, der neben einer Palastarchitektur sitzt, im Hintergrund eine bergige Landschaft. Er liebkost mit der Linken ein zu ihm aufspringendes Hündchen, in der erhobenen Rechten hält er einen sog. Bergkompaß, ein Winkelmeßinstrument für Bergleute, wie sie der im Dienst Herzog Maximilians stehende Mathematiker und Goldschmied Tobias Volkmer anfertigte (frdl. Hinweis Dr. Reinhard Bachmann, Deutsches Museum, und Dr. Bettina Wackernagel, beide München). Unter seinem Fuß ist eine verführerische Sphinx zu sehen, deren Leib in einem Skorpionsschwanz endet, der sich um einen zerbrochenen Angelstock ringelt. Die zwei Angelhaken hängen über den Sockel, auf dem die Inschrift steht {{Inschrift|FIDELE|sprache=la|typ=Beischrift}}. Der Hund mit seiner sprichwörtlichen Treue gehört zu den festen Attributen der Fidelitas. Gutes und Schlechtes bedeuten kann die durch ihre Vielgestaltigkeit rätselhafte Sphinx, deren Skorpionschwanz mit dem giftigen Stachel sie hier jedoch als bösartig und lügenhaft kenntlich macht. Im schlechten Sinn zu deuten ist auch die Angel mit den beiden Ködern als Zeichen des Eigennutzes (Ripa s. v. interesse proprio).
+
+[[File:Band03-2_chunk004_p008_img004.jpg|thumb|VI<sub>D</sub> Fidele – Treu]]
+
+VI-Fr<sub>1–8</sub> '''BESTÄNDIGKEIT, VERSCHWIEGENHEIT, AUFRICHTIGKEIT, TREUE''' Die acht Friesbilder zeigen halbfigurige allegorische Darstellungen als Exempla der Eigenschaften des Rats. Sie sind entsprechend den Rundbildern der Decke in vier Themengruppen aufgeteilt, so daß jede der dort symbolisierten Eigenschaften in zwei Beispielen erläutert ist: VI-Fr<sub>1 und 2</sub> vertreten die Beständigkeit, VI-Fr<sub>3 und 4</sub> die Verschwiegenheit, VI-Fr<sub>5 und 6</sub> die Aufrichtigkeit und VI-Fr<sub>7 und 8</sub> die Treue.
+
+{{Entität|VI-Fr<sub>1</sub>|rolle=Deckenbild|titel=Metellus geht ins Exil|bild=Band03-2_chunk004_p009_img001.jpg|id=agyxj9me}} '''METELLUS GEHT INS EXIL''' (Valerius Maximus III, 8; IV, 1) Aus einer Gruppe von Männern hat sich links Metellus abgesondert und schickt sich an, das Stadttor zu durchschreiten. – Q. C. Metellus Numidicus, der Hauptvertreter der römischen Senatspartei in den politischen Wirren während des Tribunats des Apuleius Saturninus, hat seine Zustimmung zu dem auf gewaltsame Weise zur Annahme gebrachten Ackergesetz verweigert. Er geht ins Exil nach Rhodos (100 {{Abk|v.}} Chr.). Inschrift auf der Brüstung {{Inschrift|METELLVS NE PERNICIOSAE LEGI SVBSCRIBERET. PATRIA CESSIT|sprache=la}}. (Um nicht einem schädlichen Gesetz zustimmen zu müssen, verläßt Metellus das Vaterland.)
+
+{{Entität|VI-Fr<sub>2</sub>|rolle=Deckenbild|titel=Sokrates unter den Athenern|bild=Band03-2_chunk004_p009_img002.jpg|id=f0bhi0fc}} '''SOKRATES UNTER DEN ATHENERN''' (Plato Apologie des Sokrates) Sokrates steht inmitten der Männer von Athen und verweist auf eine Tafel mit der Inschrift {{Inschrift|PLVS / VNVS / CVNC / TIS|sprache=la}}. (Einer mehr als alle), eine Äußerung, die sich auf das Orakel des Delphischen Apolls bezieht, wonach Sokrates der weiseste von allen sei, da er das, was er nicht wisse, auch nicht zu wissen glaube. Auf Sokrates als Zeichen der Standhaftigkeit weist die Inschrift auf der Brüstung {{Inschrift|SOCRATES VTILIA SVADENDO NON CEDIT ATHENIENSIBVS|sprache=la}}. (Sokrates beugt sich den Athenern nicht, indem er Vorteilhaftes rät.)
+
+{{Entität|VI-Fr<sub>3</sub>|rolle=Deckenbild|titel=Pompeius vor König Gentius|bild=Band03-2_chunk004_p009_img003.jpg|id=ix5t1f06}} '''POMPEIUS VOR KÖNIG GENTIUS''' (Valerius Maximus III, 3) Zum Zeichen seiner Beständigkeit und Verschwiegenheit, die römischen Ratsbeschlüsse einem fremden König nicht verraten zu wollen, hält Pompeius die Hand über eine brennende Öllampe. Inschriften: An der Wand hinter den Dargestellten rechts {{Inschrift|POMPEIVS.M|sprache=la|typ=Beischrift}}: und links {{Inschrift|REX GENTIVS|sprache=la|typ=Beischrift}} – auf einem Spruchband vor Pompeius {{Inschrift|FORTIOR IGNE FIDES|sprache=la}} (Stärker als Feuer ist die Treue) und auf der Brüstung im Vordergrund {{Inschrift|FRVSTRA POMPEIVM VRGES REX, NON PRODET ARCANA|sprache=la}}. (Umsonst, König, bedrängst du den Pompeius: Er wird die Geheimnisse nicht verraten). Die dargestellte Episode des nach Asien geschickten Gesandten Pompeius, der dort von König Gentius gefangengenommen wurde, wird von Valerius Maximus unter den Beispielen von Beständigkeit mitgeteilt.
+
+{{Entität|VI-Fr<sub>4</sub>|rolle=Deckenbild|titel=Die Verschwiegenheit des Papirius Praetextatus|bild=Band03-2_chunk004_p009_img004.jpg|id=ds26ccjx}} '''DIE VERSCHWIEGENHEIT DES PAPIRIUS PRAETEXTATUS''' (Aulus Gellius, Noctes Atticae 1, 13, 1 ff.) Nach einer berühmten Anekdote aus einer Rede Catos wurde der junge L. Papirius Praetextatus von seinem Vater mit in den Senat genommen und nach der Rückkehr von der Mutter über die Beschlüsse ausgefragt. Um Verschwiegenheit zu wahren, gab er vor, dort erfahren zu haben, jedem Mann seien von nun an zwei Ehefrauen gestattet. Auf dem Bild stellt die Mutter den Sohn zur Rede, der ihr ein Schriftband präsentiert mit dem Text {{Inschrift|PLVS PATRIAE|sprache=la}} (das Vaterland bedeutet mehr). Auf der Brüstung steht die Inschrift {{Inschrift|PAPYRIVS PVER MATREM ARCANA SENATVS QVAERENTEM ELVDIT|sprache=la}}. (Der junge Papirius täuscht die Mutter über die Geheimnisse des Senats; vgl. Der kleine Pauly, 4, Sp. 492. – vgl. zu dieser auch in den ›Gesta Romanorum‹ überlieferten Episode: M. Mende, Das alte Nürnberger Rathaus. Nürnberg 1979, Kat. Nrn. 280–286).
+
+{{Entität|VI-Fr<sub>5</sub>|rolle=Deckenbild|titel=Darius weist den Rat des Charidemos zurück|bild=Band03-2_chunk004_p009_img005.jpg|id=fk9e96ok}} '''DARIUS WEIST DEN RAT DES CHARIDEMOS ZURÜCK''' (Diodorus Siculus, 17, 30) Der gefesselte Feldherr Charidemos wird dem im Viergespann fahrenden Perserkönig vorgeführt. Er hält ihm ein Spruchband entgegen mit der Inschrift {{Inschrift|SERO SAPIES|sprache=la}}. (Zu spät weise.) Die Inschrift auf der Brüstung lautet {{Inschrift|CHARIDEMVS OB LIBERAM VOCEM AB DARIO REGE OCCIDITVR|sprache=la}}. (Charidemos wurde wegen seiner freimütigen Äußerung von König Darius getötet.) – Charidemos, den Alexander der Große in die Verbannung geschickt hatte, wurde von Darius III. wegen allzu freimütiger Kritik an seinen militärischen Maßnahmen hingerichtet (333 {{Abk|v.}} Chr.). Wie berechtigt die Kritik war, zeigt die im selben Jahr erfolgte Niederlage des Darius gegen Alexander. Darauf bezieht sich die Inschrift {{Inschrift|SERO SAPIES|sprache=la}}.
+
+{{Entität|VI-Fr<sub>6</sub>|rolle=Deckenbild|titel=Krösus und Solon|bild=Band03-2_chunk004_p009_img006.jpg|id=qummf5hk}} '''KRÖSUS UND SOLON''' (Plutarch, Solon 28; Herodot, I, 86 f.) Dem Feuertod nahe, erinnert sich Krösus der Worte Solons. Rechts sieht man Solon vor dem König, der unter einem Baldachin thront. – Nach dem Bericht Plutarchs in der Biographie des Solon erinnert sich der letzte König von Lydien, der reiche Krösus, nachdem er gefangen genommen und vom Perserkönig Kyros II. zum Tod auf dem Scheiterhaufen verurteilt worden war, der offenen Worte des Solon von der Unbeständigkeit des Glücks. Inschrift auf der Säule, an die Krösus gefesselt ist: {{Inschrift|O SOLON / SOLON|sprache=la}}. Und auf der Brüstung im Vordergrund: {{Inschrift|SOLON CROESVM NEGAVIT FELICEM, QVOD ILLE SERO CREDIDIT|sprache=la}}. (Solon behauptete, Krösus sei nicht glücklich, was jener zu spät einsah.)
+
+{{Entität|VI-Fr<sub>7</sub>|rolle=Deckenbild|titel=Rehabeam und seine Ratgeber|bild=Band03-2_chunk004_p009_img007.jpg|id=kwjbm9gr}} '''REHABEAM UND SEINE RATGEBER''' ({{Abk|3 Reg}} 12, 4ff.) In der Mitte thront Rehabeam, König von Judäa, umgeben von einem seiner alten erfahrenen Ratgeber (links), deren Vorschläge zur Milde er verwirft, und einem der jungen unerfahrenen Berater (rechts), die für übergroße Härte gegenüber dem Volk eintreten. Über dem König die Inschrift {{Inschrift|ROBOAM REX IVDAE|sprache=la|typ=Beischrift}} (Roboam König von Judäa), auf der Tafel des alten Ratgebers links: {{Inschrift|BENEVO / LENTIA / ET BENEFI / CENTIA|sprache=la}} (mit Wohlwollen und Gnade), auf der Tafel des jungen Ratgebers rechts: {{Inschrift|ARMIS / ET SVP / PLICIIS|sprache=la}}. (Mit Waffen und Bestrafungen), auf der Brüstung im Vordergrund links: {{Inschrift|LENITER IMPERA|sprache=la}}. (Regiere mild); rechts: {{Inschrift|IMO ACERBE|sprache=la}}. (Und ja nicht streng; vgl. auch {{Abk|Henkel-Schöne}}, Sp. 1852).
+
+{{Entität|VI-Fr<sub>8</sub>|rolle=Deckenbild|titel=Die Traumdeutung Josephs|bild=Band03-2_chunk004_p009_img008.jpg|id=km3yuvxa}} '''DIE TRAUMDEUTUNG JOSEPHS''' ({{Abk|Gen}} 41, 25 ff.) Rechts thront der Pharao in orientalischer Tracht und zeichnet Joseph, der ihm seine Träume gedeutet hat, als weisen Ratgeber aus, indem er ihm einen Ring überreicht. Links öffnet sich der Ausblick in eine Landschaft mit den sieben Kühen und den sieben Kornähren. An der Rückwand zwischen den Dargestellten die Inschrift: {{Inschrift|PRO- VIDEAT REX / VIRVM SAPIENTEM|sprache=la}}. (Der König erkenne als erster den Weisen) und im Vordergrund auf der Brüstung: {{Inschrift|IOSEPH PHARAONEM DOCET|sprache=la}}. (Joseph belehrt den Pharao).
+
+<gallery mode="packed" heights="160">
+File:Band03-2_chunk004_p009_img001.jpg|VI-Fr<sub>1</sub> Metellus geht ins Exil
+File:Band03-2_chunk004_p009_img002.jpg|VI-Fr<sub>2</sub> Sokrates unter den Athenern
+File:Band03-2_chunk004_p009_img003.jpg|VI-Fr<sub>3</sub> Pompeius vor König Gentius
+File:Band03-2_chunk004_p009_img004.jpg|VI-Fr<sub>4</sub> Die Verschwiegenheit des Papirius Praetextatus
+File:Band03-2_chunk004_p009_img005.jpg|VI-Fr<sub>5</sub> Darius weist den Rat des Charidemos zurück
+File:Band03-2_chunk004_p009_img006.jpg|VI-Fr<sub>6</sub> Krösus und Solon
+File:Band03-2_chunk004_p009_img007.jpg|VI-Fr<sub>7</sub> Rehabeam und seine Ratgeber
+File:Band03-2_chunk004_p009_img008.jpg|VI-Fr<sub>8</sub> Die Traumdeutung Josephs
+</gallery>
+
+Ergänzungen zur Ikonographie: Das Programm des Raumes wird ergänzt durch die plastische Gruppe auf dem Kachelofen, der ehemals in der NO-Ecke stand und der analog zu dem Ofen in Raum 47 gebildet war. Einem Phoenix als Bekrönung dort entsprach hier ein Pelikan, der mit seinem Blut seine Jungen nährt, ein Motiv der Aufopferung für das Wohl der andern.
+
+Im Mittelbild der Decke wird der Begriff Consilium durch eine Fülle von Attributen in seiner Bedeutungsvielfalt zu definieren versucht. Diese beziehen sich auf Beratung und Ratschlag unter der Voraussetzung von Klugheit und Einsicht, von Sorgfalt und Ausgewogenheit. Selbst auf einsame nächtliche Überlegungen ist verwiesen (durch die Eule), die, wie Ripa betont, sowohl von Fürsten als auch von ihren Ratgebern angestellt werden. Durch die vier Rundbilder der Decke wird die Bedeutung von Consilium insofern eingeengt, als hier diejenigen Charaktereigenschaften personifiziert sind, die man bei einem guten Staatsdiener anzutreffen wünscht. Es sind Tugenden des guten Beamten, die durch Jahrhunderte in der Hofliteratur, in den Fürstenspiegeln, Regierungsanweisungen und politischen Schriften in immer gleicher Weise gefordert werden (Michael Stolleis, Grundzüge der Beamtenethik 1550–1650, in: Die Verwaltung, Bd 13/{{Abk|H.}}4, S. 447–475). Die Ikonographie des Raums bezieht sich also speziell auf das Amt des fürstlichen Rats und die ethische Qualifikation der einzelnen, ihn bildenden Consiliarii, welche nach bestimmten Kriterien für den Staatsdienst ausgewählt wurden, wie im Raum davor veranschaulicht.
+
+In dem Werk des französischen Jesuiten Claude-François Menestrier, ›L'Art des Emblemes ...‹, Paris 1684, werden unter den »Emblemes Politiques« einige Themen der Friesbilder dieses Saals und ihre Inschriften aufgeführt, allerdings illustriert mit Holzschnitten aus älteren Werken. »Il y a plusieurs de ces Emblemes peints au Palais du Duc de Bavière à Munick, dans l'appartement que l ón nomme de l'Empereur. Pour montrer qu'un Prince doit faire choix d’un sage Ministre, on voit ...«, und er erwähnt die Beispiele Joseph und Pharao, Sokrates, Metellus, Krösus sowie Charidemus und Darius.
+
+Pistorini bezeichnet bei seinem Residenzrundgang die gesamte Flucht der Trierzimmer, nicht nur den nördlichen Teil, als »Appartamento del Consiglio« und fährt fort: »e però stanza per stanza saranno gradualmente specificate le conditioni e qualità che deve havere il buon Prencipe e buoni e prudenti consiglieri« ({{Abk|fol.}} 45 v). Er subsummiert die Aufgaben beider Instanzen, des Fürsten und seiner Räte, unter den Begriff Consilium, der ihm damit in seiner umfassenden Bedeutung im Sinne Ciceros vor Augen steht, als Regierungsklugheit und geistige Lenkung des Staates. Die Formulierung von den Bedingungen und Qualitäten definiert in treffender Weise einerseits die Mittel, auf die sich das Amt des Fürsten stützt, die Waffen und Gesetze, andererseits die Tugenden und Fähigkeiten seiner Mitarbeiter. Was uns vor Augen gestellt wird, ist nicht die Regierung des Landesherrn mit Hilfe seiner Verwaltung, sondern das vom Fürsten und seinen Räten getragene gute Regiment als ein politisches Ideal (s. auch S. 195 f.).
+
+== Quellen und Literatur ==
+
+* BHStA I GL 2746, Nr. 850
+
+* –, HR II, 1614; 1615.
+
+* Pistorini 1644, fol. 49 r – 65 r.
+
+* Faßmann 1770, vor Nr. 480, nach Nr. 481, Nr. 484–86, 498, 508–09, nach Nr. 511, nach Nr. 513, Nr. 514–21.
+
+* Adlzreiter (Vervaux) 1662, S. 612 ff.
+
+* Pallavicino 1667, S. 103–21
+
+* Menestrier, P. Claude-François, L'Art des Emblemes ou l'enseigne la morale par les figures de la fable, de l'histoire et de la nature, Paris 1684, hg. von Karl Möseneder, Mittenwald 1981, S. 56, 98ff.
+
+* Schmid 1685, S. 131–52.
+
+* Kalmbach 1719, S. 134–56.
+* Seidel 1880, II. Abth. Blatt 5, 12–14.
+* Haeutle 1883, S. 147ff.
+* Rée 1885, S. 178–83.
+* Böttger 1893–95, Taf. 60–62, 63, 64 und 66 (verkehrt abgezogen).
+* Bassermann-Jordan 1900, S. 106, 109–115 und Abb. 72–74, 76, 78.
+* KDB I OB (2), S. 1152 und Taf. 182
+* Feulner, Adolf, Kat. der Gemälde im Residenz-Museum München und im Schloß Nymphenburg, München 1924, Nr. 38–39.
+* Thoma/Kreisel 1937, R. 26–33.
+* Schalkhaußer 1957, S. 40ff.
+* Kloos, S. 225–29
+* Schulz, Jürgen, Venetian painted ceilings of the Renaissance, Berkeley-Los Angeles 1968, S. 51f.
+* Brunner / Hojer 1975, R. 47–53.
+* Brunner 1977, S. 72–74 und Abb. 61–65.
+* Erichsen, Ursula, in: Kat. Wittelsbach 1980, II/2, Nr. 893–96 mit Abb.

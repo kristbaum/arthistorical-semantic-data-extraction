@@ -1,0 +1,25 @@
+## Band03-2 / München, Residenz, Ehemalige Alexanderzimmer
+<!-- started: 2026-12-11T15:23:54+01:00 -->
+- RESTORED p016–p017: entries I<sub>2</sub>–I<sub>6</sub> (from Angerona und Flora to the first half of Königliche Majestät, ~430 words) and the whole I<sub>a–d</sub> emblem block (~280 words) were missing in pass 1 (Surya failed on p016/p017) — restored from Transkribus, checked against the scan (I<sub>3</sub> ending »sein).«, »Teppichbelegte«, »& per l'aquila« from the scan)
+- MISSING p016: Transkribus is the only source for the restored I<sub>2</sub>–I<sub>d</sub> text; Schmid/Ripa quotations not proofread letter by letter against the scan — spot check
+- SLIP p016: Schmid quote in I (Begierde) was modernised by pass 1 (»geflügelten … Frau, aus deren«) — restored to the printed »gefligelt: und halbblossen Frawen, auß dero«; also »dass« → »daß«, »liegende/Anschläge« → »ligende/Anschläg«
+- OCR p014: payment entries fixed against the scan: Nr. 293 »f. 31,–« (was 21), fol. 461 »f. 600,–« (was 000), Nr. 67 »Ritterstuben … gemacht f. 5,–«, Nr. 77 »in die Rundung«, Nr. 82 »yber sich« (split off Nr. 81), Nr. 56 split off Nr. 55, Nr. 105 »Mallereyen«; all »f. NN,–«« amounts normalised to the printed »,–«« (28 places)
+- OCR p013/p015/p019/p020/p021: »so zeigen sich … Kunst-vollen Pemsel«, »Spiegel-Gewölb«, »d.Ä.«, »Cavinets«, »Scheinkuppel … emporwachsenden«, »Offiziere« (2×), »ERSTÜRMEN«, »mit gantz«, »der Bündnisse«, »unter den Fenstern«, »grössern«, »sondern«, »finstern«, »Diebstahl«, »Eileithyia«, »Il Motor«, »vermerke«, »(S. 209 f.)« (was 200), »Ausmalung von 1695« (was 1605), »Paulus 1912, S. 70–73« (was 70–72), »vernemmen«, »grawsambe«, »Schlafalkoven«
+- OCR p019: Marino verses (Vers 100, 110, 99) rebuilt line by line from Transkribus and the scan; Vers 99 line 4–5 were garbage (»renderio … Applicable manable di Fert«) → »per renderlo più pura anco il lavaro / Acchiochè macchia di Fortuna aversa«
+- LAYOUT p014–p015: Autor section sub-labels made bold labels (»I Hauptbild«, »I<sub>1–6</sub> Nebenbilder«, »I<sub>a–d</sub> Emblembilder«, »Ausmalung von 1695«); run-in V/VI/VII entries split into paragraphs; ledger year headings (1681–1684, »ebenfalls 1684«) turned from == headings into bold labels
+- LAYOUT p015: Befund labels Technik / Maße / Erhaltungszustand und Verbleib split off as bold labels
+- LAYOUT p018–p019: room labels »III Äußeres Audienzzimmer«, »IV Inneres Audienzzimmer«, »V Schlafzimmer und Alkoven« in the Beschreibung made headings; »VII KABINETT« → »VII Kabinett«
+- SLIP p016–p020: identifiers fixed to the printed subscripts: II-B<sub>1–4</sub>, II-B<sub>a</sub> (was »II-B3 UTILIA«), II-B<sub>a–d</sub>, II-C<sub>1</sub> (was »II-C,«), II-C<sub>a</sub>, III<sub>1–4</sub> (were »III,«), III-F<sub>c</sub>, IV<sub>a</sub>, IV-F<sub>a</sub>, V-W<sub>a</sub>, VI<sub>1</sub> (was »VI.«), VI<sub>b</sub> (was »VI<sub>6</sub> NON ALIUNDE«), I<sub>1</sub>/I<sub>2</sub> in Verbleib, II<sub>B</sub>
+- RECROPPED p015: img004 (cut across two drawings) replaced by the 5. drawing; img007 (covered drawings 4. and 6.) replaced by drawing 4.; drawing 6. cut new as img101
+- ADDED p020: img101 »Nachzeichnung von VI … Weilheim« (photo without crop) cut new; img005/img006 (VI<sub>2</sub>, VI<sub>5</sub>) restored from the Surya page
+- CAPTION p015–p021: captions were shifted by one image on p015 (img007→img008), p016 (img001→img002), p017 (img001→img002), p021 (img001→img002) — reassigned; new captions from the sheet for p017 img001, p020 img002, p021 img001, p020 VI<sub>1–5</sub>
+- GALLERY p015: Wolff drawings to I as three printed rows (1 recto/1 verso/3; 4/6; 5/8/9), the shared printed caption on the first image of each row with the drawing number
+- GALLERY p020: VI<sub>1</sub>, VI<sub>2</sub>, VI<sub>3</sub>, VI<sub>5</sub> (shared printed line »VI<sub>1–3</sub> und VI<sub>5</sub> Deckenbilder aus dem ehem. Ankleidezimmer, BSGS« not repeated)
+- NOCAPTION p016 img001, p017 img003, p018 img002: reconstruction plans (Ritterstube; Antecamera/Äußeres Audienzzimmer; IV–VII) — their titles are printed inside the drawings; placed after the room introductions
+- LEFTOVER p021: signature »A.B.« removed
+- ENTITY: entries with hyphenated identifiers (II-A … VI-F<sub>c</sub>) got no automatic template — wrapped by hand with titel, ids by finalize
+- ENTITY p014–p015: finalize also templates the Autor-section mentions (I<sub>2–4</sub>, I<sub>5</sub>, I<sub>6</sub>, III<sub>a–c</sub>, V, VI, VI<sub>1–6</sub>, VII) as separate paintings (REPEATED-IDENT scopes) — I<sub>2–4</sub> set to titel=-; check whether these duplicates should be merged with the Beschreibung entities
+- INSCRIPTION: 90 emblem lemmas and picture inscriptions marked (la/Lemma), »MAX EMANVEL« as Beischrift, »Σὰ Τύρος« as grc/Lemma; »Braunau/Inn«, archive signature and German quotes left unmarked
+- CHECK p013: »von zwei großer Greifen« and »Landt Marmel« (scan: »Landt-/Marmel« at a line break) left as in the source
+- TODO: Zeichnungen lists use printed numbers »1. …« as plain paragraphs (MARKDOWN lint) — left as printed
+<!-- done: 2026-12-11T15:34:53+01:00 -->
