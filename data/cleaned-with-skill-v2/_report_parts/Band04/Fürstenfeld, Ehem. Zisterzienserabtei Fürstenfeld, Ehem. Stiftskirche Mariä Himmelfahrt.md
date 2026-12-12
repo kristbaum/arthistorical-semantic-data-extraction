@@ -1,2 +1,48 @@
 ## Band04 / Fürstenfeld, Ehem. Zisterzienserabtei Fürstenfeld, Ehem. Stiftskirche Mariä Himmelfahrt
-<!-- started: 2026-12-11T20:38:47+01:00 -->
+<!-- started: 2026-12-11T23:27:20+01:00 -->
+- MOVED ← Fürstenfeld, Ehem. Zisterzienserabtei Fürstenfeld, Sommersakristei: 10 image(s) + 246 words »|ED 1-10 Die Zehn Gebote, Stuckbilder mit Malerei von Jacopo…« — ED1–10 entries and images of the church (Zehn Gebote, Emporen), printed on S. 104–09 between the Sommersakristei text; the church article announces them »(Abbildungen und Text S. 105-09.)«
+- LEFTOVER p004: »== Ehem. Zisterzienserabtei Fürstenfeld ==« and the building list »Ehem. Stiftskirche S. 58 Sommersakristei S. 104 … S. 113« (no overview article exists) — removed
+- LEFTOVER: running headers »== FURSTENEELD ==« ×3, »== FÜRSTENFELD ==« ×2, »== FURSTENFELD ==« — removed, interrupted sentences joined
+- ENTITY p004: Bauwerk template set by hand on »Ehem. Stiftskirche« (line »Ehem. Stiftskirche, heute Nebenkirche …«)
+- RESTORED p016: E<sub>a–b</sub> EMBLEME group, E<sub>a</sub> VIA LACTEA IUNGIT and the start of E<sub>b</sub> CANDIDUS ET RUBICUNDUS, dropped by Surya — restored from Transkribus
+- RESTORED p017: list E<sub>1</sub>–E<sub>4</sub> (EUROPA … AFRICA … Elefantenkopf [checked on scan] … ASIA … AMERICA) — restored from Transkribus
+- RESTORED p025: »andächtig« in K<sub>5</sub> — restored
+- RESTORED p011: »(= 1731)« after GLORIA … HOMINIBVS — restored, chronogram checks OK
+- RESTORED chunk003 p005: ED<sub>7</sub> and ED<sub>8</sub> entries missing from the moved Sommersakristei text — restored from Transkribus, checked on scan (»von Josue und sein Heer« as printed)
+- SLIP p020: entry a had an invented ending »… auch die Buße getan« and a duplicated half-paragraph — rebuilt as one paragraph ending »… dargestellt (Abb. S. 85)«
+- SLIP: F duplicated sentence »schwebt. Sie trägt …« — removed
+- SLIP p025: K<sub>6</sub> invented »K10 Christus verschont … Die Heilige hält eine goldene Kugel und ein Schriftband mit dem Text *Veni Sponsa Christi*« — reverted to »Weltkugel und ein Schriftband Veni Sponsa Christi«
+- SLIP: K<sub>8</sub> invented »Später war er Abt in Foigny und leistete dort bedeutende Reformen« — reverted to »Später war Raynald Begleiter Bernhards …«
+- SLIP p023: Ero paragraph carried the tail »also weiß und roth … beliebter gemacht hat« moved there by pass 1 — Ero reverted to »verbanden«, tail restored to the end of the K<sub>3–4</sub> Sartorius quote (scan), plus »worden, fangen«
+- SLIP: pass-1 normalisations reverted: Fulcardo quote »einem frommen Conversen in Clara = Vall«, erschrockt→erschreckt, Vater→Vatter, lacto→lactor (with »hic pascor a vulnere« rejoined), in statio→instanti, gegenwärtigem→gegenwärttigem, »die ihr«→»die ihm«, fasst→faßt, [der Häresien]→[der Haeresien], Szenerien→Szenen, »Fresko H hervorhebt«→»hin steigert«; Markdown bold/italic removed
+- SLIP: garbage »Schreiben in das Berden Simon, and«, stray caption text »K10 … Christus verschont« and »K<sub>1-</sub>, Musik-Visionen« — removed
+- SCAN p019: »Sartorius S 105« → »(Sartorius, S. 195)«
+- SCAN p009: »Fresko I« → »Fresko E«; »c, e, g, i und n«
+- SCAN p007: Zu K<sub>9</sub> drawing entry punctuation fixed from crop
+- SCAN p023: »(E2)« in K<sub>3–4</sub> → »(E<sub>a</sub>)«
+- OCR: Oberflächen, Veränderungen, Verschmutzung, ungefähr, Cosmas, wichtigste Änderung, älteren, kleine, zuletzt, Zung, Gepresten, einigen, genauen, Täfelchen, RESURREX/IT, Weinstöcke, Über, leistet, bildet, abgestuften, anzuschließen, gelassen, (ebd., S. 120), Summe von, LHs-Fresken, Vordergrundskulisse, Bedeutungszentrum, »auff das liebreicheste«, Balsam, um, Orden, leiblichen, Augen, Marienvision, sahe herumgehen, beygefüget, ANGEHÖRIGEN, ausgehen, Nr. 326 — fixed
+- OCR: quotes ›Salve Regina‹, ›Lactatio‹ und ›Amplexus‹, ›realeren‹/›realen‹, ›di sotto in su‹, ›Amor blandus‹; K<sub>o</sub>/K<sub>3</sub>/K<sub>310</sub> → K<sub>9</sub>/K<sub>9</sub>/K<sub>9–10</sub> — fixed
+- LAYOUT: sentences split by images/page breaks rejoined (Grundsteinlegung 1700, Rahmen, Zu D, Kat. Fürstenfeld, Kind, das auch, Gottessohnes, Gottessohn, Martyrium, Hilfe, Tisch, truckete, Franziskus, Es wird keiner)
+- LAYOUT: H heading turned into an entry paragraph; »Emporen über den Kapellen im Langhaus (Jacopo Appiani)« made a == heading; »Zeichnungen« label separated from the first entry
+- LAYOUT: Maße rebuilt as wikitable from Transkribus (A–I, A<sub>a–b</sub>–E<sub>a–b</sub>, a–n, K pairs, ED pairs with »Höhe der Empore 4,75 m«)
+- CAPTION p006–p008: drawing captions were shifted by one image — p006 img001 B drawing, p007 img001 C drawing (Frankfurt), img002 D drawing, p008 img001 K<sub>5</sub>, img002 K<sub>6</sub>, img003 K<sub>9</sub> drawings, img004 A
+- CAPTION p009–p015: p009 img001 A<sub>b</sub>, img002 Langhausgewölbe; p010 B<sub>a</sub>/B<sub>b</sub>/B; p011 C<sub>a</sub>/C<sub>b</sub>; p012 C, D; p013 D<sub>a</sub>/D<sub>b</sub>; p014 img001 »E …; E<sub>1–4</sub> Die Vier Erdteile«; p015 E<sub>a</sub>/E<sub>b</sub>
+- CAPTION p018–p021: p018 img001 »a Gelübde ablegen; a–n …«; p019 G and »H … und I Engelskonzert«; p020 b–h; p021 i, k (img003), l (img002), m (img004), n
+- CAPTION: K<sub>1</sub>–K<sub>10</sub> and ED<sub>1–10</sub> photos captioned from the printed captions; chunk003 p002 »… Ausschnitt aus dem Kapellenfresko K<sub>1</sub>«
+- RESTORED: crops p012 img002, p021 img002/003/004, p023 img002 — restored from the Surya page
+- ADDED p009: img101, A<sub>a</sub> medallion »Ulcera sano« — cut from the scan (data/recrops/)
+- NOCAPTION p005 img001: floor plan, moved to the end of Befund
+- NOCAPTION p016 img001: Chorgewölbe overview, placed before »== Fresken im Chor ==«
+- GALLERY: A<sub>a–b</sub>, B<sub>a–b</sub>, C<sub>a–b</sub>, D<sub>a–b</sub>, E<sub>a–b</sub>, a–n (13 images), ED<sub>1–10</sub>
+- ENTITY: persons Balduin Helm, Viscardi, Ettenhofer, Liebhard Kellerer, Egid Quirin Asam, Philipp Emanuel, Nicolo Perti, Pietro Francesco Appiani, Jacopo Appiani, Cosmas Damian Asam, Gerhard Führer; rooms LHs, Chor, Seitenkapellen, Empore
+- ENTITY: hand-set titel for E<sub>a–b</sub> (Embleme, bild=-), a–n group (Pflichten, Aufgaben und Verdienste der Zisterzienser), n (Kirche regieren), K<sub>5</sub>, K<sub>9</sub>
+- CHECK: bild of E, K<sub>5</sub>, K<sub>9</sub> set by hand after finalize (entities.py tie-break picks the drawing / overview caption) — re-running finalize.py reverts them
+- CHECK p058: Technik prints »A<sub>1–2</sub> … E<sub>a–d</sub>« — kept as printed
+- CHECK: the Literatur of the church stands at the end of the Sommersakristei article (whole-abbey bibliography) — left there
+- CHECK: ED<sub>5</sub> prints »links« twice; »das des Alter rechts« as printed by both OCRs; »beschatteten« and »Händen« kept against both OCRs (»beschatteter«, »Händer«); Cîteaux/Citeaux varies in print
+- CHECK: IN OMNEM TERRAM chronogram cannot be verified by chronogram.py (all caps, MISMATCH 0); jahr 1731 per text
+- CHECK: check_support UNSUPPORTED (234 words) and [REF] Gen 39,7 / Dan 13,34 / 2 Sam 11,2 come from the moved ED text (S. 104–109, outside the template page range)
+- CHECK: page_images UNPLACED hints »C3 Die Arche Noahs«, »E3 Der Zodiakus …« are Transkribus misreadings of C<sub>a</sub>/E<sub>a</sub>, already captioned
+- INSCRIPTION: 52 wrapped (lemmas, GLORIA and IN OMNEM TERRAM chronograms 1731, Beischriften, Bible quotes, monograms)
+- ABK: 85 tagged; 11 SUSPECTs (AR, Ex, Num, Tob, Gen, Dan) reviewed, all correct
+<!-- done: 2026-12-11T23:45:26+01:00 -->

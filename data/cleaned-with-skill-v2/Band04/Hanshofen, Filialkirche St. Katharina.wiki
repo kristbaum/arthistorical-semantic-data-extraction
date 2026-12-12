@@ -1,0 +1,87 @@
+{{Artikel
+|Band=4
+|Chunk=4
+|Chunkseite=10
+|Originalseitenvon=166
+|Originalseitenbis=167
+|Lemma=Hanshofen, Filialkirche St. Katharina
+|Meta=
+|Typ=Sakral
+|Ort=Hanshofen
+|davor=Günzlhofen, Pfarrkirche St. Margareta
+|danach=Hohenzell, Filialkirche Mariä Heimsuchung
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=ijof8wzd}}, Gemeinde Mittelstetten, Pfarrei Günzlhofen, Erzdiözese München und Freising. Hanshofen gehörte zur Klosterhofmark Fürstenfeld-Markt Bruck. Gericht Dachau
+
+'''Patrozinium:''' St. Katharina
+
+'''Zum Bauwerk:''' Kapelle bei einem Bauernhof. Spätgotisch, im letzten Viertel des 17. Jh. nach Brand wiederhergestellt (Schmidt: ›Ecclesia haec, post hostile incendium decenter reparata‹). Barocke Ausstattung um 1720.
+
+Kleiner Rechteckbau (8,60 × 4,20 m) zu zwei Achsen, gerade geschlossen und flach gedeckt. Je zwei Fenster von N und S; Empore im Westen.
+
+'''Autor und Entstehungszeit:''' Die Ausmalung ist gleichzeitig mit dem Stuck um 1720 entstanden; der Maler ist unbekannt. Die Fresken sind stilistisch denen in Hohenzell und Windach zuzuordnen; der schlechte Erhaltungszustand erlaubt jedoch keine Stellungnahme.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flachdecke mit stuckierter Hohlkehle
+
+'''Rahmen:''' Stuckprofil
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 4,60 m || 3,50 × 1,30
+|-
+| W<sub>1–2</sub> || || 1,50 × 0,90
+|-
+| W<sub>3–4</sub> || || 1,50 × 0,60
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' In den 70er Jahren fand eine Restaurierung durch Fa. Hausch, Fürstenfeldbruck, statt. Die Fresken waren damals in ruinösem Zustand. Sie sind stark erneuert.
+
+== Bildabfolge ==
+
+Die Decke ist durch Stuckprofil gegliedert in ein längsrechteckiges Mittelfeld mit seitlichen Medaillons, in denen übereck laufende Rechteckfelder zusammenlaufen. Die Aufteilung entspricht den zahlreichen von {{Entität|Benedikt Heiß|rolle=Person|id=hjxkda96}} im frühen 18. Jh. stuckierten Kirchen im ehemaligen Gerichtsbereich Dachau.
+
+{{Entität|A|rolle=Deckenbild|titel=Krönung Mariens|bild=Band04_chunk004_p009_img001.jpg|id=gmzaphnt}} Krönung Mariens
+
+{{Entität|A<sub>1–2</sub>|rolle=Deckenbild|titel=Die hll. Antonius und Franziskus|bild=Band04_chunk004_p009_img001.jpg|id=f5dv117k}} Medaillons seitlich des Hauptfreskos mit Heiligen
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Hl. Antonius|bild=Band04_chunk004_p009_img001.jpg|id=zi36ztlq}} Hl. Antonius
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Hl. Franziskus|bild=Band04_chunk004_p009_img001.jpg|id=jh066zi1}} Hl. Franziskus
+
+[[File:Band04_chunk004_p009_img001.jpg|thumb|A Krönung Mariens; A<sub>1–2</sub> Die hll. Antonius und Franziskus]]
+
+{{Entität|W<sub>1–4</sub>|rolle=Deckenbild|titel=Wandbilder mit ganzfigurigen Darstellungen von Heiligen|id=z2ajgqjx}} Wandbilder mit ganzfigurigen Darstellungen von Heiligen
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Hl. Katharina|bild=Band04_chunk004_p009_img002.jpg|id=nej1bo0d}} (Nordwand) Hl. Katharina vor der Muttergottes mit dem Jesuskind
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Hl. Margareta|bild=Band04_chunk004_p009_img003.jpg|id=g3nxonh3}} (Südwand) Hl. Margareta mit dem Drachen und Kreuz
+
+{{Entität|W<sub>3</sub>|rolle=Deckenbild|titel=Hl. Johannes der Täufer|bild=Band04_chunk004_p009_img004.jpg|id=hz51cy78}} (Altarwand links) Hl. Johannes der Täufer in der Wüste
+
+{{Entität|W<sub>4</sub>|rolle=Deckenbild|titel=Hl. Simon|bild=Band04_chunk004_p009_img005.jpg|id=aqv8xhge}} (Altarwand rechts) Hl. Simon mit Säge
+
+<gallery mode="packed" heights="160">
+File:Band04_chunk004_p009_img002.jpg|W<sub>1</sub> Hl. Katharina
+File:Band04_chunk004_p009_img003.jpg|W<sub>2</sub> Hl. Margareta
+File:Band04_chunk004_p009_img004.jpg|W<sub>3</sub> Hl. Johannes der Täufer
+File:Band04_chunk004_p009_img005.jpg|W<sub>4</sub> Hl. Simon
+</gallery>
+
+Das Hauptfresko bezieht sich auf das Altarpatrozinium mit einer plastischen Darstellung der Himmelfahrt Mariens, die hll. Katharina und Margareta auf Kirchen- und Pfarrpatrozinium (Günzlhofen); die Auswahl der männlichen Heiligen könnte Namenspatrone der Besitzer des Bauernhofs betreffen.
+
+== Quellen und Literatur ==
+
+* Schmidtsche Matrikel, Bd 2, S. 257.
+* Mayer-Westermayer, Bd 1, S. 297.
+* Heimatbuch Fürstenfeldbruck 1963, S. 180.
+* Historischer Atlas Bd 11/12, S. 111.
+* Kunst- und Kulturdenkmäler, S. 268.

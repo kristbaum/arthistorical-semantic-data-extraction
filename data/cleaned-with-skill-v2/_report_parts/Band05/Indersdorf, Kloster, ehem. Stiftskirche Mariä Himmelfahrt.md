@@ -1,0 +1,32 @@
+## Band05 / Indersdorf, Kloster, ehem. Stiftskirche Mariä Himmelfahrt
+<!-- started: 2026-12-12T16:44:32+01:00 -->
+- LEFTOVER p025: the book's list of the Indersdorf buildings (»Ehem. Stiftskirche S. 98 … Ehem. Winterrefektorium … S. 145«, »Literatur S. 150 f«) — removed; no Indersdorf overview article exists. The Stift header line and »Zur Geschichte« kept.
+- SLIP p001: signature »Gündter Pinxit. / 1755« restored (pass 1: »Günther«).
+- SLIP p009: W<sub>13</sub> inscription restored as printed »PSALMI / POENI/TENT[iae]:/ Dne Ne / In Furore / Tuo Ar=/guas me« (pass 1 had normalised it to »POENITENTIÆ: … Arguas me«); checked on a crop.
+- SLIP p003: »Anschluss« → »Anschluß« (both OCRs).
+- RESTORED p001: Händescheidung lines »S<sub>1–8</sub> Dieffenbrunner«, »T Dieffenbrunner«, »V Dieffenbrunner« (dropped by Surya; scan).
+- RESTORED p003: »Er selbst verfaßte unter anderem »etliche Kirchen …« — »unter anderem« dropped next to the image (Transkribus, scan).
+- RESTORED p006: »America mit einem Papagei in der Rechten steht hinter der Weltkugel,« (Transkribus, checked on a crop).
+- RESTORED p014: entry S<sub>2</sub> AUGUSTINUS TRÖSTET KRANKE … (Transkribus).
+- RESTORED p015: entries S<sub>4</sub>, S<sub>5</sub>, S<sub>6</sub> and the head of S<sub>7</sub> (»AUGUSTINUS SCHENKT DEN ARMEN NEUE KLEIDER Im Freien … – Augustinus«), joined to the orphaned tail »brachte die Leute von Hippo …« (Transkribus, crop).
+- RESTORED p001 img003: crop dropped by pass 1 (»Johann Georg Dieffenbrunner, Entwurfszeichnung zu G<sub>1</sub>, Stuttgart«), added after »Zu G<sub>1</sub>«.
+- RESTORED p025 img002: crop dropped by pass 1 (floor plan of church, sacristy and Rosenkranzkapelle with legend), added at the end of Befund.
+- NOCAPTION p025 img002: floor plan, no caption printed.
+- CAPTION p025 img001: »… PLS 504« → »… PLS 5056«.
+- CAPTION p001: img001 »Dieffenbrunner, Entwurfszeichnung zu G<sub>2</sub>« → »Matthäus Günther, Entwurfszeichnung zu C, Nürnberg«; img002 and img004 captions added (Entwurfszeichnung zu S<sub>8</sub> / G<sub>2</sub>); drawings moved after their »Zu …« entries in Zeichnungen.
+- CAPTION p002 img001: added »Johann Georg Dieffenbrunner, Aufriß der barockisierten Klosterkirche … 1762«.
+- CAPTION p004–p007: captions were shifted by one — p004 img001 »A Augustinus als Kirchenlehrer …« added, img002 »A« → »C Vision des hl. Augustinus«; p005 img001 → »Die Vier Erdteile huldigen der Kirche, Sturz der Irrlehren, Ausschnitt aus Fresko A«; p006 img001 added »Musizierende Engel … Westansicht von Fresko A«; p007 img001 added »B Augustinus als Patron seiner Ordensfamilie«. Each image moved after its entry (A, B, C, D).
+- CAPTION p008–p012: W captions all from the sheets (most were missing or shifted: »W. Tod« on W<sub>13</sub>, »W<sub>6</sub> Bekehrung« on W<sub>3</sub>, »W<sub>2</sub> Priesterweihe« on W<sub>9</sub>, »S<sub>1</sub> …« on W<sub>11</sub>, »S, Augustinus predig« on S<sub>2</sub> …).
+- CAPTION p013–p016: S and G captions from the sheets; p016 img001 »G<sub>1–3</sub> Augustinus-Szenen …« → »T Augustinus spendet die Taufe …« (moved after T), img003/img004 captions added, img004 »G<sub>2</sub> … entflamm« → »G<sub>3</sub> … entflammt«.
+- GALLERY W<sub>1–14</sub> (after W<sub>14</sub>), S<sub>1–8</sub> (after S<sub>8</sub>), G<sub>1–3</sub> (after G<sub>3</sub>, with the pre-restoration photo p001 img005 next to G<sub>1</sub>).
+- CHECK p009/p012/p016: the group captions »W<sub>1–14</sub> Leben des hl. Augustinus, Freskenzyklus …«, »S<sub>1–8</sub> Augustinus-Szenen …«, »G<sub>1–3</sub> Augustinus-Szenen …« are printed beside the W<sub>2</sub>/S<sub>5</sub>/G<sub>2</sub> captions; joined with »; «, so the group templates take those photos as bild.
+- CHECK: group head »S<sub>1–8</sub>, T, G<sub>1–3</sub> AUGUSTINUS-SZENEN« — finalize.py marks T there as a second painting template (T has its own entry); titel set to »Augustinus spendet die Taufe«; one of the two T templates should be dropped when extracting.
+- SCAN p003: »Prof. Voraus, Fa. Finkenzeller«, »Sandtöne, manche«, »Die farbigen Akzente«, »Unterhalb« (article: »Untenhalb«), »Fresken G<sub>1–3</sub> restauriert« (article: G<sub>1–2</sub>).
+- SCAN p008/p009: »›magister rhetoricae‹«, »›monasterium clericorum‹« (single guillemets; also in B), »›Te Deum laudamus‹«, »›Civitas Dei‹« (article had >…< / »…«).
+- OCR p001: »Nachrich« → »Nachricht«, »Kloster Understorff« → »Klosters Understorff«, »laviert. 37,5« → »laviert, 37,5« (scan).
+- OCR p006/p008: »des unteren sten« → »des untersten«, »in Karthago der Manichäern« → »den Manichäern«, »Augus tinus«, »VER- TEIDIGER« rejoined.
+- LAYOUT p004–p005: running head »KLOSTER INDERSDORF«, garbled caption »Die Vier Erdteile in der Krypta« and a caption read into the text (»Vision des hl. Augustinus im Beisein …, Ausschnitt aus Fresko C die Allegorie«) removed; sentence »Links von Augustinus sitzt etwas tiefer die Allegorie der Ecclesia …« rejoined.
+- LAYOUT p003: OCR garbage »Panet Colorina stampet : 1 11 4« and a stray »<b>O</b>« removed; sentences split by images rejoined (Eingliederung der Fresken, verfaßte, flammenden Herzen, Kelch und Hostie, Dessen Bericht, westlichen Joch).
+- LAYOUT p002: Maße rebuilt as a table (columns Höhe/Stich/Maße/Bemerkung; »Abstand vom Boden«, »ab Empore« in Bemerkung).
+- LAYOUT p016: »Ikonologie s. S. 134 f.« and »Literatur s. S. 150 f.« bolded as printed (»150« → »150 f.«).
+<!-- done: 2026-12-12T16:52:03+01:00 -->

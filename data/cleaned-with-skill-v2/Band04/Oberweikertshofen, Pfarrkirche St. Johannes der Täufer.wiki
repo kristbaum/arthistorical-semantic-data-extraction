@@ -1,0 +1,111 @@
+{{Artikel
+|Band=4
+|Chunk=5
+|Chunkseite=9
+|Originalseitenvon=214
+|Originalseitenbis=217
+|Lemma=Oberweikertshofen, Pfarrkirche St. Johannes der Täufer
+|Meta=
+|Typ=Sakral
+|Ort=Oberweikertshofen
+|davor=Moorenweis, Pfarrkirche St. Sixtus
+|danach=Poigern, Filialkirche St. Nikolaus
+|AutorIn1=Sauerländer, Brigitte
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=rescuh53}}, Pfarrverband Aufkirchen, Gemeinde Egenhofen, Erzdiözese München und Freising; z. Z. der Ausmalung hatte der Fürstbischof von Freising das Präsentationsrecht auf die Pfarrei Oberweikertshofen. Gericht Dachau, Amt Esting
+
+'''Patrozinium:''' St. Johannes der Täufer
+
+'''Zum Bauwerk:''' Spätgotische Anlage aus der zweiten Hälfte des 15. Jh., in der ersten Hälfte des 18. Jh. erneuert ({{Abk|Schmidtsche Matrikel}} 1739: »Ecclesia parochialis reparata«) und barockisiert. 1918/19 Verlängerung des ursprünglich nur dreiachsigen {{Abk|LHs}} nach W, Emporenbrüstung ebenfalls 1919 (Zauner, S. 5).
+
+Flachgedeckter Saalraum mit gleichlaufendem Chor mit 5/8-Schluß, der gegen das {{Abk|LHs}} durch einen eingezogenen Chorbogen abgesetzt ist. Im {{Abk|LHs}} keine Wandgliederung. {{Abk|LHs}}-Decke und {{Abk|AR}}-Gewölbe zeigen reichen figürlichen und ornamentalen Stuckdekor aus der Zeit um 1720, der nach Paula (S. 164, gestützt auf: Heimatbuch Fürstenfeldbruck, 1952, S. 287 f.) von dem Dachauer {{Entität|Benedikt Heiß|rolle=Stuckateur|id=ieztpd1g}} 1738–40 geschaffen wurde, von Zauner (S. 34) jedoch richtiger um 1720 datiert wird. Es besteht nahe Verwandtschaft zu dem nachweislich von Benedikt Heiß 1722 geschaffenen Deckenstuck der Maisacher Pfarrkirche, S. 191). Belichtung der S-Seite durch Rundbogenfenster, die N-Seite des ursprünglichen {{Abk|LHs}} und des {{Abk|AR}} ist fensterlos. Die Deckenbilder befinden sich im {{Entität|{{Abk|LHs}}|rolle=Raum|id=sthbv9ko}}.
+
+'''Auftraggeber:''' Für den Stuckdekor wahrscheinlich Pfarrer {{Entität|Augustin Ruecklinger|rolle=Auftraggeber|id=qj93hx3e}} (1719–51), für die {{Abk|LHs}}-Deckenfresken A, A<sub>1–4</sub> wahrscheinlich Pfarrer {{Entität|Judas Thaddäus Neumayr|rolle=Auftraggeber|id=cu92htau}} (1768–97). In einer von Pfarrer {{Entität|Michael Biebl|rolle=Person|id=bp5ye0jo}} 1844 aufgestellten »Reihenfolge der Pfarrer in Oberweikertshofen« heißt es: »Augustin Ruecklinger ... fand die hiesige Pfarrkirche in schlechtem Zustande. Er fieng gleich mit Verschönerung derselben durch Stokkadeur = Arbeit... an... Thad. Neumayr ... hat durch Wohltäter und eigne Mitwirkung zur Verschönerung der Pfarrkirche recht viel gethan«. ({{Abk|AEM}})
+
+'''Autor und Entstehungszeit:''' {{Entität|Johann Georg Dieffenbrunner|rolle=Maler|id=vpj6tous}} (*1718 Mittenwald †1785 Augsburg, s. S. 218, 220) 1778. Signatur im {{Abk|LHs}}-Fresko A, an der untersten Treppenstufe, über dem östlichen Bildrahmen: GD(ligiert){{Inschrift|ieffenbruner. Pinxit. 1778|sprache=la|typ=Signatur|jahr=1778}}.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} stuckierte Flachdecke
+
+'''Rahmen:''' A rechteckiger, verkröpfter Stuckprofilrahmen; A<sub>1–4</sub> runde Stuckprofilrahmen, von je zwei Putten gehalten; die Rahmungen gehören zu dem übrigen Stuckdekor aus der Zeit um 1720
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 4,90 m || 4,50 × 2,10
+|-
+| A<sub>1–4</sub> || 4,90 m || ∅ 0,65
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Renovierung 1849/50 ({{Abk|Mayer-Westermayer}}, Bd 1, S. 318); Übermalungen und Übertünchungen im späteren 19. Jh.; Restaurierung 1919 im Zusammenhang mit der {{Abk|LHs}}-Erweiterung, die Fresken von Kunstmaler Jakob Huwyler aus Valley bei Holzkirchen wiederhergestellt; er schuf gleichzeitig das Deckenbild über der Empore mit der Darstellung des Apokalyptischen Lammes. Letzte Restaurierung 1972 (Restaurator nicht mehr feststellbar): Entfernen der Übermalungen und des Deckenbildes von Huwyler, Ausbessern von Fehlstellen und Wasserschäden, Verkitten und Einstimmen der Risse – besonders am Kopf des Henkers –, Wiederherstellung der Originaltöne des Stuckdekors und seiner Zwischenflächen (für den Stuck: Kirchenmaler Hans Hausch, Fürstenfeldbruck). Der heutige Zustand ist relativ gut; die Medaillons wirken überarbeitet.
+
+[[File:Band04_chunk005_p008_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Enthauptung Johannes des Täufers|bild=Band04_chunk005_p008_img002.jpg|id=gxu2rf1o}} '''ENTHAUPTUNG JOHANNES DES TÄUFERS''' ({{Abk|Mt}} 14, 1–12; {{Abk|Mc}} 6, 14–28) Das stark längsgestreckte {{Abk|LHs}}-Fresko zeigt als einansichtige, nach O gerichtete Szene die Enthauptung des Kirchenpatrons. Der Betrachterstandpunkt ist in der {{Abk|LHs}}-Mitte.
+
+Die extreme Längserstreckung des schmalen Freskos ist bedingt durch den vorgegebenen Rahmen, der von der wesentlich älteren Stuckdekoration stammt. Dieffenbrunner gliedert daher das Bild in drei Schichten, wobei die eigentliche Handlung nur die östliche Bildhälfte einnimmt. Zwei gegenläufige, sich überschneidende Treppen, von Bögen unterfangen, bilden den Sockel für die im Mittelgrund agierende Figurengruppe und charakterisieren, zusammen mit der geöffneten Gittertüre des seitlichen Eingangs, den Ort als Kerker. Der Henker, auf dem oberen Podest stehend, hebt das gerade abgeschlagene, lichtumstrahlte Haupt des Täufers empor, während aus dem Leichnam zu seinen Füßen und dem abgetrennten Kopf das Blut herabtropft. Im Hintergrund blicken Halbfiguren auf das Geschehen. Vom seitlichen Eingang her drängt Salome – eine eher grobschlächtige Frauengestalt – herein; sie hält zusammen mit einer Dienerin eine verzierte Schüssel und ein Tuch zur Aufnahme des Kopfes bereit. Sie trägt das Haar hochgesteckt und eine Binde um den Kopf. Die Häßlichkeit der Figur und die Kopfbinde könnten dagegen sprechen, daß es sich um Salome handelt, doch zeigt auch der hl. Jakobus im Chorfresko von Vierkirchen (1767; s. {{Abk|CBD}} Bd 5; s. Paula, S. 45, 172–78) bereits ein ähnlich grobes Profil mit Knollennase und wulstigen Lippen. Ferner entspricht die Darstellung – wenn auch in gedrängter Form – dem in Barockfresken gängigen Typus, bei dem Salome entweder allein oder mit einer Dienerin, die die Schüssel hält, im Kerker erscheint.
+
+Der im Bild neben ihr stehende ältere Mann hat sein Haupt bedeckt und blickt mit bedauerndem Gestus auf den Leichnam; seine Linke ruht in der Haltung einer Schwurhand auf der Brust. Die ›Schwurfinger‹ könnten auf Herodes verweisen und seinen Schwur, Salome alles zu geben, was sie verlange (s. hierzu auch Paula, S. 52, 165 f.). Der nur angedeutete Kerkerraum löst sich nach oben in eine Wolkenformation auf, die im westlichen Bildteil einen Himmelsdurchblick umschließt. Hier erscheint, von Licht umfangen, ein Engel mit Martyrerkrone und Palmzweig, begleitet von Puttenköpfchen.
+
+Im Vergleich mit den früheren Arbeiten Dieffenbrunners ist diese seine letzte Freskoarbeit ein schwaches Werk (Paula, S. 52). Der Versuch, durch Kippen der Senkrechten und starke Untersicht der Architekturteile sowie fast gewaltsame Verkürzungen bei den Figuren Höhenillusion zu erreichen, ist nur teilweise geglückt. Vor allem mangelt es der seitlich eintretenden, vom Bildrand überschnittenen Figurengruppe an perspektivisch richtiger Körperdurchbildung. Die Palette ist völlig unbunt geworden; braunrosa und grauviolette Töne herrschen vor, durchsetzt von dem abschattierten Weiß einiger Gewandpartien und dem etwas kräftigeren Rostrot von Feder und Wams des Henkers. Die Gloriole zeigt ein lichtes Gelb. Dieffenbrunners nie sehr kraftvolle Gestik wirkt hier erstarrt und matt und verweist das Fresko, zusammen mit der müden Farbigkeit, in die Endphase des Rokoko.
+
+[[File:Band04_chunk005_p008_img002.jpg|thumb|A Enthauptung Johannes des Täufers]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|id=offxb91l}} '''EVANGELISTEN''' Als Medaillons in ockerfarbenen Stuckrahmen, die von weißen Putten gehalten werden, sind Brustbilder der Evangelisten an den Ecken der Rahmung von A in den Stuckdekor eingebunden, der allseitig das Hauptbild umgibt. Die blassen Gewandfarben (Grün, Braun, Rot und Blau) heben sich kaum ab gegen den graugrünen Grund der Medaillons. Paula (S. 52 f.) verweist darauf, daß die Evangelistenbilder in der Typisierung die Grisaille-Bilder der Evangelisten von Gutenzell (1755/56) farbig wiederholen.
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Johannes|bild=Band04_chunk005_p009_img001.jpg|id=mpjt7b0l}} '''JOHANNES''' mit Schreibfeder und Buch; der am Bildrand erkennbare Adler hält das Tintenfaß im Schnabel
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band04_chunk005_p009_img002.jpg|id=brxm6362}} '''MATTHÄUS''' in einem Buch lesend, hinter ihm der Engel
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Lukas|bild=Band04_chunk005_p009_img003.jpg|id=f47k91it}} '''LUKAS''' mit einem Pinsel in der Hand vor einer Staffelei mit dem begonnenen Bildnis der Muttergottes, davor der Kopf des Stieres
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Markus|bild=Band04_chunk005_p009_img004.jpg|id=bxp8xwzq}} '''MARKUS''', in ein Buch schreibend, zu seiner Linken der Kopf des Löwen.
+
+<gallery mode="packed" heights="160">
+File:Band04_chunk005_p009_img001.jpg|A<sub>1</sub> Johannes
+File:Band04_chunk005_p009_img002.jpg|A<sub>2</sub> Matthäus
+File:Band04_chunk005_p009_img003.jpg|A<sub>3</sub> Lukas
+File:Band04_chunk005_p009_img004.jpg|A<sub>4</sub> Markus
+</gallery>
+
+Über dem Chorbogen befindet sich eine kleine Kartusche mit der Inschrift {{Inschrift|St. Johannes|sprache=de|typ=Beischrift}}.
+
+== Quellen und Literatur ==
+
+* AEM, PfB Oberweikertshofen.
+
+* Schmidtsche Matrikel, Bd 2, S. 311 f.
+
+* Mayer-Westermayer Bd 1, S. 247 f., 318.
+
+* KDB I OB (1), S. 471.
+
+* Welisch, Ernst, Augsburger Maler im 18. Jh. Ein Beitrag zur Geschichte des Barock und Rokoko, Augsburg 1901, S. 78 f.
+
+* Zauner, Paul, Kunstgeschichtliche Wanderungen im Bezirk Fürstenfeldbruck, in: Unsere Heimat, Beilage zum Fürstenfeldbrucker Wochenblatt, Oberweikertshofen: 1921, Nr. 1, S. 1–3; Nr. 2, S. 5; Herrenzell: 1921, Nr. 9, S. 34.
+
+* Heimatbuch Fürstenfeldbruck (o.V.), Fürstenfeldbruck 1952, S. 287 f.
+
+* Historischer Atlas I, Bd 11/12, S. 39.
+
+* Landkreis Fürstenfeldbruck (o.V.), Heimatbuch, Pörsdorf 1963, S. 186.
+
+* Dehio-Gall OB S. 142.
+
+* Gruber, Max, Johann Georg Dieffenbrunner, in: Amperland 1969, Heft 4, S. 90.
+
+* Kraft, Klaus und Florian Hufnagel, Landkreis Fürstenfeldbruck (= Baudenkmäler in Bayern, Bd 12), München 1978, S. 70 f.
+
+* Kunst- und Kulturdenkmäler, S. 318.
+
+* Paula, Georg, Johann Georg Dieffenbrunner (= tuduv-Studien, Reihe Kunstgeschichte Bd 8), München 1983.
+
+* Dehio 1990, S. 929.

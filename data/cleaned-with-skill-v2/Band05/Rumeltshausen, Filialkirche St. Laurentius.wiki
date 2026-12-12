@@ -1,0 +1,131 @@
+{{Artikel
+|Band=5
+|Chunk=5
+|Chunkseite=14
+|Originalseitenvon=224
+|Originalseitenbis=230
+|Lemma=Rumeltshausen, Filialkirche St. Laurentius
+|Meta=
+|Typ=Sakral
+|Ort=Rumeltshausen
+|davor=Puchschlagen, Filialkirche St. Kastulus
+|danach=Schönbrunn, Filialkirche Hl. Kreuzauffindung
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=ead5jqch}}, Pfarrei Schwabhausen (seit 1814), Gemeinde Schwabhausen, Erzdiözese München und Freising; z. Z. der Ausmalung war Rumeltshausen Pfarrei, auf die der Fürstbischof von Freising das Präsentationsrecht hatte. Gericht Dachau, Amt Schwabhausen
+
+'''Patrozinium:''' St. Laurentius
+
+'''Zum Bauwerk:''' Mittelalterlicher Bau; 1670 wurde die westliche Kirchenwand neu aufgemauert ({{Entität|Johann Öttl|rolle=Baumeister|id=zunfkr2i}}, Maurermeister in Dachau, neuer Dachstuhl von {{Entität|Martin Schnizlpämber|rolle=Baumeister|id=olill8v0}}, Zimmermeister in Dachau). 1694 Umgestaltung des Turms. 1733 neues Kirchenpflaster von {{Entität|Johann Derffler|rolle=Baumeister|id=z958kxo6}}, Maurermeister in Hirtlbach. Umbau des baufälligen {{Entität|{{Abk|LHs}}|rolle=Raum|id=j3zm9nrd}} 1748: dabei wurde anstelle einer Holzdecke eine weiß verputzte Decke eingezogen; die Fenster wurden vergrößert. Der {{Entität|{{Abk|AR}}|rolle=Raum|id=y5vjzlzd}} wurde belassen, am Gewölbe jedoch die Grate verschliffen. 1839 Reparatur des schadhaften Verputzes im Innern und Ausweißen. 1857 Verlängerung des {{Abk|LHs}} nach W um ca. 3,60 m.
+
+Einfacher Saal mit tiefer {{Entität|Empore|rolle=Raum|id=mhgicvj2}} im W, Belichtung durch je zwei Fenster im N und S; eingezogener, sehr kleiner {{Abk|AR}} (Chorturm) mit geradem Schluß, Belichtung durch ein Fenster im S.
+
+'''Auftraggeber:''' Pfarrer {{Entität|Georg Michael Pabst|rolle=Auftraggeber|id=dz6rytsl}} von Rumeltshausen (1735–51). Die Ausmalung des {{Abk|AR}} wurde aus den geringen Kircheneinkünften bezahlt (s.u.). Für die {{Abk|LHs}}-Ausmalung und die Emporenbrüstung kommen auch örtliche private Wohltäter in Betracht.
+
+'''Autor und Entstehungszeit:''' {{Entität|Franz Mayr|rolle=Maler|id=uu2539ha}} (*1707 Lauterbach †1752 Dachau) 1748 ({{Abk|LHs}}) und 1750 ({{Abk|AR}}). Signatur in A<sub>1</sub> {{Inschrift|F. M. M. Ao: 1748|sprache=la|typ=Signatur|jahr=1748}}. Inschrift am Chorbogen {{Inschrift|Haec est Domus Domini Ao MDCCXLVIII|sprache=la|typ=Bauinschrift|jahr=1748}} (= 1748). Signatur in B {{Inschrift|Frantz. M. pinx.|sprache=la|typ=Signatur}}
+
+In der Kirchenrechnung von 1750 ({{Abk|StAM}}) ist vermerkt: »Franz Mayr Burger: und Maller in Dachau hat den ganzen Chor ausgemahlen, unnd sauber hergestelt ... 18 f. 45 ×.« Im gleichen Jahr sind mit Mayr Faßarbeiten abgerechnet. Die Annahme, Mayr habe zwei Jahre früher, bei der Einziehung der neuen {{Abk|LHs}}-Decke 1748, auch das {{Abk|LHs}} ausgemalt, dessen Fresken stilistisch mit denen des Chors übereinstimmen (aus diesem Jahr haben wir nur Kirchenrechnungsextrakte), wurde durch die Freilegung der Signatur in A<sub>1</sub> ({{Inschrift|F. M. M. Ao: 1748|sprache=la|typ=Signatur|jahr=1748}}.) unter der Schmutzschicht bei der letzten Restaurierung bestätigt. An der Rückseite der Kanzeltür befindet sich die Inschrift {{Inschrift|Neugefaßt Anno 1749 F:R:M:|sprache=de|typ=Signatur|jahr=1749}} (Frdl. Mitt. Johann Stachl, Großweil). Die Bilder der Emporenbrüstung sind ebenfalls Mayr zuzuweisen.
+
+[[File:Band05_chunk005_p013_img002.jpg|thumb|Lucas Vorsterman, Martyrium des hl. Laurentius, Stich nach einem Gemälde von Peter Paul Rubens, Amsterdam, Rijksprentenkabinet Inv. Nr. 383]]
+
+Franz Mayr, am 7. September 1707 als Sohn des Maurermeisters {{Entität|Balthasar Mayr|rolle=Person|id=xev6c6sd}} und seiner Frau {{Entität|Elisabeth Eumer|rolle=Person|id=t7vnjy5j}} in Lauterbach geboren, wurde 1737 Bürger in Dachau; am 25. 2. 1737 Heirat mit {{Entität|Maria Anna Högg|rolle=Person|id=ptizolat}} aus Aibling. Mayr war ein im Gericht Dachau vielbeschäftigter Faßmaler. Seine ersten bekannten Arbeiten entstanden ab 1734 für Bergkirchen (Gruber, Maler S. 367). 1736 malte er den Kreuzweg und 1740 das Hochaltarblatt für Kreuzholzhausen (S. 155). 1740 entstand auch das Hochaltarblatt von Etzenhausen mit dem Martyrium des hl. Laurentius. Die Deckenbilder in Orthofen und Odelzhausen (s. S. 189–91, 178-88) können ihm zugewiesen werden.
+
+Bei seinen figürlichen Kompositionen lehnt sich Mayr eng an graphische oder andere Vorlagen an (s. Fresko A und Orthofen, S. 189).
+
+[[File:Band05_chunk005_p014_img002.jpg|thumb]]
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Flachdecke; {{Abk|AR}} verschliffenes Kreuzgewölbe
+
+'''Rahmen:''' A Stuckprofil; A<sub>1–4</sub> Ovalmedaillons mit Stuckprofilrahmen; B gemalter Rocaille-Ornamentrahmen; B<sub>1–4</sub> und W<sub>a–b</sub> gemalte Ornamentkartuschen
+
+'''Technik:''' Fresko; sämtliche Deckenbilder sind polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 5,70 m || 2,85 × 2,45
+|-
+| B || 5,30 m || 3,55 × 3,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Restaurierung 1946. Bei der letzten Restaurierung 1991 durch Johann Stachl, Großweil, erwiesen sich die Fresken unter der Ruß- und Schmutzschicht als recht gut erhalten. Sie zeigten lediglich unerhebliche Haarrisse und etliche kleine Abplatzungen dort, wo die Nägel oxydiert waren, mit denen die Wurflatten an die Holzdecke genagelt sind. Im Chor waren an der O-Seite die ornamentalen Malereien beschädigt. Die Fresken wurden trocken gereinigt und die kleinen Schäden behoben. Der Zustand ist jetzt gut.
+
+[[File:Band05_chunk005_p013_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Martyrium des hl. Laurentius|bild=Band05_chunk005_p013_img003.jpg|id=kcu8nd2v}} '''MARTYRIUM DES HL. LAURENTIUS''' Einansichtige Szene; tafelbildmäßige Anlage ohne Untersichten und Verkürzungen. Die direkte Vorlage zu der Komposition ist ein Stich von Lucas Vorsterman nach einem Gemälde von Peter Paul Rubens, Martyrium des hl. Laurentius, in Schloß Schleißheim (Bayerische Staatsgemäldesammlungen, {{Abk|Inv.}}Nr. 338). Auf diese Vorlage geht auch Mayrs Altargemälde in Etzenhausen, Lkr. Dachau, zurück. – Im Zentrum des Bildes ist der helle nackte Körper des hl. Laurentius zu sehen, der von zwei Schergen auf den Rost gezwungen wird, unter dem ein Feuer lodert. Aus einem Korb schüttet ein Henkersknecht Kohlen in die Glut. Links im Hintergrund ist vor einer aufragenden Architektur mit Jupiterstatue eine Menge Volk dargestellt, Krieger, ein heidnischer Priester und, an Lorbeerkranz und Zepter kenntlich, der römische Kaiser; rechts beobachtet ein Reiter mit roter Fahne die Szene. Im vordersten Bildgrund sieht man das abgelegte Diakonskleid des Heiligen. Über dem gemarterten Laurentius schwebt ein Putto mit Lorbeerkranz und Palme als Siegeszeichen des Martyrers.
+
+Vor ocker- bis grautonigem Hintergrund treten in den Gewändern der Figuren kräftige Buntfarben auf – Rot, Grün, Gelb, Blau – und steigern durch den Kontrast die Helligkeit des Inkarnats am Körper des Heiligen.
+
+[[File:Band05_chunk005_p013_img003.jpg|thumb|A Martyrium des hl. Laurentius]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Laurentius-Szenen|id=ymyt2afm}} '''LAURENTIUS-SZENEN''' In den vier Ovalmedaillons, die das Hauptbild in den Diagonalen begleiten, ist jeweils der hl. Laurentius als Helfer in verschiedenen Nöten der Menschen gezeigt. Inschriften in gemalten Kartuschen oben im Bild erläutern die Szenen.
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Speisung|bild=Band05_chunk005_p014_img001.jpg|id=n5410ka6}} {{Inschrift|S. Laurentius / Speist die / christen|sprache=de|typ=Beischrift}}. In einer Kirche steht vor einem Altar Laurentius in Diakonstracht, begleitet von einem Ministranten, und reicht knienden Christen die hl. Kommunion.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Almosenspende|bild=Band05_chunk005_p014_img003.jpg|id=ll0wcvsb}} {{Inschrift|S. Laurentius / gibt denen / armen|sprache=de|typ=Beischrift}}. Rechts ragt ein Gebäude auf, links sieht man in bergige Ferne. Laurentius steht vor einem Tisch, auf dem ein Sack Geld liegt, hält selbst einen Korb mit Geldsäcken in der Linken und gibt einem zerlumpten Knaben eine Münze. Links weitere Arme.
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Blindenheilung|bild=Band05_chunk005_p014_img004.jpg|id=cpaxouuq}} {{Inschrift|S. Laurentius / Erleicht die / blinte|sprache=de|typ=Beischrift}}. Laurentius ist von einer großen Schar Blinder umgeben, die mit geschlossenen Augen oder auf ihre Augen weisend dargestellt sind. Der Heilige segnet einen vor ihm knienden Mann.
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Krankenheilung|bild=Band05_chunk005_p014_img005.jpg|id=zx8yxn1v}} {{Inschrift|S. Laurentius / Heillet die / Kranche|sprache=de|typ=Beischrift}}. Palastartige Architekturen bilden den Hintergrund, davor steht Laurentius und legt seine Hand auf das Haupt einer liegenden Frau; ein Mann blickt mit gefalteten Händen zum Heiligen auf. Im Vordergrund weitere Kranke.
+
+Als Papst Sixtus II., dessen Schüler und Vertrauter der Diakon Laurentius war, zum Tode geführt wurde, vertraute er diesem die Kirchenschätze an, damit er sie an die Armen austeile. Laurentius suchte die Bedürftigen auf und gab ihnen Geld (A<sub>2</sub>). So kam er auch in das Haus der Witwe Cyriaca, die an vielen Leiden, vor allem an Kopfschmerzen, litt. Der Heilige heilte sie durch das Bezeichnen ihrer Stirne mit dem Kreuz (A<sub>4</sub>). Auf seinen weiteren Wegen zu den Christen, die sich vor Verfolgungen versteckt hielten, traf er einen Blinden namens Crescentius, den er durch das Kreuzzeichen heilte. Im Kerker machte er den Blinden Lucillus, indem er ihn taufte, wieder sehend, und als dieses Wunder bekannt wurde, strömten viele Blinde herbei, die er sämtlich mit dem Kreuzzeichen heilte (A<sub>3</sub>). Die Spendung des Altarssakraments an die in ihren Häusern versteckten Christen (A<sub>1</sub>) ist in den Legenden ({{Abk|LA-Benz}}, S. 564–78; {{Abk|Surius}}, Bd 4/2, S. 94–98; {{Abk|Ribadeneira-Hornig}}, Bd 2, S. 187–93) nicht ausdrücklich erwähnt. Es ist eine freie Interpretation seines Wirkens bei den verfolgten Christen, zumal es zu den Pflichten eines Diakons gehört, die Kommunion an diejenigen auszuteilen, die am Besuch der Kirche verhindert sind (<sup>1</sup>{{Abk|LThK}}, Bd 3, Sp. 273, s. v. Diakon).
+
+<gallery mode="packed" heights="160">
+File:Band05_chunk005_p014_img001.jpg|A<sub>1</sub> Speisung
+File:Band05_chunk005_p014_img003.jpg|A<sub>2</sub> Almosenspende
+File:Band05_chunk005_p014_img004.jpg|A<sub>3</sub> Blindenheilung
+File:Band05_chunk005_p014_img005.jpg|A<sub>4</sub> Krankenheilung
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Glorie des hl. Laurentius|bild=Band05_chunk005_p015_img003.jpg|id=xqdlmoua}} '''GLORIE DES HL. LAURENTIUS''' Einansichtige Himmelsszene. – Auf Wolken kniet der Heilige in Diakonskleidung mit ausgebreiteten Armen und zum Himmel gerichtetem Blick. Ein Putto hält sein Attribut, den Rost. Weitere Puttenköpfchen und zwei große Engel sind in den Wolken zu sehen. Zuoberst ist, von Strahlen umgeben, das Dreieckssymbol der Dreifaltigkeit dargestellt.
+
+[[File:Band05_chunk005_p015_img003.jpg|thumb|B Glorie des hl. Laurentius; B<sub>1–4</sub> Laurentius-Embleme]]
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Laurentius-Embleme|bild=Band05_chunk005_p015_img003.jpg|id=zlgl4tps}} '''EMBLEME'''
+
+In den vier Ansätzen des Kreuzgewölbes befinden sich gemalte Ornamentkartuschen mit Emblemen, die sich auf den Tod des hl. Laurentius im Feuer beziehen.
+
+Über den Darstellungen sind um die Kartuschen Inschriftbänder geschlungen, die die deutschen Lemmata tragen.
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Phönix|bild=Band05_chunk005_p015_img003.jpg|id=crfvv218}} {{Inschrift|Ein gantz/neues Leben, in Feur ihm wirdt geben|sprache=de|typ=Lemma}} Phönix. – Das Bild des Phönix kann auf alle Martyrer bezogen werden, »qui...per voraces flammas imperterrito animo progressi, vitae felicitatem nullo aevo interturbandam attigerunt« ({{Abk|Picinelli}}, Lib. IV, Nr. 570, s. v. phoenix).
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Brennender Dornbusch|bild=Band05_chunk005_p015_img003.jpg|id=u92xe6mo}} {{Inschrift|Ehr brinet/zwar in der glueth, doch ihn nit verzöhren / thuet|sprache=de|typ=Lemma}} Brennender Dornbusch. – Dieses Sinnbild, meist für die Jungfräulichkeit Mariens gebraucht ({{Abk|Picinelli}}, Lib. IX, Nr. 438, s. v. rubus) steht hier für den Gedanken, daß das Feuer den Körper des Heiligen zwar vernichten kann, nicht aber seine unsterbliche Seele.
+
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Vulkan|bild=Band05_chunk005_p015_img003.jpg|id=bv8qd0zj}} {{Inschrift|Von / unten schen blüehet und oben doch glüehet|sprache=de|typ=Lemma}} Vulkan. – Das Bild des Berges Abanus, der am Fuße blüht und oben Feuer speit, soll hier an die Standhaftigkeit des Heiligen während seines Martyriums erinnern: »S. Laurentii Martyris virtus ac vitae sanctimonia etiam intra fatalis incendii flammas nihil e nativo suo virore deperdidit. Unde in eius encomium Carolus Rancatus Montem Abanum, non procul Patavio dissitum, depinxit: qui, tametsi Aetnae persimilis, copiosas undique flammas evomat, simul tamen non sine amaeno oculorum aspectu semper viret« ({{Abk|Picinelli}}, Lib. II, Nr. 618, s. v. abanus).
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Gefäß im Feuer|bild=Band05_chunk005_p015_img003.jpg|id=z2jo5bbh}} {{Inschrift|Es wird/im Feur nit verzehrt, sein schein und glantz würdt vermehrt|sprache=de|typ=Lemma}} Gefäß im Feuer; aus seinem halbgeöffneten Deckel fallen helle Strahlen. – Das Gold, das im Feuer geläutert wird, ist häufiges Sinnbild für die Läuterung des Menschen durch Leiden. »S. Laurentium Martyrem, aut alium quemvis Justum afflictum, auri Emblemate exornabis, cui, supra ignem collocato, inscribes; NON LAEDITUR, SED PROBATUR« ({{Abk|Picinelli}}, Lib. XII, Nr. 17, s. v. aurum).
+
+{{Entität|W<sub>a–b</sub>|rolle=Deckenbild|titel=St. Laurentius als Patron|id=c09iddf6}} '''ST. LAURENTIUS ALS PATRON''' An den beiden Lünetten der N- und S-Wand befinden sich Bildfelder in gemaltem Ornamentrahmen mit darunter verlaufendem Schriftband.
+
+{{Entität|W<sub>a</sub>|rolle=Deckenbild|titel=St. Laurentius als Patron gegen Feuersnot|bild=Band05_chunk005_p015_img001.jpg|id=ph19telp}} '''ST. LAURENTIUS ALS PATRON GEGEN FEUERSNOT''' (N-Seite) {{Inschrift|Löschet auß die Feursbrunsten|sprache=de|typ=Beischrift}} Oben in Wolken kniet der Heilige mit zum Himmel gewandten Gesicht. Auf Erden sind einige Bauten zu sehen, darunter eine Kirche, die in Flammen steht. Am Horizont Feuerschein.
+
+{{Entität|W<sub>b</sub>|rolle=Deckenbild|titel=St. Laurentius als Patron gegen Unwetter|bild=Band05_chunk005_p015_img002.jpg|id=htach485}} '''ST. LAURENTIUS ALS PATRON GEGEN UNWETTER''' (S-Seite) {{Inschrift|Trennet ab die Hochgewitter|sprache=de|typ=Beischrift}} Der Heilige kniet auf einer Wolke, aus der unten auf Erden ein Unwetter mit Hagelschlag auf einen Bauernhof niedergeht. Wegen der Art seines Martertodes war Laurentius Patron gegen Feuersnot, auch gegen Blitzschlag wegen der sich daraus ergebenden Feuersbrünste; endlich gegen Unwetter überhaupt.
+
+<gallery mode="packed" heights="160">
+File:Band05_chunk005_p015_img001.jpg|W<sub>a</sub> St. Laurentius als Patron gegen Feuersnot
+File:Band05_chunk005_p015_img002.jpg|W<sub>b</sub> St. Laurentius als Patron gegen Unwetter
+</gallery>
+
+== Quellen und Literatur ==
+
+* StAM, Geistlicher Rat Kirchen- und Stiftungsrechnungen, Kirchenrechnungen Gericht Dachau, 1750.
+
+* StAM, Pfleggericht Dachau A 203.
+
+* StAM, LRA 34558; 34609.
+
+* AEM, Pfarrakten Schwabhausen: Pfarrbeschreibung; Bauten II; Filiale Rumeltshausen, Pfarrei Rumeltshausen 1645–1756; Filiale Rumeltshausen, Kirchenrechnungsextrakte.
+
+* Schmidtsche Matrikel, Bd 2, S. 209.
+* KDB I OB (1), S. 317.
+* Kemp, S. 187.
+* Kunst- und Kulturdenkmäler 1977, S. 345 f.
+
+* Dehio 1990, S. 1043 f.

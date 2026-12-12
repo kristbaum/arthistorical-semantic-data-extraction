@@ -1,0 +1,93 @@
+{{Artikel
+|Band=4
+|Chunk=4
+|Chunkseite=8
+|Originalseitenvon=162
+|Originalseitenbis=165
+|Lemma=Günzlhofen, Pfarrkirche St. Margareta
+|Meta=
+|Typ=Sakral
+|Ort=Günzlhofen
+|davor=Grunertshofen, Pfarrkirche St. Laurentius
+|danach=Hanshofen, Filialkirche St. Katharina
+|AutorIn1=Sauerländer, Brigitte
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=udbapt7m}}, Gemeinde Oberschweinbach, Erzdiözese München und Freising; z. Z. der Ausmalung hatte das Präsentationsrecht auf die Pfarrei der Fürstbischof von Freising inne. Die Hofmark Günzlhofen gehörte von 1595–1825 – mit einer kurzen Unterbrechung um 1750 – einem Familienzweig der Freiherren von Imhof. Gericht Dachau
+
+'''Patrozinium:''' St. Margareta
+
+'''Zum Bauwerk:''' Ursprünglich spätgotischer Bau, nach Brand Anfang 18. Jh. Neudekoration und Ausstattung. Das {{Abk|LHs}} wurde 1908/21 von {{Entität|Richard Berndl|rolle=Baumeister|id=i40dqyzm}}, München, anstelle des kleineren barocken neu erbaut und neubarock ausgestattet ({{Abk|BLfD}}, Akten Günzlhofen).
+
+An den Saalbau schließt ein leicht eingezogener, dreiachsiger {{Entität|{{Abk|AR}}|rolle=Raum|id=bmi5h91t}} mit flachem, dreiseitigem Chorschluß; im {{Abk|AR}} umlaufende Pilastergliederung mit Palmettenkapitellen, Belichtung nur von S durch hohe Fenster mit geschweiftem Abschluß. Im {{Abk|AR}} anmutiger Deckenstuck mit Akanthusranken, Muscheln und Blütenranken, der den Stuckdekorationen in Dünzelbach (S. 29–32) und Hattenhofen, {{Abk|LKr.}} Fürstenfeldbruck, verwandt und um 1725 zu datieren ist. Die Deckenbilder befinden sich im {{Abk|AR}}.
+
+'''Auftraggeber:''' {{Entität|Carl Octavian von Imhof auf Günzlhofen|rolle=Auftraggeber|id=odb2e65x}} †1725 (Grabinschriften der Imhofs im {{Abk|AR}}). Amtierende Pfarrer im fraglichen Zeitraum: {{Entität|Philipp Franz Lindmair|rolle=Person|id=o5so2965}} (1702–16) und {{Entität|Martin Hueber|rolle=Auftraggeber|id=g3sfmygh}} (1716–39; Epitaph am gotischen Vorhaus). Die lobreiche Grabinschrift Martin Huebers und die Nutzung der sehr kleinen {{Abk|AR}}-Bildfläche für ein kompliziertes Programm lassen Pfarrer Hueber als den aktiven Mitgestalter bei der Ausmalung erscheinen: {{Inschrift|HIC IACET, PER QUEM MAGNA TEMPLI HUIUS STAT PARS./ TACET, QUEM LAPIDES, ET ARAE LOQUUNTUR./ IACET, ET TACET PLRM. RDUS. NOB. AC CLARISS: DOMINUS/MARTINVS HVEBER PLEBANVS, VNA AT/OVE DECANVS GINZELHOVII/SS. THLGIAE LICENTIAT./ CONSILIARI[VS] ECCLESIAST[ICVS] FRISINGENSIS ACTUALIS|sprache=la}},/...
+
+'''Autor und Entstehungszeit:''' Von den Deckenbildern des 18. Jh. ist nur die Ausstattung des {{Abk|AR}} erhalten; der Autor ist unbekannt. Als Vorbilder für die kleinfigurigen biblischen Szenen 1–4, die vor eine recht duftig gemalte Landschaftskulisse gesetzt sind, scheinen nicht so sehr Stichwerke in Frage zu kommen als vielmehr ähnlich aufgebaute Tafelbilder verwandten Inhalts aus dem letzten Viertel des 17. Jh. (z. B. {{Entität|Michael Willmann|rolle=Person|id=qboxjgqe}}, Landschaft mit Moses vor dem brennenden Dornbusch, um 1685–92, Abb. in {{Abk|RDK}}, Bd 3, Sp. 249 f.). Die Darstellungen im {{Abk|AR}} sind um 1725 zu datieren. In der Schmidtschen Matrikel von 1739 (S. 256) wird die Kirche als »pulchre reparata« bezeichnet. Unter Vorbehalt des Erhaltungszustandes ist eine Zuschreibung an {{Entität|Joseph Krenauer|rolle=Maler|id=kb1jpbbu}} möglich, an dessen ausladenden Figurenstil der hl. Jakob erinnert (vgl. Maisach, S. 190).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|AR}} stark gedrückte Flachtonne, nach O abgemuldet
+
+'''Rahmen:''' A runder Stuckprofilrahmen; 1–4 trapezförmiger, gekurvter Stuckprofilrahmen, von einer Blumengirlande bekrönt
+
+'''Technik:''' A Fresko, polychrom; 1–4 Secco, polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 7,40 m || Ø 2,00
+|-
+| 1, 3 || || 1,30 × 0,90
+|-
+| 2, 4 || || 1,00 × 0,90
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' In der zweiten Hälfte des 19. Jh. wurden der Stuck übertüncht und die Deckenbilder, vor allem wohl die Fresken, mit zu dunklen Farben ausgebessert. Bei einer Restaurierung um 1900 wurden die Fresken als sehr stark übermalt bezeichnet. Eine Freilegung des Stucks und des inzwischen zugestrichenen Freskos A erfolgte 1957 durch Ludwig Keilhacker, Taufkirchen/Vils: Das Fresko wurde ausgebessert, die originale Farbigkeit des Stuckdekors aufgrund vorhandener Reste wiederhergestellt. 1984 erfolgte unter Jakob Heinlein, München, eine Trockenreinigung der Deckenbilder; der Stuckdekor wurde gereinigt und neu eingestimmt, ältere Übermalungsreste wurden entfernt. 1–4 wirken recht gut erhalten, Fresko A ist stark erneuert. Deckenbild und ornamentale Malereien im {{Abk|LHs}} gingen durch den 1921 entstandenen Neubau verloren; an der Langhausdecke befindet sich heute eine Neuschöpfung von Oswald Völkel von 1931, Die hll. Margareta und Maria als Fürbitterinnen für die Gemeinde.
+
+[[File:Band04_chunk004_p007_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Das stuckierte Deckenfeld ist leicht längsrechteckig. Um ein zentrales Medaillon ordnen sich in den Diagonalen vier annähernd herzförmige, großflächige Eckkartuschen, die mit Akanthusranken locker gefüllt sind. Die in den Hauptachsen übrigbleibenden, relativ kleinen ›Negativformen‹ des Schemas – hochformatige Zwickel mit eingebuchteten Seiten – sind mit Miniaturbildern besetzt. Eine ringförmige, in gewissem Abstand zum Mittelmedaillon umlaufende Blumengirlande durchflicht die vier Eckkartuschen und wird an der Zwickeln unterbrochen, um dort als doppelbogiger Feston mit Muschel-Agraffe und zwei Heliotrop-Blüten zur Halterung die Wichtigkeit der Zwickel zu betonen. Die Einzelformen des symmetrischen Schemas sind mit Geschick leicht verzogen, so daß die Decke den Eindruck einer quadratischen Fläche macht.
+
+{{Entität|A|rolle=Deckenbild|titel=Jakobs Traum von der Himmelsleiter|bild=Band04_chunk004_p007_img002.jpg|id=hw7jmkhp}} '''JAKOBS TRAUM VON DER HIMMELSLEITER''' ({{Abk|Gen}} 28, 10–19) Das geostete, überarbeitete Rundbild ist nur noch ikonographisch auszuwerten. Auf dem Wege nach Charan übernachtet Jakob in der freien Landschaft, den Oberkörper an einen Stein gelehnt. Wanderstab und Kürbisflasche liegen neben ihm. Er sieht im Traum eine Leiter mit auf- und niedersteigenden Engeln, die von der Erde bis zum Himmel reicht; darüber erscheint Gottvater, hier durch das Trinitätssymbol mit dem Auge Gottes versinnbildlicht. Neben der von Putten bevölkerten Leiter befindet sich ein begleitender Engel mit einem Stern, auf den er selbst verweist.
+
+[[File:Band04_chunk004_p007_img002.jpg|thumb|A Jakobs Traum von der Himmelsleiter (Photo D. Reichler)]]
+
+{{Entität|1|rolle=Deckenbild|titel=Opfer Abels|bild=Band04_chunk004_p008_img001.jpg|id=usry2qcb}} '''OPFER ABELS''' ({{Abk|Gen}} 4,2–5) Vor einer Landschaft mit einem Felsen sowie Bergen im Hintergrund kniet Abel mit der Hirtentasche neben seinem Opferaltar, dessen Flammen zu Gott aufsteigen. Weiter hinten steht Kain neben seinem Altar, dessen Flammen sich nach unten krümmen.
+
+{{Entität|2|rolle=Deckenbild|titel=Opfer Abrahams|bild=Band04_chunk004_p008_img002.jpg|id=ns2b4vyx}} '''OPFER ABRAHAMS''' ({{Abk|Gen}} 22,9–13) Auf einem mächtigen Altarstein liegt Isaak gebunden; dahinter steht Abraham in wehendem Mantel, ein langes Messer zum tödlichen Streich erhoben, während vom Himmel her der Engel Einhalt gebietet. Die Szene ist in eine Baumlandschaft gesetzt.
+
+{{Entität|3|rolle=Deckenbild|titel=Quellwunder des Moses|bild=Band04_chunk004_p008_img003.jpg|id=ts44rq2c}} '''QUELLWUNDER DES MOSES''' ({{Abk|Ex}} 17, 1–6) Ein Hügel mit Felsen darüber markiert den Berg Horeb; Moses, von einem Ältesten Israels begleitet, schlägt mit seinem Stab Wasser aus dem Felsen, das sich hier zum Flußlauf erweitert, der in der bergigen Hintergrundslandschaft verschwindet. Im Vordergrund der Szene und im Mittelgrund – wo auch das Zeltlager von Rephidim zu erkennen ist – trinkende und Wasser schöpfende Israeliten.
+
+{{Entität|4|rolle=Deckenbild|titel=Moses vor dem brennenden Dornbusch|bild=Band04_chunk004_p008_img004.jpg|id=idgp5a11}} '''GOTT ERSCHEINT MOSES IM BRENNENDEN DORNBUSCH''' ({{Abk|Ex}} 3, 1–6) Ein Felsen auf einem Hügel bezeichnet auch hier den Gottesberg Horeb. Moses kniet vor dem flammenden Dornbusch, die Sandalen zur Seite gestellt. Er bedeckt mit der Hand die Augen aus Furcht vor dem Anblick des Herrn.
+
+<gallery mode="packed" heights="160">
+File:Band04_chunk004_p008_img001.jpg|1 Opfer Abels
+File:Band04_chunk004_p008_img002.jpg|2 Opfer Abrahams
+File:Band04_chunk004_p008_img003.jpg|3 Quellwunder des Moses
+File:Band04_chunk004_p008_img004.jpg|4 Moses vor dem brennenden Dornbusch
+</gallery>
+
+Die duftig gemalten Landschafts-Szenerien sind nicht ohne Qualität. Zarte bräunlich-rote und grünliche Töne herrschen vor; hinzu kommt ein weißliches Blau für die fernen Berge.
+
+Abels und Abrahams Opfer sind gängige Präfigurationen des Opfertodes Christi und beziehen sich, gemäß der Funktion des {{Abk|AR}}, auf die Eucharistie. Das Quellwunder des Moses steht hier im gleichen Zusammenhang ({{Abk|RDK}}, Bd 4, Sp. 179 f., s. v. Eucharistie, Quellwunder des Moses). Die Erscheinung des Herrn im brennenden Dornbusch, Symbol der ›Praesentia Dei‹, ist hier zudem in ihrer geläufigsten Auslegung als typologisches Vorbild der unversehrten Jungfräulichkeit Mariens zu verstehen und läßt sich sowohl auf die Verkündigung als auch auf die Geburt Christi beziehen ({{Abk|RDK}}, Bd 3, Sp. 243 ff., s. v. Busch, brennender). Am nördlichen Bildrand von A, nahe der Dornbusch-Szene, befindet sich der Engel mit dem Stern, welch letzterer hier wahrscheinlich als Mariensymbol gemeint ist.
+
+Da 1–4, die das Mittelmedaillon umgeben, auf Altaropfer und Inkarnation Christi anspielen, ist anzunehmen, daß aus den mehrfachen Möglichkeiten, Jakobs Traum typologisch einzusetzen, hier an die ›Praesentia Dei‹ und an die Salbung des Steins gedacht ist, der Jakobs Haupt als Schlafstütze diente. »Jakob erwachte aus seinem Schlafe und sprach: ›Fürwahr, der Herr ist an diesem Ort ... Hier ist nichts anderes als Gottes Haus‹; ... Jakob stand am frühen Morgen auf, nahm den Stein zu seinen Häupten und setzte ihn zu einem Denksteine; dann goß er Öl auf seine Spitze. Er nannte jenes Ortes Namen ›Betel‹ (Haus Gottes)« ({{Abk|Gen}} 28,16–19). Der gesalbte Stein symbolisiert den christlichen Altar ({{Abk|LCI}}, Bd 2, Sp. 382 f., s. v. Jakob, Typologie) und spielt an auf das Altarsakrament. Augustinus verweist in seinem Kommentar zu Jakobs Traum, De Civ. Dei XVI, 38; auf die Worte Jesu an seine ersten Jünger: »Wahrlich, wahrlich, ich sage euch: Ihr werdet den Himmel offen sehen und die Engel Gottes auf- und niedersteigen über dem Menschensohn« ({{Abk|Io}} 1,51).
+
+Ein ähnliches Konzept wie im Günzlhofener {{Abk|AR}} scheint auch im {{Abk|LHs}} der Georgskirche in Oberau vorzuliegen ({{Abk|LKr.}} Garmisch-Partenkirchen, s. {{Abk|CBD}}, Bd 2, S. 394 f.), wo das Hauptbild A von 1788 mit der Jakobsleiter von zwei Medaillons flankiert wird, deren eines das Osterlamm, das andere die Geisttaube zeigt.
+
+== Quellen und Literatur ==
+
+* AEM, PfB Günzlhofen, Verantworthung des Pfarrers zu Günzelhouen yber die Visitations Puncta ao 1720.
+
+* Schmidtsche Matrikel, Bd 2, S. 255 f.
+* Mayer-Westermayer, Bd 1, S. 296–300.
+* Heimatbuch Fürstenfeldbruck (o.V.), Fürstenfeldbruck 1952, S. 260 f.
+* Historischer Atlas I, Bd 11/12, S. 77 f.
+* Landkreis Fürstenfeldbruck (o.V.), Heimatbuch, Pörsdorf 1963, S. 157 f.
+* Kunst- und Kulturdenkmäler, 1977, S. 266.
+* Dehio 1990, S. 386 f.

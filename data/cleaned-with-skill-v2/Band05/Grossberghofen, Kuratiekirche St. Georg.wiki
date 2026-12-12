@@ -1,0 +1,55 @@
+{{Artikel
+|Band=5
+|Chunk=2
+|Chunkseite=9
+|Originalseitenvon=64
+|Originalseitenbis=65
+|Lemma=Grossberghofen, Kuratiekirche St. Georg
+|Meta=
+|Typ=Sakral
+|Ort=Grossberghofen
+|davor=Eisenhofen, Filialkirche St. Alban
+|danach=Günding, Filialkirche St. Vitus
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Kuratiekirche|rolle=Bauwerk|id=j9c6vzns}}, Pfarrverband Erdweg, Gemeinde Erdweg, Erzdiözese München und Freising; z. Z. der Ausmalung Filiale (mit Expositur) der Pfarrei Sittenbach. Gericht Dachau, Amt Schwabhausen
+
+'''Patrozinium:''' St. Georg
+
+'''Zum Bauwerk:''' Beim feindlichen Einfall im Spanischen Erbfolgekrieg wurde die Kirche abgebrannt: das {{Abk|LHs}}-Gewölbe wurde völlig zerstört, das Gewölbe im {{Entität|{{Abk|AR}}|rolle=Raum|id=tb2pcmz2}} war nur »etwas wenigs zerkloben«. Nach einer notdürftigen Reparatur Genehmigung zum Wiederaufbau am 29.8.1709; den Bau führte der Dachauer Maurermeister {{Entität|Gregor Glonner|rolle=Baumeister|id=kson0ydq}}. Der gotische Chor und die Mauerreste des {{Abk|LHs}} wurden in den Neubau miteinbezogen, der Bau nach W verlängert. Gleichzeitig wurde der oberste Turmabschnitt wiederaufgebaut (Gruber). Weihe am 6. August 1714. – Reparatur der Kirche mit »inund auswendiger Verbesserung« 1740 durch Maurermeister {{Entität|Conrad Mayr|rolle=Baumeister|id=ktidxdkp}} aus Lauterbach ({{Abk|StAM}}, 1740). 1774 Reparatur des Gewölbes. 1858 neogotische Altarausstattung nach Entwürfen von {{Entität|Kaspar von Zumbusch|rolle=Person|id=r0wq0vo8}} ({{Abk|AEM}}).
+
+Einfacher Saal, Empore im W; eingezogener Chorbogen, {{Abk|AR}} (5,65 × 6,00 m) in gleicher Breite wie das {{Abk|LHs}} mit dreiseitigem Schluß, Belichtung von O und S durch drei Fenster. Das Deckenbild befindet sich im {{Abk|AR}}.
+
+'''Auftraggeber:''' Pfarrer von Sittenbach z. Z. der Ausmalung von Großberghofen war {{Entität|Franz de Paula Gerhardinger|rolle=Auftraggeber|id=fli1ay6d}} (1789–1822), Kanonikus von St. Andreas in Freising; Expositus in Großberghofen war bis 1792 {{Entität|Leonhard Hueber|rolle=Person|id=p85845jj}} der im gleichen Jahr Pfarrer von Walkertshofen (s. S. 284) wurde und die dortige Kirche 1802 ausmalen ließ.
+
+'''Autor und Entstehungszeit:''' {{Entität|Kasimir Pfaffenzeller|rolle=Maler|id=rq2ryzsh}} aus Hollenbach 1791 (Kunst- und Kulturdenkmäler, S. 263). Von Kasimir Pfaffenzeller ist weiter nichts bekannt.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|AR}} verschliffenes Gewölbe mit Stichkappen
+
+'''Rahmen:''' einfache gemalte Rahmung
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:''' Höhe 6,70 m; 3,30 × 3,10
+
+'''Erhaltungszustand und Restaurierungen:''' Restaurierung des Innenraums 1921, dabei Aufdeckung von Resten ornamentaler Malerei am Chorbogen und im {{Abk|LHs}}. Das Fresko im {{Abk|AR}} wurde von Kunstmaler Georg Kuttruff restauriert, die ornamentalen Malereien wurden von Maler Froschmaier aus Bad Aibling nachgemalt. Bei einer neuerlichen Restaurierung 1954 wurden die ornamentalen Malereien übertüncht, das {{Abk|AR}}-Fresko restauriert (Fa. Albin Huber, Dachau). Letzte Restaurierung 1976 durch Johann Stachl, München (jetzt Großweil).
+
+[[File:Band05_chunk002_p008_img001.jpg|thumb|Dreifaltigkeit]]
+
+== Beschreibung und Ikonographie ==
+
+'''{{Entität|DREIFALTIGKEIT|rolle=Deckenbild|titel=Dreifaltigkeit|bild=Band05_chunk002_p008_img001.jpg|id=p3clp9f2}}''' Das unregelmäßige Rundfeld zeigt eine Himmelsszene. Christus und Gottvater thronen auf Wolken, dazwischen erscheint in einer Strahlenglorie die Taube des Hl. Geistes. In den Wolken sind zahlreiche Engel dargestellt. Der unterste, mit einem Weihrauchfaß, übergreift den Rahmen an der O-Seite. – In der Qualität geht das Bild über Bauernmalerei nicht hinaus, obwohl sich Pfaffenzeller sichtlich an {{Entität|Johann Georg Dieffenbrunner|rolle=Person|id=ckz7rlna}} orientiert.
+
+== Quellen und Literatur ==
+
+* StAM, Geistlicher Rat, Kirchen- und Stiftungsrechnungen, Kirchenrechnungen Gericht Dachau 1740.
+
+* AEM, Pfarrakten Sittenbach: Pfarrbeschreibung; Bauten II; Expositur Großberghofen, Pastoral- und Kultusgegenstände 1595–1866.
+
+* Schmidtsche Matrikel, Bd 2, S. 340.
+* Mayer-Westermayer, Bd 3, S. 155.
+* Gruber, Max, Die Maurerfamilie Glonner, in: Amperland 2, 1966, S. 11–14.
+* Kunst- und Kulturdenkmäler, S. 262 f.
