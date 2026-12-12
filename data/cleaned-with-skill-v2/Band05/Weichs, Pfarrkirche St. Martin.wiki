@@ -1,0 +1,193 @@
+{{Artikel
+|Band=5
+|Chunk=6
+|Chunkseite=22
+|Originalseitenvon=290
+|Originalseitenbis=300
+|Lemma=Weichs, Pfarrkirche St. Martin
+|Meta=
+|Typ=Sakral
+|Ort=Weichs
+|davor=Walkertshofen, Pfarrkirche Mariä Himmelfahrt
+|danach=Westerholzhausen, Pfarrkirche St. Korbinian
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=d8hbeadq}}, Gemeinde Weichs, Erzdiözese München und Freising; z. Z. der Ausmalung war die Pfarrei Weichs Monatspfarrei. An der Kirche bestand eine Dreifaltigkeitsbruderschaft, 1722 gegründet. Weichs war Hofmark, geteilt in <sup>2</sup>/<sub>3</sub> Weichs und <sup>1</sup>/<sub>3</sub> Weichs, unter verschiedenen Besitzern. Die Kirche und das Kirchenpatronat gehörten zur Hofmark <sup>2</sup>/<sub>3</sub> Weichs, die 1668–1720 im Besitz der Freiherren von Tannberg war. Auf das 1490 durch Wolfgang von und zu Weichs (†1495 als Abt von Weihenstephan) gestiftete Benefizium in Weichs hatte der Besitzer der Hofmark <sup>1</sup>/<sub>3</sub> Weichs das Präsentationsrecht. In Weichs bestand ein vermögendes Hospital, dessen Administrator 1719–37 Johann Kaspar Freiherr von Weichs war. Gericht Kranzberg
+
+'''Patrozinium:''' St. Martin
+
+'''Zum Bauwerk:''' Spätgotischer {{Entität|Chor|rolle=Raum|id=aq1xsqnb}}. Das Datum der LHs-Veränderung und der Barockisierung der Kirche ist nicht bekannt. Wir haben nur wenige Hinweise. Ein Datum ante quem dürfte die Austeilung der neuen Kirchenstühle durch den Hofmarksrichter am 10.3.1721 sein. Die Herstellung der Kirchenstühle folgt in der Regel den Bau- bzw. Dekorationsarbeiten. Da sie im März 1721 bereits fertig waren, dürfte die Dekoration spätestens 1720 angebracht worden sein. Holdenried überliefert, daß das Patroziniumsfest am 11.11.1721 besonders festlich begangen worden sei, nachdem die Kirche ausgeweißt und verziert war.
+
+Der reiche Stuck zeigt viele Übereinstimmungen mit den Stuckierungen von Maisach (LKr. Fürstenfeldbruck, CBD, Bd 4, S. 190–92), Oberweikertshofen (ebd., S. 214–17) und Unterweikertshofen (S. 266–73) und ist {{Entität|Benedikt Heiß|rolle=Stuckateur|id=h378uo6h}} aus Dachau zuzuweisen.
+
+[[File:Band05_chunk006_p021_img001.jpg|thumb|Wappen des Anton Max Emanuel Freiherr von Tannberg und seiner beiden Gemahlinnen]]
+
+Für die beiden noch in leicht veränderter Form erhaltenen Seitenaltäre hatte Pfarrer {{Entität|Andreas Staudinger|rolle=Person|id=ibsw0smp}} (†30.7.1720) in seinem Testament vom 11.7.1720 400 fl. hinterlassen; sie waren 1723 fertiggestellt (Schreinerarbeit {{Entität|Martin Schwarzenbacher|rolle=Kistler|id=hn2od1fy}}, Fassung und Altarblätter {{Entität|Hans Georg Hörmann|rolle=Maler|id=i936sfiy}}, Maler in Dachau. Kosten 628 fl., zu denen Staudingers Schwester {{Entität|Maria Anna|rolle=Person|id=sqmul00e}}, langjährige Pfarrersköchin in Weichs, 200 fl. beitrug). Kanzel 1724/25, Fassung Hans Georg Hörmann.
+
+Pfarrer {{Entität|Martin Schubin|rolle=Person|id=q2wtgur0}} war bestrebt, den Chor – der bereits stuckiert war – weiter zu verschönern. Er ließ den Hochaltar machen, gleichzeitig das Pflaster und die darin eingelassenen Grabplatten verändern und ein Fenster ausbrechen. All diese Arbeiten waren bei Schubins Weggang 1728 noch unvollendet: »Allergestalten dan der Choraltar ohngefaßet, ohne Altarbildt, und Blatt, ohne Altarstafel ganz ött dastehet, das Chorpflaster zerrissen, das Chorfenster außgebrochen, schändlich mit Pretter verschlagen...«. Auch die Sakristei war noch unausgebaut.
+
+Auf welche Baumaßnahme sich folgende Einträge beziehen, ist nicht zu klären: »Dem Pfarr-Gotthaus Weix sint ao. 1725 von diser Filial zum Pauen geliehen worden 80 fl.« (StAM, Kirchenrechnungen 1730, unter Öglsried; von den Filialen Edenholzhausen, Gundackersdorf und Ebersbach kamen 50 fl., 80 fl. und 70 fl., ebda. passim).
+
+Vom Schloß <sup>2</sup>/<sub>3</sub> Weichs führte ehemals ein bedeckter Gang in die Kirche, der um 1800 abgebrochen wurde. 1874 wurde die Kirche um zwei Joche (30 Fuß) nach W verlängert.
+
+Einfacher {{Entität|Saal|rolle=Raum|id=o0g4ehe9}} zu fünf Fensterachsen (die beiden westlichen aus der Zeit der Kirchenverlängerung 1874), gleichmäßige Belichtung von N und S, Empore im W; eingezogener {{Entität|AR|rolle=Raum|id=gqrtsbbs}} zu zweieinhalb Jochen mit dreiseitigem Schluß, Belichtung durch zwei Fenster im N, eines im S und zwei im Chorschluß.
+
+'''Auftraggeber:''' {{Entität|Anton Max Emanuel Joseph Freiherr von Tannberg|rolle=Auftraggeber|id=z3ch8eu2}} (*1664 †5.12.1720) »... quo finiit et obiit Illustrissima et Antiquissima familia de Tannberg« (AEM, Matrikel Weichs), dessen Wappen sich am Chorbogen befindet. Epitaph an der N-Wand des LHs: Alhie ruhet der Hoch: und Wohlgeborne Herr Herr Antoni Maximilian Joseph Freiherr von Tannberg Herr der 2/3 tl zu Weichs auf Auroltzmünster, der Churfürstl: Durchl: in Bayrn H. Camerer, seines Alters im 57. Jahr gestorben den 5t Dez. 1720 der Letzte dis Namens und Stammens. Die Dekoration ist noch zu seinen Lebzeiten anzusetzen (s. o.), wofür auch das Wappen spricht. Das Tannberg-Wappen am Chorbogen wird flankiert von zwei Wappen, dessen (heraldisch) linkes das seiner zweiten Gemahlin {{Entität|Maria Cleopha Margareta Freiin von Höhenkirchen|rolle=Person|id=bxchfnp2}} ist. Das (heraldisch) rechte muß dann das seiner ersten Gemahlin {{Entität|Amadea Antonia Adelheid Freiin von Royer|rolle=Person|id=jdh5d5oh}} sein, Tochter des damaligen Besitzers der nahegelegenen Hofmark Jetzendorf (für die Bestimmung der Wappen danke ich Frau Claudia Mannsbart, BHStA 1). Aus beiden Ehen hatte Tannberg sechs Kinder, von denen nur eine Tochter überlebte, {{Entität|Maria Anna Josepha|rolle=Person|id=kld12ldu}}, die am 1.9.1721 {{Entität|Johann Anton Freiherrn von Stromer|rolle=Person|id=otzifdwb}}, damaliger Besitzer der Hofmark Jetzendorf, heiratete und die Hofmark <sup>2</sup>/<sub>3</sub> Weichs in die Ehe brachte.
+
+Die Kirchenrechnungen führte der Indersdorfer Klosterrichter {{Entität|Johann Felix Schuh|rolle=Person|id=lzq6gxgr}}, der gleichzeitig Hofmarksrichter von Weichs war. Er betreute auch die vom Hofmarksherrn gestifteten Bauunternehmungen.
+
+Pfarrer war Martin Schubin (1720–28). Er lebte sowohl mit der Witwe Tannbergs, dem Hofmarksrichter als auch den Beamten des Gerichts Kranzberg in bitterer Fehde, was die Arbeiten an der Kircheneinrichtung nicht beförderte.
+
+'''Autor und Entstehungszeit:''' Autor unbekannt, 1720.
+
+Der Autor der Freseken, die wohl mit Umbau und Stuckierung 1720 entstanden sind, steht in der Tradition der Münchner Schule um 1700 und zeigt stilistische Nähe zu dem Gumpp-Schüler {{Entität|Jakob Würmseer|rolle=Person|id=llrz31sh}} und zu {{Entität|Johann Eustachius Kendlbacher|rolle=Person|id=nzvvgi9u}}. Der Freskant war wohl zeitweise in einer der Münchner Werkstätten tätig.
+
+Zu dem Langhausfresko A existiert ein Entwurf {{Entität|Johann Deglers|rolle=Maler|id=aha54cgx}}. Daß die Ausführung des Deckengemäldes von dessen Hand ist, muß aber wegen der mäßigen Qualität ausgeschlossen werden. Die einzigen Fresken, die Degler z.Zt. überzeugend zugeschrieben werden können, befinden sich in der Kirche von Itzling, LKr. Erding (CBD, Bd 7).
+
+Wie in Ainhofen durch den Maler {{Entität|Benedikt Dersch|rolle=Maler|id=ymz3wwju}} und in Straßbach durch {{Entität|Franz Deschler|rolle=Person|id=n3vydzab}} wurde also auch in Weichs nach Vorlagen Denglers gearbeitet. Die stilistische Verwandtschaft der Weichser Fresken mit denen Benedikt Derschs in Ainhofen (s. S. 20) und in Hohenschäftlarn und Zell (CBD Bd 3/1, S. 131–33 und 180–81, von Georg Paula neuerdings für Benedikt Dersch gesichert) macht seine Autorschaft auch für die Ausmalung von Weichs wahrscheinlich.
+
+Der Dachauer Maler Johann Georg Hörmann (*1672/73 Dachau †1749 ebd.) muß auch in Betracht gezogen werden, weil er in der fraglichen Zeit in Weichs tätig war. Er malte die Seitenaltarblätter (s. o.) und faßte Altäre und Kanzel. Als Freskant ist er für das – nicht erhaltene – Chorfresko in Straßbach nachgewiesen. Ein Vergleich zwischen den Fresken in Weichs und weiteren Altarbildern Hörmanns in Einsbach und Bergkirchen überzeugt aber nicht. Eine entschiedenere Stellungnahme wird nicht nur durch den beeinträchtigten Erhaltungszustand erschwert. Die Altarbilder Hörmanns sind ebenfalls keine eigenständigen Kompositionen, sondern Kopien nach bekannten Vorlagen – für das linke Seitenaltarbild {{Entität|Melchior Steidls|rolle=Person|id=vdme1tgk}} Altarbild Taufe Jesu in der Münchner Frauenkirche.
+
+[[File:Band05_chunk006_p022_img001.jpg|thumb|Johann Degler, Vorzeichnung zu Fresko A, Innsbruck]]
+
+== Zeichnung ==
+
+Zu Fresko A Die Apostel verehren die Dreifaltigkeit, 29,5 × 23,5 cm, Feder, graue Tinte laviert, quadriert mit Bleigriffel, Innsbruck, Tiroler Landesmuseum Ferdinandeum, Graphische Sammlung, Inv.-Nr. T 622, zugeschrieben von Elisabeth Herzog, in: Der Münchner Hofmaler Johann Degler, ungedr. Diss., München 1955, Kat. Zz. 13).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' LHs Flachdecke, AR Stichkappentonne
+
+'''Rahmen:''' Die Hauptfresken A, B, C und D haben kräftig plastische, mit Blatt- und Blumenornamenten besetzte Stuckprofilrahmen, A längsrechteckig mit Ausbogungen in O und W sowie eingeschwungenen Ecken; B halbe Vierpaßform; C und D Vierpässe; A<sub>1–6</sub> aus je zwei C-Bogen gebildete Stuckkartuschen; B<sub>a–f</sub> dreipaßförmige Stuck-Ornamentkartuschen
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,40 m || 6,40 × 4,70
+|-
+| B || 8,90 m || 1,05 × 2,10
+|-
+| C || 8,90 m || 2,10 × 2,10
+|-
+| D || 8,90 m || 2,10 × 2,10
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Nach der Verlängerung der Kirche 1874 wurde sie 1878 »vom Maler Bertz und Gen. mit schönen Plafondgemälden prächtig ausgeschmückt, auch dem Mauerwerke ein gefälliger Farbenton gegeben« (Holdenried 1885, S. 28). 1901 plante man Veränderungen an den Deckengemälden: »Zwei von den Deckengemälden sollen neu hergestellt werden nach den in Vorlage gebrachten Farbskizzen, die andern sollen gereinigt und renoviert werden. Die neu herzustellenden Bilder sind: ›die hlste Dreifaltigkeit‹ und ›der hl. Martinus‹ im Presbyterium« (Kostenvoranschlag durch Kunstmaler Wirsching); gleichzeitig wurden die Stukkaturen ausgebessert, ergänzt und neu gefaßt (AEM).
+
+Aufdeckung der Fresken 1950 durch Otto Wimmer, München. Die Raumschale wurde von späteren Fassungen befreit und neu getönt. 1974 wurden die Fresken anläßlich der Veränderung des Chorraums (Abbau einer Empore, Anhebung des Fußbodens) gereinigt und retuschiert. Bei der letzten Restaurierung des Innenraums 1989 durch Otto Wimmer, München, wurde der Stuck gesichert und der Ornamentgrund der Stuckierung neu gefaßt. Das Mittelbild A wurde durch Aufhängen an den Deckenbalken gesichert. Die Fresken wurden gereinigt und mit Kasein gefestigt. Risse wurden geschlossen und Fehlstellen retuschiert.
+
+[[File:Band05_chunk006_p021_img002.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Die Apostel verehren die Dreifaltigkeit|id=jp2xurph}} '''DIE APOSTEL VEREHREN DIE DREIFALTIGKEIT''' Zweiansichtige Himmelsszenerie, Aufnahmestandpunkt unter der Bildmitte. – Wolken bilden an der O- und W-Seite je einen Bildschauplatz, wo im O sechs, im W sieben Apostel thronen. Dazwischen ist der Himmel aufgelichtet, und in der Bildmitte erscheint, von einer Strahlenglorie umgeben, das Dreifaltigkeitssymbol. Dieses Bildthema wurde wohl wegen der 1722 in Weichs gegründeten Dreifaltigkeits-Bruderschaft gewählt.
+
+Im einzelnen sind dargestellt: an der O-Seite von links nach rechts Jakobus Maior mit Muschelkragen und Pilgerstab, Paulus mit Buch und Schwert, Petrus mit dem Schlüssel, Johannes mit Feder und Buch, neben sich den Adler, Andreas mit dem Balkenkreuz und Thomas mit der Lanze. An der W-Seite Matthäus mit Feder und Buch, Matthias mit der Hellebarde, Philippus mit dem Kreuzstab, Judas Thaddäus mit der Keule, Jakobus Minor mit der Walkerstange, Simon mit der Säge und Bartholomäus mit dem Messer.
+
+{{Entität|A<sub>1–6</sub>|rolle=Deckenbild|titel=Martin-Szenen|id=okkw0jkr}} '''MARTIN-SZENEN''' Das Hauptbild wird von sechs Ovalmedaillons begleitet (A<sub>2</sub> und A<sub>5</sub> queroval, die andern hochoval), die Szenen aus dem Leben des Kirchenpatrons Martin von Tours zeigen (Sulpicius Severus, De Vita beati Martini; ders., Dialoge, in: Bibliothek der Kirchenväter, Bd 20, München 1914).
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Totenerweckung eines Kindes|bild=Band05_chunk006_p023_img001.jpg|id=m4sfjfb7}} '''TOTENERWECKUNG EINES KINDES''' (Dialog 2, 4) Auf dem Wege nach Chartres strömte eine große Menge Volk zusammen und Martin predigte den Heiden das Wort Gottes. Eine Frau wies ihm den Leichnam ihres Kindes und bat den Heiligen, ihr ihren einzigen Sohn wiederzugeben. Auf sein Gebet hin wurde der Knabe wieder lebendig. – Vor dem Bischof Martin, der in der Bildmitte segnend seine Hand hebt, lehnt eine junge Mutter und hat vor sich die Leiche ihres Kindes. Rechts sieht man einen Soldaten.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Teufelsaustreibung|bild=Band05_chunk006_p023_img003.jpg|id=l64kgebb}} '''TEUFELSAUSTREIBUNG''' (Vita, Cap. 17; Dialog 1, 25) Sulpicius Severus berichtet von zwei Teufelsaustreibungen, am Knecht des Prokonsuls Tetradius und am Koch eines anderen Herrn in der gleichen Stadt. Sie fanden jeweils im Hause des Herrn statt. Hier sind sie zu einem Bild zusammengefaßt. – Der Bischof Martin steht links und hebt die Hand segnend gegen zwei Besessene, die von drei Männern mühsam gebändigt werden; aus den Mündern der Besessenen flieht der böse Geist in Gestalt von kleinen schwarzen Teufelchen.
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Übergabe der Tochter des Arborius|bild=Band05_chunk006_p023_img005.jpg|id=ygkfglzl}} '''ÜBERGABE DER TOCHTER DES ARBORIUS''' (Vita, Cap. 19) Martin hatte die Tochter des Präfekten Arborius von einem hitzigen Fieber geheilt. Der Vater brachte sie daraufhin zu dem Heiligen, damit er sie zu ewiger Jungfräulichkeit weihe. – Ein junges, vornehm gekleidetes Mädchen tritt durch einen Torbogen auf den heiligen Bischof zu, der sie segnend empfängt. Zwei Geistliche sind anwesend.
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Totenerweckung|bild=Band05_chunk006_p023_img006.jpg|id=p6thmznt}} '''TOTENERWECKUNG''' Vita und Dialoge nennen drei Totenerweckungen durch das Gebet des hl. Martin: die des Katechumenen, dessen Brüder das Totenbett trauernd umstanden (Vita, Cap. 7), die im Landgut des Lupicinus, dessen Knecht sich selbst das Leben genommen hatte (Vita, Cap. 8) und die des Kindes (Dialog 2,4; s. A<sub>1</sub>). Das Bild dürfte die erste darstellen. – In einer Halle erhebt sich ein junger Mann von seinem Totenbett, das von einem Mann und zwei trauernden Frauen umringt ist. Martin, der als Bischof gekleidet ist (die Totenerweckung fand vor seiner Wahl zum Bischof statt) und ein geöffnetes Buch in Händen hält, segnet den Jüngling. Ein Ministrant hält den Bischofsstab.
+
+{{Entität|A<sub>5</sub>|rolle=Deckenbild|titel=Erscheinung der Engel|bild=Band05_chunk006_p023_img004.jpg|id=lpbm5162}} '''ERSCHEINUNG DER ENGEL''' (Vita, Cap. 21) »Es ist auch sicher, daß dem hl. Martinus mehrmals Engel erschienen sind; sie unterhielten sich lange mit ihm«. – Martin, in bischöflicher Kleidung, blickt auf eine Schar von Engeln, die auf Wolken in den Raum eingedrungen sind.
+
+{{Entität|A<sub>6</sub>|rolle=Deckenbild|titel=Baumwunder|bild=Band05_chunk006_p023_img002.jpg|id=f90qlgw8}} '''BAUMWUNDER''' (Vita, Cap. 13) Als Martin einst eine Föhre, die den Bewohnern eines Dorfes heilig war, umhauen wollte, weigerten sich diese. Um zu beweisen, daß Gott mit ihm sei, bot der Heilige an, sich gefesselt an die Stelle zu stellen, wohin der Baum zu fallen käme. Die Heiden willigten ein; als der Baum sank, machte Martin das Kreuzzeichen und er fiel in die entgegengesetzte Richtung. Daraufhin ließen sich viele taufen. – Martin steht in Bischofskleidung unter einem abgehackten Baum, der sich gegen ihn neigt, und macht das Kreuzzeichen. Ein Bauer und eine junge Frau schauen erschrocken auf den Baum, während ein zweiter Bauer noch die Axt führt.
+
+<gallery mode="packed" heights="160" caption="A<sub>1–6</sub> Martin-Szenen">
+File:Band05_chunk006_p023_img001.jpg|A<sub>1</sub> Totenerweckung eines Kindes
+File:Band05_chunk006_p023_img003.jpg|A<sub>2</sub> Teufelsaustreibung
+File:Band05_chunk006_p023_img005.jpg|A<sub>3</sub> Übergabe der Tochter des Arborius
+File:Band05_chunk006_p023_img006.jpg|A<sub>4</sub> Totenerweckung
+File:Band05_chunk006_p023_img004.jpg|A<sub>5</sub> Erscheinung der Engel
+File:Band05_chunk006_p023_img002.jpg|A<sub>6</sub> Baumwunder
+</gallery>
+
+{{Entität|A<sub>a–b</sub>|rolle=Deckenbild|titel=Embleme|id=gmt22ecf}} '''EMBLEME''' Im O und W des Hauptbildes A befinden sich Kartuschen mit Emblemen; das Lemma ist jeweils in einem Schriftband oben im Bild. Da die Nebenbilder A<sub>1–6</sub> sich mit dem Kirchenpatron Martin von Tours beschäftigen, beziehen sich sicher auch die Embleme auf ihn.
+
+{{Entität|A<sub>a</sub>|rolle=Deckenbild|titel=Vogel|bild=Band05_chunk006_p021_img003.jpg|id=s3m49qow}} '''PVLCHRA ET CANORA''' (schön und wohlklingend). Vogel, der auf einem Zweig sitzt. – Picinelli nennt das gleiche Lemma für den Distelvogel: »Carduelis prae reliquis aviculis simul et liberali forma & suavi vocis harmonia excellens...« (Lib. IV, Nr. 238, s. v. carduelis); hier bezieht es sich wie A auf die Milde des hl. Martin. Picinelli nennt den Distelvogel als Bild des gnädigen Fürsten (ebd. Nr. 234: Voce Formaque allicit): »Celsa potestatis species, non voce feroci, non alto simulata gradu, non improba gestis.«
+
+{{Entität|A<sub>b</sub>|rolle=Deckenbild|titel=Regenbogen|bild=Band05_chunk006_p021_img004.jpg|id=h3hiyt46}} '''SPECIE EXHILARAT''' (durch den Anblick heitert er auf). Regenbogen. – Mit fast gleichem Lemma bei Picinelli (Lib. II, Nr. 265, s. v. iris: SPECIES EXHILARAT), zunächst auf Maria, aber auch auf den milden Fürsten bezogen: »Serena quoque Principis facies subditorum animos mirifice recreat. « Hier steht es für die gleichbleibende Milde und Güte des hl. Martin: »Niemand hat ihn je zornig, aufgeregt, traurig, niemand lachen gesehen. Er blieb sich immer gleich, wie vor himmlischer Freude strahlte sein Angesicht... in seinem Herzen wohnte nur Güte, nur Frieden, nur Erbarmen« (Vita, Cap. 27).
+
+<gallery mode="packed" heights="160">
+File:Band05_chunk006_p021_img003.jpg|A<sub>a</sub> Vogel
+File:Band05_chunk006_p021_img004.jpg|A<sub>b</sub> Regenbogen
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=St. Martin und der Teufel|bild=Band05_chunk006_p025_img001.jpg|id=i3tnir0v}} '''ST. MARTIN UND DER TEUFEL''' (Vita, Cap. 6) Auf der Reise zu seinen Eltern nach Pavia (Ticinum) erschien Martin in der Nähe von Mailand der Teufel und drohte, er werde ihm überall, wohin er auch gehe, übel mitspielen; Martin antwortete: »Der Herr ist mein Beistand, ich fürchte nicht der Menschen Anschläge wider mich«, worauf der Teufel verschwand. – Martin ist in Reisekleidung dargestellt, mit Rucksack und Stab. Sein Haupt ist von Strahlen umgeben; er hebt seine Rechte zum Kreuzzeichen gegen den Teufel, der sich mit Erschrecken abwendet.
+
+[[File:Band05_chunk006_p025_img001.jpg|thumb|B St. Martin und der Teufel]]
+
+{{Entität|C|rolle=Deckenbild|titel=St. Martin wird zum Bischof erwählt|bild=Band05_chunk006_p024_img007.jpg|id=hplxq6eu}} '''ST. MARTIN WIRD ZUM BISCHOF ERWÄHLT''' (Vita, Cap. 9) Als man Martin zum Bischof von Tours wählen wollte, weigerte er sich aus Demut und Liebe zu seinem asketischen Leben. Doch auf das Flehen des Volkes hin gab er den Widerstand auf. – Schauplatz der Szene ist ein überkuppelter Kirchenraum, zu dem im Vordergrund Stufen emporführen. Links ist der bischöfliche Thron, über dem ein Baldachin gespannt ist, bereitet. Ein Diakon hält die Mitra, auf die ein Bischof weist. Auf der rechten Bildseite wird Martin, noch in Mönchstracht, das Haupt von Strahlen umgeben, vom Volk bedrängt, die Bischofswürde anzunehmen: die Männer scharen sich mit Gebärden des Bittens und Überredens um ihn und weisen auf Thron und Mitra. Ein junger Kleriker faßt Martin am Arm, um ihn zum Bischofsstuhl zu geleiten.
+
+[[File:Band05_chunk006_p024_img007.jpg|thumb|C St. Martin wird zum Bischof erwählt]]
+
+{{Entität|D|rolle=Deckenbild|titel=Mantelspende|bild=Band05_chunk006_p025_img002.jpg|id=hleld6hw}} '''MANTELSPENDE''' (Vita, Cap. 3) Als Martin noch Soldat war, begegnete er vor den Toren von Amiens einem dürftig bekleideten Bettler; er teilte mit seinem Schwert seinen Mantel und schenkte ihm die Hälfte. – Martin, in römischer Soldatentracht, trabt auf seinem Roß einher. In der Rechten hält er das erhobene Schwert; mit der Linken reicht er einem links stehenden, halbnackten Bettler die Hälfte seines Mantels.
+
+[[File:Band05_chunk006_p025_img002.jpg|thumb|D Mantelspende]]
+
+{{Entität|B<sub>a–f</sub>|rolle=Deckenbild|titel=Embleme|id=wca03qvj}} '''EMBLEME''' Die Embleme in den Stichkappen des AR beziehen sich ebenfalls auf den hl. Martin; Lemma jeweils in einem Schriftband oben im Bild.
+
+{{Entität|B<sub>a</sub>|rolle=Deckenbild|titel=Schwalbe mit Jungen|bild=Band05_chunk006_p024_img001.jpg|id=n3w3ua8t}} '''PROFERT LUMEN CAECIS''' (sie bringt den Blinden Licht). Schwalbe, die einen Halm zu ihren Jungen ins Nest bringt. – Die Schwalbe, die durch das Kraut Chelidonia ihre Jungen, wenn sie zu erblinden drohen, heilt, ist Bild für jene, die durch ihre Lehren (wie der hl. Martin) ihren Schülern im übertragenen Sinne die Augen öffnen: »Hirundo pullis visum per herbam chelidoniam reparans, designat iustum parere filios Christo, eosque per veritatis pharmaca illuminare« (Picinelli, Lib. IV, Nr. 452, s. v. hirundo, mit gleichem Lemma).
+
+{{Entität|B<sub>b</sub>|rolle=Deckenbild|titel=Granatapfel|bild=Band05_chunk006_p024_img002.jpg|id=l810b7x0}} '''QUOD HABEO LARGIOR''' (was ich habe, schenke ich). Granatapfel. – Der Granatapfel, der sich von selbst öffnet, ist Bild für die Freigebigkeit. »Hanc summae charitatis liberalitatem sibi familiarem habuere S. Martinus Episcopus... (et alii); qui ad aliorum egestatem sublevandam ipsos quoque episcopatuum suorum redditus profuderunt, eosque, intra palatia sua receptos, propriis vestibus, caeterisque bonis liberalissime donarunt« (Picinelli, Lib. IX, Nr. 258, s. v. malus punica, mit gleichem Lemma).
+
+{{Entität|B<sub>c</sub>|rolle=Deckenbild|titel=Pelikan|bild=Band05_chunk006_p024_img003.jpg|id=t8wme9qm}} '''SUAVITER DISPENDIT''' (süß teilt er aus). Pelikan. – Der Pelikan, der seine Jungen mit seinem Herzblut nährt, ist häufiges Bild für Selbstaufopferung und selbstlose Liebe, bei Picinelli auch genannt für die Liebe des Bischofs zu seinen Untertanen (Lib. IV, Nr. 544, s. v. pelicanus: SUA PER DISPENDIA; Nr. 547).
+
+{{Entität|B<sub>d</sub>|rolle=Deckenbild|titel=Adler|bild=Band05_chunk006_p024_img006.jpg|id=do06wahp}} '''ALTA PETIT''' (er sucht die Höhe). Adler. – Der Adler, der sich zur Sonne emporschwingt, ist hier als Bild für den Heiligen gebraucht, der die Welt und ihre Freuden verschmäht: »... qui spretis terrenis omnibus, sola coelestia identidem suspirabat« (Picinelli, Lib. IV, Nr. 213, s. v. aquila: ALTIORA QUAERO).
+
+{{Entität|B<sub>e</sub>|rolle=Deckenbild|titel=Vulkan|bild=Band05_chunk006_p024_img005.jpg|id=jd1eqesv}} '''E PETRIS EXCUTIT IGNEM''' (aus Felsen schleudert er Feuer). Vulkan. – Der feuerschleudernde Vulkan kann als Sinnbild der Liebe zu Gott gebraucht werden, die so groß ist, daß sie der Mensch nicht verbergen kann (ähnlich Picinelli, Lib. II, Nr. 616, s. v. Vesuvius: »Huic ... symboli loco Vesuvium expressit, qui, praedominante incendio, saxa versus coelum ejaculatus ...« NON SE CAPIT INTUS).
+
+{{Entität|B<sub>f</sub>|rolle=Deckenbild|titel=Gans|bild=Band05_chunk006_p024_img004.jpg|id=p5vlecl7}} '''SEMPER VIGILANS''' (immer wachsam). Gans. – Die Gans als Bild für die Wachsamkeit (Gänse des Kapitol, s. Picinelli, Lib. IV, Nr. 84, s. v. anser) wurde hier wohl gewählt, weil sie das Attribut des hl. Martin ist. Üblicherweise sind Lemmata ähnlicher Art mit Bezug auf Wachsamkeit des Bischofs mit dem Kranich verbunden.
+
+<gallery mode="packed" heights="160">
+File:Band05_chunk006_p024_img001.jpg|B<sub>a</sub> Schwalbe mit Jungen
+File:Band05_chunk006_p024_img002.jpg|B<sub>b</sub> Granatapfel
+File:Band05_chunk006_p024_img003.jpg|B<sub>c</sub> Pelikan
+File:Band05_chunk006_p024_img006.jpg|B<sub>d</sub> Adler
+File:Band05_chunk006_p024_img005.jpg|B<sub>e</sub> Vulkan
+File:Band05_chunk006_p024_img004.jpg|B<sub>f</sub> Gans
+</gallery>
+
+An den Gewölbezwickeln des AR sind in runden Medaillons Stuckreliefs der Kirchenväter angebracht.
+
+== Quellen und Literatur ==
+
+* StAM, Geistlicher Rat, Kirchen- und Stiftungsrechnungen, Kirchenrechnungen Gericht Kranzberg, 1730 und 1750.
+
+* StAM, LRA 34449; 34545.
+
+* StAM, Hofmarken, Weichs K 1.
+
+* AEM, Pfarrakten Weichs: Pfarrbeschreibung; Bauten II; Pastoral- und Kultusgegenstände 1719–1878; Dreifaltigkeitsbruderschaft 1722–1898.
+
+* AEM, Kunsttopographie, Dekanat 27 Indersdorf, Weichs (Stephan Nadler).
+
+* Wening, Bd 1, S. 41.
+
+* Schmidtsche Matrikel, Bd 2, S. 364–66.
+
+* Buchinger, Dr., Geschichtliche Nachrichten über die ehem. Grafschaft und das Landgericht Dachau (Bis 1800), Teil 4, in: OAVG 7, 1846, S. 137–40.
+
+* Holdenried, Johann, Chronik von Weichs, umfassend die Abtheilungen Pfarrei, Benefizium, Hofmark, Spital, Schule, Häuser und Familien und Edelgeschlecht von Weichs, Dachau 1885.
+
+* Mayer-Westermayer, Bd 3, S. 181–88.
+
+* Historischer Atlas I, Bd 11/12 (Pankraz Fried), München 1958, S. 132–36.
+
+* Kunst- und Kulturdenkmäler 1973, S. 374.
+
+* Kemp, S. 313.
+
+* Pfarrkirche St. Martin Weichs (o.V., nach 1974, 1977 ergänzt), Ms (vervielfältigt) im Pfarramt Weichs.
+
+* Dehio 1990, S. 1255 f.
