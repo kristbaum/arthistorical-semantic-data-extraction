@@ -1,0 +1,127 @@
+{{Artikel
+|Band=6
+|Chunk=1
+|Chunkseite=24
+|Originalseitenvon=44
+|Originalseitenbis=48
+|Lemma=Erching, Schlosskapelle St. Walburga
+|Meta=
+|Typ=Sakral
+|Ort=Erching
+|davor=Eching, Alte Pfarrkirche St. Andreas
+|danach=Freising, Dom
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+}}
+
+{{Entität|Schloßkapelle|rolle=Bauwerk|id=qsw8qw0i}}, Gemeinde Hallbergmoos, Erzdiözese München und Freising; z. Z. der Ausmalung Pfarrei Ismaning, die dem Kanonikatstift St. Johann auf dem Domberg in Freising inkorporiert war. Das Schloß (mit der Kapelle heute Privatbesitz) und die Schwaige Erching waren bis zur Säkularisation im Besitz des Hochstifts Freising. Ehem. fürstbischöflich Freisingische reichsunmittelbare Grafschaft Ismaning
+
+'''Patrozinium:''' St. Walburga
+
+'''Zum Bauwerk:''' Das fürstbischöfliche Jagd- und Lustschloß mit Schwaige ist seit dem Ende des 16. Jh. bezeugt, die Kapelle ist schon 1315 belegt. 1653 Neubau des Schlosses unter Fürstbischof {{Entität|Albrecht Sigismund|rolle=Person|id=bm0etmb3}} von Freising (1652–85) durch {{Entität|Hans Moosbrugger|rolle=Baumeister|id=xmgptua5}}. Statt der Kapelle im alten Schloß ab 1676 Neubau einer freistehenden Kirche innerhalb des Wassergrabens, der das Schloß umgab.
+
+Saalbau zu zwei Jochen, um zwei Stufen erhöhter einjochiger {{Entität|{{Abk|AR}}|rolle=Raum|id=t8fox5zt}} in gleicher Breite mit dreiseitigem Schluß, im N Oratorium, im O hinter dem Altar Sakristei- und Turmanbau. Gliederung durch Pilaster im {{Entität|{{Abk|LHs}}|rolle=Raum|id=vd5t3ep7}}, auf denen Putten aus weißem Stuck sitzen. Belichtung im {{Abk|LHs}} von N und S durch schmale Fenster mit Bogenabschluß (das südwestliche wegen der Eingangstür nur halbhoch), im {{Abk|AR}} durch ein Fenster im S und indirekt über ein halbes hinter dem Oratorium.
+
+'''Auftraggeber:''' Auftraggeber war {{Entität|Maximilian Preiß|rolle=Auftraggeber|id=gi54xb3u}}, Pächter (Bständtner) der Schwaige Erching (1742–75, dann Wirt in Freising), und seine Frau {{Entität|Maria Ursula|rolle=Auftraggeber|id=ornqda43}} (Heirat 16. 9. 1743 in Erching). Maximilian Preiß folgte als Pächter seiner Mutter {{Entität|Eva Preiß|rolle=Person|id=eq59ljsg}} (20. 2. 1742). Er stiftete jährlich Kerzen und Meßwein für die Kapelle sowie 1754 zwei Meßgewänder. Inhaber der Schwaige war Fürstbischof {{Entität|Johann Theodor|rolle=Person|id=ir3t4j6n}} von Freising (1727–63), der sich 1744–47 in Lüttich aufhielt. Pfleger der Grafschaft Ismaning war der Freisingische Hofrat {{Entität|Georg Anton Trittenpreis|rolle=Person|id=syvv1oml}} (bis 1752, †3. 11. 1759); Pfarrer von Ismaning war {{Entität|Franz Xaver Sutor|rolle=Person|id=glrr44cb}} (1742–56).
+
+'''Autor und Entstehungszeit:''' Zuschreibung an {{Entität|Johann Georg Kogler|rolle=Maler|id=f660w1c5}} (*1709 Altenerding †nach 1754?), um 1744. Die Fresken sind nicht signiert. Das Altarblatt des einzigen Altars, eine Darstellung der hl. Walburga in der Glorie, ist signiert und datiert {{Inschrift|I: G: K. inv: / & pinx: 1744|sprache=la|typ=Signatur|jahr=1744}} (Eintrag in der Kirchenrechnung 1744: »Johann Georg Kogler Maller hat vor ein neues Altarblat eingenommen 6 fl. 20 xr.«, sowie Koglers Quittung vom 26. 2. 1744 dafür bei den Rechnungsbelegen 1744). Die Fresken zeigen in der Bildung von Gesichtern und Händen, in der Darstellung der Gewänder soviel Verwandtschaft mit dem Altarblatt, daß Kogler als Autor angenommen werden kann, zumal auch die historische Wahrscheinlichkeit dafür spricht. Die Wandbilder stammen mit Sicherheit ebenfalls von Kogler. Als Terminus post ist die Ausmalung der Pfarrkirche Ismaning vom 8. 8. 1743 bis 8. 11. 1743 anzunehmen, das erste Werk Koglers in der Grafschaft Ismaning, als Terminus ante 1749, das Jahr, in dem Koglers letztes Werk für die Grafschaft entstand, doch ist ein zeitlicher Zusammenhang mit der Entstehung des Altarblatts wahrscheinlich.
+
+Johann Georg Kogler ist kaum bekannt. Er wurde am 16. 4. 1709 als Sohn des {{Entität|Johann Kogler|rolle=Person|id=p0l5ir1r}}, Ziegelmeisters in Altenerding, geboren (Matrikeln Altenerding), war Neffe des Erdinger Maurermeisters {{Entität|Anton Kogler|rolle=Person|id=flx7wm9d}} und heiratete am 24. 7. 1738 in München St. Peter {{Entität|Maria Barbara|rolle=Person|id=gmgqmx1f}}, Tochter des Dietramszeller Klosterrichters {{Entität|Nikolaus Doll|rolle=Person|id=m1e8mtnn}} (Matrikeln München St. Peter). Damals wird er als »angehenter Mahler in Wien« bezeichnet. Ab 1744 ist er bis 1754 in Haidhausen »im neuerpauthen Creuzlgiesserhaus am Gassterberg (Gasteig)« nachweisbar, wo ihm sechs Kinder geboren wurden (Matrikeln Bogenhausen/Haidhausen). Damit verliert sich Koglers Spur.
+
+Gruber 1982 nennt als Werke Faßarbeiten 1740 in der Nikolauskirche Neuhausen um {{Abk|fl.}}: 7. – und Arbeit für die Pfarrkirche Tandern (o. D.; S. 367). 1744 vergoldete Kogler in der Kirche von Garching ({{Abk|StAM}}, Kirchenrechnungen Kranzberg R 48).
+
+In den Jahren 1743–49 führte Kogler fast alle Malerarbeiten für die Kirchen der Grafschaft Ismaning aus. 1743 freskierte er Chor und Langhaus der alten Pfarrkirche von Ismaning (1902 abgebrochen) um {{Abk|fl.}}: 95. – ({{Abk|AEM}}, Rechnungsbelege 1743; der Stuck wurde damals nur ausgebessert); 1744 faßte er ein Reliquienkästchen für Ismaning; 1745 malte er zwei Fahnen für Ismaning; 1745 freskierte und stuckierte er die untere Empore in Unterföhring um {{Abk|fl.}}: 33.-; 1746 faßte er zwei Seitenpostamente in Ismaning; 1747 malte er für Oberföhring beidseitig eine neue Fahne und vergoldete die Fahnenstange; 1748 malte er für Oberföhring 4 Bilder samt vergoldeten Rahmen, »2 Blätlen, so das Abentmall, und Fueswäschung vorstellen, welche in Tabernackhl stehen«, außerdem Zierrähmchen und Kanontafeln und »2 Käpsl, worinnen die Biltnus der seel: Muetter Gottes und des heil. Joseph enthalten«; 1749 malte und versilberte er 6 Schilde nach Ismaning; außerdem malte und faßte er 2 Seitenpostamente für Unterföhring ({{Abk|AEM}}, Kirchenrechnungen und Kirchenrechnungsbelege 1743 ff.).
+
+1750 taucht in den Kirchenrechnungen der Grafschaft zum ersten Mal der Münchner Maler {{Entität|Johann Nikolaus Nöbaur|rolle=Person|id=c75lcpx4}} auf, der von dieser Zeit an jahrelang die Malerarbeiten in der Grafschaft ausführte.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} und {{Abk|AR}} Flachtonne mit Stichkappen
+
+'''Rahmen:''' {{Abk|LHs}} (A, B, C) einfache Stuckprofile, ockerfarbig gefaßt; 1-9 in Ocker und Karmin gemalte Stuckkartuschen, am oberen Abschluß jeweils mit weißen Bändern und Kronen; {{Abk|AR}} (D) gemalte Rahmung in Lambrequinform, an der W-Seite bogenförmig ausgebaucht, dort gemaltes Stuckprofil mit begleitenden Ornamenten; W<sub>1</sub> Architekturmalerei in Grau (Nische mit Muschelabschluß über Pilastern und Gebälk); W<sub>2</sub> gemalter Tafelbildrahmen in Grau und Karmin, oben mit Bogenabschluß, unten gemalte Inschriftkartusche in Karmin
+
+'''Technik:''' Fresko mit Seccoübermalungen; A–D polychrom, 1–9 monochrom blau
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 4,80 m || 0,70 × 1,10
+|-
+| B || 4,80 m || 1,90 × 1,35
+|-
+| C || 4,80 m || 0,70 × 1,10
+|-
+| D || 4,40 m || 1,00 × 0,90
+|-
+| W<sub>1</sub> || || 1,00 × 0,90
+|-
+| W<sub>2</sub> || || 1,90 × 0,90
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Inschrift in der Kartusche hinter dem Altar der Sakristeitür {{Inschrift|Erbaut / 1653 / Renovierungen / 1803. 1898. 1962|sprache=de|typ=Bauinschrift|jahr=1653}}. (1653 ist das Datum des Schloßbaus). Die Kirche diente im 19. Jh. lange Zeit als Hühnerstall. Bei der Restaurierung 1898 wurde die Freskierung übertüncht. Bei der letzten Restaurierung 1962 wurde die Kirche entfeuchtet; die Gewölberisse wurden repariert. Kirchenmaler Wilhelm Böck, Langenbach, legte die barocke Originalbemalung der Decke und die beiden Wandfresken frei. Die Hauptfresken A–D sowie W<sub>1–2</sub> erwiesen sich als recht gut erhalten und zeigten außer dem üblichen Farbabrieb keine Schäden; sie wurden, wo nötig, retuschiert. Die Kartuschendarstellungen 1-9 zeigen nur Landschaftsreste. In 4 wurde bei der Restaurierung Schloß und Kirche Erching dazu gemalt. Weitere Ergänzungen der zerstörten Landschaftsmotive in 3, 7, 8, 9. Die Inschriften »am Fuß der Fresken oder in Bändern« konnten nicht mehr rekonstuiert werden (zur Restaurierung 1962 s. Freisinger Tagblatt vom 10. 8. 1962, S. 5: Wunderbare Fresken in der Schloßkapelle entdeckt).
+
+[[File:Band06_chunk001_p023_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Die Decke des {{Abk|LHs}} ist ornamental bemalt, mit Brokat-Kartuschen, Palmzweigen, weißen Bändern und grünen Beerenrankengebinden in Ocker und Karmin. Das Hauptbild, längsoval, wird im O und W begleitet von zwei querovalen Bildfeldern. Die Kartuschen mit den Landschaftsdarstellungen sind in die ornamentale Bemalung einbezogen.
+
+{{Entität|A|rolle=Deckenbild|titel=Hll. Maximilian und Ursula|bild=Band06_chunk001_p024_img003.jpg|id=ywzryok1}} '''DIE HEILIGEN MAXIMILIAN UND URSULA. PATRONE DER STIFTER''' Querovales Fresko, einansichtig, Basis im W. – Zwei Heilige thronen nebeneinander auf Wolken. Links sieht man den hl. Maximilian von Lorch in goldbrokatenem Ornat mit Bischofstab und Mitra; in der Linken hält er das Schwert, sein Attribut, und die Martyrerpalme. Er blickt zur hl. Ursula, die mit Schmuck und Krone als Prinzessin gekennzeichnet ist. Sie hält in der Linken ein Bündel Pfeile, ihr Attribut, und die Martyrerpalme. Die rechte Hand weist zum Himmel.
+
+Maximilian ist der Namenspatron des Pächters der Schwaige Erching, Maximilian Preiß; Ursula ist die Patronin seiner Ehefrau Maria Ursula Pachmayr.
+
+{{Entität|B|rolle=Deckenbild|titel=Hl. Walburga Patronin von Erching|bild=Band06_chunk001_p023_img002.jpg|id=mz34js6d}} '''DIE HL. WALBURGA ALS PATRONIN VON ERCHING''' Längsovales Fresko, einansichtig, Basis im O. – Der Bildschauplatz zeigt ein seichtes Rasenstück, von dem links Stufen zu einem fensterlosen Bau mit Kranzgesims führen, in dessen Darstellung mit stürzenden Linien perspektivische Verkürzung angedeutet ist; im Hintergrund sind das Schloß von Erching mit rotem Satteldach und die Kirche von Erching mit grauem Zwiebelturm zu sehen. Auf Gras und Stufen sind Bittflehende dargestellt: eine Blinde, neben ihr ein Kranker, ein Krüppel mit Krücke und Bettelschale sowie Mutter und Kind, die alle die Hilfe der Kirchenpatronin Walburga von Eichstätt erflehen. Diese erscheint auf Wolken über ihnen, im Habit der Benediktinerinnen, von einem Engel begleitet, der ihren Äbtissinnenstab hält. Sie selbst gießt aus dem Ölfläschchen, ihrem Attribut, Öl in die hocherhobene Schale des Krüppels. Mit der Linken weist die Heilige auf das Dreifaltigkeitssymbol, das im Scheitel des Bildes erscheint. Bei dem tellerähnlichen Gegenstand in der Hand des Putto, der neben Walburga fliegend dargestellt ist, handelt es sich wahrscheinlich um die Schale, die sich unter dem Grab der Heiligen in Eichstätt befindet, um das sog. Walburga-Öl aufzufangen.
+
+[[File:Band06_chunk001_p023_img002.jpg|thumb|B Hl. Walburga Patronin von Erching]]
+
+{{Entität|C|rolle=Deckenbild|titel=Hll. Korbinian und Sigismund|bild=Band06_chunk001_p024_img003.jpg|id=qr1um06l}} '''DIE HEILIGEN KORBINIAN UND SIGISMUND. PATRONE DER DIÖZESE FREISING''' Querovales Fresko, einansichtig, Basis im O. – Wie in A sind zwei Heilige auf einer Wolkenbank sitzend dargestellt, links der hl. Korbinian von Freising im Rauchmantel, mit Mitra und Stab, sein Attribut, den Bären, zu seiner Seite; rechts König Sigismund in Rüstung und Mantel mit Krone, Zepter und Reichsapfel. Neben Sigismund sieht man sein Wappenschild mit drei roten Streifen und drei goldenen Kronen (vgl. seine Darstellung im fürstbischöflichen Schloß Burgrain, Lkr. Erding, 1719 von Nikolaus Gottfried Stuber).
+
+{{Entität|D|rolle=Deckenbild|titel=Namen Jesu|bild=Band06_chunk001_p024_img001.jpg|id=hj6j145m}} '''NAMEN JESU''' ({{Inschrift|IHS|typ=Monogramm}}) Der Rahmen des Chorfreskos wird von gemalten Lambrequins umgeben und ist über dem Namen Christi auszeichnend nach oben geschwungen. In der Mitte eines gelben Strahlenkranzes erscheint in großen goldenen Lettern das Monogramm mit dem Kreuz und den Nägeln Christi. Auf den Wolken sind fünf Puttenköpfchen dargestellt.
+
+[[File:Band06_chunk001_p024_img001.jpg|thumb|D Namen Jesu]]
+
+{{Entität|1–9|rolle=Deckenbild|titel=Landschaftsdarstellungen|id=wlvqk4m5}} '''LANDSCHAFTSDARSTELLUNGEN''' Gemalte Ornamentkartuschen befinden sich an den Gewölbezwickeln des {{Abk|LHs}} (1–3 und 7–9) und in den Stichkappen des {{Abk|AR}} (4–6); die Darstellungen sind monochrom blau. Die Kartuschen 1, 3, 7 und 9 sind von der W- bzw. von der Chorbogenwand halbiert. In 4 sind Schloß und Kirche Erching dargestellt. Ob in den anderen Bildfeldern ursprünglich Erching und andere Besitztümer des Fürstbischofs von Freising dargestellt waren, kann man sich fragen, zumal die Kartuschen eine Krone als oberen Abschluß haben (4–6 keine Abb.).
+
+{{Entität|1|rolle=Deckenbild|titel=Hügellandschaft mit Büschen vor weitem Wolkenhimmel|id=nexbx9d0}} Hügellandschaft mit Büschen vor weitem Wolkenhimmel.
+
+{{Entität|2|rolle=Deckenbild|titel=Hügellandschaft vor weitem Wolkenhimmel|id=mmwhgc0b}} Hügellandschaft vor weitem Wolkenhimmel, links ein Baum, rechts ein Brunnen.
+
+{{Entität|3|rolle=Deckenbild|titel=Weiher vor einer Hügellandschaft|id=fgxyeka7}} Weiher vor einer Hügellandschaft. Auf dem See spiegelt sich die Sonne, am Ufer Häuser, hoher Wolkenhimmel.
+
+{{Entität|4|rolle=Deckenbild|titel=Ansicht von Schloß und Kapelle Erching zwischen Bäumen|id=mzwz06vo}} Ansicht von Schloß und Kapelle Erching zwischen Bäumen.
+
+{{Entität|5|rolle=Deckenbild|titel=Hügellandschaft mit Baum an der linken Seite|id=nv8hl8c7}} Hügellandschaft mit Baum an der linken Seite.
+
+{{Entität|6|rolle=Deckenbild|titel=Hügellandschaft|id=xo3n9o1j}} Hügellandschaft, rechts zwei stark belaubte, links ein wenig belaubter Baum.
+
+{{Entität|7|rolle=Deckenbild|titel=Bauernhof und Nebengebäude mit Weg, Steg und Baum|id=caxs2ulh}} Bauernhof und Nebengebäude mit Weg, Steg und Baum.
+
+{{Entität|8|rolle=Deckenbild|titel=Moorlandschaft vor Bergen|id=yog7pmqq}} Moorlandschaft vor Bergen, seitlich je ein Baum.
+
+{{Entität|9|rolle=Deckenbild|titel=Weite Landschaft vor Bergkulisse|id=u20qpjd8}} Weite Landschaft vor Bergkulisse, links ein Baum.
+
+[[File:Band06_chunk001_p024_img003.jpg|thumb|Langhausdecke mit A Hll. Maximilian und Ursula, B Hl. Walburga, Patronin von Erching, C Hll. Korbinian und Sigismund, in den Zwickeln Landschaftsdarstellungen 1–3, 7–9]]
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Hl. Sebastian, Wandbild im Chor|bild=Band06_chunk001_p024_img002.jpg|id=sdcgdift}} '''HEILIGER SEBASTIAN''' Gemalte Muschelnische an der Südseite des Chorschlusses. In ihr ist der Heilige als Dreiviertelfigur dargestellt, an den Baum gefesselt, von Pfeilen durchbohrt; von den Einschußstellen rinnt in langen Bahnen das Blut. Er trägt ein weißes Lendentuch und einen roten Mantel.
+
+[[File:Band06_chunk001_p024_img002.jpg|thumb|W<sub>1</sub> Hl. Sebastian, Wandbild im Chor]]
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Christus an der Geißelsäule, Wandbild an der Westseite|bild=Band06_chunk001_p025_img001.jpg|id=fdgxire9}} '''CHRISTUS AN DER GEISSELSÄULE IM KERKER''' In der Mitte der W-Wand ist eine vergitterte Nische gemalt, mit halbrundem Abschluß oben und Kartusche (Inschrift zerstört) darunter. Hinter dem Gitter ist Jesus zu sehen, an Hals und Händen mit Ketten an die Geißelsäule und an den gemalten Gitterrahmen gefesselt. Sein langes Gewand ist von den Schultern geglitten, die die Wunden der Geißelung zeigen. Er trägt die Dornenkrone auf dem Haupt. Die Darstellung hat mit dem Bildtypus des Gegeißelten Heilands in der Wies und damit auch mit dem Gnadenbild der Wieswallfahrt bei Freising (s. S. 200) nichts zu tun: wesentliche Unterschiede sind das Gewand Jesu und die Vergitterung. Es handelt sich um einen sog. »Kerkerheiland«, einer Darstellung Jesu an der Geißelsäule hinter Gittern, und zwar im Typ des »Schulterwundenheilands« (das von der Schulter geglittene Gewand gibt eine Wunde frei). Das Bildmotiv der Vergitterung geht auf eine Vision der sel. Kreszentia Höß von Kaufbeuren zurück; die erste Darstellung entstand im Kloster Irsee um 1726/30. 1744 wurde von P. Eusebius Amort empfohlen, diesen Darstellungstyp nicht zuzulassen, weil das Gitter ein historisch nicht belegtes Detail sei (gleichzeitig verurteilt Amort die Darstellung des Hl. Geistes als Jüngling: »nec permittendae sunt imagines spiritus sancti specie iuvenis nec clatra coram statuis Christi vinculati quasi inclusi in carcere«). Die Erchinger Darstellung dürfte auf ein Bild in St. Georg in Freising zurückgehen, das dort verehrt wurde, eine Darstellung des »Gegeißelten im Gefängnis« (zum Kerkerheiland und Schulterwundenchristus s. Thomas und Helene Finkenstaedt, Materialien zur Wieswallfahrt. Die Wieswallfahrt Bd III = Veröffentlichungen zur Volkskunde und Kulturgeschichte 10, München und Würzburg, S. 67–71. Die Akten der Amort-Untersuchung wurden herausgegeben von A. Schröder in: Hagiographischer Jahresbericht 1903). Nach 1745, als die Verehrung des Bildes vom Wies-Heiland in Freising stürmisch einsetzte, wäre wohl in Erching der Gegeißelte im Wies-Typ gemalt worden. Auch dies spricht für eine Datierung 1744.
+
+1750 wurde ein Altar »zu unsern lieben Herrn auf der Wisen« in Oberföhring gemacht (Bildhauer Thomas Eyrnschmalz, 20 f.; s. Grafschaft Ismaning, Kirchenrechnungsbelege 1750).
+
+[[File:Band06_chunk001_p025_img001.jpg|thumb|W<sub>2</sub> Christus an der Geißelsäule, Wandbild an der Westseite]]
+
+== Quellen und Literatur ==
+
+* BHStA I, HL 3 Rep 53, Fasz. 189-91 (Erching).
+* AEM, Grafschaft Ismaning, Kirchenrechnungen 1743–1749; Kirchenrechnungsbelege 1743–49.
+* AEM, Pfarrakten Ismaning: Pfarrbeschreibung; Filiale Erching 1701–1844.
+* AEM, Matrikeln der Pfarreien Altenerding; Bogenhausen/Haidhausen; Ismaning; München St. Peter.
+* Schmidtsche Matrikel, Bd 2, S. 479.
+* Mayer-Westermayer, Bd 2, S. 633.
+* Dehio-Gall OB, S. 92.
+* Luttner, Hanns, Erching, in: OA 104, 1979, S. 431–56.
+* Dehio 1990, S. 254.

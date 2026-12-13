@@ -1,0 +1,33 @@
+## Band06 / Freising, Wies bei Freising, Wallfahrtskirche
+<!-- started: 2026-12-13T11:26:23+01:00 -->
+- OCR p001: quotation split words rejoined from Transkribus (»dermahlen … erpauen zu lassen«, »gebauet werden mege«, »»verschidene Gutthetter gemeldet«, »zu concurrieren«); »am 18. 10. traf«; final periods restored.
+- LAYOUT p001: »der Ort der Andacht im / Wald« rejoined across the plan image.
+- SCAN p002: »die Capellen noch disen Herbst auszumachen, und zwahr« — comma, not period.
+- OCR p002: »kurz vor der Übertragung, ausgemalt«, »taxieren. Mann würdet«, »abfertigen« (Transkribus); »(Bd 88, 3. 12. 1748: …« rejoined across the page break; »Bürgeraufnahme«; »Aibling, † 1772, s. B[irkner, Rudolf]« (Transkribus, scan).
+- SLIP p002: garbled duplicate »statt Describerson beschäftigt gewesen sein.« before »Joseph Anton Wunderer« removed (pass 1).
+- OCR p002: »Zusammen mit dem Ausdruck ›abfertigen‹ legt sie« (Transkribus/scan; pass 1 had »den«, »(«), »gehandelt«, »Kunsthandwerker vor 1800 … Katalog der Ausstellung«.
+- LAYOUT p002: »'''Autor und Entstehungszeit:'''« joined with »Ausmalung 1748 …«; Maße built as table.
+- SLIP p004: stray »Die hölzerne Kapelle« (repeat of the sentence start) after »… vergrößerte von 1761.« removed.
+- OCR p004: »(Magnus Johann, in:«, »– argumentiert das Bildprogramm – wird« (Transkribus).
+- OCR p005: »das Wandbild W, in der Prälatenkapelle« → »W<sub>1</sub> in der« (Transkribus); it is an Andechs field, so not marked as a painting of this article.
+- LAYOUT p005: »(wir danken Frau Karin / Friedlmaier« and »im Mittelgrund / an den felsigen Boden« rejoined; »GE-SCHWITZT« → »GESCHWITZT«; running header »WIES BEI FREISING« (p006) removed.
+- CHECK p007: »B<sub>2</sub> DORNENKÖNUNG (Mt 17/28–30)«, »CB WUNDERBARE BOTVERMEHRUNG« and »(Mt 27,31 u.Par.)« are printed so (scan) — left as printed; titel of B<sub>2</sub>/CB taken from the captions.
+- CHECK p007: »… auf die Darstellung der Kreuzigung (B) … des Kreuzwegs (B)« printed without subscripts (scan; B<sub>4</sub>/B<sub>3</sub> meant) — left as printed.
+- SCAN p007: cartouche inscriptions »Quasi Agnus co/ram Tondente«, »Consummatum / est!«, »Ecce Rex vester / Joan …« — slashes as printed (OCRs: »colram«, »|«).
+- RESTORED p007: Literatur entry »Dehio-Gall OB, S. 77.« after »Schnell …« — dropped by Surya, from Transkribus/scan.
+- OCR p007: Literatur »KDB I OB (1), S. 437.« split off from Prechtl; »1926, S. 102 f.«, »Ansichten, Freising 1976«, »(= KKF Nr. 530), München <sup>4</sup>1986«, »Die Wies-Wallfahrt« (twice), ditto dash »–, Materialien« (scan).
+- CAPTION p001 img001: »Innenansicht« removed — it is the floor plan (labels inside the drawing, nothing printed under it); moved to the end of Befund (NOCAPTION). img002 gets »Innenansicht«.
+- CAPTION p002 img001–003: »PeiRelung«/»Kreuztragun« → »Geißelung; Kupferstiche von Johann Georg Bergmüller«, »Kreuztragung«, »Dornenkrönung« (Bergmüller engravings, printed beside the Autor text).
+- GALLERY p002 img001–003 (Bergmüller engravings) in place of the three thumbs.
+- CAPTION p004 img001–004: added A<sub>1</sub>, A<sub>2</sub> (img003), A<sub>3</sub> (img002), A<sub>4</sub> captions from the sheet; »A<sub>1–4</sub> Wunderheilungen Jesu« printed beside A<sub>4</sub>'s caption joined onto it; img004's wrong »CB Chorbogenfresko …« caption moved to img005.
+- GALLERY A<sub>1</sub>–A<sub>4</sub> after entry A<sub>4</sub>; A<sub>1–4</sub> group titel set bild=-.
+- RESTORED p004 img005: crop dropped by pass 1, added after entry CB with the printed caption »CB Chorbogenfresko, Wunderbare Brotvermehrung«.
+- CAPTION p005 img001: »B Stärkung am Ölberg durch den Engel« → »Chorkuppel mit B<sub>1</sub>, B<sub>1–4</sub> Passion Christi – Schmerzhafter Rosenkranz« (the first »B<sub>1</sub>« is printed so, probably for »B«); placed after the B series. img002 gets »B Stärkung am Ölberg durch den Engel«, placed after entry B.
+- CAPTION p006 img001–003: captions were shifted (»B, Kreuztragung« on B<sub>1</sub>, »B<sub>1</sub> Geißelung« on B<sub>2</sub>) — set to B<sub>1</sub> Geißelung, B<sub>2</sub> Dornenkrönung, B<sub>3</sub> Kreuztragung.
+- GALLERY B<sub>1</sub>–B<sub>4</sub> after entry B<sub>4</sub>.
+- LAYOUT p007 img001: »Chor, Ansicht nach Süden« (p. 213, after the Literatur) moved from after the bibliography to the end of Beschreibung.
+- LAYOUT: entry B<sub>4</sub> bolded only »KREUZIGUNG« (the rosary phrase after it is not part of the title); CB title bolded.
+- INSCRIPTION p005–p007: the rosary phrases »DER FÜR UNS … HAT/IST« after the entry titles B–B<sub>4</sub> left plain — unclear whether painted; the six cartouche texts wrapped as Bibelzitat including their printed references.
+- CHECK p002: page_images still lists »BEI FREISING« as UNPLACED — it is the running header, not a caption.
+- LEFTOVER: signature »A.B.« removed.
+<!-- done: 2026-12-13T11:31:07+01:00 -->

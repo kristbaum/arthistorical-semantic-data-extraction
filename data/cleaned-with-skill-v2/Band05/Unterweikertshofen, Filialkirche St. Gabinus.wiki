@@ -1,0 +1,173 @@
+{{Artikel
+|Band=5
+|Chunk=6
+|Chunkseite=10
+|Originalseitenvon=266
+|Originalseitenbis=273
+|Lemma=Unterweikertshofen, Filialkirche St. Gabinus
+|Meta=
+|Typ=Sakral
+|Ort=Unterweikertshofen
+|davor=Unterumbach, Filialkirche St. Martin
+|danach=Unterweilbach, Schloßkapelle St. Martin
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=u24nudus}}, Pfarrei Welshofen, Pfarrverband Erdweg, Gemeinde Erdweg, Erzdiözese München und Freising; z. Z. der Ausmalung Pfarrei Sittenbach. Eine kleine Marien-Statuette wurde ab 1707 in der Kirche Unterweikertshofen als Gnadenbild verehrt (die Wallfahrt klang um die Jahrhundertmitte schon ab). – Unterweikertshofen war Hofmark, seit 1655 im Besitz der Grafen von Preysing, seit 1706 durch Erbgang und Ehe im Besitz der Grafen Khuen Belasy, seit 1751 durch Erbgang und Ehe im Besitz der Freiherren Mändl auf Deutenhofen; ab 1783 der Freiherren von Tänzl, seit 1799 der Grafen von Hundt. Gericht Dachau.
+
+'''Patrozinium:''' St. Gabinus
+
+'''Zum Bauwerk:''' 1608 Neubau der Kirche unter Verwendung älterer Teile durch den Hofmarksherrn {{Entität|Johann Philipp von Adelzhausen|rolle=Person|id=etci5apq}} auf Weikertshofen. 1709 Abriß des Westteils der Kirche und Erweiterungsbau von {{Entität|Hans Maurer|rolle=Baumeister|id=kww4v35p}}, Maurermeister aus Hirtlbach; anschließend Stuckierung der Kirche, die {{Entität|Benedikt Heiß|rolle=Stuckateur|id=gbltogc9}} aus Dachau zuzuweisen ist (vgl. Maisach, {{Abk|LKr.}} Fürstenfeldbruck, {{Abk|CBD}}, Bd 4, S. 190–92, und Oberweikertshofen, ebd. S. 214–17). Dieser Ausbau stand in Verbindung mit einer neu aufblühenden, allerdings kurzlebigen Wallfahrt zu einem kleinen tönernen Madonnenbild, das 1707 in die Kirche übertragen worden war (Böck, S. 196 f.). 1910 Anbau an das Oktogon nach W.
+
+{{Entität|Hauptraum|rolle=Raum|id=wpc3iwuk}} ist das weite Oktogon von 1709, mit halbrunden Nischen in den schrägen Wandteilen. Empore im W in voller Tiefe des Anbaus von 1910; Belichtung im Hauptraum durch je ein Fenster im N und S; {{Entität|Vorchor|rolle=Raum|id=ja8e6erk}} (wie der {{Entität|{{Abk|AR}}|rolle=Raum|id=u0xudbkq}} aus der Erbauungszeit 1608) in Breite des westlichen Anbaus, Kanzel an der S-Seite, Belichtung von N und S. Eingezogener {{Abk|AR}} zu zwei Jochen mit halbrundem Schluß, Oratorium an der N-Seite, Belichtung durch ein Fenster im N.
+
+'''Auftraggeber:''' Beim Neubau 1709 trug die Hofmarksherrin {{Entität|Maria Franziska Monika Gräfin Preysing|rolle=Auftraggeber|id=gvkj1u6b}}, verh. Khuen Belasy, die Hälfte der Kosten. Das Kirchenvermögen verwaltete zusammen mit ihr Pfarrer {{Entität|Bartholomäus Jehle|rolle=Auftraggeber|id=verbuy41}} von Sittenbach (1706–15), der sich auch um die Baugenehmigungen bemühte. In A Allianzwappen Mändl/Khuen Belasy, das auf {{Entität|Johann Franz Nonnos von Mändl|rolle=Auftraggeber|id=shenuu9i}} (†1783) und dessen Gemahlin {{Entität|Maria Anna Walburga Khuen Belasy|rolle=Auftraggeber|id=kodceuis}} (†1763) hinweist. Das Wappen der Grafen Hundt unter dem Oratorium ist sicher später (ab 1799) und hat mit der Ausmalung nichts zu tun.
+
+'''Autor und Entstehungszeit:''' Zuweisung an {{Entität|Joseph Krenauer|rolle=Maler|id=chy19vqd}} (†1738) um 1710/11. Übermalung von A um 1750, Autor unbekannt.
+
+Die Ausmalung von Unterweikertshofen gehört in eine Gruppe von Arbeiten, die sich der für Joseph Krenauer (Krenauer war 1703–38 Maler in Bruck) bezeugten Ausmalung von Maisach ({{Abk|LKr.}} Fürstenfeldbruck, {{Abk|CBD}}, Bd 4, S. 190–92) zuordnen lassen (s. S. 212 f.). Der schlechte Erhaltungszustand der Bilder erschwert jedoch den Vergleich; einzig die Darstellung des hl. Nonnosus an der Kanzel (W) ist gut erhalten, und hier sieht man die Verwandtschaften in Körperzeichnung, Gesichtstypen und Gewanddarstellung recht gut. Die Komposition von B<sub>1</sub> Jakobs Traum variiert nur geringfügig das ebenfalls Krenauer zugeschriebene Mittelbild in Günzlhofen ({{Abk|LKr.}} Fürstenfeldbruck, {{Abk|CBD}}, Bd 4, S. 163).
+
+Das große Bild A wurde um die Mitte des 18. Jh. von einem unbekannten Maler übermalt, worauf das Wappen hinweist (durch dieses Wappen wird der Zeitraum auf 1751–63 eingegrenzt).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Hauptraum und Vorjoch Flachdecke; {{Abk|AR}} Stichkappentonne, im O abgemuldet
+
+'''Rahmen:''' A Stuckprofilrahmen mit goldornamentiertem Wulst, A<sub>1–4</sub> Rundmedaillons in Stuckprofil, A<sub>a–b</sub> doppelte herzförmige Stuckkartuschen; B Stuckprofil mit goldornamentiertem mittleren Wulst: innerhalb des Bildfeldes Ornamentstuckrahmen mit zentralem Bildfeld, B<sub>1–2</sub> Rundmedaillons in Stuckprofil; C, D Stuckprofil, D<sub>a–d</sub> dreipaßförmige Kartuschen, von Akanthus umgeben
+
+[[File:Band05_chunk006_p009_img002.jpg|thumb|Der Kirchenraum]]
+
+'''Technik:''' Fresko mit Seccoübermalungen; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 5,70 m || 2,80 × 2,80
+|-
+| B || 5,70 m || 2,85 × 2,05
+|-
+| C || 5,50 m || Ø 1,00
+|-
+| D || 5,50 m || Ø 1,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1911 Restaurierung des Innern nach der Erweiterung nach W; dabei wurden die Stukkaturen getönt und (evtl. auch bei einer früheren Restaurierung) die Inschriften im {{Abk|LHs}} neu gemalt. Nach Wasserschaden Restaurierung 1968 durch Hans Hausch, Fürstenfeldbruck. Letzte Restaurierung des Innern 1978/79 durch Rudolf Pfaller, Ingolstadt. Dabei wurden die originale Farbigkeit und die Vergoldung der Stuckornamente freigelegt. Inschriften wurden, soweit nicht rekonstruierbar, von Pfarrer Engelbert Wagner neu verfaßt (A<sub>1–4</sub>). Die Fresken wirken im wesentlichen neubarock; von der originalen Substanz ist wenig erhalten; B<sub>1–2</sub>, D<sub>a–d</sub> lassen sie noch einigermaßen, das Fresko W an der Kanzelwand gut erkennen.
+
+[[File:Band05_chunk006_p009_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Maria als Fürbitterin|bild=Band05_chunk006_p010_img001.jpg|id=oqn3idmj}} '''MARIA ALS FÜRBITTERIN''' Ansicht nach W. Inschrift (nicht aus der Entstehungszeit) auf einem Schriftband oben im Bild {{Inschrift|Unter Euern Schutz fliehen wir|sprache=de}}. Darunter sieht man Maria mit dem Kind in Wolken. Strahlen und ein Sternenkranz umgeben ihr Haupt. Links darunter kniet der Kirchenpatron Gabinus, der eine Dalmatik trägt, rechts der hl. Laurentius in Diakonstracht mit dem Rost. Laurentius, der Patron der Pfarrei Sittenbach, weist auf das Wappen der Hofmarksherren.
+
+[[File:Band05_chunk006_p010_img001.jpg|thumb|A Maria als Fürbitterin mit den hll. Gabinus und Laurentius, dazwischen das Allianzwappen des Johann Franz Nonnos von Mändl und seiner Gemahlin Maria Anna Khuen Belasy]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Kirchenväter|id=teolfm2o}} '''KIRCHENVÄTER''' (nur A<sub>2</sub> abgebildet) Das Hauptbild ist in den Ecken der Decke von Medaillons umgeben, in denen die Kirchenväter in Ganzfigur, in draperiegeschmückten Säulenräumen (A<sub>1–3</sub>) bzw. in einer Landschaft (A<sub>4</sub>) dargestellt sind. Über den vier Medaillons stehen die vier Teile einer Inschrift (1978) {{Inschrift|TRANSEAMVS VSQVE BETHLEHEM|sprache=la|typ=Bibelzitat}} (NW) / {{Inschrift|ET VIDEAMVS HOC VERBVM|sprache=la|typ=Bibelzitat}} (NO) / {{Inschrift|QVOD FACTVM EST|sprache=la|typ=Bibelzitat}} (SO) / {{Inschrift|QVOD DOMINVS OSTENDIT NOBIS|sprache=la|typ=Bibelzitat}} (SW; {{Abk|Lc}} 2,15). Die Worte der Hirten nach der Verkündigung von Christi Geburt durch den Engel stehen in keinem erkennbaren Zusammenhang mit der Darstellung der Kirchenväter.
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Gregor der Große|id=ebcf1v7o}} '''GREGOR DER GROSSE''' mit Tiara und dreifachem Kreuzstab sitzt schreibend an einem Tisch; über ihm fliegt die Taube, sein Attribut.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Ambrosius|bild=Band05_chunk006_p012_img002.jpg|id=ax89hpgu}} '''AMBROSIUS''' mit Mitra und Stab hält eine Schreibfeder in der Rechten. Ein Putto im Hintergrund weist auf den Bienenkorb, sein Attribut. Aus den Wolken fallen Strahlen auf den Heiligen.
+
+[[File:Band05_chunk006_p012_img002.jpg|thumb|A<sub>2</sub> Ambrosius, einer der vier Kirchenväter um Fresko A]]
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Augustinus|id=m3rw35q2}} '''AUGUSTINUS''' sitzt schreibend an einem Tisch; ein Putto hält die Mitra.
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Hieronymus|id=ynit9qgs}} '''HIERONYMUS''' sitzt in felsiger Einöde vor einem Bach, über den eine Brücke führt. Seine Attribute sind Löwe, Stein, Kreuz, Totenkopf, Tintenfaß und ein aufgeschlagenes Buch.
+
+{{Entität|A<sub>a–b</sub>|rolle=Deckenbild|titel=Brennende Herzen|bild=Band05_chunk006_p011_img002.jpg|id=g6pmu0jc}} '''BRENNENDE HERZEN''' An der N- und S-Seite des Hauptbildes schließen je zwei von einer Krone zusammengefaßte herzförmige Kartuschen an, die brennende Herzen zeigen, sowie die Inschrift {{Inschrift|SVR/SVM|sprache=la}} (S) {{Inschrift|COR/DA|sprache=la}}. (N) in kleinen Schriftbändern im Bild.
+
+<gallery mode="packed" heights="160">
+File:Band05_chunk006_p011_img001.jpg|A<sub>a</sub>
+File:Band05_chunk006_p011_img002.jpg|A<sub>b</sub>; A<sub>a–b</sub> Brennende Herzen seitlich von Fresko A
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Ausgießung des Hl. Geistes|bild=Band05_chunk006_p010_img002.jpg|id=gmaul9a9}} '''AUSGIESSUNG DES HL. GEISTES''' Ansicht nach O. Im mittleren Bildfeld innerhalb des inneren, runden Stuckrahmens erscheint der Hl. Geist in Gestalt der Taube, von Puttenköpfchen umgeben. Im äußeren Bildfeld sieht man unter Säulen, um die sich eine Draperie schlingt, die zwölf Apostel. Aus einer hellen Lichtglorie am oberen Bildrand fallen zwölf Feuerzungen.
+
+[[File:Band05_chunk006_p010_img002.jpg|thumb|B Ausgießung des Hl. Geistes]]
+
+{{Entität|B<sub>1–2</sub>|rolle=Deckenbild|titel=Jakob-Szenen|bild=Band05_chunk006_p011_img006.jpg|id=i4nadjcb}} '''JAKOB-SZENEN''' Zwei runde Medaillons flankieren das Hauptbild. Inschrift über B<sub>1–2</sub> {{Inschrift|ASCENDIT PRECATIO / Et descendit DEI Miseratio|sprache=la}} (N) {{Inschrift|IN QVA EST VITA SALVS / ET RESVRREctio NOstra|sprache=la}} (S).
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Jakobs Traum von der Himmelsleiter|bild=Band05_chunk006_p011_img005.jpg|id=v5gs88ix}} '''JAKOBS TRAUM VON DER HIMMELSLEITER''' ({{Abk|Gen}} 28,10–17) In einer weiten Landschaft schläft Jakob. Engel umgeben ihn. Der Himmel öffnet sich in einer Lichtglorie, in der das Jahwe-Zeichen erscheint. Engel sind auch auf der Leiter, die von der Erde zum Himmel führt.
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Isaak segnet Jakob|bild=Band05_chunk006_p011_img006.jpg|id=q7vq5h43}} '''ISAAK SEGNET JAKOB''' ({{Abk|Gen}} 27,18–29) In einer Säulenhalle kniet der junge Jakob vor seinem Vater Isaak, der im Bett sitzt und ihn segnet. Jakob trägt das Fell um die Schultern, mit dem er seinem Vater vorgetäuscht hatte, er sei der älteste Sohn Esau. Links im Bild ist ein gedeckter Tisch zu sehen; eine Magd trägt Speisen (das Wildgericht, das Jakob seinem Vater gebracht hatte) fort.
+
+<gallery mode="packed" heights="160">
+File:Band05_chunk006_p011_img005.jpg|B<sub>1</sub> Jakobs Traum von der Himmelsleiter
+File:Band05_chunk006_p011_img006.jpg|B<sub>2</sub> Isaak segnet Jakob; B<sub>1–2</sub> Jakob-Szenen
+</gallery>
+
+[[File:Band05_chunk006_p011_img007.jpg|thumb]]
+
+{{Entität|C|rolle=Deckenbild|titel=Zwei Putten|id=tf299p6q}} '''ZWEI PUTTEN''' (modern) halten eine gemalte Schnur, die im Kirchenraum in der Aufhängung der Ewig-Licht-Ampel ihre Fortsetzung findet (keine Abb.).
+
+{{Entität|D|rolle=Deckenbild|titel=Krönung Mariens|bild=Band05_chunk006_p012_img004.jpg|id=xgv1k8gh}} '''KRÖNUNG MARIENS''' Die einansichtige Darstellung zeigt Maria in gelbem und blauem Gewand auf Wolken; Gottvater und Christus, die beide ein Zepter tragen, halten gemeinsam die Krone über ihr Haupt. Zuoberst schwebt die Taube des Hl. Geistes.
+
+[[File:Band05_chunk006_p012_img004.jpg|thumb|D Krönung Mariens]]
+
+{{Entität|D<sub>a–d</sub>|rolle=Deckenbild|titel=Marienembleme|bild=Band05_chunk006_p011_img004.jpg|id=rl8cynud}} '''MARIENEMBLEME''' Die vier begleitenden Embleme beziehen sich auf das Thema des Hauptbildes D. Ihre vergleichsweise gute Qualität läßt – wie bei W – eine graphische Vorlage vermuten. Die Sequenz der Lemmata: Nata – ornata – coronata und das Bild der Muschel bezieht sich auf Maria, die den Gottessohn (Perle) geboren hat. In D<sub>a</sub> ist keine Muschel mehr zu erkennen, aber ursprünglich eine geschlossene Muschel zu vermuten, in D<sub>b</sub> wurde die halbgeöffnete Muschel fälschlich in eine Rose restauriert, D<sub>c</sub> zeigt die geöffnete und D<sub>d</sub> die gekrönte Muschel.
+
+{{Entität|D<sub>a</sub>|rolle=Deckenbild|titel=Nata in valle lacrimarum|bild=Band05_chunk006_p011_img003.jpg|id=ahhd9j3t}} '''{{Inschrift|NATA / IN VALLE / LACRIMARUM|sprache=la|typ=Lemma}}''' (geboren im Tal der Tränen) Das Bild zeigt links einen Felsen, auf dem ein Strauch wächst; rechts das Meer; sinngemäß fehlt die geschlossene Muschel.
+
+{{Entität|D<sub>b</sub>|rolle=Deckenbild|titel=Ornata maris stella|bild=Band05_chunk006_p011_img004.jpg|id=h8lecgzo}} '''{{Inschrift|ORNATA / MARIS / STELLA|sprache=la|typ=Lemma}}''' (geschmückt mit dem Stern des Meeres) Eine Rose, die direkt von Sonnenstrahlen getroffen wird, liegt auf einem schmalen Landstreifen, der links von einem Felsen und rechts vom Meer eingegrenzt ist (die Rose offenbar fälschlich statt einer Muschel ergänzt).
+
+{{Entität|D<sub>c</sub>|rolle=Deckenbild|titel=Coronata virtutum floribus|bild=Band05_chunk006_p011_img101.jpg|id=b2mn6637}} '''{{Inschrift|CORONATA / VIRTUTUM / FLORIBUS|sprache=la|typ=Lemma}}.''' (gekrönt mit den Blumen der Tugenden) In einer Gartenanlage mit einem Springbrunnen in der Mitte sitzt links vorne ein Engel, der einen Blumenkranz über einer Muschel mit Perle hält. Im Garten als dem Symbol der Tugenden Mariens steht der Brunnen ihrer Wohltätigkeit ({{Abk|Picinelli}}, Lib. II, s. v. fons, passim, bes. Nr. 496). Die Perle ist ein in der Emblematik häufig verwendetes Symbol für die Jungfräulichkeit Mariens ({{Abk|Picinelli}}, {{Abk|Lib.}} 12, s. v. concha margarithifera).
+
+{{Entität|D<sub>d</sub>|rolle=Deckenbild|titel=Coronata caeli empyreo|bild=Band05_chunk006_p011_img102.jpg|id=k2d3d5ks}} '''{{Inschrift|CORONATA / CAELI / EMPYREO|sprache=la|typ=Lemma}}.''' (gekrönt im höchsten Himmel) Über einer Landschaft, die rechts von einem Felsen begrenzt ist, schwebt eine geflügelte Muschel mit einer Perle, über die ein Engel einen gewundenen Blumenkranz hält. Das Emblem symbolisiert die im Himmel wegen ihrer Tugend gekrönte Maria.
+
+<gallery mode="packed" heights="160">
+File:Band05_chunk006_p011_img003.jpg|D<sub>a</sub>
+File:Band05_chunk006_p011_img004.jpg|D<sub>b</sub>; D<sub>a–d</sub> Marienembleme
+File:Band05_chunk006_p011_img101.jpg|D<sub>c</sub>
+File:Band05_chunk006_p011_img102.jpg|D<sub>d</sub>
+</gallery>
+
+[[File:Band05_chunk006_p011_img008.jpg|thumb]]
+
+[[File:Band05_chunk006_p011_img009.jpg|thumb]]
+
+[[File:Band05_chunk006_p011_img010.jpg|thumb]]
+
+[[File:Band05_chunk006_p011_img011.jpg|thumb]]
+
+[[File:Band05_chunk006_p011_img012.jpg|thumb]]
+
+{{Entität|W|rolle=Deckenbild|titel=Der hl. Nonnosus|bild=Band05_chunk006_p012_img001.jpg|id=fq97m1pr}} '''{{Inschrift|S. NONNOsus|sprache=la|typ=Beischrift}}''' Ein ovales Bild an der Rückwand der Kanzel zeigt den heiligen Mönch im Habit des Benediktinerordens, der sich mit dem Krummstab in der Linken und einem Ölzweig in der Rechten an einen sarkophagähnlichen Bau lehnt, aus dem unten durch eine kleine abgerundete Öffnung ein alter Mann herausschlüpft. Auf dem Sarkophag steht eine brennende Öllampe. Links im Hintergrund heben zwei Engel in einer Landschaft einen großen Felsen in die Lüfte. Über dem Haupt des Heiligen sieht man das Auge Gottes in einem Dreieck.
+
+Der hl. Nonnosus war ein Nebenpatron des Freisinger Doms. Nonnosus (†um 604) ist nach Papst Gregor (Dialogi I, 7), zuerst Mönch, dann Prior und schließlich Abt des Klosters San Silvestro am Soracte in Italien gewesen. Seinen Mitbrüdern war er durch seine zweifache Demut Vorbild: zum einen seinem strengen Abt gegenüber und zum anderen durch sein unerschütterliches und unbedingtes Gottvertrauen. – Im Bild sind die bekanntesten Wunder, die Nonnosus vollbrachte, angedeutet. Auf sein Gebet hin sollen Engel einen Felsen weggetragen haben, der die Mönche daran hinderte, einen Klostergarten anzulegen. Die Öllampe erinnert an eine auf wundersame Weise wiederhergestellte zerbrochene Öllampe. Der Ölzweig in der Hand des Heiligen weist auf das Ölwunder hin, bei dem Nonnosus die spärliche Olivenernte des Klosters auf wundersame Weise vermehrt hatte. Der Mann, der aus der Öffnung des Sarkophags hervorkriecht, erinnert an den alten Brauch des ›Durchschlüpfens‹ am Grab des Heiligen in der Freisinger Domkrypta, bei dem den Menschen Genesung von körperlichen Gebrechen und den Schülern Beistand in allen die Schule betreffenden Nöten verheißen war (Anton Mayer-Pfannholz, Der Brauch am Nonnosus-Grab in der Freisinger Domkrypta, in: Kleine Veröffentlichungen des historischen Vereins Freising 3, 1937). Die Reliquien des Heiligen waren 1039 durch Bischof Nitger von Rom nach Freising gebracht worden. Nach dem Dombrand von 1159 waren sie in die Krypta verlegt worden, wo sie in Vergessenheit gerieten und erst 1709 anläßlich der Domrestaurierung wiederentdeckt wurden. Im Zuge der damaligen Feierlichkeiten mit kirchlichen Zeremonien, Theateraufführungen und Predigten wurde 1710 die Schrift »Freisingische Alt- und Neuer Gnadenschatz, das ist Nonnosus der wunderheilige Abt, aus dem Orden des hl. Benedicti und des hohen Thumbstiftes Freysing großer Schutzpatron« (Freising 1710) gedruckt. Für dieses Werk schuf {{Entität|Joseph a Monalegre|rolle=Stecher|id=c0ze5egc}} ({{Abk|Thieme-Becker}}, Bd 25, S. 79) das Titelkupfer mit der Darstellung des Heiligen, die von Joseph Krenauer übernommen wurde.
+
+[[File:Band05_chunk006_p012_img001.jpg|thumb|W Der hl. Nonnosus, Fresko an der Kanzelwand]]
+
+[[File:Band05_chunk006_p012_img003.jpg|thumb|Titelkupfer zu einer Schrift über den hl. Nonnosus, Freising 1710]]
+
+Im Hauptraum befinden sich in den vier Wandschrägen Nischen mit fast lebensgroßen Figuren, im O Benno und Korbinian, im W die Wetterheiligen Johannes und Paulus. – Auf dem Altarblatt des linken Seitenaltars ist der hl. Sebastian dargestellt, auf dem des rechten die Vierzehn Nothelfer.
+
+== Quellen und Literatur ==
+
+* BHStA I, Kurbayern Geistlicher Rat 29, 30.
+
+* StAM, Hofmarken, Weikertshofen Nr. 321–24.
+
+* AEM, Pfarrakten Sittenbach: Pfarrbeschreibung; Bauten II; Filiale Unterweikertshofen 1708–1914.
+
+* Schmidtsche Matrikel, Bd 2, S. 401 f.
+
+* Dr. Buchinger, Geschichtliche Nachrichten über die ehem. Grafschaft und das Landgericht Dachau (Bis 1800), Teil 4, in: OAVG 7, 1846, S. 145–47.
+
+* Mayer-Westermayer, Bd 3, S. 174.
+
+* KDB I OB (1), S. 322.
+
+* Historischer Atlas I, Bd 11/12 (Pankraz Fried), München 1958, S. 101–03.
+
+* Gruber, Max, Zwei Dorfgenies aus dem Dachauer Land, in: Amperland 4, 1968, S. 30 f.
+
+* Böck, Robert, Zwei untergegangene Marienkultstätten der Barockzeit in Langengern und Unterweikertshofen, in: Amperland 21, 1985, 195–98.
+
+* Kunst- und Kulturdenkmäler 1977, S. 368.
+
+* Dehio 1990, S. 1217 f.
+
+* Böck, Robert, Wallfahrt im Dachauer Land (= Kulturgeschichte des Dachauer Landes Bd 7, hg. im Auftrag des Museumsvereins Dachau e.V.), Dachau 1991, S. 221–23.
+
+* St.-Gabinus-Kirche Unterweikertshofen (Faltblatt) 1984.

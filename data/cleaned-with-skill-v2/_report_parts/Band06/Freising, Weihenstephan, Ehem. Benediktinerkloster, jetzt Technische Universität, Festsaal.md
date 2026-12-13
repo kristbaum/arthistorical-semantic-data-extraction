@@ -1,0 +1,31 @@
+## Band06 / Freising, Weihenstephan, Ehem. Benediktinerkloster, jetzt Technische Universität, Festsaal
+<!-- started: 2026-12-13T11:21:53+01:00 -->
+- SLIP p020: »Es fällt in der Tat auf« — »in der Tat« dropped by pass 1, restored (Surya, scan).
+- OCR p020: »Studien zur Münchner Hofmaler« → »Studien zum« (Transkribus); »S. 75 f.« → »S. 75 ff.« (Transkribus, overview); comma restored in »Sigmund Benker, Freising« and »Kat. Asam 1986, F IV.1«.
+- OCR p020: quote marks restored in »›Hl. Katharina‹ … ›Wasserwunder des hl. Korbinian‹« (Transkribus).
+- LAYOUT p020: »Technik:« run into the Rahmen line split off; Maße built as table.
+- LAYOUT p021: stray »0« before »Demnach zeichnen sich …« removed.
+- SCAN p021: »(Dieses [bringt] Dornen, aber jenes bei Gott Rosen).« — brackets as printed (pass 1 had dropped them).
+- LAYOUT p022: entry heads 1–4 (»== 1-4 … ==«, »=== I MENSURA … ===« etc.) made entry paragraphs; »I« → »1«; group head spelled »BENEDITINERMÖNCH« as printed (both OCRs, the caption has »Benediktinermönch«; titel set to the caption spelling).
+- CHECK p022: entry 3 is printed »A<sub>3</sub> HINC LECTULUS NOSTER FLORIDUS cant. 1« (scan) although the field is 3 (captions, text) — kept as printed; bild set by hand to p024 img001.
+- SLIP p022: »Wieder selbst trägt sie« → »Wie er selbst trägt sie« (scan).
+- OCR p022: »reful gens« → »refulgens«, »(van Haeften 1649, S. 185)« comma (Transkribus).
+- OCR p023: »semper vagi et nunquam … illecebris«, »stabilitas in peregrinatione«, »Den Weg säumen« (Transkribus).
+- OCR p023: »Freiburg 21882« → »Freiburg <sup>2</sup>1882« (twice; superscript edition number, scan p025).
+- LAYOUT p023: »Martyrium und / Blutvergießen« and »Schrift- / WEIHENSTEPHAN bändern« rejoined; running header removed.
+- OCR p024: »Dieser einen Kranz« → »Diesen« (Transkribus).
+- LAYOUT p024/p025: sentences split by images and page break rejoined (»Neben dem Sinn der Vereinigung«, »meint somit die göttliche Gnade«).
+- OCR p025: »›Vox clamantis in deserto...‹«, »›Ein Stimm … anführen‹«, »›Meditationes‹« quote marks (Transkribus/scan); »S. V. Lilium« → »s. v. Lilium«; »«Bayerische Benediktinerkongregation»« → »…«.
+- SCAN p025: »Lebensform von Augen führt« → »vor Augen führt«.
+- SLIP p025: Literatur »Wüsten: Das ist: Achttägige« → »Wüsten. Das ist: Acht=Tägige« (Transkribus, scan); »Crown and related« → »Crowns«; »Mittelalters, Köln« → »Mittelalters. Köln«; »München Zürich« → »München-Zürich«.
+- CHECK p025: »Homo-Viator: Ideen und Wirklichkeiten« → »Homo-Viator-Ideen« — line-end hyphen in the print, colon not printed; whether the hyphen is a dash is unclear.
+- CAPTION p020 img001: ceiling plan; the line under it is a label inside the drawing — no caption, moved to the end of Befund (NOCAPTION).
+- CAPTION p021 img001: »Verherrlichung des hl. Benedikt« → »A Verherrlichung des hl. Benedikt«.
+- CAPTION p022 img001: »1-4 Der Benediktinermönch auf dem Weg zu Gott« → »1 Mensura in tempore careo – Ich habe kein Maß in der Zeit«; the line »1–4 Der Benediktinermönch auf dem Weg zu Gott« printed beside it (series title) left out.
+- CAPTION p023 img001: added »Zwei Ausschnitte aus Fresko 1, Zustand während der Restaurierung 1987/88«; img002 NOCAPTION (shares the caption).
+- CAPTION p024 img001: »Floreo totus – Ich blühe ganz« → »3 Hinc lectulus noster – Deshalb ist unser Bett blühend«; img002 added »4 Floreo totus – Ich blühe ganz«.
+- GALLERY 1, 2, 3, 4 after entry 4.
+- ENTITY: titel of 1, 2, 4 shortened to the Latin lemma (finalize took the caption with translation).
+- INSCRIPTION p023: »IUM« (fragment) and »DOC [TRINA]« (only »DOC« wrapped) marked; the conjectured »EXERCITIUM«/»MARTYRIUM« and the Abtsporträt inscriptions (»CORONA DIGNITATIS SENECTUS«, »CUNCTI SPIRAMUS IN UNO«, other object) left plain.
+- LEFTOVER: signature »B.V.-K.« removed.
+<!-- done: 2026-12-13T11:26:19+01:00 -->

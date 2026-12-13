@@ -1,0 +1,35 @@
+## Band06 / Freising, Dom
+<!-- started: 2026-12-13T10:05:48+01:00 -->
+- LEFTOVER p025 (chunk001): Freising building list (»Stadt Freising … ehem. … jetzt … Ortsteil …«) from the volume split stood before the article — removed; the place introduction »Zur Geschichte« (p49) was kept, since this is the first Freising article.
+- LEFTOVER p001–p025: running headers »STADT FREISING« (×7) and page furniture between the columns — removed.
+- SLIP p015–p017: pass 1 had invented a 144-word paragraph plus `== ZITATE ==` and `== BILDERLEGENDEN ==` sections (headed by {ZITAT|NNN} placeholders and repeating p017 img002/img005) — removed. The `BLOCK images lost` for p017 img002/img005 comes from these duplicate embeds; both images are still in the 1–20 gallery.
+- SLIP p018/p019: a duplicate W1–20 introduction paragraph and caption junk at W2 (»EFFERVESCEN …«) — removed.
+- SLIP p001: »lässt«/»verfasste« (modernised by pass 1) → »läßt«/»verfaßte« as printed.
+- SLIP p017–p019 (Ikonologie): the Descriptio Oratoria quotation had been modernised — put back to the printed spellings (fallet, augen, schene, altgottischen, Gedechtnus, antiquitet, Pfeiffen, ausgezochenes, freyfliegenten englen unterstiztes, tepich, dissen, weillen, Isac, vorgestellet, Seitten).
+- SLIP p015–p024: wrong cross-references W3→W<sub>9</sub> (Zeichnungen), 4→W<sub>3</sub>, 6→W<sub>5</sub>, 14→W<sub>15</sub>, 18→W<sub>19</sub>, 19→W<sub>20</sub>, W10→W<sub>20</sub>, S17→S<sub>12</sub>, ED4→ED<sub>6</sub>; colons after W14/W16–W18 removed; »wurde unverwest« → »wird unverwest«; »von Korbinian nach Freising« → »von Mais nach Freising«; »Johannes« → »Joa[nnes]«; »»ACCEPI …««: quotation marks removed — from the scan (p005, p015/p018 overviews) and the OCRs.
+- BAD-FILENAME p001 (chunk003): two embeds of »Band06_chunk003_p001.jpg« (whole page) replaced by the real crops chunk003 p002 img001 (S9) and chunk003 p009 img001 (ED6) — this causes the other `BLOCK images lost` entries.
+- RESTORED p004: »auch Meichelbeck (Chronica 1724, S. 338) nennt sie »schon zuvor …« and the Hartig/Asam letter passage (»uns nit allein … gaudieren … Nr. 52«) — dropped by Surya, from Transkribus.
+- RESTORED p006: literature of drawing W14 »Benker 1983, S. 210 f., mit Abb.; Trottmann 1986, S. 102 f. und Abb. S. 164 f.; Kat. Asam 1986, S. 314, Z 22, mit Abb. (B. Hamacher).« (Transkribus).
+- RESTORED p013: entries D<sub>1–4</sub> VIER EVANGELISTEN with D1 JOHANNES, D2 LUKAS, D3 MATTHÄUS, D4 MARKUS, and the head of E DIE ANBETUNG DES LAMMES with the Meichelbeck quotation (Transkribus; Surya had lost them).
+- RESTORED p015: the Ripa quotation in entry 1 MUSIK, where pass 1 had left a {ZITAT|NNN} placeholder (Transkribus).
+- RESTORED p004 (chunk003): entry »S<sub>15</sub> Zwei Putten mit Tambourin und Blockflöte«. consensus.py flags »Triangel«, but Transkribus and the sheet caption read Tambourin (Triangel belongs to S17).
+- RESTORED p023/p025: missing »einen« (W16 »einen Zauberer (?)«) and »ihm« (S18 »wo ihm«).
+- RESTORED p005 img002 (drawing W7, Ann Arbor) and p021 img002 (W10): crops that existed but were not embedded — placed with captions from the scan.
+- ADDED p001 img101 (chunk003): new crop of S5 Mariä Opferung; p003 img101 (chunk003): S17 Putten mit Triangel und Querflöte — cut from the scan with recrop.py (neither had a crop).
+- OCR: Alexandri→Alexander, Anlas→Anlaß, Castrus, Schnabel (both OCRs »Schnabe«), Candids, Altschäfl ×2, Renovatae, Bey, Tausentisten, Joannis, APOLLONIAE, TÄUFERS, Äpfel, hinterfangen, Deckel, bronzene, eingefügt, südlichen and other single-word fixes (Transkribus/scan).
+- LAYOUT: column-break joins (»dem hl. Korbinian sein Zepter«, »die Münchner Firmen«, »erkennen. Demnach«, a duplicate fragment »kennen.« removed, »dem hl. Johannes von Nepomuk«, »die hl. Apollonia von Alexandria«, »(Historia Frisingensis II, 1 …«); ED/a–q caption lines taken out of the S22 text.
+- LAYOUT: Befund dimensions rebuilt as a Maße table (Bereich/Höhe/Maße/Bemerkung) with Technik as its own paragraph; section headings »Das Dekorationssystem«, »Seitenschiffe«, »Emporen« at ===, »Nordseite/Südseite von W nach O« at ====; S2/4/6/8/17/21 entry headings made ordinary entries.
+- LAYOUT: Wappen image (chunk003 p011 img001) moved out of the bibliography to the end of Ikonologie; bibliography entries »Benker 1975.« and »Elsen, Alois …« split; signature »B. V.-K.« removed.
+- CAPTION: all captions taken from the scan's caption lines (drawings, A–E, W1–W20, S1–S22, ED1–6, a–q); the group captions »1 und 20 Musik …«, »W1–20 Leben des hl. Korbinian« and »Seitenschiffe S1–22 Patrone …« were dropped because every image now has its own caption.
+- GALLERY: medallions 1–20 (order worked out from the p015–p017 overviews), S1–S22, Emporen putti a–q, drawing W6/W20 Studienblatt (p004 img003/img004).
+- NOCAPTION p002 img001: floor plan (»s. S. 122«), placed at the end of Befund without a caption; p004 img004 shares the Studienblatt caption.
+- BADCROP p005 img003 (chunk003): crop is only part of putto d (p005 img005) — kept as a thumb without caption after the a–q gallery; re-cut or delete.
+- LOWMATCH p024 img005: crop not found on the scan page — placed after W20 without a caption; check what it shows.
+- CHECK p022: W12 »noch einmal in W<sub>13</sub>« left as the OCRs read; the context suggests W<sub>19</sub>, scan not settled.
+- CHECK p025 (chunk003): »(1 Cor 11,23)« — both OCRs read »I1,23«; set as 11,23 (Corinthians 11:23 = »Ego enim accepi a Domino, quod et tradidi vobis«). This explains check_support's REF / 8-word UNSUPPORTED hit.
+- CHECK: »Beeendigung« (both OCRs), S13 listed in both S groups of the Maße list, »fol. 11–7v« and »Kat. Asam 1986, S. 102 f.« in the W6/W20 drawing entry — left as printed/OCR.
+- UNSURE p017: medallion 9 reference »(Sapience divine)« read from the overview image only.
+- INSCRIPTION: 40 wrapped (W1–W20 Latin captions and the ARA … Beischriften as Beischrift; ECCE AGNUS DEI ×2, ACCEPI …, GLORIA IN EXCELSIS … as Bibelzitat; ANNO A PARTV … MDCCXXIV ×2 jahr=1724; »724 / C.[ondita]« Bauinschrift; CATHEDRALIS / ECCLESIAE … FRISINGENSIS M. in two parts around the book's »(ligiert)«). »Ecclesia Cathedralis fundatur« and the Brevier quotation (festival texts, not on the ceiling) were not wrapped.
+- ABK: 70 tagged; SUSPECT AR (Altarraum) and Gen (Genesis, 2×) checked and kept.
+- ENTITY: Bauwerk »Dom« and all persons/rooms set by hand; titles A–E keep the »in den Zwickeln …« part of the printed caption.
+<!-- done: 2026-12-13T10:53:30+01:00 -->

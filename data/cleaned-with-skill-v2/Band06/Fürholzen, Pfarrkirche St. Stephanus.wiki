@@ -1,0 +1,142 @@
+{{Artikel
+|Band=6
+|Chunk=5
+|Chunkseite=9
+|Originalseitenvon=214
+|Originalseitenbis=221
+|Lemma=Fürholzen, Pfarrkirche St. Stephanus
+|Meta=
+|Typ=Sakral
+|Ort=Fürholzen
+|davor=Freising, Wies bei Freising, Wallfahrtskirche
+|danach=Giggenhausen, Filialkirche St. Stephan
+|AutorIn1=Tezmen-Siegel, Jutta
+}}
+
+[[File:Band06_chunk005_p008_img001.jpg|thumb|Innenansicht]]
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=hnukvpwk}}, Gemeinde Neufahrn bei Freising, Erzdiözese München und Freising; z. Z. der Ausmalung hatte der Fürstbischof von Freising auf die Pfarrei das freie Besetzungsrecht. Sie hatte vier Filialen: Großeisenbach, Kleinnöbach und Hetzenhausen, sowie Günzenhausen mit der Schloßkapelle Ottenburg. Fürholzen gehörte wie Hetzenhausen, Kleinnöbach und Großeisenbach zur Freisingischen Hofmark Massenhausen, Günzenhausen zur Freisingischen Hofmark Ottenburg, so daß alle Kirchen der Pfarrei Hofmarkskirchen des Hochstifts Freising waren. Gericht Kranzberg
+
+'''Patrozinium:''' St. Stephanus
+
+'''Zum Bauwerk:''' Die alte Pfarrkirche lag auf einem bewaldeten Hügel außerhalb des Dorfes. Wegen Baufälligkeit und ständiger Einsturzgefahr wurde sie 1722 abgerissen und 1723 im Dorf wieder aufgebaut: »Ecclesia parochialis antiquissima et e monte nemoroso novissime anno 1723 in ipsum pagum translata et eleganter aedificata fuit« (Schmidt, S. 309). Errichtet wurde sie von dem Freisingischen Hofbaumeister {{Entität|Dominikus Gläsl|rolle=Baumeister|id=ei5l3bh6}} (*1660 Weyarn †1731 Freising), Palier war {{Entität|Dominikus Hueter|rolle=Baumeister|id=p25pu5zh}}. Weihe am 31. 10. 1723 durch Fürstbischof {{Entität|Johann Franz Eckher von Kapfing und Liechteneck|rolle=Person|id=l51pk3kn}}. Die Pfarrkirche Fürholzen ist im Werk Dominikus Gläsls der einzige Zentralbau. Der reiche, qualitätvolle Stuck kann seinem Sohn, dem Stukkator {{Entität|Thomas Gläsl|rolle=Stuckateur|id=r195ej0m}} zugewiesen werden (vgl. Flintsbach, Lkr. Rosenheim).
+
+Quadratischer, überkuppelter {{Entität|Hauptraum|rolle=Raum|id=q2hgvwgc}} mit anschließenden {{Entität|Kreuzarmen|rolle=Raum|id=im3sazdv}}. Die beiden seitlichen Arme im N und S sind flach und quertonnengewölbt. Die beiden Kreuzarme in der Längsachse sind tiefer: der westliche bildet das Eingangsjoch mit {{Entität|Doppelempore|rolle=Raum|id=fio7mdnm}} – über ihm erhebt sich der Turm –, der östliche den {{Entität|{{Abk|AR}}|rolle=Raum|id=mrzxe0vw}}, der im O segmentförmig geschlossen ist; hier befinden sich an der S-Seite eine Balkonkanzel und die Sakristei. Die Kirche ist durch kannelierte Pilaster mit korinthischen Kapitellen und reich gestuftem Gebälk gegliedert. Belichtung in den Kreuzarmen von N und S, im {{Abk|AR}} von Norden.
+
+'''Auftraggeber:''' {{Entität|Johann Jakob Pämer|rolle=Auftraggeber|id=h7dhxiw6}}, Pfarrer in Fürholzen (1719–60). Eine von ihm selbst unterzeichnete gerahmte Denkschrift befindet sich rechts an der Wand im {{Abk|AR}}: »Vor mir endsgesetzten ist im Jahr Christi 1723 allhiesiges löbliches S. Stephani Erzmartyrers Pfarr Gottshaus in Fürholtzen under dirrection h. dominici Gläsl Hof-Mauer-Maisters in Freysing mittls darzue verordneten seinen Palliers Dominic Huetter auf der Für gebauet von Herrn J: Georgen Sang Mahlern zu München ausgemahllen worden. Zu welchen Bau dan ihro Hochfürst. Gnaden Ioannes Fra[n]ciscus Bischov zu Freysing aus dem Hoch Freyherrl. geschlecht von Eckher nunmehro layder hechest seell. Angedenkhens aus mein underthenistes eyfriches bitten und vorstöllung deß Uhralten unn-formblichisten damahllen auf dem Berg gestandenen zu dessen herabsetzung ins Dorf 800 floren. baren gelds gdist hergelichen und noch selbigen Jahrs selbsten in Monath November und zwahr ohne entgelt eingeweicht. Welches hiemit der Nachwelt zur wißenschaft mit meiner aignen handschrifft angemörkhter hinderlaßen wollen. J: Jacobus Pämer V.J.L. Cons: Ecc: Frising. Parochus, Camerarius alhier.«
+
+Zur Bausumme von 2 790 {{Abk|fl.}} schoß Fürstbischof Johann Franz 800 {{Abk|fl.}} zu, Kirchen der Hofmark Massenhausen gaben unverzinsliche Darlehen: Gesseltshausen 500 {{Abk|fl.}}, Weng 132 {{Abk|fl.}}, Großeisenbach 200 {{Abk|fl.}}, Schlipps 200 {{Abk|fl.}}; eigene Mittel der Pfarrkirche Fürholzen waren 968 {{Abk|fl.}} (Prechtl, S. 141). Geldgeber für das Fresko war Pämers Vater (s. u.).
+
+Pämer ist auch das Hochaltarblatt zu verdanken, ›Steinigung des hl. Stephanus‹ von {{Entität|Melchior Steidl|rolle=Person|id=gy6o9l58}} (Steidl malte das Blatt umsonst, da Pfarrer Pämer die Hochzeit Steidls mit seiner Base auf eigene Kosten ausgerichtet hatte). Links unten im Bild das Wappen Pämers mit der Umschrift {{Inschrift|Jo. Jac. Pamer Parochi in Firholze anno 1724|sprache=la|typ=Beischrift|jahr=1724}}. Der Hochaltar selbst ist eine Stiftung von {{Entität|Johann Hupfauer|rolle=Person|id=wy3inmfd}}, Pfarrer in Massenhausen und Vorgänger Pämers in Fürholzen. Pämer stiftete außerdem sowohl den linken Seitenaltar, den Georg Sang faßte – auch das Altarblatt des hl. Leonhard wurde durch Pämer angeschafft – als auch den rechten Seitenaltar mit einem Gemälde der Hl. Dreifaltigkeit von {{Entität|Johann Degler|rolle=Person|id=cu1jng0k}}, einer Kopie des Altarbilds in der Dreifaltigkeitskirche in München, das Pämer vom Künstler in München gekauft hatte, als er noch Kooperator bei St. Peter war (vor 1719) (Salbuch, {{Abk|fol.}} 6 v ff.; 136 v; vgl. Prechtl, S. 141).
+
+'''Autor und Entstehungszeit:''' {{Entität|Johann Georg Sang|rolle=Maler|id=kic00qcf}} (*1675 Burgwallbach/ Ufr. †30. 10. 1744 München) 1723
+
+Die Fresken sind weder signiert noch datiert. Die Autorschaft Sangs wird von Pfarrer Pämer im Salbuch der Pfarrei Fürholzen und in Pämers Gedenktafel (s. o.) erwähnt. »Eben gemelter H. Sang hat auch diss Pfarr Gottshaus zu Fürholzen ausgemahlen. Tarvor ihme ausser der kost seiner und eines gesöllen genzliche Verpflegung, welche ich ihnen zwey ex meis gar gerne verschafft, nit mehr als 70 fl., welche mir mein vatter sel. contribuiert, bezallen derffen« (Salbuch, {{Abk|fol.}} 7v). Sang arbeitete auch anderweitig für Fürholzen: Er malte das Auszugsbild Hl. Barbara für den rechten Seitenaltar und faßte den linken Seitenaltar, beides wohl gleichzeitig mit den Fresken 1723. Zwei Gemälde mit den hll. Sebastian und Johannes von Nepomuk über den Durchgängen zum Chor entstanden 1730. Sie wurden gestiftet von dem Tiroler {{Entität|Anton von Schuß|rolle=Person|id=pbb69dg4}} (Salbuch, {{Abk|fol.}} 7v; 137 v). Zu weiteren Arbeiten Sangs im Auftrag Pämers s. Großeisenbach S. 225 f.
+
+Johann Georg Sang war der Sohn des fürstbischöflich Freisingischen Amtmanns {{Entität|Georg Ludwig Sang|rolle=Person|id=f8am0hgm}}; er lernte in München bei {{Entität|Kaspar Gottfried Stuber|rolle=Person|id=kg13cuhs}} (*um 1650/51 Weißenburg †1724 München) und wurde am 5. 7. 1702 zum Meisterstück zugelassen; am 10. 7. 1702 wurde er als Bürger und Maler in München aufgenommen, am 14. 8. d. J. trat er in die Zunft ein. Am 28. 8. 1702 heiratete er in München St. Peter in erster Ehe {{Entität|Maria Katharina Stuber|rolle=Person|id=glb5ef71}}, die Tochter seines Lehrers, und wurde dadurch Schwager von {{Entität|Nikolaus Gottfried Stuber|rolle=Person|id=h5qrc50h}}. In zweiter Ehe heiratete er am 3. Mai 1706 ebenfalls in St. Peter {{Entität|Maria Geiger|rolle=Person|id=peu5vw6l}}, die Tochter des Landshuter Malers {{Entität|Franz Joseph Geiger|rolle=Person|id=ntmsy4k2}}. Von 1724–28 war Sang Führer der Zunft. 1726 ist er als Lehrer von {{Entität|Joseph Ignaz Schilling|rolle=Person|id=a11aqggl}} nachgewiesen (Norbert Lieb in: {{Abk|Thieme-Becker}}, Bd 30, S. 70), welcher Sangs Tochter Catharina in zweiter Ehe heiratete.
+
+Außer der Ausmalung der Pfarrkirche Fürholzen ist nur die von Unering (1731, {{Abk|LKr.}} Starnberg; {{Abk|CBD}}, Bd 1, S. 355–57) für Sang gesichert, die Fresken in Steinebach (1738, {{Abk|LKr.}} Starnberg; {{Abk|CBD}}, Bd 1, S. 352–54) und Großeisenbach 1732 (S. 225–28) werden ihm zugeschrieben.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A, A<sub>1–4</sub> Kuppel mit Hängezwickeln; B Tonne mit Stichkappen; 1–2 Quertonnen
+
+'''Rahmen:''' A Rundes Hauptfeld, kräftig profilierter Stuckrahmen, ornamentiert mit palmettenförmigen Akanthusmotiven, in den Diagonalen übergriffen von den stuckierten Bekrönungen der Kartuschen A<sub>1–4</sub> und den daraus aufwachsenden Evangelistensymbolen; B Stuckprofil, an den Achsen von Ornamentmotiven übergriffen
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Stich !! Maße
+|-
+| A || 10,70 m || 2,60 || Ø5,70
+|-
+| B || 7,75 m || || 2,00 × 1,90
+|-
+| 1–2 || 7,85 m || || 1,20 × 1,40
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Vor der Restaurierung von 1931/32 durch Karl Kröninger, München, wurden Übermalungen und Beschädigungen festgestellt ({{Abk|BLfD}}, Akten Fürholzen, Gutachten vom 20. Januar 1931), die wohl auf eine Restaurierung von 1852 ({{Abk|Mayer-Westermayer}}, Bd 1, S. 445) zurückgehen dürften. Bei der letzten Innenrestaurierung 1976/77 durch die Firmen Holzmair, Mainburg, und Otto Wimmer, München, wurden die Fresken gereinigt und Fehlstellen in A beim Buschwerk und in A<sub>3</sub> Hl. Lukas ausgebessert. Die Fresken sind relativ original erhalten; Beeinträchtigungen durch Feuchtigkeitsschäden, geflickte Risse und Übermalungen.
+
+[[File:Band06_chunk005_p008_img002.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Martyrium des hl. Stephanus|bild=Band06_chunk005_p008_img003.jpg|id=tmalwp6q}} '''MARTYRIUM DES HL. STEPHANUS''' ({{Abk|Act}} 6–7) Radial auf den Kuppelmittelpunkt bezogene Bildanlage mit rundumlaufender terrestrischer Szenerie. Betrachterstandpunkt unter der Bildmitte, von wo aus der gesamte, in der östlichen Bildhälfte konzentrierte figurale Bereich erfaßt werden kann. Die Hauptansicht an der O-Seite zeigt Stephanus kniend und den Tod durch die Steinigung erwartend. Fünf Henkersknechte, drei von ihnen mit nacktem Oberkörper, dringen auf ihn ein. Sie haben schwere Steine in den Händen. Stephanus breitet die Arme aus und blickt verklärten Angesichts zum Himmel: Nach dem Text der Apostelgeschichte betete er vor dem Tod um die Vergebung der Sünden seiner Mörder. In einer Vision sah er den Himmel offen und darin Gott in seiner Herrlichkeit mit Christus zu seiner Rechten. Diese Vision ist im Kuppelmittelpunkt direkt über dem Heiligen als Lichtglorie im Wolkenkranz mit Engeln und Putten dargestellt. Gottvater mit dem Zepter lehnt sich an die Weltkugel, die von einem Engel getragen wird. Christus steht aufrecht und hält in der Linken das Kreuz. Er blickt auf Stephanus, den rechten Arm segnend erhoben. Zwei kleine Putten zu Füßen Christi halten Palmzweig und Martyrerkrone.
+
+Dem Text der Apostelgeschichte folgend fand das Martyrium vor den Toren der Stadt Jerusalem statt, deren mächtige Mauern auf der W-Seite des Freskos dargestellt sind.
+
+An der N-Seite, zur Linken der Stephanus-Szene, sieht man hoch zu Roß, in Begleitung von Baldachinträgern und einem Soldaten, den Vertreter des Hohen Rates der Juden. Er hatte Stephanus wegen Gotteslästerung angeklagt und verurteilt; vor ihm sind die beiden falschen Zeugen dargestellt. Sie weisen auf Stephanus.
+
+An der S-Seite des Kuppelrunds ist im Anschluß an die Marter-Szene ein am Boden sitzender Knabe zu sehen – der Legende nach der junge Saulus –, der die Kleider des Martyrers bewacht. Sein linkes Bein ist aus Stuck modelliert und ragt über die Stuckrahmung des Freskos hinaus. Es folgen drei Soldaten, deren linker auf den Martyrer weist, und endlich zwei Frauen und Kinder, die hier das Volk repräsentieren, das mit Schrecken Zeuge des Martyriums wird.
+
+Nach dem Text der Apostelgeschichte war Stephanus der erste von sieben Diakonen, die in Jerusalem von den zwölf Aposteln durch Handauflegung geweiht worden waren. Er gilt als der erste christliche Martyrer.
+
+Obwohl sämtliche Höhenlinien konsequent in der Kuppelmitte fluchten und einzelne illusionistische Effekte zu beobachten sind – wie etwa das in Stuck anmodellierte, über den Bildrand hängende Bein des Knaben – sind doch illusionistische Prinzipien relativ unbekümmert außer Acht gelassen. Die Glorie selbst ist wie ein einansichtiges Bild eingehängt in die Kuppelmitte, ohne Illusion von Höhe zu geben. Die umlaufende Landschaft zeigt hinter einer seichten Vordergrundsrampe stellenweise Ausblicke in die Ferne. Bäume zwischen die einzelnen Szenen bzw. Figurengruppen gesetzt trennen inhaltlich und vermitteln kompositionell. Die isoliert agierenden, doch in ihrer Gestik meist aufeinander verweisenden Figuren sind stark plastisch und fallen durch Wiederholungen und Typisierungen auf (Gesichter, Hände).
+
+Die Farbigkeit des Freskos ist bestimmt von einem warmen Rot-Gold-Ocker. Dunkle, grüngraue Akzente setzen die Bäume und der Boden; die in ganz hellen Grautönen gehaltene Architektur tritt dem gegenüber zurück. Der hellste Bereich des Freskos in der Kuppelmitte ist zugleich das inhaltliche Zentrum, die himmlische Lichtvision.
+
+[[File:Band06_chunk005_p008_img003.jpg|thumb|A Martyrium des hl. Stephanus, in den Zwickeln Vier Evangelisten]]
+
+[[File:Band06_chunk005_p010_img001.jpg|thumb|Soldaten und Zuschauer, Ausschnitt aus Fresko A]]
+
+[[File:Band06_chunk005_p010_img002.jpg|thumb|Steinigung des hl. Stephanus, Ausschnitt aus Fresko A]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Vier Evangelisten|id=vhbfk2ss}} '''VIER EVANGELISTEN''' An den Pendentifs der Kuppel sind die Vier Evangelisten in landschaftlicher Umgebung, die sich farblich mit der terrestrischen Szenerie des Hauptfreskos verbindet, schreibend wiedergegeben. Die entsprechenden Evangelistensymbole übergreifen als Bekrönungen der weißen Stuckkartuschen das Kuppelrund.
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Matthäus|id=aw1i0nh5}} Matthäus
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Johannes|id=xq151mm8}} Johannes
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Lukas|id=hbdt91xn}} Lukas
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Markus|id=xffpaxbk}} Markus
+
+{{Entität|1–2|rolle=Deckenbild|titel=Embleme|id=prma1pdw}} '''EMBLEME''' an der Decke der Kreuzarme im N und S, sie werden erläutert durch Lemmata unterhalb und durch aus der Bibel entnommene Textstellen oberhalb der Icones, die auf den hl. Stephanus bezogen sind.
+
+{{Entität|1|rolle=Deckenbild|titel=Stat firma tamen|bild=Band06_chunk005_p011_img001.jpg|id=tnu409hw}} '''{{Inschrift|Stat firma tamen|sprache=la|typ=Lemma}}''' (steht trotzdem fest). Fides, eine weibliche Figur mit Kreuz, steht auf einem Felsen im stürmischen Meer. Inschrift {{Inschrift|Et non poterant resistere sapientiae Eius|sprache=la|typ=Bibelzitat}}./ Actor: 6<sup>to</sup> (= {{Abk|Act}} 6,10). – Das Emblem bezieht sich auf die Weisheit des hl. Stephanus und seine Standhaftigkeit im Glauben, die durch die Einwände der Gelehrten in der Synagoge nicht erschüttert werden konnten.
+
+{{Entität|2|rolle=Deckenbild|titel=Oculi eius semper ad Dominum|bild=Band06_chunk005_p011_img003.jpg|id=urcvvixp}} '''{{Inschrift|Occuli Eius semper ad Dominum|sprache=la|typ=Lemma}}''' (seine Augen immer zum Herrn gerichtet). Adler fliegt den Strahlen der Sonne entgegen. Inschrift {{Inschrift|Et vidit Caelos apertos|sprache=la|typ=Bibelzitat}}. / Actor: 6<sup>to</sup> ({{Abk|Act}} 7,55 f.). – Der Adler, der die Nähe des Sonnenlichts erträgt, ist ganz allgemein ein Symbol für den religiösen Menschen, der sich von den Dingen der Welt ab- und Gott zugewandt hat. Hier ist speziell ein Bezug hergestellt zur Vision des hl. Stephanus unmittelbar vor seinem Tod.
+
+<gallery mode="packed" heights="160">
+File:Band06_chunk005_p011_img001.jpg|1 Stat firma tamen – steht trotzdem fest
+File:Band06_chunk005_p011_img003.jpg|2 Oculi eius semper ad Dominum – seine Augen immer zum Herrn
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Putten|bild=Band06_chunk005_p009_img001.jpg|id=vjm599pz}} '''PUTTEN UM DIE HEILIG-GEIST-ÖFFNUNG''' Die runde Öffnung ist von einem kräftigen Stuckprofil gerahmt und von einem Bildfeld umgeben, in dem Putten paarweise und einzeln in Wolken dargestellt sind. Der Deckel der Öffnung zeigt keine Darstellung.
+
+[[File:Band06_chunk005_p009_img001.jpg|thumb|B Putten]]
+
+{{Entität|E<sub>a–b</sub>|rolle=Deckenbild|titel=Embleme an der Emporenbrüstung|bild=Band06_chunk005_p011_img002.jpg|id=rhv44vuq}} '''EMBLEME''' an der Emporenbrüstung. Wie bei den Emblemen an der Decke der Kreuzarme 1–2 sind auch hier die Bilder durch Lemmata und Bibelstellen kommentiert. Verwiesen ist auf Disputation, Martyrium und Triumph des hl. Stephanus.
+
+{{Entität|E<sub>a</sub>|rolle=Deckenbild|titel=Inclinata resurgo|bild=Band06_chunk005_p011_img002.jpg|id=qi6m84mj}} '''{{Inschrift|inclinata resurgo|sprache=la|typ=Lemma}}''' (gebeugt, erhebe ich mich wieder). Palme, deren Zweige durch angebundene Steine herabgezogen werden. Inschrift {{Inschrift|Absorpta est mors in victoria|sprache=la|typ=Bibelzitat}} 1<sup>mo</sup> Corin: 15<sup>to</sup> (= {{Abk|1 Cor}} 15,54). Das Emblem ist Symbol für Widerstehen in Leid und Drangsal ({{Abk|Picinelli}}, Lib. IX, Nr. 341, s.v. palma, mit gleichem Lemma). Hier wird es durch die Inschrift (»Verschlungen ward der Tod im Sieg«) als Bild für den Triumph über die Sterblichkeit gedeutet.
+
+{{Entität|E<sub>b</sub>|rolle=Deckenbild|titel=Infima spernit|bild=Band06_chunk005_p011_img002.jpg|id=ilbc773e}} '''{{Inschrift|infima spernit|sprache=la|typ=Lemma}}''' (er verschmäht das Niedrigste). Ein Paradiesvogel fliegt in hellen Wolken über einer Flußlandschaft, über der sich eine Stadt auf hohem Fels erhebt. Inschrift {{Inschrift|in loco pascuae ibi me collocavit|sprache=la|typ=Bibelzitat}}. Psal: 22<sup>do</sup> (= {{Abk|Ps}} 22,2). – Der Paradiesvogel, beliebtes Bild für die Erhebung der Seele über das Irdische ({{Abk|Picinelli}}, Lib. IV, Nr. 484–87, s. v. monocodiata), ist hier durch den Vers »auf grünender Weide läßt er mich lagern« auf den hl. Stephanus bezogen, der nach Überwindung des Irdischen das Paradies gewinnt.
+
+[[File:Band06_chunk005_p011_img002.jpg|thumb|E<sub>a–b</sub> Embleme an der Emporenbrüstung]]
+
+== Quellen und Literatur ==
+
+* Fürholzen, Pfarrarchiv: Modlmayr, Helmut Anton, Chronik der Pfarrei Fürholzen, Ms. Massenhausen 1971, S.12 f.
+* AEM, Pfarrakten Fürholzen, Salbuch der Pfarrei Fürholzen von Pfarrer Johann Jakob Pämer, zusammengestellt 1745–1749.
+* AEM, Kunsttopographie, Dekanat Weihenstephan, Pfarrkirche Fürholzen (Sylvia Hahn).
+
+* Schmidtsche Matrikel, Bd 2, S. 308–11.
+* Mayer-Westermayer, Bd 1, S. 445–49.
+* Prechtl, Johann Baptist, Beiträge zur Chronik der Pfarrei Fürholzen bei Freising, in: OAVG 44, 1887, S. 110–246, bes. S.131 f., 141 f.
+* KDB I OB (1), S. 397.
+
+* Gschwind, Joseph, Aus der Ortsgeschichte Fürholzen. Die Pfarrkirche, in: Unsere Heimat, Freising 1936, Nr. 2, 8.
+* Seitz, Konrad und Georg, Land und Leute im Hausenbauerngebiet der Pfarreien Fürholzen und Massenhausen, in: Volk und Heimat, Beilage zum Freisinger Tagblatt, 1936, Nr. 5.
+* Dehio-Gall OB, S. 93 f.
+
+* Gruber, Max, Der Freisinger Hofmaurermeister Dominikus Gläsl, in: Amperland 3, 1967, S. 82 f.
+
+* Bogner, Josef, Zwölfhundert Jahre Fürholzen, in: Amperland 9, 1973, S. 380–84, 415–19; 445–47.
+
+* Kranz, Josef, Zwölfhundert-Jahr-Feier der Pfarrei Fürholzen, o. O. 1973, S. 18.
+
+* Kemp, S. 119, 193.
+
+* Dehio 1990, S. 329.
