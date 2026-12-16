@@ -251,7 +251,10 @@ def _captioned_files(body: str):
 _CAPTION_SPLIT_RE = re.compile(
     rf"(?:;|\s+und|\s+mit)\s+(?={_HEAD_IDENT}(?:\s|;|$))|;\s+(?={_LC}(?:\s|;|$))"
     # »C Schlacht bei Sipont, D Weihe …«; »E Enthauptung Pauli E<sub>1–2</sub> Paulus-Szenen«
-    rf"|,\s+(?={_CAP}(?:<sub>{_SUBS}</sub>)?\s+[A-ZÄÖÜ])|\s+(?={_CAP}<sub>{_SUBS}</sub>\s+[A-ZÄÖÜ])")
+    rf"|,\s+(?={_CAP}(?:<sub>{_SUBS}</sub>)?\s+[A-ZÄÖÜ])|\s+(?={_CAP}<sub>{_SUBS}</sub>\s+[A-ZÄÖÜ])"
+    # a numbered field or range after a comma: »A St. Leonhard, …, 1–4 Arma Christi«
+    # (only a number the article opens an entry with, see _split_caption)
+    r"|(?:,|(?<=\?))\s+(?=\d{1,2}(?:–\d{1,2})?\s+[A-ZÄÖÜ])")
 
 
 def _split_caption(full: str, heads: frozenset | None) -> list[str]:
@@ -385,7 +388,8 @@ def _norm(s: str) -> str:
     return re.sub(r"\W+", " ", _plain(s)).strip().casefold()
 
 
-def _title_image(body: str, title: str, only: bool = True) -> tuple[str | None, str | None]:
+def _title_image(body: str, title: str, only: bool = True,
+                 strip_ident: bool = False) -> tuple[str | None, str | None]:
     """(file, caption) of the image captioned with this title, else of the
     article's only image that is not a plan."""
     norm = lambda s: re.sub(r"\W+", " ", s).strip().casefold()  # noqa: E731
@@ -393,6 +397,12 @@ def _title_image(body: str, title: str, only: bool = True) -> tuple[str | None, 
     for f, cap in files:
         if cap and norm(cap) == norm(title):
             return f, cap
+    # the field's own caption »A Maria als Fürbitterin« beats a drawing's
+    # »Maria als Fürbitterin, Entwurfszeichnung zu A« in the prefix loop below
+    for f, cap in files if strip_ident else ():
+        core = re.sub(rf"^(?:{_HEAD_IDENT}|{_LC})\s+", "", cap) if cap else ""
+        if core != cap and norm(core) == norm(title):
+            return f, core
     # »Ausschnitte: Apollo als Schutzherr der Wissenschaften« under the fresco
     # »APOLLO ALS SCHUTZHERR DER WISSENSCHAFTEN UND KÜNSTE« (Polling Saal): the
     # image is the painting's, but the caption is no title
@@ -483,6 +493,11 @@ def _tidy_titel(titel: str) -> str:
     t = re.sub(r"\s*\([^()]*\b(?:verschollen|Kriegsverlust|nicht erhalten|zerstört|vor der Zerstörung|BSGS)\b[^()]*\)\s*$",
                "", t)
     t = re.sub(r",\s*(?:BSGS|BSV)\b[^,;()]*$", "", t)
+    # a state note after a comma: »…, Zustand vor der Restaurierung von 1968/75«,
+    # »…, Zustand 1970«
+    t = re.sub(r",\s*Zustand\b[^;()]*$", "", t)
+    # the book's completions inside a word: »Betrübt(en)«, »Sp[l]endescit«
+    t = re.sub(r"(?<=\w)[(\[](\w{1,4})[)\]]|[(\[](\w{1,4})[)\]](?=\w)", lambda m: m[1] or m[2], t)
     # a note on the photo or the place, not the subject: »… (Rekonstruktion)«,
     # »… (Anna-Altar)«
     t = re.sub(r"\s*\((?:Rekonstruktion|rekonstruiert|Kopie|Entwurf|Fragment|[\w-]*[Aa]ltar)\)\s*$", "", t)
@@ -772,7 +787,9 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
             m = _TITLE_HEAD_RE.match(line) if paint and not skip else None
             if m and m[1] not in seen:
                 seen.add(m[1])
-                bild, cap = _title_image(body, m[1], n_titles == 1)
+                # (only in an article without identifier entries: there the
+                # field's own template is the painting — Fürstenfeldbruck A)
+                bild, cap = _title_image(body, m[1], n_titles == 1, strip_ident=not has_ident_heads)
                 if (has_ident_heads and not (cap and _norm(cap) == _norm(m[1]))
                         and ("Deckenbild", m[1]) not in kept):  # an earlier run's stays
                     # an article with identifier entries: a bold caps title is a
@@ -780,7 +797,11 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
                     # (Prälatenkapelle main fresco), not a group or altar title
                     # (Ursulinenkloster »DER RATSCHLUSS DER ERLÖSUNG«)
                     continue
-                bild = "-" if old_bild(m[1]) == "-" else bild or old_bild(m[1])
+                # a bold-title painting's image is a guess (no identifier in
+                # any caption): a bild set earlier (by hand) wins while its
+                # file is still in the article
+                ob = old_bild(m[1])
+                bild = "-" if ob == "-" else ob if ob and ob in body else bild or ob
                 rep = "'''" + _sd(m[1], "Deckenbild", old_titel(m[1]) or cap or ((d := decaps(m[1], body)) and _tidy_titel(d)), bild,
                                   qid("Deckenbild", m[1]), ref("Deckenbild", m[1])) + "'''"
                 wraps.setdefault(li, []).append((0, m.end(), rep))

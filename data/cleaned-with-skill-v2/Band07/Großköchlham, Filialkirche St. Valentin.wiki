@@ -1,0 +1,185 @@
+{{Artikel
+|Band=7
+|Chunk=3
+|Chunkseite=6
+|Originalseitenvon=109
+|Originalseitenbis=118
+|Lemma=Großköchlham, Filialkirche St. Valentin
+|Meta=
+|Typ=Sakral
+|Ort=Großköchlham
+|davor=Geislbach, Filialkirche St. Nikolaus
+|danach=Großwimpaßing, Filialkirche St. Jakobus der Ältere
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=p4byofn3}}, Gemeinde und Pfarrei Hofkirchen (Pfarrverband Taufkirchen/Vils), Erzdiözese München und Freising; z. Z. der Ausmalung hatte Hofkirchen nur die beiden kleinen Nebenkirchen Blainthal (s. S. 54) und Großköchlham, beide ohne eigenes Vermögen, deren Ausgaben in der Pfarrkirchenrechung geführt wurden. Die Verehrung des hl. Valentin von Großköchlham weitete sich im Laufe des 18. Jh. zur Wallfahrt aus. Gericht Erding
+
+'''Patrozinium:''' St. Valentin
+
+'''Zum Bauwerk:''' Backsteinbau des späten 15. Jh.; Türmchen aus der zweiten Hälfte des 17. Jh., in der auch die im O angebaute Sakristei stammt. 1693 wurde die Empore erneuert. Ausmalung 1731, Hochaltar 1739.
+
+Kleine Kirche zu drei Jochen, dreiseitig geschlossen, Gliederung durch abgefaste Wandpfeiler, Empore im W; Belichtung durch zwei Spitzbogenfenster im östlichen Joch und zwei in den Schlußschrägen.
+
+'''Auftraggeber:''' {{Entität|Johann Georg Kirmayr|rolle=Auftraggeber|id=ab6vk1bb}}, Freisingischer Geistlicher Rat und Pfarrer von Hofkirchen (1722–58). Pfarrer Kirmayr beschaffte der Kirche in Großköchlham eine Reliquie des hl. Valentin, die er im Mai 1735 feierlich einsetzte, förderte den entstehenden Gnadenort nach Kräften, sammelte die Gnadenerweise in Mirakelbüchern und zog sich damit die Kritik des bischöflichen Visitators Dr. {{Entität|Philipp Franz Lindtmayr|rolle=Person|id=byn3ch7i}} zu, der 1740 berichtete, der Pfarrer wolle eine neue Wallfahrt aufziehen, verkünde die ›Mirakel‹ öffentlich und habe auch »sehr vill grosse Votivtaffeln bey dem Mahler zu Erding, weiß nit auß wessen Uncosten ... mahlen, mit grossen, schönen, und vergoldten Ramben einfassen, und in erwehnten S: Valentin Kürchlein gleich als ein Spalier herumbhenkhen lassen«. »Es ist dises Gottshaus sauber zuegerichtet, und mit villen Votivtaflen ausgeziehret, deren Anzahl immer anwachset: würdet auch dises Gottshaus mit offentlichen Processionen besuechet« ({{Abk|AEM}}, Visitationsbericht Juli 1735).
+
+Im Mai jeden Jahres wurde das Translationsfest des hl. Valentin (Jahrestag der Einsetzung der Reliquie) feierlich und mit Ablaß begangen.
+
+'''Autor und Entstehungszeit:''' {{Entität|Franz Albert Aiglstorffer|rolle=Maler|id=ll635p48}} (*um 1675 Wartenberg †1741 Wartenberg; s. S. 238) 1731
+
+Überzeugende Zuweisung durch Brenninger 1980 (S. 135) und 1982 (S. 108), der das Datum ohne Quellenangabe nennt. Die Ausmalung von Großköchlham steht wohl in zeitlichem Zusammenhang mit der des nahegelegenen Blainthal, mit der sie in der Art der geteilten Wandfelder große Ähnlichkeit hat.
+
+[[File:Band07_chunk003_p006_img001.jpg|thumb|Der Kirchenraum]]
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Ehem. Kreuzrippengewölbe (A–C, 1–4, a–h), die Rippen sind abgeschlagen und das Gewölbe im Bildbereich verschliffen
+
+'''Rahmen:''' Gemalte Rahmung: A–C, 1–4 Kartuschen aus Blattkranz mit Akanthusmotiven; a–h Eichenblattkränze mit Bandschleifen; W<sub>1–2</sub> einfache imitierte Leistenrahmung, darüber Kartusche; W<sub>a–b</sub> Blatt-, Voluten- und Akanthusmotive
+
+'''Technik:''' Fresko; A–C, 1–4, W<sub>1–2</sub> polychrom; a, c, f, h, W<sub>b</sub> und W<sub>c</sub> monochrom ocker; b, d, e, g, W<sub>a</sub> und W<sub>d</sub> monochrom karmin
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 6,80 m || 1,00 × 1,60
+|-
+| B || 6,80 m || 1,50 × 1,50
+|-
+| C || 6,80 m || 2,00 × 1,80
+|-
+| a–h || || 0,90 × 0,60
+|-
+| 1–4 || || 1,20 × 0,60
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Inschrift unter A rechts im Schriftfeld: {{Inschrift|Renovirt, 1794. / Renovirt Mai 1906 P. K. T|sprache=de|typ=Bauinschrift}}. (= Peter Keilhacker, Taufkirchen; zwischen 1794 und 1905 hatte laut Gutachten des Generalkonservatoriums vom 14.12.1903 keine Restaurierung stattgefunden). Der Voranschlag Keilhackers 1904 lautete ({{Abk|StAM}}, LRA): »26 Stück Fresco Bilder und Symbole abstauben sowie genaue Ausbeßerung schadhafter Stellen, ausgipsen an einzelnen durchgehenden Mauersprüngen«. »Die Felder des Gewölbes in hellem Rosa und Gelb nach den schon vorhandenen Tönen dünn nachstreichen ... Die Wandflächen werden nach dem vorhandenen gelben Ton neu getüncht sowie die Lisenen und Fensterleibungen weiß«. »Die jetzt glatten weißen Putzflächen um den Bildern werden mit Ornament Einfaßungen bemalt in Farbe und Zeichnung nach dem an den Wänden noch vorhandenen Ornamente ohne Goldauflichtung«. »Ausbeßerung und Ergänzung der Ornamentik und Schriften um den 8 Wandbildern in je 2 Gruppen«. »Die weißen Putzplatten im Gewölbe werden alle mit Lorbeergewinden nach Zeichnung der Apostelkreuze und an den Kreuzungen mit Rosetten bemalt wie in der Skizze«, die Keilhacker vorlag ({{Abk|StAM}}, LRA, Abb. S. 112). 1905/06 wurde das Innere restauriert und die Ornamentmalerei angebracht (ursprünglich war um die Fresken ein weißer Rand von ca. 10 cm Breite, dieser mit frei gemalten Linien in Rosa, bzw. Ocker eingefaßt).
+
+Bei der letzten Restaurierung 1986/87 durch Elisabeth Keilhacker, Taufkirchen, wurde die rahmende Ornamentmalerei von 1905 beibehalten. Die Fassung der Raumschale und die Fresken wurden nur gereinigt und restauriert, nicht verändert. Der Zustand ist gut.
+
+[[File:Band07_chunk003_p005_img002.jpg|thumb|A–C, 1–4, a–h, W<sub>1–2</sub>, W<sub>a–d</sub> Valentin-Programm]]
+
+== Beschreibung und Ikonographie ==
+
+Die beiden Hauptbilder A und B sowie die Nebenbilder 1–4 in den Gewölbezwickeln zeigen Szenen aus dem Leben des hl. Valentin von Terni, C seine Glorie. Zum Valentins-Zyklus gehören auch die Embleme a–h und W<sub>a–d</sub>, sowie die acht Viten- und Wunderszenen in den beiden Wandbildern W<sub>1–2</sub>. Die Gestalt des Valentin von Terni ist legendär. Sein Tod wird in den {{Abk|AASS}} um das Jahr 203 angenommen (Diskussion über seine Lebenszeit ebd., S. 755 f.; s. dazu das Datum 365 in A). Die Vitenfassung entstand erst im 8. Jh. Nach dieser Vita wurde er vom hl. Felicianus zum Bischof von Terni bestellt. Dort heilte er den Bruder des Steuereinnehmers Tribunitius Fonteius (W<sub>1</sub>/1), der dieses Wunder in Rom dem Redner Craton berichtete. Cratons dreijähriger Sohn Chaeremon war völlig verkrüppelt. Craton bat deshalb den Bischof Valentin, nach Rom zu kommen und seinen Sohn zu heilen. Valentin kam, sprach aber zunächst vor Craton vom christlichen Glauben und suchte ihn zu bekehren (1; dieses Bild könnte auch Valentin vor Placidus darstellen, s. u.); er sprach eindringlich von der Notwendigkeit, die Götzenbilder zu stürzen (darauf bezieht sich 2). Dann nahm er den kranken Knaben zu sich in das Zimmer und betete; auf das Gebet hin wurde der Knabe gesund. Dabei erschien ein Licht: »lumen circa mediam horam noctis tantum apparuit, ut hi, qui in spectaculis erant circa cubiculum, putarent intus flammam accendi« (S. 757). Diese Szene ist wohl in W<sub>2</sub>/3 dargestellt (s. Inschrift). Auf die Heilung hin bekehrten sich Craton und sein ganzes Haus. Bei dem Wunder waren im Hause des Craton drei junge Athener zugegen, Apollonius, Ephebus und Proculus. Sie bekehrten sich auch, wurden getauft (W<sub>2</sub>/2) und folgten Valentin als Schüler nach. Es folgten ihm auch Abundius, der Sohn des Stadtpräfekten Placidus (W<sub>2</sub>/1) und viele Jugendliche. Daraufhin wurde Valentin ins Gefängnis geworfen (4), mit Ruten geschlagen (3) und endlich heimlich enthauptet (B), damit es keinen Aufstand unter seinen Anhängern gebe. Apollonius, Ephebus und Proculus brachten seinen Leichnam nach Terni und beerdigten ihn dort an der Via Flaminia. Als sie die Totenwachen hielten, wurden sie gefaßt, unter dem Consul Leontius enthauptet (A) und nahe beim Grab des hl. Valentin bestattet. Nach der Legende wurde das Haupt des hl. Valentin einem Mönch aus der Abtei Jumieges (Gemmeticum) in Frankreich als kostbare Reliquie geschenkt (W<sub>2</sub>/4; zu Valentin von Terni s. {{Abk|AASS}} Feb. Tom. II, 754–58; Petrus de Natalibus, Catalogus Sanctorum; Stadler, Bd 5, S. 637 f.; Vies des Saints, Bd 2, S. 323–25; BiblSS Bd 12, Sp. 899; Doye Bd 2, S. 473 f.; {{Abk|LCI}}, Bd 8, Sp. 531). Das Hochaltarblatt zeigt den hl. Valentin als Patron.
+
+{{Entität|A|rolle=Deckenbild|titel=Enthauptung von Apollonius, Ephebus und Proculus|bild=Band07_chunk003_p006_img002.jpg|id=ebtyv5ij}} '''ENTHAUPTUNG VON APOLLONIUS, EPHEBUS UND PROCULUS''' Querformatiges Feld, etwa in der Form eines halbierten Vierpasses. Ansicht nach W. Vor einer weiten Landschaft mit bewaldeten Hügeln im Hintergrund steht hochaufgerichtet ein Henkersknecht, der ein Schwert schwingt. Vor ihm kniet ein jugendlicher Heiliger und erwartet den Tod. Zwei Männer mit abgeschlagenen Köpfen liegen auf der Erde. {{Inschrift|Procul und Apolinus / EPHEBUS auch... / ano christi. 365 / den 14. feb|sprache=de|typ=Beischrift|jahr=365}}. (Rest nicht lesbar. Rechts Renovierungsdaten, s. o.).
+
+[[File:Band07_chunk003_p006_img002.jpg|thumb|A Enthauptung von Apollonius, Ephebus und Proculus]]
+
+[[File:Band07_chunk003_p007_img001.jpg|thumb|Skizze zur Innenrestaurierung von Großköchlham, 1903, Staatsarchiv München]]
+
+{{Entität|B|rolle=Deckenbild|titel=Enthauptung des hl. Valentin|bild=Band07_chunk003_p007_img002.jpg|id=k5oegdqx}} '''ENTHAUPTUNG DES HL. VALENTIN''' {{Inschrift|sey bstendig biß in Todt. Apo. 2|sprache=de|typ=Bibelzitat}}. ({{Abk|Apoc}} 2,10: »Sei getreu bis in den Tod, so will ich Dir die Krone des Lebens geben«). Ansicht nach W. Valentin in Bischofstracht kniet im Zentrum des Bildes auf einer Wiese. Sein Kopf ist bereits abgeschlagen. Hinter ihm steht der Henker mit dem Schwert. Ein Putto kommt aus den Wolken und bringt Palme und Lorbeerkranz. {{Inschrift|seyt bstendig leidt alls mit geduld / alhie in disem leben / secht wie ich auch hab ohne schuld / Gott meinen geist aufgeben|sprache=de|typ=Beischrift}}.
+
+[[File:Band07_chunk003_p007_img002.jpg|thumb|B Enthauptung des hl. Valentin und die angeschnittenen Fresken 1–4 mit Szenen aus dem Leben des hl. Valentin]]
+
+{{Entität|C|rolle=Deckenbild|titel=Glorie des hl. Valentin|bild=Band07_chunk003_p006_img003.jpg|id=pa2i561t}} '''GLORIE DES HL. VALENTIN''' {{Inschrift|NON FRUSTRA|sprache=la|typ=Beischrift}} Vierpaßförmiges Bildfeld, Ansicht nach W. Auf Wolken wird der Heilige von Putten nach oben getragen. Er trägt einen weiten gelben Rauchmantel über der Albe und hat die Hände segnend erhoben. Zu seinen Füßen liegt sein Marterinstrument, das Schwert. Ein Putto hält die Mitra, ein weiterer das Pedum; dieser hält auch einen Lorbeerkranz über dem Haupt des Heiligen. {{Inschrift|Auf den streit volgt die Victori, / auf die arbeith geht der lohn, / so, im himmel auch die Glorij / Valentinus Tragt darvon|sprache=de|typ=Beischrift}}. (Dieser Vers fast gleich auch in Burgharting, S. 77, und in Großwimpasing, S. 123, beides 1724).
+
+[[File:Band07_chunk003_p006_img003.jpg|thumb|C Glorie des hl. Valentin]]
+
+{{Entität|1|rolle=Deckenbild|titel=Valentin vor Craton|bild=Band07_chunk003_p008_img001.jpg|id=ypwoixdz}} '''VALENTIN VOR CRATON''' {{Inschrift|Wer bist du. Joan.j.v.19|sprache=de|typ=Bibelzitat}} ({{Abk|Io}} 1,19). Unter einem Baldachin sitzt ein Römer in Brustpanzer mit weitem Mantel. Vor ihm steht der Bischof Valentin und hält ihm einen Kruzifixus vor, auf den er weist. Im Hintergrund Zuschauer. {{Inschrift|Was fragt ihr lang durch wessen macht / so grosse Zeichen geschehen / durch den, da secht, ihn wol betracht / sein bildnus thueth ansehen|sprache=de|typ=Beischrift}}.
+
+{{Entität|2|rolle=Deckenbild|titel=Valentin zerstört Götzenbilder|bild=Band07_chunk003_p008_img003.jpg|id=lf6xr2b7}} '''VALENTIN ZERSTÖRT GÖTZENBILDER''' {{Inschrift|Erwögt Heillige begürden. Dan. 10|sprache=de|typ=Bibelzitat}}. Der Heilige steht in einem Innenraum und schlägt mit einem Hammer ein Götzenbild, das auf einem Sockel steht, in Stücke. {{Inschrift|Auß lauther eüfer und begürd / gott mer und mer zu gfallen, / S. Valentin die götzen ztört / das sie in stükh zerfahlen|sprache=de|typ=Beischrift}}.
+
+{{Entität|3|rolle=Deckenbild|titel=Geißelung des hl. Valentin|bild=Band07_chunk003_p008_img007.jpg|id=j1g3r6fq}} '''GEISSELUNG DES HL. VALENTIN''' {{Inschrift|du bist mein geduld. Psal. 7|sprache=de|typ=Bibelzitat}} ({{Abk|Ps}} 70,5). In einem Gewölbe schlagen zwei Henkersknechte den knienden, halb entblößten Heiligen mit einer Rute und einer vierschwänzigen Katze. Auf dem Boden liegt die Mitra. {{Inschrift|Nur dapfer drauf von herzen gern / S. Valentinus saget / der knecht thueth volgen seinen hern / Plus ultra noch mer schlaget|sprache=de|typ=Beischrift}}.
+
+{{Entität|4|rolle=Deckenbild|titel=Valentin im Kerker|bild=Band07_chunk003_p008_img009.jpg|id=z8dcbvnt}} '''VALENTIN IM KERKER''' {{Inschrift|Ich erfreue mich. Psal. 121|sprache=de|typ=Bibelzitat}} ({{Abk|Ps}} 145,14). Das Bild zeigt ein vergittertes Kerkerfenster, hinter dem der heilige Bischof an einen Stein gefesselt sitzt. Von links oben fallen Gnadenstrahlen. {{Inschrift|In band und eisen, was ich leyd / thuet mich alls nichts betriebe / vill mer bringt es mir lauter freit / in gott den ich thue lieben|sprache=de|typ=Beischrift}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk003_p008_img001.jpg|1 Valentin vor Craton
+File:Band07_chunk003_p008_img003.jpg|2 Valentin zerstört Götzenbilder
+File:Band07_chunk003_p008_img007.jpg|3 Geißelung des hl. Valentin
+File:Band07_chunk003_p008_img009.jpg|4 Valentin im Kerker
+</gallery>
+
+{{Entität|a–h|rolle=Deckenbild|titel=Valentin-Embleme|id=c6ov5vir}} '''VALENTIN-EMBLEME''' In den Stichkappen des {{Entität|{{Abk|LHs}}|rolle=Raum|id=vn47isvl}} und des {{Entität|{{Abk|AR}}|rolle=Raum|id=wgxg3gu8}} befinden sich Medaillons mit gemalten Rahmen, die Emblembilder ohne Lemmata zeigen. Fast alle beziehen sich auf die Freigebigkeit, Nächstenliebe und Güte des hl. Valentin.
+
+{{Entität|a|rolle=Deckenbild|titel=Pumpbrunnen|bild=Band07_chunk003_p008_img004.jpg|id=xgkim1au}} Pumpbrunnen, dessen Schwengel von einem Putto bedient wird. Der Brunnen ist ein häufig benutztes Bild für den Spender von Almosen, für Freigebigkeit und Nächstenliebe überhaupt.
+
+{{Entität|b|rolle=Deckenbild|titel=Granatapfel|bild=Band07_chunk003_p008_img005.jpg|id=i0ixsvxh}} Reifer Granatapfel, der sich geöffnet hat, von einer Hand aus den Wolken über einem Tischchen gehalten. Der Granatapfel ist wie der Brunnen Symbol für Freigebigkeit.
+
+{{Entität|c|rolle=Deckenbild|titel=Kerze|bild=Band07_chunk003_p008_img006.jpg|id=b2y3dk8o}} Brennende Kerze in einem Leuchter, der auf einem Tisch steht. Die brennende Kerze ist Bild dessen, der sich für das Wohl anderer verzehrt ({{Abk|Picinelli}}, Lib. XV, Nr. 42, s. v. candela).
+
+{{Entität|d|rolle=Deckenbild|titel=Sonnenblume|bild=Band07_chunk003_p009_img001.jpg|id=xpwuiln4}} Sonnenblume, die sich der Sonne zuneigt. Häufig benutztes Bild für die Gottesliebe der Heiligen.
+
+{{Entität|e|rolle=Deckenbild|titel=Die Kirche in Großköchlham|bild=Band07_chunk003_p009_img004.jpg|id=f5fz3wxl}} Die Kirche Großköchlham unter dem Schutz des hl. Valentin. Aus den Wolken im Himmel brechen Strahlen, in denen die Inschrift {{Inschrift|S. VALENTIN|sprache=la|typ=Beischrift}} erscheint. Über der Kirche schwebt ein Lorbeerzweig.
+
+{{Entität|f|rolle=Deckenbild|titel=Sonne über Weltkugel|bild=Band07_chunk003_p008_img010.jpg|id=wyuevhmo}} Strahlende Sonne über einer Kuppe, die von unten ins Bild ragt (Weltkugel?) Hier handelt es sich wohl um das Emblem SPLENDET IN OMNES, das ähnlich in Oberbierbach vorkommt (S. 242); es bezeichnet die Güte Gottes, aber auch die Güte überhaupt, und erinnert hier an die Nächstenliebe des hl. Valentin.
+
+{{Entität|g|rolle=Deckenbild|titel=Halbmond|bild=Band07_chunk003_p008_img011.jpg|id=m3urr5vk}} Halbmond am bestirnten Himmel über einer Landschaft mit zwei Häusern rechts. Im Zusammenhang mit der Nächstenliebe, die in dieser Emblemserie die Hauptrolle spielt, wäre das Bild des Mondes zu nennen, der das Licht, das er von der Sonne erhält, widerstrahlt und damit Bild des Menschen ist, der die Güte Gottes empfängt und weitergibt ({{Abk|Picinelli}}, Lib. I, Nr. 231, s. v. luna). Es kommt aber auch das Bild des Mondes in Frage, der dem Wanderer leuchtet; dieser bezeichnet das gute Beispiel, das der Heilige gibt (s. Oberbierbach, S. 243 f.).
+
+{{Entität|h|rolle=Deckenbild|titel=Kompaß|bild=Band07_chunk003_p008_img012.jpg|id=qxlr0mxu}} Kompaß, dessen Zeiger auf den Polarstern gerichtet ist. Bild des Heiligen, der den Christen den rechten Weg weist (s. S. 46).
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk003_p008_img004.jpg|a Pumpbrunnen
+File:Band07_chunk003_p008_img005.jpg|b Granatapfel
+File:Band07_chunk003_p008_img006.jpg|c Kerze
+File:Band07_chunk003_p009_img001.jpg|d Sonnenblume
+File:Band07_chunk003_p009_img004.jpg|e Die Kirche in Großköchlham
+File:Band07_chunk003_p008_img010.jpg|f Sonne über Weltkugel
+File:Band07_chunk003_p008_img011.jpg|g Halbmond
+File:Band07_chunk003_p008_img012.jpg|h Kompaß
+</gallery>
+
+[[File:Band07_chunk003_p008_img002.jpg|thumb]]
+
+[[File:Band07_chunk003_p008_img008.jpg|thumb]]
+
+{{Entität|W<sub>1–2</sub>|rolle=Deckenbild|titel=Wandfresken mit Szenen aus dem Leben des hl. Valentin|bild=Band07_chunk003_p009_img007.jpg|id=nru5vp10}} '''WUNDER DES HL. VALENTIN''' An den beiden Schildwänden des mittleren {{Abk|LHs}}-Jochs finden sich Wandfresken, in denen jeweils vier Darstellungen zu einer geschlossenen Bildanordnung zusammengefaßt sind. Gekrönt ist die Anordnung in beiden Fällen von einer gemalten Kartusche, die eine Valentin-Szene zeigt. In der Mitte sind jeweils zwei hochrechteckige Bilder zu sehen und unten je ein großes querformatiges. Sämtliche Darstellungen mit Inschriften.
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Valentin heilt den Sohn des Fonteius|bild=Band07_chunk003_p009_img007.jpg|id=srg6r063}} '''VALENTIN HEILT DEN SOHN DES FONTEIUS''' (oben) {{Inschrift|der herr Richt auf die zu boden geschlagen|sprache=de|typ=Bibelzitat}} ({{Abk|Ps}} 145,14). Vor dem Bischof Valentin kniet ein junger Mann, neben dem eine Krücke liegt. Sein Vater blickt auf ihn nieder. {{Inschrift|Fontei des Zunfftmeisters sohn / S. Valentin Curieret, / von schwerer fraiß, und noch forthan / er dises Practizieret|sprache=de|typ=Beischrift}}.
+
+'''VALENTIN SCHENKT EINEM BETTLER SEIN HEMD''' (Mitte links) In einer kleinen verschneiten Stadt steht der Bischof Valentin links und gibt einem halbnackten Bettler ein weißes Hemd. {{Inschrift|St. Valentin zu Wintters Zeit / gab einem armen Betler her / sein hemet oder Untterkleid / unwissent das sein gott und herr|sprache=de|typ=Beischrift}}.
+
+'''VALENTIN ERHÄLT SEIN KLEID IM SCHLAF ZURÜCK''' (Mitte rechts) Im Bild daneben ist Valentin im Bett liegend dargestellt, seine Kleider und die Mitra neben ihm. Ein Engel bringt das weiße Unterkleid zurück. {{Inschrift|sein unterkleid gott wider hat / ihm gschikht, ohn zeitverliehren / und gab darfür ihn dise gnad / die hinfahlnt sucht z'Curieren|sprache=de|typ=Beischrift}}.
+
+'''DER KETZER VON GROSSKÖCHLHAM''' (unten) In einer weiten Landschaft sieht man rechts auf einem sanften Hügel das Dorf Großköchlham. Links im Vordergrund sprengt ein Edelmann auf einem weißen Pferd herbei – er ist im Begriff zu stürzen. Ein Bauer vor ihm weist auf die Kirche im Dorf. Zwischen dem Kopf des Bauern und der Turmspitze erstreckt sich ein Gnadenstrahl, in dem steht {{Inschrift|S. VALENTIN|sprache=la|typ=Beischrift}}. {{Inschrift|Ein kötzerischer Edlman / ungfähr vor hundtert Jahren / zu köchelhamb ist komen an / hat in der Tath erfahren / Alß er S. Valentin gespoth / fiell er zur erdt wie mit dem Pferth. / Da wüst er bald was er gthan, / in disen seinen Nethen / Ruefft er gleich Valentinum an / hat umb verzeihung betten, / verspricht ein opffer, brachts auch / und war erhert was er begert|sprache=de|typ=Beischrift}}.
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Valentin bekehrt Abundius, den Sohn des Stadtvogts Placidus|bild=Band07_chunk003_p009_img008.jpg|id=xzaexqvq}} '''VALENTIN BEKEHRT ABUNDIUS, DEN SOHN DES STADTVOGTS PLACIDUS''' (oben) {{Inschrift|Lehrnet die Unwissende Apo. 18|sprache=de|typ=Bibelzitat}}. ({{Abk|Act}} 18,4?). An einem Betpult kniet ein vornehm gekleideter junger Mann. Neben ihm steht Bischof Valentin und hält ihm einen Kruzifixus vor. Im Hintergrund des Raumes ist eine zertrümmerte Götzenstatue zu sehen. {{Inschrift|S. Valentin des stattvogts sohn, / zum wahren glaubn bekheret, / das er so gleich, und von stundt an, / den wahren gott Verehret|sprache=de|typ=Beischrift}}.
+
+'''TAUFE VON EPHEBUS, APOLLONIUS UND PROCULUS''' (Mitte links) In einem Kirchenraum beugen sich drei nackte Knaben über ein Taufbecken. Bischof Valentin tauft sie. {{Inschrift|Ephebus Apolinius, / und Proculus deßgleichen / sich tauffen liessen, zum Verdreuß / der heuden, und ihrs gleichen|sprache=de|typ=Beischrift}}.
+
+'''HEILUNG DES CHAEREMON, SOHNES DES CRATON''' (Mitte rechts) In einem Innenraum, in den von außen drei Männer blicken, tauft Valentin an einem Taufbecken einen Knaben. Ein Ministrant kniet daneben. {{Inschrift|Hie hat er einen heydens sohn, / so den göttern gschworen ab / aufst, und gsund gmacht, und sehe wie, / gantz hauß wie Feur geschinen hat|sprache=de|typ=Beischrift}}.
+
+[[File:Band07_chunk003_p010_img001.jpg|thumb|Der Kirchenraum nach Südwesten mit dem Wandbild W<sub>2</sub>]]
+
+'''EIN MÖNCH BRINGT VALENTINS HAUPT NACH JUMIEGES''' (unten) Landschaft mit reißendem Fluß. Links ist eine Stadt dargestellt, bezeichnet {{Inschrift|Theramo|typ=Beischrift}} (wohl Interamna = Terni). Rechts sieht man ein Kloster, bezeichnet {{Inschrift|Gemetic|typ=Beischrift}} (Gemmeticum = Jumieges). Ein Mönch in weißer Kutte, mit Hut und Stab, ist von der Stadt zum Kloster unterwegs. Er hält einen Totenschädel. {{Inschrift|Auß Frankbreich reisete nach Rom / umb heilligthumer zhollen / ein Minch, und da er aber kham / und durch Passieren sollen / Theramo einer welschen statt / da mieste er gantz ungefehr / sich halten auf und bleiben drin / da teth man ihm verehren / das Haubt des heilign Valentin / so gleich teth er zrukh kheren / und setzt darmit sein reiß gar forth / den augenblikh nach Gemeric|sprache=de|typ=Beischrift}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk003_p009_img007.jpg|W<sub>1–2</sub> Wandfresken mit Szenen aus dem Leben des hl. Valentin
+File:Band07_chunk003_p009_img008.jpg|W<sub>2</sub>
+</gallery>
+
+{{Entität|W<sub>a–d</sub>|rolle=Deckenbild|titel=Valentin-Embleme|bild=-|id=t2j2pego}} '''VALENTIN-EMBLEME''' An den beiden Schildbogen des östlichen {{Abk|LHs}}-Joches und an denen der Schlußschrägen befinden sich gemalte Kartuschen mit Emblembildern ohne Lemmata (Abb. S. 116).
+
+{{Entität|W<sub>a</sub>|rolle=Deckenbild|titel=Valentin-Brunnen|bild=Band07_chunk003_p009_img002.jpg|id=wy0v6uuv}} Brunnenbecken, über das sich eine Brunnensäule mit zwei Ausläufen erhebt. Auf ihr steht segnend der Heilige in Bischofstracht (s. Emblem a).
+
+{{Entität|W<sub>b</sub>|rolle=Deckenbild|titel=Adler fliegt zur Sonne|bild=Band07_chunk003_p009_img003.jpg|id=rvbw5cm7}} In Wolken fliegt ein Adler aufwärts zur Sonne. Er blickt der Sonne direkt ins gemalte Gesicht. Der Adler, dessen Augen das Licht der Sonne ertragen können, ist Bild des (auch im Martyrium) unerschrockenen Geistes ({{Abk|Picinelli}}, Lib. IV, Nr. 99, s. v. aquila).
+
+{{Entität|W<sub>c</sub>|rolle=Deckenbild|titel=Hirtenstab|bild=Band07_chunk003_p009_img006.jpg|id=knkpcle6}} Hirtenstab, dessen Spitze ein S (Sanctus) bildet. Darüber steht (ligiert) {{Inschrift|VALENTIN|sprache=la|typ=Beischrift}}. Das Bild erinnert an Valentin in seiner Eigenschaft als Seelenhirt.
+
+{{Entität|W<sub>d</sub>|rolle=Deckenbild|titel=Raubvogel bedroht Henne mit Küken|bild=Band07_chunk003_p009_img005.jpg|id=x6y30xb9}} Ein Raubvogel schwebt über einer Henne, die ihre Küken unter sich birgt. Dieses Bild für den Schutz vor Gefahren bezieht sich nicht nur auf den göttlichen Schutz, sondern auch auf den, den die Kirche, der Fürst oder der Seelenhirt gewährt ({{Abk|Picinelli}}, Lib. IV, Nr. 357, 359, 364 u. a., s. v. gallina) und ist in diesem Sinn hier auf Valentin angewandt.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk003_p009_img002.jpg|W<sub>a</sub> Valentin-Brunnen
+File:Band07_chunk003_p009_img003.jpg|W<sub>b</sub> Adler fliegt zur Sonne
+File:Band07_chunk003_p009_img006.jpg|W<sub>c</sub> Hirtenstab
+File:Band07_chunk003_p009_img005.jpg|W<sub>d</sub> Raubvogel bedroht Henne mit Küken
+</gallery>
+
+== Quellen und Literatur ==
+
+* StAM, LRA 147716: Restaurierung 1905.
+* AEM, Pfarrakten Hofkirchen, Filiale Großköchlham 1740–1803; Bauten II (Ausmalung 1905/06).
+* BLfD, Akt Großköchlham, Kirche St. Valentin.
+* Schmidtsche Matrikel, Bd 2, S. 106.
+* Mayer-Westermayer, Bd 1, S. 205.
+* Landkreis Erding 1963, S. 267.
+* Brenninger, Georg, Die Kirchen der Pfarrei Hofkirchen, Hofkirchen 1979 (unpaginiert).
+* Brenninger 1980, S. 133–35.
+* Brenninger 1982, S. 108 f.
+* Landkreis Erding 1985, S. 408.
+* Gnadenstätten im Erdinger Land, S. 33–35.
+* Dehio 1990, S. 379.

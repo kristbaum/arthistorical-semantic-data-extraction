@@ -1,0 +1,67 @@
+{{Artikel
+|Band=6
+|Chunk=6
+|Chunkseite=21
+|Originalseitenvon=290
+|Originalseitenbis=290
+|Lemma=Schlipps, Filialkirche St. Silvester
+|Meta=
+|Typ=Sakral
+|Ort=Schlipps
+|davor=Pfrombach, Pfarrkirche St. Margareta
+|danach=Thalhausen, Schlosskapelle St. Anna
+|AutorIn1=Volk-Knüttel, Brigitte
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=lcfnef1a}}, Pfarrei Hohenkammer, Gemeinde Hohenkammer, Erzdiözese München und Freising. Schlipps gehörte bis 1803 zur hochfürstlich Freisingischen Hofmark Massenhausen. Gericht Kranzberg
+
+'''Patrozinium:''' St. Silvester (ursprünglich St. Thomas)
+
+'''Zum Bauwerk:''' Das {{Entität|{{Abk|LHs}}|rolle=Raum|id=as895m5c}} wurde in der 1. Hälfte des 13. Jh. errichtet, Chor und nördlicher Turm mit Treppengiebel stammen vom Anfang des 16. Jh. 1744 wurde die Sakristei im S angebaut, 1839–1844 das Schiff nach W verlängert.
+
+Saalkirche mit flacher Decke zu ursprünglich drei, nach der Verlängerung fünf Achsen, eingezogener {{Entität|{{Abk|AR}}|rolle=Raum|id=rn6oge6e}} zu drei Achsen mit 5/8-Schluß. Die Kanzel mit Darstellung der Vier Evangelisten ist 1694 datiert, der Hochaltar mit dem Altarbild des hl. Silvester stammt vom Ende des 17. Jh., die Altäre wurden 1709 durch Fürstbischof {{Entität|Eckher von Kapfing|rolle=Person|id=k2q7z2iv}} konsekriert.
+
+'''Auftraggeber:''' {{Entität|Hochstift Freising|rolle=Auftraggeber|id=k940vfi6}}
+
+'''Autor und Entstehungszeit:''' Der Autor ist unbekannt. Die sehr einfache und stark restaurierte Malerei stammt wohl vom Anfang des 18. Jh.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Lhs (A) Flachdecke, {{Abk|AR}} (B) Tonne mit Stichkappen
+
+'''Rahmen:''' A Profilierte Hohlkehle, B gemalter Rahmen mit Dekor, oben und unten Muschelkartusche
+
+'''Technik:''' Fresko; camaieu braun
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 4,80 m || Ø 1,20 m
+|-
+| B || 4,90 m || oval 1,70 × 1,50 m
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1931 erfuhr die Kirche eine Restaurierung durch Christian Seibold, Freising. 1979 wurde Fresko A durch Bernd Holderried, Pfaffenhofen, freigelegt; vorher war hier ein Lamm Gottes gemalt, wohl von Seibold. A und B sind stark restauriert.
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Hl. Silvester|bild=Band06_chunk006_p021_img002.jpg|id=xr2m94yv}} '''DER HL. SILVESTER AUF WOLKEN''' Der Papst mit Mitra und Stab thront auf Wolken, neben ihm ein Engelputto, und legt die rechte Hand auf einen neben ihm liegenden Stier. Im Himmel sieht man geflügelte Engelsköpfchen. – Während des Pontifikats von Papst Silvester (314–335) trat Konstantin d. Gr. zum Christentum über. Nach der Taufe durch den Papst versuchte die Mutter des Kaisers, Helena, vergeblich, ihren Sohn zum Judentum zu bekehren. Bei einem Disput mit zwölf Rabbinern, bei dem diese einen Stier töteten, um ihn mit Hilfe ihres Gottes wieder zum Leben zu erwecken, gelang es schließlich erst dem Heiligen, das Tier wieder lebendig zu machen. Der hl. Silvester wird daher als Schützer des Viehs verehrt.
+
+[[File:Band06_chunk006_p021_img002.jpg|thumb|A Hl. Silvester]]
+
+{{Entität|B|rolle=Deckenbild|titel=Marienkrönung|bild=Band06_chunk006_p021_img001.jpg|id=dudz5tdk}} '''MARIENKRÖNUNG''' Maria wird von Gottvater und Christus gekrönt, darüber erscheint die Taube des Hl. Geistes.
+
+[[File:Band06_chunk006_p021_img001.jpg|thumb|B Marienkrönung]]
+
+== Quellen und Literatur ==
+
+* Pfarrarchiv Hohenkammer, Akt Kirchenrestauration.
+* AEM, Kunsttopographie, Dekanat Weihenstephan, Pfarrei Hohenkammer, Filialkirche Schlipps (Sylvia Hahn).
+
+* Schmidtsche Matrikel, Bd 2, S. 190.
+* Mayer-Westermayer, Bd 1, S. 157.
+* Goerge, Rudolf, Die Kirchen der Pfarrei Hohenkammer (= KKF Nr. 1323), München-Zürich 1981, S. 18 f.
+* Denkmäler in Bayern. Oberbayern, München 1986, S. 279.
+* Dehio 1990, S. 1080.

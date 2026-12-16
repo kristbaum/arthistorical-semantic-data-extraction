@@ -27,6 +27,7 @@ A move has two halves, each done when the files say so:
     # cleaned TO file, or as part of cleaning TO), and
     uv run python $S/move.py check data/cleaned          # updates both halves
     uv run python $S/move.py list  data/cleaned [--article "$SRC"]
+    uv run python $S/move.py remove data/cleaned N   # undo a wrong move [N]
 
 `add` writes a `MOVED` entry into the report part of both articles.
 """
@@ -200,14 +201,58 @@ def cmd_add(target: Path, src_from: Path, src_to: Path, block_file: Path, note: 
          "removed": False, "placed": False}
     moves.append(m)
     save(target, update(target, moves))
-    what = (f"{len(m['files'])} image(s)" if m["files"] else "") + \
-           (" + " if m["files"] and words_of(block) else "") + \
-           (f"{len(words_of(block))} words" if words_of(block) else "")
-    first = re.sub(r"\s+", " ", _plain(block)).strip()[:60]
-    _report_entry(target, k_from, f"- MOVED → {k_to.split('/', 1)[1]}: {what} »{first}…« — {note}")
-    _report_entry(target, k_to, f"- MOVED ← {k_from.split('/', 1)[1]}: {what} »{first}…« — {note}")
-    print(f"[MOVE] {k_from} → {k_to}: {what}; now insert it into the TO article, "
+    _report_entry(target, k_from, entry_line(m, k_from))
+    _report_entry(target, k_to, entry_line(m, k_to))
+    print(f"[MOVE] {k_from} → {k_to}: {_what(m)}; now insert it into the TO article, "
           f"then run `move.py check`")
+    return 0
+
+
+def _what(m: dict) -> str:
+    words = words_of(m["block"])
+    return (f"{len(m['files'])} image(s)" if m["files"] else "") + \
+           (" + " if m["files"] and words else "") + \
+           (f"{len(words)} words" if words else "")
+
+
+def entry_line(m: dict, key: str) -> str:
+    """The MOVED report line of move `m` as seen from article `key`."""
+    first = re.sub(r"\s+", " ", _plain(m["block"])).strip()[:60]
+    arrow, other = ("→", m["to"]) if key == m["from"] else ("←", m["from"])
+    return f"- MOVED {arrow} {other.split('/', 1)[1]}: {_what(m)} »{first}…« — {m['note']}"
+
+
+def entry_lines(target: Path, key: str) -> list[str]:
+    """MOVED lines for every recorded move into or out of article `key`
+    (report.py start re-adds them: a move recorded before the article's
+    report part existed would otherwise have no entry)."""
+    return [entry_line(m, key) for m in load(target) if key in (m["from"], m["to"])]
+
+
+def cmd_remove(target: Path, idx: int) -> int:
+    """Drop a wrongly recorded move from the ledger and its MOVED lines from
+    both report parts. Text already taken out of a cleaned FROM file is not
+    put back — restore it by hand (the block is printed)."""
+    moves = load(target)
+    if not 0 <= idx < len(moves):
+        print(f"[ERROR] no move [{idx}] (0–{len(moves) - 1}; see `move.py list`)")
+        return 1
+    m = moves.pop(idx)
+    for key in (m["from"], m["to"]):
+        band, lemma = key.split("/", 1)
+        part = target / "_report_parts" / band / f"{lemma}.md"
+        if part.exists():
+            line = entry_line(m, key)
+            text = part.read_text(encoding="utf-8")
+            if line + "\n" in text:
+                part.write_text(text.replace(line + "\n", "", 1), encoding="utf-8")
+    save(target, moves)
+    print(f"[REMOVED MOVE] [{idx}] {m['from']} → {m['to']}  (later moves are renumbered)")
+    if m["removed"]:
+        print(f"  the block is gone from the cleaned {m['from']} — put it back by hand:\n    "
+              + m["block"].replace("\n", "\n    "))
+    if m["placed"]:
+        print(f"  the block stands in the cleaned {m['to']} — remove it there if it does not belong")
     return 0
 
 
@@ -244,6 +289,9 @@ def cmd_list(target: Path, article: Path | None, moves: list[dict] | None = None
         print(f"[{i}] {m['from']} → {m['to']}  ({state})  {m['note']}")
         if key or state != "done":
             print("    " + m["block"].replace("\n", "\n    "))
+    if key:
+        n = sum(key in (m["from"], m["to"]) for m in moves)
+        print(f"{n} move(s) for {key}" + ("" if n else " — nothing to insert or remove"))
     print(f"{len(moves)} moves, {open_} not finished")
     return 1 if open_ else 0
 
@@ -260,6 +308,9 @@ def main() -> int:
     p.add_argument("--note", default="")
     p = sub.add_parser("check")
     p.add_argument("target", type=Path)
+    p = sub.add_parser("remove", help="undo a wrongly recorded move (its number in `list`)")
+    p.add_argument("target", type=Path)
+    p.add_argument("index", type=int)
     p = sub.add_parser("list")
     p.add_argument("target", type=Path)
     p.add_argument("--article", type=Path)
@@ -268,6 +319,9 @@ def main() -> int:
     if args.cmd == "add":
         with locked(args.target / LEDGER):
             return cmd_add(args.target, args.src_from, args.src_to, args.block, args.note)
+    if args.cmd == "remove":
+        with locked(args.target / LEDGER):
+            return cmd_remove(args.target, args.index)
     if args.cmd == "check":
         with locked(args.target / LEDGER):
             return cmd_check(args.target)

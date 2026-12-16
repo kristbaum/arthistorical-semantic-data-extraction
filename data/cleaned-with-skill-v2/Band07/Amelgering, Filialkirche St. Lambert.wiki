@@ -1,0 +1,180 @@
+{{Artikel
+|Band=7
+|Chunk=1
+|Chunkseite=18
+|Originalseitenvon=32
+|Originalseitenbis=39
+|Lemma=Amelgering, Filialkirche St. Lambert
+|Meta=
+|Typ=Sakral
+|Ort=Amelgering
+|davor=Altenerding, Pfarrkirche  Mariä Verkündigung
+|danach=Berglern, Pfarrkirche St. Peter und Paul
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=qxh77wfx}}, Gemeinde und Pfarrei Hohenpolding (Pfarrverband Holzland), Erzdiözese München und Freising; z. Z. der Ausmalung (bis 1883) Filiale der Pfarrei Steinkirchen. Gericht Erding
+
+'''Patrozinium:''' St. Lambert
+
+'''Zum Bauwerk:''' Ratifikation zum Neubau des völlig baufälligen Kirchleins am 26.3.1756 (StAL). Neubau 1756/57 durch {{Entität|Johann Baptist Lethner|rolle=Baumeister|id=w8aj17x7}}, Maurermeister aus Erding, und {{Entität|Abraham Kirschenhofer|rolle=Person|id=g6kf07hv}}, Zimmermeister aus Erding (Datum im Dachstuhl 1757). Im Herbst 1757 war der Bau bis auf den Putz und den Turm fertig. Innendekoration 1757, sparsamer Stuck, der sich auf das Rahmenwerk und einzelne Rocaillemotive beschränkt. Weihe 1764.
+
+Kleiner Bau, der Raum hell und hoch. {{Entität|{{Abk|LHs}}|rolle=Raum|id=nxw8xfxw}} Saal zu drei Jochen mit gerundeten Ecken und Pilastergliederung vor flachen Wandvorlagen, im W Empore, die in der Mitte weit ausgebaucht ist, Belichtung von N und S durch je drei Rundbogenfenster. Eingezogener einachsiger {{Entität|{{Abk|AR}}|rolle=Raum|id=ziucx733}} mit halbrundem Schluß, Gliederung wie im Schiff, Belichtung durch ein Fenster von N und zwei von O.
+
+'''Auftraggeber:''' {{Entität|Matthäus Hoffmayr|rolle=Auftraggeber|id=m3hxkcrf}}, Pfarrvikar von Steinkirchen (1737–59, s.S. 154), Mitglied der Bartholomäer. Steinkirchen beschäftigte zwei Kooperatoren, deren erster Amelgering und Hohenpolding betreute. Pfarrer und Kooperator sind auch auf dem Votivbild C abgebildet: Matthäus Hoffmayr links, der Kooperator an der Spitze der ihm anvertrauten Amelgeringer Bauern.
+
+'''Autor und Entstehungszeit:''' {{Entität|Franz Joseph Aiglstorffer|rolle=Maler|id=iu0c0rg9}} (*um 1713 Wartenberg †1790 Wartenberg; s. S. 146) 1757; Jahreszahl am Chorbogen {{Inschrift|MLCC/LVII|jahr=1757}} und in C 1757.
+
+Überzeugende Zuschreibung durch Brenninger 1980 (S. 133–35). Die Steinkirchener Filiale Hohenpolding war schon 1752 von Franz Joseph Aiglstorffer ausgemalt worden (s. S. 154), die Filiale Niederstraubing 1754 (s. S. 231). In Amelgering führte Aiglstorffer 1761 anläßlich der Altarrenovierung die Faßarbeiten aus (frdl. Mitt. Gerhard Koschade).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, B, a–k) und {{Abk|AR}} (C, 1–6) Stichkappentonne
+
+'''Rahmen:''' A, B und C weißer Stuckprofilrahmen; zwischen A und B und östlich von B ockergetönte Rocaille-Kartuschen; Stuckmuscheln östlich und westlich von C. Die Nebenbilder a–k und 1–6 haben einfache weiße Stuckprofilrahmen: Die Stichkappenbilder im {{Abk|LHs}}, b, d, g, i, sind von Stuckmotiven gekrönt; Stuckmotive auch über 1 und 6 und unter 2 und 5.
+
+'''Technik:''' Fresko; A–C, a–k polychrom, 1–6 monochrom ocker
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,30 m || 4,00 × 2,50
+|-
+| B || 8,30 m || 4,00 × 2,50
+|-
+| C || 8,10 m || 2,00 × 2,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Baureparaturen 1853/54, 1861, 1878, 1895, 1905. Ob und wann anläßlich dieser Arbeiten die Deckenbilder restauriert wurden, ist nicht bekannt. Bei der Restaurierung 1982 wurde der Innenraum in der Fassung der »Neuredaktion der Jahrhundertwende« (Gutachten 1991, {{Abk|BLfD}}) konserviert. Die Wände wurden nach dem letzten Zustand weiß und hellocker mit violetten Einfassungsstreifen getönt. Restaurierung der Fresken durch die Fa. Ludwig Keilhacker, Taufkirchen/Vils: Reinigen, Schließen der Risse und Ausbrüche, Retuschierung der Fehlstellen, Festigung der abpudernden Pigmente. Schadstellen vor allem im Randbereich der Bilder: »die Beschriftungen sind durch Abpudern zum Teil unleserlich geworden. Inwieweit eine Rekonstruktion möglich ist, kann erst vom Gerüst aus festgestellt werden« ({{Abk|BLfD}}, Bericht Keilhackers vom 22.6.1982). Übermalungen früherer Restaurierungen wurden kaum festgestellt. Die Fresken sind in gutem und offenbar weitgehend originalem Zustand.
+
+[[File:Band07_chunk001_p017_img001.jpg|thumb]]
+
+[[File:Band07_chunk001_p017_img101.jpg|thumb|Der Kirchenraum]]
+
+== Beschreibung und Ikonographie ==
+
+Das ikonographische Hauptgewicht der Ausmalung liegt auf den beiden Wetterheiligen Johannes und Paulus ({{Abk|LHs}} und C im {{Abk|AR}}), die Patrone eines der beiden Seitenaltäre waren (Schmidt, S. 150f.), deren Verehrung aber offenbar anläßlich des Neubaus auf den Hauptaltar übertragen wurde (Seitenfiguren von Christian Jorhan d. Ä. 1761). Ihr Fest am 26. Juni wurde von der Pfarrgemeinde Steinkirchen feierlich begangen, mit Prozession und Hochamt. Mit dem Kirchenpatron Lambert von Maastricht beschäftigen sich die Deckenbilder im Chor (C und die Nebenbilder 1–6).
+
+{{Entität|A|rolle=Deckenbild|titel=Die hll. Johannes und Paulus in der Schlacht|bild=Band07_chunk001_p018_img001.jpg|id=eifmq66d}} '''DIE HLL. JOHANNES UND PAULUS IN DER SCHLACHT''' Blickrichtung gegen W. Schlachtfeld vor den Toren einer Stadt. Im Vordergrund sind die drei Hauptpersonen zur Beratung zusammengetreten: Gallicanus, der Feldherr des Kaisers Konstantin, in prachtvoller römischer Rüstung mit Federhelm, hellblauem Mantel und Löwenköpfen als Epauletten, und vor ihm seine Berater Johannes und Paulus in Soldatenkleidung, mit Lanzen bewaffnet. Gallicanus sieht sich vom Feind in die Enge getrieben und erwägt zu fliehen. Johannes und Paulus versprechen ihm einen überragenden Sieg, wenn er gelobe, den christlichen Glauben anzunehmen. Alle drei heben die Hand zum Zeichen des Gelöbnisses. In den Wolken erscheint Christus, der seine Wundmale zeigt.
+
+Hinter Gallicanus ist der weitere Verlauf der Begebenheit dargestellt: Ein Zug von berittenen Soldaten in weißer Kleidung, angeführt von einem Engel auf weißem Roß, der das Kreuzzeichen auf der Schulter trägt, zieht vor Gallicanus in die Schlacht.
+
+Inschrift von der Orgel verdeckt. {{Inschrift|Johann und Paul dem Feld obrist Gallican vorsagen,/ daß er auf gemachtes glibd seinen Feind wird schlagen|sprache=de|typ=Beischrift}}.
+
+Der Legende nach ({{Abk|Ribadeneira-Hornig}}, Bd 1, S. 880–87) war Gallicanus Feldherr Kaiser Konstantins im Feldzug gegen die Skythen in Thrakien. Er forderte für den Fall seines Sieges ein Bürgermeisteramt und Constantia, die Tochter Kaiser Konstantins, zur Frau. Constantia, die Christin war, verlangte von ihrem Vater, dem Gallicanus die christlichen Brüder Johannes und Paulus, die bei ihr die Stellen des Hofmeisters und des Sekretärs bekleideten, mitzugeben. Diese sahen im kritischen Augenblick der Schlacht »die bequemste Gelegenheit ..., den Hülfflosen zum wahren Glauben zu bringen«. Auf sein Gelübde hin sah er »ohngefehr einen hocherwachsenen Jüng-
+
+ling ihm an der Seith stehen, mit einem Creutz auf den Schultern, welcher sagte: Ergreiffe dein Schwerdt und folge mir nach. Er gürtete eylend das Gewehr um, tritt dem Jüngling auf dem Fuß nach, und vermercket beyderseits frische, tapfere und unbekannte Völcker ... «, die den feindlichen König der Skythen schnell bewogen, sich zu ergeben (S. 882).
+
+[[File:Band07_chunk001_p018_img001.jpg|thumb|A Die hll. Johannes und Paulus in der Schlacht]]
+
+{{Entität|B|rolle=Deckenbild|titel=Martyrium der hll. Johannes und Paulus|bild=Band07_chunk001_p018_img002.jpg|id=kqa59bni}} '''MARTYRIUM DER HLL. JOHANNES UND PAULUS''' Schauplatz ist ein Raum im Haus von Johannes und Paulus, von Arkaden begrenzt und nach hinten ins Freie gehend. Terentianus, der Bote des Kaisers Julian fordert die beiden Brüder auf, einem Götzenbild zu opfern. Von der anderen Seite naht schon der Henker, im Begriff, das Schwert aus der Scheide zu ziehen. {{Inschrift|Johann und Paul gebn lieber her ihr leben,/ alß das Sye sich dem götzen dienst ergeben|sprache=de|typ=Beischrift}}.
+
+Julianus, Neffe und Nachfolger des Kaisers Konstantin, neidete Johannes und Paulus die Hinterlassenschaft Constantias, die sie freigebig unter die Armen verteilten, und beschloß ihren Tod, um das Erbe an sich zu bringen. Er schickte Terentianus abends mit einem Götzenbild in ihren Palast. Dieser fand sie im Gebet vor. Auf ihre Weigerung hin, dem Götzenbild zu opfern, ließ er sie auf der Stelle enthaupten und in ihrem Hause begraben, einmal, weil er die öffentliche Reaktion auf die Hinrichtung der Höflinge fürchtete, zum anderen weil er nicht wollte, daß sie als christliche Martyrer verehrt würden. Er verbreitete die Nachricht, sie seien des Landes verwiesen, und hielt ihren Tod vorläufig geheim.
+
+[[File:Band07_chunk001_p018_img002.jpg|thumb|B Martyrium der hll. Johannes und Paulus]]
+
+{{Entität|C|rolle=Deckenbild|titel=Die hll. Lambert, Johannes und Paulus Patrone Amelgerings|bild=Band07_chunk001_p019_img011.jpg|id=qr9g97qw}} '''LAMBERT, JOHANNES UND PAULUS ALS PATRONE AMELGERINGS''' Der irdische Schauplatz ist miniaturhaft klein wiedergegeben: die Kirche von Amelgering mit einem kleinen Bauernhaus, umgeben von Wiesen und Wäldern. Links kniet mit ausgebreiteten Armen der Pfarrer von Steinkirchen, Matthäus Hoffmayr, rechts die Gemeinde, angeführt vom Kooperator. Im Hintergrund zucken Blitze und fallen Hagelkörner aus dem gewitterdunklen Himmel. Über der Landschaft sind auf Wolken die Halbfiguren der heiligen Patrone dargestellt, in der Mitte der Kirchenpatron St. Lambert im Bischofsornat, der als Attribut ein pfeildurchbohrtes Herz in Händen hält. Seitlich sind die Wetterheiligen Johannes und Paulus in Soldatenkleidung zu sehen, mit den Martyrerattributen Schwert, Palme und Lorbeerkranz. Zwei Putten gießen aus Krügen Wasser als Regen auf die Erde. Ein Bittvers in einem Schriftband unter dem Bild bezieht sich auf das Wetterpatronat der Heiligen Johannes und Paulus. {{Inschrift|All schändliche Ungewitter all Hagl und Schauer,/ Wolt gnädig abwenden, das bittet der Baurer./ 1757|sprache=de|typ=Beischrift|jahr=1757}}.
+
+[[File:Band07_chunk001_p019_img011.jpg|thumb|C Die hll. Lambert, Johannes und Paulus Patrone Amelgerings]]
+
+{{Entität|a–k|rolle=Deckenbild|titel=Emblemähnliche Bilder|id=p4xbyqvn}} '''EMBLEMÄHNLICHE BILDER''' In den Stichkappen und an den Gewölbezwickeln des {{Abk|LHs}} beziehen sich zehn Bilder auf die Wetterheiligen Johannes und Paulus und auf ihr Martyrium. Von den deutschen Inschriften der Stichkappenbilder sind nur zwei erhalten (e,h). Die Zwickelbilder haben lateinische Inschriften über und deutsche unter dem Bild (b,d,g,i). {{Abk|Kemp}} zitiert den Zustand der Verse vor der Restaurierung 1982. Die Darstellungen scheinen zum Teil ergänzt, die viermal dargestellte Kirche ist die Kirche von Amelgering. Thema der Zwickelbilder sind die Tugenden und Eigenschaften der beiden Wetterheiligen, Thema der Stichkappenbilder der Schutz, den sich die Menschen von ihnen erhoffen.
+
+{{Entität|a|rolle=Deckenbild|titel=Gießkanne und Schlüssel|bild=Band07_chunk001_p019_img001.jpg|id=xruusdre}} Wiesen- und Weidelandschaft an einem Fluß, hinter den Wolken erstrahlt die Sonne, zwei Hände, die aus den Wolken ragen, halten Gießkanne und Schlüssel. Gießkanne und Schlüssel weisen auf die Macht der Wetterheiligen hin, den Himmel zu verschließen oder zu öffnen, s. die Inschrift in Fresko c in Benediktbeuern ({{Abk|CBD}}, Bd 2, S. 50): »Habent potestatem claudere coelum nubibus et aperire portas eius«.
+
+{{Entität|b|rolle=Deckenbild|titel=Geflügelte Herzen|bild=Band07_chunk001_p019_img007.jpg|id=e0yxl5rx}} {{Inschrift|Respuentes Terrea|sprache=la|typ=Lemma}} (Das Irdische verachtend). {{Inschrift|Höcher trachten / die Erd verachten|sprache=de|typ=Lemma}}. Zwei brennende geflügelte Herzen in Wolken, die über dem Erdball schweben. Das brennende Herz bedeutet die Gottesliebe, die Flügel das Loslösen von allem Irdischen.
+
+{{Entität|c|rolle=Deckenbild|titel=Kirche von Amelgering im Hagel|bild=Band07_chunk001_p019_img002.jpg|id=lwxsbaf2}} Die Kirche von Amelgering mit einem Häuschen inmitten einer Wiesen- und Weidelandschaft. Aus den Wolken ragen zwei Hände mit Schilden, die Hagel, Blitz und Ungewitter abwehren.
+
+{{Entität|d|rolle=Deckenbild|titel=Köpfe von Johannes und Paulus|bild=Band07_chunk001_p019_img008.jpg|id=j5u7gq06}} {{Inschrift|Victorum Genus optimum|sprache=la|typ=Lemma}} (Das Geschlecht von Siegern ist das beste). {{Inschrift|Treffliche Helden / die Kirch thuets Melden|sprache=de|typ=Lemma}}. Die abgeschlagenen Köpfe von Johannes und Paulus neben einem Schwert; aus den Wolken bringt ein Engel Palmzweig und Lorbeerkränze herbei.
+
+{{Entität|e|rolle=Deckenbild|titel=Kirche im Gewitter|bild=Band07_chunk001_p019_img003.jpg|id=s2xki0h8}} {{Inschrift|Vor Donners Schreken / dise Zwey bedecken|sprache=de|typ=Lemma}}. Kirche auf einem Hügel, von Gewitterwolken und Blitzen bedroht.
+
+{{Entität|f|rolle=Deckenbild|titel=Kirche im Sturm|bild=Band07_chunk001_p019_img006.jpg|id=orru2yc6}} Landschaft mit Kirche auf einem Hügel, von Gewitter (Wolken und Blitze) und Sturm (blasende Windköpfchen) bedroht.
+
+{{Entität|g|rolle=Deckenbild|titel=Lämmer am Schlachtblock|bild=Band07_chunk001_p019_img009.jpg|id=k6owfoth}} {{Inschrift|Non Murmur resonat|sprache=la|typ=Lemma}} (Keine Klage ertönt). {{Inschrift|Bereith stehen / in Tot zu gehen|sprache=de|typ=Lemma}}. Schlachtblock, in dem zwei Messer stecken. Davor stehen geduldig zwei Lämmer. Johannes und Paulus ergaben sich nicht nur geduldig in das Martyrium, sie schlugen auch eine Bedenkzeit aus und drängten zum sofortigen Vollzug.
+
+{{Entität|h|rolle=Deckenbild|titel=Arche nach der Sintflut|bild=Band07_chunk001_p019_img005.jpg|id=i1di23pf}} {{Inschrift|Diß Opfer muß söhnen / V...ls friden Vergöhnen|sprache=de|typ=Lemma}}. Landschaft mit der Sonne, die durch die dunklen Regenwolken bricht, und den Wassern der Sintflut, die sich verlaufen. Im Hintergrund ist auf einem Hügel die gestrandete Arche Noe zu sehen. Im Vordergrund steht ein Opferaltar, auf dem ein dargebrachtes Lamm vom Feuer verzehrt wird. Rechts und links vom Altar liegen die abgeschlagenen Häupter der beiden Heiligen Johannes und Paulus. Zwischen ihnen erhebt sich ein Regenbogen. Hier wird das Martyrium der Heiligen als ein Versöhnungsopfer interpretiert: Sie haben durch ihren Tod den Zorn Gottes beschwichtigt (der Regenbogen ist Versöhnungszeichen zwischen Gott und den Menschen) und die Macht erhalten, dem Menschen und den Feldfrüchten schädliches Wetter abzuwenden (abziehende Regenwolken, strahlende Sonne über der Arche).
+
+{{Entität|i|rolle=Deckenbild|titel=Phönix|bild=Band07_chunk001_p019_img010.jpg|id=mdgti69z}} {{Inschrift|Perducis ad Caelestia|sprache=la|typ=Lemma}} (Du geleitest zum Himmlischen). {{Inschrift|Phoenix sterben:/ geist u: leben erben|sprache=de|typ=Lemma}}. Auf einem hohen Felsen, der aus dem Wasser ragt, schwingt sich ein Phönix aus der Asche zum Himmel empor, als Bild für den Martyrer, der sich durch den leiblichen Tod das ewige Leben erwirbt.
+
+{{Entität|k|rolle=Deckenbild|titel=Kirche vor dem Erdball|bild=Band07_chunk001_p019_img004.jpg|id=sqldpoct}} Kirche auf einem Hügel vor dem angedeuteten Erdball, auf dem zwei Palmen stehen, seitlich Mond mit Sternenhimmel und Sonne.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk001_p019_img001.jpg|a Gießkanne und Schlüssel
+File:Band07_chunk001_p019_img007.jpg|b Geflügelte Herzen
+File:Band07_chunk001_p019_img002.jpg|c Kirche von Amelgering im Hagel
+File:Band07_chunk001_p019_img008.jpg|d Köpfe von Johannes und Paulus
+File:Band07_chunk001_p019_img003.jpg|e Kirche im Gewitter
+File:Band07_chunk001_p019_img006.jpg|f Kirche im Sturm
+File:Band07_chunk001_p019_img009.jpg|g Lämmer am Schlachtblock
+File:Band07_chunk001_p019_img005.jpg|h Arche nach der Sintflut
+File:Band07_chunk001_p019_img010.jpg|i Phönix; a–k Embleme auf die hll. Johannes und Paulus
+File:Band07_chunk001_p019_img004.jpg|k Kirche vor dem Erdball
+</gallery>
+
+{{Entität|1–6|rolle=Deckenbild|titel=Lambert-Szenen|id=lposlegp}} '''LAMBERT-SZENEN''' Die Stichkappen- und Zwickelbilder im {{Abk|AR}} zeigen Szenen aus dem Leben des Bischofs Lambert von Maastricht, des Kirchenpatrons von Amelgering, erläutert durch Inschriften. Der hl. Lambert lebte im 7. Jh., stammte aus einer vornehmen Utrechter Familie und wurde schon in der Kindheit dem hl. Landoald zur Erziehung übergeben (1). Früh wirkte er Wunder (2). Um das Jahr 670 wurde er zum Bischof von Maastricht geweiht (3), aus politischen Gründen später von seinem Bischofssitz vertrieben. Er verlebte eine siebenjährige Verbannung im Kloster Stablo. Nach der Rückkehr in sein Bistum missionierte er den Stamm der Taxandrier (4). Er schritt gegen das ehebrecherische Verhältnis von König Pippin mit Alpais ein (5) und verfeindete sich damit mit Alpais' Familie, deren Bruder Dodo ihn in Lüttich ermorden ließ. Verehrung des Grabes vor allem nach der Translation von Maastricht nach Lüttich (6). Zählung der Fresken in der chronologischen Folge (zu Lambert von Maastricht s. {{Abk|AASS}}, Sept. Tom. V, S. 518–617, mit den älteren Viten; {{Abk|Ribadeneira-Hornig}}, Bd 2, S. 403–07; {{Abk|LThK}}, Bd 6, Sp. 351, s. v. Lambert von Maastricht; ebd. Sp. 740 f., s. v. Lüttich).
+
+{{Entität|1|rolle=Deckenbild|titel=Unterweisung in der Jugend|bild=Band07_chunk001_p020_img001.jpg|id=cmfug5x8}} '''UNTERWEISUNG IN DER JUGEND''' ... alus (Landoaldus) {{Inschrift|schon in der Jugent|sprache=de|typ=Beischrift}} / ... (unterweiset) {{Inschrift|Lambertum in aller Tugent|sprache=de|typ=Beischrift}}. Landoald steht vor einem Marienaltar und weist den jungen Lambert, der vor ihm kniet, darauf hin.
+
+{{Entität|2|rolle=Deckenbild|titel=Quellwunder und Kohlewunder|bild=Band07_chunk001_p020_img002.jpg|id=d0e5z16y}} '''QUELLWUNDER UND KOHLENWUNDER''' {{Inschrift|Wie hoch Lamperti Heilligkeit / durch grosse Wund[er] wird andeit|sprache=de|typ=Beischrift}}. Landschaft mit einem Kirchenbau im Hintergrund links, an dem Bauarbeiter am Werk sind. Auf einem Weg, der zum Bau führt, geht der jugendliche Lambert und berührt mit einem Stab den Boden: dort entspringt eine kleine Fontäne. Im Arm trägt Lambert drei glühende Kohlen.
+
+Auf dem Gut Wentreshofen, das Lamberts Vater gehörte, sollte eine Kirche gebaut werden, doch mangelte es an frischem Wasser. Hier wirkte Lambert, noch fast ein Knabe, sein erstes Wunder: er machte mit einem Stab ein Kreuz am Boden und rief die Dreifaltigkeit an, worauf eine Quelle entsprang ({{Abk|AASS}}, Vita des Sigebert von Gembloux, S. 589).
+
+Das Wunder mit den Kohlen geschah, als Landoald dem Knaben befahl, Feuer zu holen, und kein Feuergefäß vorhanden war. Da nahm Lambert die Kohlen in sein Gewand, ohne sich zu verletzen ({{Abk|AASS}}, {{Abk|loc. cit.}}, S. 590). Ribadeneira berichtet, »daß er auch ... ohne Verletzung, Feuer in dem Busen truge, und einen frischen Bronnen erweckte, an dem Orth, wo man in dem Bau einer Kirch begriffen ware«.
+
+{{Entität|3|rolle=Deckenbild|titel=Bischofsweihe|bild=Band07_chunk001_p020_img003.jpg|id=o4dxj9xy}} '''BISCHOFSWEIHE''' {{Inschrift|1=Sogar zum Bischoff wird er=wehlet und alsbald z. neuen Hirt[en] befellet|sprache=de|typ=Beischrift}}. Drei Bischöfe stehen unter einem Baldachin; der mittlere, im erzbischöflichen Pallium, setzt dem knienden Lambert die Mitra auf. Seitlich Ministranten mit Bischofstäben und Salbgefäß.
+
+Nach der Unterweisung bei Landoaldus übergaben die Eltern den jugendlichen Lambertus an Theodardus, den hochverehrten Bischof der Diözese Lüttich (der Bischofsitz der Diözese war bis 718/22 Maastricht, dann Lüttich; Theodardus war noch Bischof in Maastricht). Nach dessen Tod wurde Lambertus einhellig zu seinem Nachfolger erwählt.
+
+{{Entität|4|rolle=Deckenbild|titel=Bekehrung der Taxandrier|bild=Band07_chunk001_p020_img004.jpg|id=r5zdvlsu}} '''BEKEHRUNG DER TAXANDRIER''' {{Inschrift|Iberall S. Lambert den Glauben vermehrt. so gar die wilde Taxander bekehrt|sprache=de|typ=Beischrift}}. Innenraum eines Tempels. Rechts steht Bischof Lambert mit erhobener Rechten vor kniendem Volk, dahinter weist ein bärtiger Mann mit Kutte in die Tiefe des Raums, wo eine Säule und ein Götzenbild stürzen.
+
+Auf den Seelsorgereisen durch sein Bistum kam Lambert auch zu dem angrenzenden Volk der Taxandrier (auch Toxandrier, in der Gegend des heutigen Brabant, s. {{Abk|LThK}}, Bd 6, Sp. 351), das noch heidnisch war. Unter Einsatz seines Lebens bekehrte er sie zum Christentum, ließ die Götzentempel schleifen, stiftete Kirchen und weihte Priester.
+
+{{Entität|5|rolle=Deckenbild|titel=Lambert vor König Pippin|bild=Band07_chunk001_p020_img005.jpg|id=npah9lmo}} '''LAMBERT VERWEIST KÖNIG PIPPIN DEN EHEBRUCH MIT ALPAIS''' {{Inschrift|S. Lambert Pipini, Alpeidae, Ehebrecherisches Leben / auch durch Verliehrung seines eignen nit will zugeben|sprache=de|typ=Beischrift}}. Tafel unter einem Baldachin, an der König Pippin und Alpais im königlichen Gewand sitzen. Bischof Lambert steht im Vordergrund, die Rechte erhoben. Von seinem Mund geht ein Schriftstrahl aus {{Inschrift|non licet|sprache=la|typ=Beischrift}}.
+
+Nach der Legende warf Lambert dem König Pippin dessen ehebrecherische Beziehung zu Alpais vor. Zu einem Auftritt zwischen Lambert und Alpais kam es, als der Bischof vom König zu einem Festmahl geladen war. Das Auftreten Lamberts gegen Alpais wird in den früheren Viten nicht erwähnt, erst in der des Sigebert von Gembloux ({{Abk|AASS}}, S. 589–602). Seit den Viten von Sigebert und Ado von Vienne ({{Abk|LThK}}, Sp. 351) gilt die unerbittliche Haltung des Bischofs als Grund seines Todes, denn Alpais gelang es, ihren Bruder Dodo dazu zu bewegen, Lambert zu ermorden. Der Mord geschah in Lüttich spätestens im Jahr 705.
+
+{{Entität|6|rolle=Deckenbild|titel=Sarg des hl. Lambert|bild=Band07_chunk001_p020_img006.jpg|id=dsqlfn4r}} '''SARG DES HL. LAMBERT''' {{Inschrift|All zu S. Lamberti grab haben freuden|sprache=de|typ=Beischrift}} (freyen?) {{Inschrift|Zuetritt ausser die Ehebrecherische Weiber nit|sprache=de|typ=Beischrift}}. Einfaches Portal, hinter dem der strahlenumgebene Sarg des Heiligen zu sehen ist. Menschen knien davor. Im Vordergrund vertreibt ein Engel mit Flammenschwert zwei Frauen mit geschnürtem Mieder.
+
+Lamberts Leichnam, zunächst in Maastricht begraben, wurde nach Lüttich überführt. Nach der Überführung des Leichnams »eylete alles Volck zu, ihn zu sehen, konnte auch jederman frey hinzu tretten, ohne einige Hindernuß: außer die Ehebrecherische oder sonsten mit ungeziemender Lieb behaffte Weibs-Persohnen: diese möchten angangen und zudrucken, so hefftig sie auch können, ware doch keine Möglichkeit, biß zum heiligen Leichnam zu gelangen« ({{Abk|Ribadeneira-Hornig}}, S. 406).
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk001_p020_img001.jpg|1 Unterweisung in der Jugend
+File:Band07_chunk001_p020_img002.jpg|2 Quellwunder und Kohlewunder
+File:Band07_chunk001_p020_img003.jpg|3 Bischofsweihe
+File:Band07_chunk001_p020_img004.jpg|4 Bekehrung der Taxandrier
+File:Band07_chunk001_p020_img005.jpg|5 Lambert vor König Pippin
+File:Band07_chunk001_p020_img006.jpg|6 Sarg des hl. Lambert; 1–6 Lambert-Zyklus
+</gallery>
+
+== Quellen und Literatur ==
+
+* BHStA, Landshuter Abgabe 1993, 144: Neubau 1756.
+
+* StAM, LRA 147731: Bauarbeiten im 19. und frühen 20. Jh.
+
+* StAL, Regierung Landshut 4062: Bauplanung und Genehmigung 1756.
+
+* AEM, Pfarrakten Steinkirchen: Pfarrbeschreibung; Filiale Amelgering; Bauten II.
+
+* BLfD, Akt Amelgering, Kirche St. Lambert.
+
+* Schmidtsche Matrikel, Bd 2, S. 150 f.
+
+* Mayer-Westermayer, Bd 3, S. 473.
+
+* KDB I OB (2), S. 1212.
+
+* Kemp, S. 152 f.
+
+* Brenninger 1980, S. 133–35.
+
+* Brenninger, Georg, Die Kirchen der Pfarrei Hohenpolding, Kirchenführer, Steinkirchen (1981), S. 10–14.
+
+* Brenninger 1982, S. 113.
+
+* Landkreis Erding 1985, S. 345 f.
+
+* Dehio 1990, S. 37.

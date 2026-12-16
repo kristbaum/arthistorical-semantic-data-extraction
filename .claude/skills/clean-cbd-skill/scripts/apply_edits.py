@@ -93,6 +93,17 @@ def main() -> None:
     # »@@GAL p017_img003|A<sub>1</sub> Petrus@@« = a gallery line File:…|caption
     file_lines = {m[2]: m[1] for m in re.finditer(
         r"(?m)^(\[\[(?:File|Datei):([^|\]\n]+)[^\n]*?\]\])[ \t]*[.,;]?[ \t]*$", body)}
+    # images moved into this article (move.py ledger of the target root):
+    # their lines count as SRC lines, so @@IMG key@@ places them
+    ledger = target.parent.parent / "_moves.jsonl"
+    if ledger.exists():
+        import json
+        key = f"{src.parent.name}/{src.stem}"
+        for ln in ledger.read_text(encoding="utf-8").splitlines():
+            m = json.loads(ln) if ln.strip() else {}
+            if m.get("to") == key:
+                for fm in re.finditer(r"(?m)^(\[\[(?:File|Datei):([^|\]\n]+)[^\n]*?\]\])", m["block"]):
+                    file_lines.setdefault(fm[2], fm[1])
     names = set(file_lines) | {m.strip() for m in re.findall(
         r"(?m)^(?:File|Datei):([^|\n]+)", body)}
 
@@ -122,7 +133,9 @@ def main() -> None:
         if name not in file_lines:
             sys.exit(f"nothing written: @@IMG {m[2]}@@ has no [[File:…]] line in SRC "
                      "— give a caption: @@IMG key|caption@@")
-        return file_lines[name]
+        # marked, so a delete of the same image (@@IMG key@@ as old) still
+        # names only the SRC line, whichever edit comes first; stripped on write
+        return file_lines[name].replace("[[", "[[\x02", 1)
 
     _IMG_TOKEN = re.compile(r"@@(IMG|GAL) ([^|@\s]+)(?:\|(.*?))?@@")
 
@@ -172,6 +185,8 @@ def main() -> None:
         new_words = {w.casefold() for w in re.findall(r"\w{4,}", n)}
         for ln in range(int(m[1]), int(m[2] or m[1]) + 1):
             line = src_lines[ln - 1] if ln <= len(src_lines) else ""
+            if re.match(r"\s*(?:\[\[)?(?:File|Datei):", line):
+                continue  # an image line is moved by its token, not retyped
             words = re.findall(r"\w{4,}", line)
             if len(line) >= 120 and len(words) >= 10:
                 kept = sum(w.casefold() in new_words for w in words) / len(words)
@@ -188,6 +203,11 @@ def main() -> None:
                             "range ends mid-paragraph?")
     for i, (old, new) in enumerate(edits, 1):
         n = body.count(old)
+        if n == 0 and "\x02" in body and "\x02" not in old:
+            # a text edit that spans a re-inserted image line: drop the marks
+            unmarked = body.replace("\x02", "")
+            if unmarked.count(old) == 1:
+                body, n = unmarked, 1
         if n == 0:
             # raw OCR blocks often carry trailing spaces (»Wedel  «) that the
             # old text copied from the listing lacks: match without them
@@ -205,6 +225,12 @@ def main() -> None:
             # after a fix, a comma already in place): skip, don't fail
             skipped.append(f"edit {i}: already applied — {new[:60]!r}")
             continue
+        if (n == 0 and not new.strip()
+                and re.fullmatch(r"@@IMG \S+@@", raw[i - 1][0].strip())):
+            # an image delete whose line an earlier edit (an @@L…@@ range or a
+            # text block) already took out: nothing left to do
+            skipped.append(f"edit {i}: {raw[i - 1][0].strip()} already removed by an earlier edit")
+            continue
         if n != 1:
             errors.append(f"edit {i}: old text found {n}× — {old[:70]!r}"
                           + (_closest(template, body, old) if n == 0 else ""))
@@ -219,6 +245,7 @@ def main() -> None:
         body = body.replace(old, new)
     if errors:
         sys.exit("nothing written:\n  " + "\n  ".join(errors))
+    body = body.replace("\x02", "")
     if "\x00" in body:  # a pinned range whose edit failed to consume its markers
         body = re.sub(r"\x00E\d+\x00", "", body)
     target.parent.mkdir(parents=True, exist_ok=True)

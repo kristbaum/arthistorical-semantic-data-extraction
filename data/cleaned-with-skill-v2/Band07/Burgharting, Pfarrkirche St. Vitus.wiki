@@ -1,0 +1,204 @@
+{{Artikel
+|Band=7
+|Chunk=2
+|Chunkseite=12
+|Originalseitenvon=70
+|Originalseitenbis=79
+|Lemma=Burgharting, Pfarrkirche St. Vitus
+|Meta=
+|Typ=Sakral
+|Ort=Burgharting
+|davor=Buch am Buchrain, Pfarrkirche St. Martin
+|danach=Burgrain, Schlosskapelle St. Georg
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=d0fqbmyt}} (seit 1923, Pfarrverband Holzland), Gemeinde Kirchberg, Erzdiözese München und Freising; z.Z. der Ausmalung war Burgharting Filiale der großen Pfarrei Wambach, zu der auch Geislbach gehörte (s. S. 107). Gericht Erding
+
+'''Patrozinium:''' St. Vitus
+
+'''Zum Bauwerk:''' Konsens zum Neubau anstelle der kleinen und baufälligen mittelalterlichen Kirche am 16.10.1722. Abbruch der alten Kirche im Frühjahr 1723, Grundsteinlegung im Juni 1723. Baumeister war {{Entität|Anton Kogler|rolle=Baumeister|id=p14tg5xr}} aus Erding. 1727 wurde der Bau mit Inneneinrichtung völlig zu Ende gebracht (der Hochaltar von 1716 mit dem Altarblatt von {{Entität|Johann Degler|rolle=Person|id=zy7b5uym}} wurde aus der alten Kirche übernommen). {{Entität|Saal|rolle=Raum|id=oc5sm9vr}} zu vier Jochen, Gliederung durch Pilaster, Doppelempore im W; gleichmäßige Belichtung von N und S in allen Jochen durch hohe Rundbogenfenster (im westlichen Joch wegen des Emporeneinbaus verkürzt). Eingezogener {{Entität|{{Abk|AR}}|rolle=Raum|id=bqv8uvy7}} zu einem Joch mit halbrundem Schluß, Pilastergliederung, Belichtung durch je zwei Fenster von N und S
+
+'''Auftraggeber:''' {{Entität|Gregor Wagner|rolle=Auftraggeber|id=xddbkckx}}, Pfarrer von Wambach (1711–32), ein Mitglied der Bartholomäer (S. 136), der außer Burgharting auch die Filiale Geislbach erbauen und ausschmücken ließ. Nach den Baudaten ist zu vermuten, daß die Kirche von Burgharting kurz vor der von Großwimpasing ausgemalt wurde. Die endgültige Ausbildung des Bildsystems mit lateinischen Inschriften und deutschen Versen – hier in Burgharting haben zum ersten Mal die zahlreichen Nebenbilder und Embleme neben den lateinischen Inschriften und Lemmata auch deutsche Verse – das wir in den Aiglstorffer Freskierungen im ehemaligen Gericht Erding so oft finden, könnte demnach die Leistung von Gregor Wagner gewesen sein. Möglicherweise hat Pfarrer Wagner auch seine Pfarrkirche Wambach ausmalen lassen, denn ein Visitationsbericht aus der ersten Hälfte des 19. Jh. sagt, sie sei »zwar alt, aber fest und gut unterhalten, ist mit Mahlereyen ausgeziert«.
+
+Der Erfolg dieser Art von kleinteilig-didaktischen Bildprogrammen ist verständlich, wenn man bedenkt, welche Möglichkeit dem einzelnen Seelsorger damit an die Hand gegeben wurde, seiner Gemeinde die Patrone der Kirche nahezubringen, Wallfahrten zu fördern, Heilswahrheiten zu vermitteln und die moralischen Imperative eines christlichen Lebens zu veranschaulichen. Ansprüche an den künstlerischen Wert einer Ausmalung traten offenbar dahinter zurück. Die Möglichkeit, solche Programme zu realisieren, war eng mit {{Entität|Franz Albert Aiglstorffer|rolle=Maler|id=hrwn86tm}} und später mit seinem Sohn {{Entität|Franz Joseph|rolle=Person|id=hjc87iw6}} verknüpft. Beide schrieben gern und gut (die Handschrift Aiglstorffers ist keine Handwerkerschrift, sondern von der eines gebildeten Mannes nicht zu unterscheiden), und das war im 18. Jh. bei Malern seltener, als man denken möchte.
+
+Die Verschiedenheit in der Denk- und Ausdrucksweise und die stark variierende Geläufigkeit der Verse läßt sicher erscheinen, daß jeder Pfarrer sein Programm selbst entwarf und auch selbst dichtete; doch schuf sich der Maler im Laufe der Zeit einen großen Fundus von Themen, Emblemen und Inschriften, aus dem der jeweilige Auftraggeber schöpfen konnte. Dabei wurden geglückte Formulierungen immer wieder aufgegriffen.
+
+[[File:Band07_chunk002_p011_img002.jpg|thumb|Der Kirchenraum]]
+
+'''Autor und Entstehungszeit:''' Franz Albert Aiglstorffer (*um 1675 Wartenberg †1741 Wartenberg; s. S 238) 1724. Datum in C<sub>3</sub> 1724
+
+Überzeugende Zuweisung an Aiglstorffer durch Georg Brenninger 1980 (S. 133–35). 1729 malte Aiglstorffer auch die Wambacher Filiale Geislbach aus.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, B, C<sub>1–3</sub>, 1–6, a–h) und {{Abk|AR}} (D, D<sub>a–f</sub>) Tonne mit Stichkappen, im {{Abk|AR}} nach O abgemuldet
+
+'''Rahmen:''' Einfache Stuckprofile
+
+'''Technik:''' Fresko; A, B, C<sub>1–3</sub>, 1–6, CB<sub>1–5</sub>, D, D<sub>a–f</sub> polychrom, a, d, e, h monochrom karmin, b, c, f, g monochrom ocker
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 9,60 m || 2,30 × 2,75
+|-
+| B || 9,60 m || 3,50 × 3,00
+|-
+| C<sub>1–3</sub> || 9,60 m || 1,00 × 1,40
+|-
+| D || 8,60 m || 2,90 × 2,40
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Neufassung der Raumschale 1868 durch den Wartenberger Maler Joseph Zach (dreifarbig »mit braunen Scheidungslinien«) mit Übertünchen der Deckenbilder. Nur indirekt wissen wir von einer Neufassung des Innern durch Joseph Elsner um 1890 (1908 in StAN LRA 148026 unter Geislbach erwähnt: »vor circa 20 Jahren«). Bei der Innenrestaurierung 1911 durch Peter Keilhacker, Taufkirchen, wurden die originalen Deckenbilder unter der Tünche wieder entdeckt, aufgedeckt und durch Martin Herz, München, restauriert. Nässeschäden am Gewölbe 1951: Putzstücke hatten sich von der Decke gelöst, im Hauptfresko B waren zwei große Ausbrüche, auch am Chorbogen zeigten sich Schäden. Nach der Baureparatur Restaurierung der Fresken durch Bartholomäus Wappmannsberger, Prien, mit Retuschierung der Fehlstellen.
+
+Letzte Restaurierung des Innenraums 1988/89 durch Ludwig Keilhacker, Taufkirchen: Die Deckenbilder wurden gereinigt, der Putz und die pudernden Partien gefestigt, die Risse (besonders ein Scheitelriß am Chorbogen, der in das {{Abk|AR}}-Fresko D ausstrahlte) geschlossen, Fehlstellen wuden retuschiert.
+
+[[File:Band07_chunk002_p011_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+A, B, {{Entität|1–6|rolle=Deckenbild|titel=Szenen aus der Vita der Heiligen Vitus, Modestus und Crescentia|id=kzgvzo0e}} '''SZENEN AUS DER VITA DER HEILIGEN VITUS, MODESTUS UND CRESCENTIA''' Die beiden Hauptfresken A und B und die Fresken 1–6 an den Gewölbezwickeln des {{Abk|LHs}} (sowie die Patronatsfresken CB<sub>1</sub> und CB<sub>3</sub>) bringen Szenen aus Vita und Passio des hl. Vitus, seines Lehrers Modestus und seiner Amme Crescentia.
+
+Der hl. Vitus erlitt unter Kaiser Diokletian um das Jahr 304/05 den Martertod. Nach der Legende stammte er aus Mazzara in Sizilien von heidnischen Eltern. Er selbst wurde Christ, wie sein Lehrer Modestus und seine Amme Crescentia. Ribadeneira berichtet von seiner Taufe gegen den Willen des Vaters Hylas (1 und 2). Dieser brachte ihn, als er noch ein Knabe war (die Legendenfassungen sprechen von sieben oder zwölf Jahren), vor den Richter Valerianus, der drohte, ihn mit Ruten schlagen zu lassen, wenn er weiterhin dem christlichen Glauben anhänge (3). Als Vitus standhaft blieb, ließ ihn sein Vater in ein Zimmer einschließen, das mit allen Annehmlichkeiten der Welt ausgestattet war (musizierende Mädchen usw.), um ihn auf andere Gedanken zu bringen. Als dies nichts half, schlug ihn der Vater; da wurde er blind und schließlich von Vitus wieder geheilt (4). Um den Verfolgungen seines Vaters zu entgehen, floh Vitus schließlich mit Modestus und Crescentia. Ein Engel geleitete ihre Fahrt mit einem Boot über das Meer nach Lukanien (5), wo die drei Heiligen am Fluß Siler blieben (CB<sub>1</sub>). Ein Adler versorgte sie mit Brot (CB<sub>3</sub>).
+
+Vitus predigte und wirkte Wunder. Als Kaiser Diokletian von ihm hörte, ließ er ihn nach Rom rufen. Vitus heilte dort zwar den Sohn (nach anderen Fassungen die Tochter) des Kaisers von der Besessenheit, wurde aber als Christ verfolgt. Zusammen mit Modestus und Crescentia wurde er in den Kerker geworfen, dort aber auf wunderbare Weise getröstet (A). Vitus wurde in einen Kessel mit heißem Öl gesetzt, um ihn zum Opfer an die heidnischen Götter zu bewegen (B). Schließlich wurden die drei Heiligen am Foltergerüst mit eisernen Haken gemartert (6). Während dieser Marter bebte die Erde. Vitus wurde von einem Engel nach Lukanien gebracht, wo er starb. ({{Abk|AASS}}, Junii Tom. II, S. 1013–42; {{Abk|LA-Benz}}, S. 403–05; {{Abk|Ribadeneira-Hornig}}, Bd 1, S. 843–46; BiblSS, Bd XII, Sp. 1244–48; {{Abk|LCI}}, Bd 8, Sp. 728–38.)
+
+{{Entität|A|rolle=Deckenbild|titel=Vitus, Modestus und Crescentia im Kerker|bild=Band07_chunk002_p012_img001.jpg|id=mrk56yqo}} '''VITUS, MODESTUS UND CRESCENTIA IM KERKER''' {{Inschrift|Lumen in Tenebris|sprache=la|typ=Lemma}} (Licht in der Finsternis). Ansicht nach W. In einem Verlies mit vergitterten Fenstern sind die drei Heiligen dargestellt, Vitus als Knabe, sein Lehrer Modestus als bärtiger Mann, seine Amme Crescentia als junge Frau. Alle tragen Ketten. Von oben dringen lichte Wolken in den Raum: hier erscheint ein Engel, der zum Himmel weist. {{Inschrift|Secht die Heiligen gefangen in finsterm Arest / ein Engl vom Himmel schön glantzent sie Tröst|sprache=de|typ=Beischrift}}.
+
+[[File:Band07_chunk002_p012_img001.jpg|thumb|A Vitus, Modestus und Crescentia im Kerker]]
+
+{{Entität|1|rolle=Deckenbild|titel=Der Vater entdeckt Vitus im Gebet|bild=Band07_chunk002_p012_img002.jpg|id=rytmmunp}} '''DER VATER ENTDECKT VITUS IM GEBET''' {{Inschrift|InCorupta Fide|sprache=la|typ=Lemma}} (Unversehrten Glaubens). In einem weiten Innenraum kniet Vitus als Kind links an einem Altar, auf dem ein Kruzifixus steht und ein geöffnetes Buch liegt. Vitus, betend, wendet sich zu seinem Vater um, der eben das Zimmer betreten hat und seinen Sohn mit rollenden Augen und drohenden Gesten zur Rede stellt. {{Inschrift|der Vatter erschrikht und sich drum entrist / als er S. Veith sihet das er war ein Christ|sprache=de|typ=Beischrift}}.
+
+{{Entität|2|rolle=Deckenbild|titel=Taufe des hl. Vitus|bild=Band07_chunk002_p012_img005.jpg|id=hde3kf8z}} '''TAUFE DES HL. VITUS''' {{Inschrift|In aetendo|sprache=la|typ=Lemma}} (aeterno) {{Inschrift|inVeniunt|sprache=la|typ=Lemma}} (In der Ewigkeit ernten sie). In einem Innenraum kniet Vitus als Knabe an einem Taufbecken, das auf Stufen erhöht steht. Der Priester gießt Wasser über das Haupt des Kindes, ein Ministrant hält ein offenes Buch. Hinter Vitus sieht man seine Amme Crescentia. {{Inschrift|on wissen der Eltern S. Veith sich macht auf, / fliecht, findt, und erlanget den H. Tauff|sprache=de|typ=Beischrift}}.
+
+{{Entität|3|rolle=Deckenbild|titel=Vitus als Kind vor dem Richter|bild=Band07_chunk002_p012_img003.jpg|id=zhkx4fgc}} '''VITUS ALS KIND VOR DEM RICHTER''' {{Inschrift|S. Vitus judicio castigandus traditur|sprache=la|typ=Lemma}} (Vitus wird zur Züchtigung verurteilt). In einem Innenraum sitzt rechts unter einer Baldachindraperie der Richter. Das Kind Vitus, begleitet von seinen Eltern, steht vor ihm. Während Vater und Mutter mit lebhaften Gesten in ihn dringen, schaut Vitus den Richter offen an, hält die Rechte auf die Brust gelegt und die Linke erhoben. Der Richter weist auf eine Rute und zwei Geißeln, die auf einem Tisch neben ihm liegen. {{Inschrift|den Richter und Sündter S. Veith zornig findt, / der Vatter und Mutter ungnedig sindt|sprache=de|typ=Beischrift}}.
+
+{{Entität|4|rolle=Deckenbild|titel=Vitus heilt seinen erblindeten Vater|bild=Band07_chunk002_p012_img006.jpg|id=pvmhjd6m}} '''VITUS HEILT SEINEN ERBLINDETEN VATER''' {{Inschrift|Iluminat Caecum|sprache=la|typ=Lemma}} (Er erleuchtet den Blinden). Der Vater kniet auf dem Platz vor einem Palast, die Arme hilfesuchend ausgebreitet. Der junge Vitus ist zu ihm getreten und legt ihm die Rechte auf die Augen, während er zum Himmel blickt. {{Inschrift|S. Veith sich erbarmet, sein vatter umbfangen / für ihm gott thueth bitten das Gsicht ihm erlangen|sprache=de|typ=Beischrift}}.
+
+{{Entität|5|rolle=Deckenbild|titel=Flucht der hll. Vitus, Modestus und Crescentia|bild=Band07_chunk002_p012_img004.jpg|id=gtk1drml}} '''FLUCHT DER HEILIGEN VITUS, MODESTUS UND CRESCENTIA''' {{Inschrift|Migrat in altenas|sprache=la|typ=Lemma}} (alienas) {{Inschrift|terras|sprache=la|typ=Lemma}} (Er wandert in andere Länder). Auf felsigem Ufer am Meer sitzen die drei Heiligen. Ihnen erscheint ein Engel, der aufs Meer hinaus weist. {{Inschrift|Jetzt werden gefüert die drey Heillige Leuth / hin zu dem Fluß Silo durch Englisch geleith|sprache=de|typ=Beischrift}}.
+
+{{Entität|6|rolle=Deckenbild|titel=Marter der hll. Vitus, Modestus und Crescentia|bild=Band07_chunk002_p012_img007.jpg|id=iabdzys1}} '''MARTER DER HEILIGEN VITUS, MODESTUS UND CRESCENTIA''' {{Inschrift|Non Timeo Tormenta Tua|sprache=la|typ=Lemma}} (Ich fürchte deine Foltern nicht). An einem Martergerüst hängen die drei Heiligen mit entblößten Oberkörpern. Fünf Folterknechte zerfleischen sie mit Haken. Im Vordergrund drei Zuschauer. {{Inschrift|Secht wie sie die Peinnen und alle Tormenten / für Nul und nichts achten, von gott sich nit wendten|sprache=de|typ=Beischrift}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk002_p012_img002.jpg|1 Der Vater entdeckt Vitus im Gebet
+File:Band07_chunk002_p012_img005.jpg|2 Taufe des hl. Vitus
+File:Band07_chunk002_p012_img003.jpg|3 Vitus als Kind vor dem Richter
+File:Band07_chunk002_p012_img006.jpg|4 Vitus heilt seinen erblindeten Vater
+File:Band07_chunk002_p012_img004.jpg|5 Flucht der hll. Vitus, Modestus und Crescentia
+File:Band07_chunk002_p012_img007.jpg|6 Marter der hll. Vitus, Modestus und Crescentia
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Marter des hl. Vitus|bild=Band07_chunk002_p013_img011.jpg|id=o1qme8vh}} '''MARTER DES HL. VITUS''' {{Inschrift|Ne Laedamur|sprache=la|typ=Lemma}} (Auf daß wir nicht verletzt werden). Im Zentrum des Bildes ist über einem brennenden Scheiterhaufen ein großer Ölkessel gezeigt, in dem sich Vitus befindet, die Arme ausgebreitet und den Blick zum Himmel gerichtet, wo Putten mit Lorbeerkranz und Palmzweig erscheinen. Zu Füßen des Ölkessels schürt ein Henkersknecht das Feuer, von links bringt ein junger Mann lachend Holz herbei. Ein weißgekleideter heidnischer Priester weist auf eine Götterstatue neben sich, um Vitus zu bekehren. {{Inschrift|Jetzt sitzet S. Veith in siedendem Oel, / doch gantz unverletztet Gott lobend sein’ Seel|sprache=de|typ=Beischrift}}.
+
+[[File:Band07_chunk002_p013_img011.jpg|thumb|B Marter des hl. Vitus]]
+
+{{Entität|a–h|rolle=Deckenbild|titel=Embleme|id=nthazt3z}} '''EMBLEME''' Acht Bildfelder in den Stichkappen des {{Abk|LHs}} zeigen Embleme, die sich auf das Martyrium des hl. Vitus beziehen, auf dessen Standhaftigkeit während der Folter (c und d), auf das ewige Leben, das er durch den zeitlichen Tod gewann (b) und auf das Heil, das er durch sein Martyrium den Menschen vermitteln kann (a); außerdem weisen sie auf den Schutz hin, den Gott seinen Heiligen gewährt (e, g, h), wie er ihn auch den Gläubigen von Burgharting gewähren wird, wenn sie standhaft im Glauben bleiben (f). Die Embleme hatten ursprünglich lateinische Lemmata über dem Bild, sie sind aber nur bei a und h erhalten.
+
+{{Entität|a|rolle=Deckenbild|titel=Gnadenbrunnen|bild=Band07_chunk002_p013_img001.jpg|id=tctlkiih}} {{Inschrift|Fons Aquarum Viventium|sprache=la|typ=Lemma}} (Quelle lebendigen Wassers). Beckenbrunnen mit fließendem Wasser, auf der Brunnensäule ein Kreuz. {{Inschrift|Ich fliesß und thue geben / das heyl, und das leben|sprache=de|typ=Beischrift}}. Der Brunnen ist häufig benutztes Bild für die Gnaden, die Heilige vermitteln können.
+
+{{Entität|b|rolle=Deckenbild|titel=Phönix|bild=Band07_chunk002_p013_img002.jpg|id=kzeq0ipt}} Phönix. {{Inschrift|mein hoffnung tueth geben / Im Feur mir neus Leben|sprache=de|typ=Beischrift}}. Der Phönix ist ein Bild für das ewige Leben, das durch die Hingabe des zeitlichen Lebens gewonnen wird.
+
+{{Entität|c|rolle=Deckenbild|titel=Laute|bild=Band07_chunk002_p013_img003.jpg|id=u0ur4oql}} Laute, die von einer Hand aus Wolken geschlagen wird. {{Inschrift|vom schlagen ich kling, / gott alzeit Lobsing|sprache=de|typ=Beischrift}}. Die Deutung wird durch die Inschrift nahegelegt: Wie die Laute nur klingt, wenn sie von der Hand des Musikanten geschlagen wird, so erhebt sich die Seele des Heiligen zum schönsten Lob Gottes durch die Überwindung der Martern (s. dazu {{Abk|Picinelli}}, Lib. XXIII, s. v. chelys [Geige], Nr. 4, mit dem Lemma MUTA FIDES, NISI MOTA; Nr. 6: VIS IPSA TORTURAE FIDEM FACIT ANIMOSAM. s. v. chorda musica [Saite], Nr. 9: PLUS TORTA, PLUS MUSICA. Ähnliche Embleme auch bei anderen Musikinstrumenten).
+
+{{Entität|d|rolle=Deckenbild|titel=Pyramide|bild=Band07_chunk002_p013_img004.jpg|id=dumltl6i}} Pyramide, auf die Winde blasen. {{Inschrift|kein sturm noch Windtbraus / richt nichts bey mir auß|sprache=de|typ=Beischrift}}. Dieses Emblem bezieht sich auf die Standhaftigkeit während der Verfolgung (s. Eitting W<sub>d</sub>, S. 102 f.).
+
+{{Entität|e|rolle=Deckenbild|titel=Lorbeerbaum|bild=Band07_chunk002_p013_img009.jpg|id=snbwypxc}} Lorbeerbaum. {{Inschrift|wenns donnert und blitzt / gott allzeit mich bschitzt|sprache=de|typ=Beischrift}}. »Laurus nec a fulminum flammis, nec ab hyemis frigore quidquam detrimenti unquam sustinet; Lemma: NEC FULMEM METUIT, NEC HYEMEM. Ita generosus ac imperterritus hominis animus, quibusvis calamitatibus superior, nulla unquam violentia sternitur« ({{Abk|Picinelli}}, Lib. IX, Nr. 206, s. v. laurus; s. auch Nr. 208, 211). Die Unzerstörbarkeit des Lorbeerbaums durch Unbilden der Witterung wird hier in Beziehung gesetzt zu der Standhaftigkeit des Martyrers.
+
+{{Entität|f|rolle=Deckenbild|titel=Standhafte Kirche|bild=Band07_chunk002_p013_img008.jpg|id=tamx29i6}} Rechts stürzendes Gebäude, links die Kirche von Burgharting, auf die aus Wolken ein Wind niederbraust. {{Inschrift|bestendig bleib ich, / und niemahl zerbrich|sprache=de|typ=Beischrift}}. Die Kirche von Burgharting steht hier für die Kirche überhaupt, die stark ist in ihren Heiligen.
+
+{{Entität|g|rolle=Deckenbild|titel=Himmlischer Schirm|bild=Band07_chunk002_p013_img006.jpg|id=o2lmqjec}} Schirm, von einer Hand aus den Wolken gehalten, darüber Auge Gottes, daneben eine Sonne. {{Inschrift|Unter disen schirm und Schutz / bieth ich allem unglikh Trutz|sprache=de|typ=Beischrift}}. Dieses und das folgende Emblem zielen wie {{Entität|B<sub>e</sub>|rolle=Deckenbild|id=tndpg2lh}} auf den Schutz, den Gott trotz aller Martern seinen Heiligen letztlich gewährt (vgl. auch {{Abk|Picinelli}}, Lib. XV, Nr. 264, s. v. umbella).
+
+{{Entität|h|rolle=Deckenbild|titel=Himmlischer Schild|bild=Band07_chunk002_p013_img005.jpg|id=y8h2ghlq}} {{Inschrift|Ecce Ad Sum|sprache=la|typ=Lemma}} (Sieh, hier bin ich). Stadt in Landschaft; aus den Wolken hält eine Hand einen Schild, auf dem ein Kreuz zu sehen ist. {{Inschrift|wans Hertz bedekst mit diesem Schild / wiederfahret dir kein Unbilt|sprache=de|typ=Beischrift}}. Das Emblem weist darauf hin, daß der Seele dessen, der sich dem immer gegenwärtigen (ecce adsum) Schutz Gottes anvertraut, auch in den Fährnissen der Welt kein Schaden geschehen kann.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk002_p013_img001.jpg|a Gnadenbrunnen
+File:Band07_chunk002_p013_img002.jpg|b Phönix
+File:Band07_chunk002_p013_img003.jpg|c Laute
+File:Band07_chunk002_p013_img004.jpg|d Pyramide
+File:Band07_chunk002_p013_img009.jpg|e Lorbeerbaum
+File:Band07_chunk002_p013_img008.jpg|f Standhafte Kirche
+File:Band07_chunk002_p013_img006.jpg|g Himmlischer Schirm
+File:Band07_chunk002_p013_img005.jpg|h Himmlischer Schild
+</gallery>
+
+[[File:Band07_chunk002_p013_img007.jpg|thumb]]
+
+[[File:Band07_chunk002_p013_img010.jpg|thumb]]
+
+{{Entität|C<sub>1–3</sub>|rolle=Deckenbild|titel=Symbole der Drei Göttlichen Tugenden um die Hl.-Geist-Öffnung|bild=Band07_chunk002_p014_img001.jpg|id=jbjbev69}} '''GÖTTLICHE TUGENDEN''' Um die Hl.-Geist-Öffnung (C) vor dem Chorbogen sind drei herzförmige Bildfelder angeordnet, die in symbolischer Form die Göttlichen Tugenden als Tugenden des hl. Vitus darstellen.
+
+{{Entität|C<sub>1</sub>|rolle=Deckenbild|titel=Fides|bild=Band07_chunk002_p014_img001.jpg|id=bj0hhlpy}} Fides Ansicht nach O. Kreuz in weiter Landschaft; eine Hand aus den Wolken hält einen Kelch mit Hostie davor. {{Inschrift|Im glauben gantz fest / gegrindet aufs best|sprache=de|typ=Beischrift}}.
+
+{{Entität|C<sub>2</sub>|rolle=Deckenbild|titel=Spes|bild=Band07_chunk002_p014_img001.jpg|id=f0xflxwz}} Spes Ansicht nach N. Über einer weiten Meereslandschaft hält eine Hand aus den Wolken einen Anker. {{Inschrift|All hoffnung zu gott, / Im Leben und Todt|sprache=de|typ=Beischrift}}.
+
+{{Entität|C<sub>3</sub>|rolle=Deckenbild|titel=Charitas|bild=Band07_chunk002_p014_img001.jpg|id=qzne0yef}} Charitas Ansicht nach S. Über einer Landschaft hält eine Hand aus den Wolken ein brennendes Herz. {{Inschrift|Auß Liebe entzint. / zu gott steths aufbrint|sprache=de|typ=Beischrift}}.
+
+[[File:Band07_chunk002_p014_img001.jpg|thumb|C<sub>1–3</sub> Symbole der Drei Göttlichen Tugenden um die Hl.-Geist-Öffnung]]
+
+{{Entität|D|rolle=Deckenbild|titel=Glorie des hl. Vitus|bild=Band07_chunk002_p014_img002.jpg|id=vsjbe0w0}} '''GLORIE DES HL. VITUS''' {{Inschrift|De gloria Retributionis hilarescit / S. Greg: Hom. 13|sprache=la|typ=Lemma}} (Er freut sich des gebührenden Ruhms). Das Chorfresko zeigt in Wolken den hl. Vitus in römischer Soldatentracht mit weitem roten Mantel. Die rechte Hand hat er auf die Brust gelegt, in der linken hält er einen Palmzweig. Vor ihm zeigen Putten den Ölkessel, sein Attribut. Im Scheitel des Bildes erscheint das Dreifaltigkeitssymbol, von dem helle Strahlen ausgehen und auf den Heiligen fallen. {{Inschrift|Auf den streith volgt die VICTORI / auf die arbeith volgt der lohn, / drumb Tragt S. Veith auch in der glori / Jetzt die Ewig freudt darvon|sprache=de|typ=Beischrift}}. Dieser Vers auch in Großwimpasing, S. 123, und Großköchlham, S. 111 f.
+
+[[File:Band07_chunk002_p014_img002.jpg|thumb|D Glorie des hl. Vitus]]
+
+{{Entität|D<sub>a–f</sub>|rolle=Deckenbild|titel=Embleme auf den hl. Vitus|bild=-|id=swp2gpmm}} '''EMBLEME''' Alle Embleme beziehen sich auf die Liebe des hl. Vitus zu Gott, seine Andacht und seine Verachtung des Irdischen, wobei allen Bildmotiven das Thema des Aufsteigens, Sich-nach-oben-Wendens gemeinsam ist. D<sub>a</sub> und D<sub>f</sub> sind keine eigentlichen Embleme.
+
+{{Entität|D<sub>a</sub>|rolle=Deckenbild|titel=Brennendes Herz|bild=Band07_chunk002_p015_img001.jpg|id=duzyetnl}} {{Inschrift|Inflamatus Amore|sprache=la|typ=Lemma}} (Durch Liebe entflammt). Brennendes Herz über Landschaft, darüber Auge Gottes. {{Inschrift|Inflamiert von auß und inen / steths sein hertz zu gott teth brinen|sprache=de|typ=Beischrift}}.
+
+{{Entität|D<sub>b</sub>|rolle=Deckenbild|titel=Sonnenblume|bild=Band07_chunk002_p015_img002.jpg|id=ks7wvkd8}} {{Inschrift|Sequar quo Ierit|sprache=la|typ=Lemma}}. (Ich folge, wohin sie gehen wird). Sonnenblume, die sich zur Sonne wendet. {{Inschrift|Niemahl von den Sonnenstrallen, / wie S. Veith von gott niemahlen|sprache=de|typ=Beischrift}}.
+
+{{Entität|D<sub>c</sub>|rolle=Deckenbild|titel=Adler|bild=Band07_chunk002_p015_img003.jpg|id=sz96ow1i}} {{Inschrift|Terena Sordent|sprache=la|typ=Lemma}} (Die irdischen Dinge werden gering geschätzt). Adler, der über einer Landschaft mit Häusern fliegt. {{Inschrift|In die Höhe alzeit Trachtet / Auf der Erdten alls verachtet|sprache=de|typ=Beischrift}}. Der Adler, der weit auffliegt und die Erde hinter sich läßt ({{Abk|Picinelli}}, Lib. IV, Nr. 169, s. v. aquila, mit gleichem Lemma), ist Bild der Verachtung alles Irdischen.
+
+{{Entität|D<sub>d</sub>|rolle=Deckenbild|titel=Paradiesvogel|bild=Band07_chunk002_p015_img007.jpg|id=ixvct35d}} {{Inschrift|Terae Comercia Nescit|sprache=la|typ=Lemma}} (Er weiß nicht von Geschäften der Erde). Paradiesvogel über Landschaft. {{Inschrift|Je mer er sich der welt entfernt, / Je mer er gott hat liben glehrnt|sprache=de|typ=Beischrift}}. Das Bild des Paradiesvogels, der ohne Speise und Trank lebt, steht in der Emblematik für den Menschen, der sich über das Irdische erhebt: »Persona spiritualis, et anima Deo contemplando affixa, hanc ideam sibi vendicant« ({{Abk|Picinelli}}, Lib. IV, Nr. 484, s. v. monocodiata, mit gleichem Lemma TERRAE COMMERCIA NESCIT).
+
+{{Entität|D<sub>e</sub>|rolle=Deckenbild|titel=Weihrauchgefäß|bild=Band07_chunk002_p015_img008.jpg|id=fpgvfr9m}} '''{{Inschrift|SVRSVM|sprache=la|typ=Lemma}}''' (Empor). Weihrauchgefäß in einem Innenraum; der Rauch steigt nach oben. {{Inschrift|Wie ein lieblichs rauchwerch geth, / war beschaffen sein gebett|sprache=de|typ=Beischrift}}. ». . . opportune hanc iconem de oratione nostra interpretari licet« ({{Abk|Picinelli}}, Lib. XIV, Nr. 76, s. v. thuribulum).
+
+{{Entität|D<sub>f</sub>|rolle=Deckenbild|titel=Geflügeltes Herz|bild=Band07_chunk002_p015_img009.jpg|id=zpy14x31}} {{Inschrift|Amor Addidit Alas|sprache=la|typ=Lemma}} (Die Liebe beflügelt). Geflügeltes Herz über Landschaft, oben im Bild die strahlende Sonne mit dem Jahwe-Zeichen. {{Inschrift|Seinem hertzen in dem leben / hat d’lieb gottes fligel geben|sprache=de|typ=Beischrift}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk002_p015_img001.jpg|D<sub>a</sub> Brennendes Herz
+File:Band07_chunk002_p015_img002.jpg|D<sub>b</sub> Sonnenblume
+File:Band07_chunk002_p015_img003.jpg|D<sub>c</sub> Adler
+File:Band07_chunk002_p015_img007.jpg|D<sub>d</sub> Paradiesvogel
+File:Band07_chunk002_p015_img008.jpg|D<sub>e</sub> Weihrauchgefäß
+File:Band07_chunk002_p015_img009.jpg|D<sub>f</sub> Geflügeltes Herz; D<sub>a–f</sub> Embleme auf den hl. Vitus
+</gallery>
+
+{{Entität|CB<sub>1–5</sub>|rolle=Deckenbild|titel=Patrone von Burgharting|bild=-|id=fgehplu5}} '''PATRONE VON BURGHARTING''' Am Chorbogen sind fünf Bildfelder angebracht. Die beiden äußeren CB<sub>4</sub> und CB<sub>5</sub> zeigen die Patrone der beiden Seitenaltäre der Burghartinger Kirche. Im 18. Jh. waren die Patrone des nördlichen Seitenaltars Leonhard und Florian, die Patronin des südlichen Maria mater dolorosa. Die drei mittleren Szenen beziehen sich auf den Kirchenpatron Vitus mit seinen Gefährten Modestus und Crescentia. Wie die drei Heiligen sollen die Gläubigen von Burgharting Christus folgen (CB<sub>1</sub>: »Trahe me post te«); wie sie sollen sie auf die göttliche Hilfe vertrauen (CB<sub>3</sub>). Vitus wird in der Krankheit ihr Helfer sein (CB<sub>2</sub>).
+
+{{Entität|CB<sub>1</sub>|rolle=Deckenbild|titel=Die hll. Vitus, Modestus und Crescentia in der Einöde|bild=Band07_chunk002_p015_img005.jpg|id=vqbtf0uh}} '''DIE HEILIGEN VITUS, MODESTUS UND CRESCENTIA IN DER EINÖDE''' {{Inschrift|17 / Trahe me post te / 24|sprache=la|typ=Bibelzitat|jahr=1724}} (Zieh mich dir nach). Das Mittelbild am Chorbogen zeigt eine Landschaft am Meeresufer. Die drei Heiligen sind in der Bildmitte dargestellt, Vitus schlafend, Modestus und Crescentia betend. Über ihnen erscheint das Dreifaltigkeitssymbol. {{Inschrift|Zieh unß von hier / hinauf zu dir|sprache=de|typ=Beischrift}}.
+
+{{Entität|CB<sub>2</sub>|rolle=Deckenbild|titel=Vitus Helfer in Krankheit|bild=Band07_chunk002_p015_img004.jpg|id=yawd30t3}} (N) '''VITUS ALS HELFER IN KRANKHEIT''' {{Inschrift|Ecce Ad Sum|sprache=la|typ=Lemma}} (Sieh, hier bin ich). Rechts ein Bett, von einem Baldachin überwölbt; eine Kranke blickt nach oben, wo von Wolken umgeben der hl. Vitus erscheint. {{Inschrift|Sih da bin ich / da findtst du mich|sprache=de|typ=Beischrift}}.
+
+{{Entität|CB<sub>3</sub>|rolle=Deckenbild|titel=Speisung vom Himmel|bild=Band07_chunk002_p015_img006.jpg|id=tpvfwlos}} (S) '''SPEISUNG VOM HIMMEL''' {{Inschrift|Auxilium e caelo|sprache=la|typ=Lemma}} (Hilfe vom Himmel). In einer öden Landschaft knien rechts Vitus, Modestus und Crescentia mit flehend zum Himmel erhobenen Händen. Von oben kommt ein Adler, ein Brot im Schnabel. {{Inschrift|Gott in der Noth, / versorgts mit Brodt|sprache=de|typ=Beischrift}}.
+
+{{Entität|CB<sub>4</sub>|rolle=Deckenbild|titel=Hll. Leonhard und Florian|bild=Band07_chunk002_p015_img010.jpg|id=xzml4bct}} (N) '''DIE HEILIGEN LEONHARD UND FLORIAN''' Leonhard von Noblac ist in Wolken dargestellt, in Benediktinertracht, das Haupt von Strahlen umgeben, sein Attribut, die Kette, in der Hand. Neben ihm ist Florian von Lorch als römischer Krieger zu sehen, die Fahne in der Linken, das Wasserschaff in der Rechten.
+
+{{Entität|CB<sub>5</sub>|rolle=Deckenbild|titel=Mater Dolorosa|bild=Band07_chunk002_p015_img011.jpg|id=llklpy8z}} (S) '''MATER DOLOROSA''' Das Fresko zeigt die Schmerzhafte Gottesmutter im Typ der Pietà, den Leichnam Christi auf dem Schoß haltend.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk002_p015_img005.jpg|CB<sub>1</sub> Die hll. Vitus, Modestus und Crescentia in der Einöde
+File:Band07_chunk002_p015_img004.jpg|CB<sub>2</sub> Vitus Helfer in Krankheit
+File:Band07_chunk002_p015_img006.jpg|CB<sub>3</sub> Speisung vom Himmel
+File:Band07_chunk002_p015_img010.jpg|CB<sub>4</sub> Hll. Leonhard und Florian
+File:Band07_chunk002_p015_img011.jpg|CB<sub>5</sub> Mater Dolorosa; CB<sub>1–5</sub> Patrone von Burgharting
+</gallery>
+
+== Quellen und Literatur ==
+
+* StAM, LRA 147553: Restaurierung 1868, 1911.
+* StAM, Landbauämter 139: Restaurierung 1868.
+* AEM, Pfarrakten Wambach, Pfarrbeschreibung; Bauten II; Resignations- und Verlassenschaftsakten; Filiale Burgharting.
+* AEM, Kunsttopographie der Erzdiözese, Dekanat 21/Dorfen, Pfarrei Burgharting, Pfarrkirche St. Vitus (Georg Brenninger).
+* BLfD, Akt Burgharting, Pfarrkirche St. Veit.
+* Schmidtsche Matrikel, Bd 2, S. 110.
+* Mayer-Westermayer, Bd 3, S. 505–07.
+* KDB I OB (2), S. 1215.
+* Landkreis Erding 1963, S. 273.
+* Brenninger, Georg, Die Kirchen der Pfarreien Schröding und Burgharting (Kirchenführer), Burgharting/Schröding <sup>2</sup>1983.
+* Brenninger 1980, S. 133–35.
+* Brenninger 1982, S. 107 f.
+* Landkreis Erding 1985, S. 361 f.
+* Dehio 1990, S. 151.

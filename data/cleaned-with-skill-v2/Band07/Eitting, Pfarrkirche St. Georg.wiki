@@ -1,0 +1,128 @@
+{{Artikel
+|Band=7
+|Chunk=3
+|Chunkseite=1
+|Originalseitenvon=99
+|Originalseitenbis=103
+|Lemma=Eitting, Pfarrkirche St. Georg
+|Meta=
+|Typ=Sakral
+|Ort=Eitting
+|davor=Dorfen, Marktkirche St. Vitus
+|danach=Eschlbach, Pfarrkirche Mariä Geburt
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=gm0x6i24}}, von Langenpreising aus betreut, Gemeinde Eitting, Erzdiözese München und Freising; z. Z. der Ausmalung war Eitting Hofmark im Besitz der Fürstbischöfe von Freising, die das freie Besetzungsrecht auf die Pfarrei hatten. An der Kirche bestand eine Skapulier-Bruderschaft, 1682 konfirmiert. Gericht Erding
+
+[[File:Band07_chunk002_p025_img002.jpg|thumb|Der Kirchenraum]]
+
+'''Patrozinium:''' St. Georg
+
+'''Zum Bauwerk:''' Konsens zum Neubau des {{Abk|LHs}} am 10.4. 1690 ({{Abk|AEM}}). Die gotischen Mauern wurden beibehalten, ebenso der gotische {{Entität|{{Abk|AR}}|rolle=Raum|id=hfosthed}}. Baumeister war {{Entität|Hans Kogler|rolle=Baumeister|id=p9hkqepj}}, auf den wohl auch die Stuckierung des {{Abk|LHs}} in der Miesbacher Tradition zurückgeht. Konsens zum Neubau des baufälligen Chors am 15.9. 1717, Bau 1718 durch {{Entität|Anton Kogler|rolle=Baumeister|id=c6lh8h5h}} aus Erding, Zimmermeister {{Entität|Georg Diemer|rolle=Person|id=mlo3k8hk}} aus Bergarn. »Nicolas Liechtenfurttner, Burger, und Stuckhatorer in Freysing, hat den neuerpauthen Chor ausstuckhadort, welcher durch Guetthetter bezahlt wordten« ({{Abk|BHStA}}, HL 3).
+
+{{Abk|LHs}} zu vier Achsen, Pilastergliederung, Stichkappentonne mit einfach ornamentierter Stuckfelderung aus der Erbauungszeit. {{Abk|AR}} zu zwei Jochen mit halbrundem Schluß, Pilastergliederung, umlaufendes verkröpftes Gesims. Im N Oratorien mit stuckierten Brüstungen und Giebelkartuschen. Belichtung durch drei Fenster von S und eines von N. Die Fresken befinden sich im {{Abk|AR}}.
+
+'''Auftraggeber:''' {{Entität|Martin Aigner|rolle=Auftraggeber|id=tzn7d47m}}, Pfarrer von Eitting (1689–1722) und Kammerer des Landkapitels Erding, ein großer Wohltäter der Kirche und vor allem der Skapulier-Bruderschaft. Er ließ auf eigene Kosten 1709 die Bruderschaftskapelle erweitern, er bezahlte 1721 alle Bildhauer- und Malerkosten des neuen Hochaltars und er trug einen Großteil der Kosten beim Neubau des Chors. Dieser kostete die Kirche nur 403 {{Abk|fl.}}, und es »ist zu wissen, daß den Pau Herr Cammerer gefiehrt, und disen neben andern Guetthettern ohne weitere Aufrechnung des Gottshaus bestritten ...«. Aigner starb am 18.4.1722 (Epitaph an der Chorbogenwand). Sein Vermögen hinterließ er der Skapulier-Bruderschaft.
+
+'''Autor und Entstehungszeit:''' Zuweisung an {{Entität|Franz Albert Aiglstorffer|rolle=Maler|id=dfimchib}} (*um 1675 Wartenberg †1741 Wartenberg; s. S. 238) 1718. Das Datum befindet sich in zwei Kartuschen in den östlichen {{Abk|AR}}-Stichkappen {{Inschrift|MDCC / XVIII|sprache=la|jahr=1718}}.
+
+Die Zuweisung der Freskierung an Aiglstorffer (Brenninger 1982, S. 107) ist überzeugend und wurde nie bestritten. Während in Eitting für Malerarbeiten sonst, sowohl vor als nach 1718, der Erdinger Maler {{Entität|Peter Paul Hämerl|rolle=Person|id=mbdu3ij4}} beschäftigt wurde, gelang es dem Wartenberger Aiglstorffer 1715, von Pfarrer Aigner den Auftrag für die Fassung des neuen Heiligen Grabs zu bekommen (30 {{Abk|fl.}}) und schließlich 1718 den zur Freskierung. Mehrere der in Eitting vorkommenden lateinischen Inschriften und Embleme kommen später auch in andern Ausmalungen Aiglstorffers vor.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|AR}} (A und B) Stichkappentonne, Jochteilung durch Gurte; W<sub>a–d</sub> sind über dem Gebälk an den Schildwänden der beiden {{Abk|AR}}-Joche, W<sub>1–2</sub> an den Schildwänden zu Beginn der Rundung des Chorschlusses angebracht.
+
+'''Rahmen:''' A und B kräftig profilierte Stuckleisten in abgewandelter Vierpaßform, mit stuckierten Schriftbändern, die den Rahmen begleiten; W<sub>a–d</sub>, W<sub>1–2</sub> dreipaßförmige Bildfelder mit Stuckprofilleisten und Palmblatt-Ornamenten als Rahmen, die darüberliegenden Medaillons akanthusgerahmt.
+
+'''Technik:''' Fresko; polychrom.
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 10,50 m || 2,45 × 2,45
+|-
+| B || 10,50 m || 2,45 × 2,45
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Restaurierung der barocken Dekoration im {{Abk|AR}} 1889 nach Plänen des »Kunstanstaltsbesitzers Rietzler« in München durch Kunstmaler Adalbert Kromer von Freising. Die Raumschale wurde damals im Stil der Zeit gefaßt, die Fresken wurden übertüncht. Neufassung des Raums nach Baureparaturen 1907 durch Martin Irl, Erding, wobei im Wesentlichen der Zustand von 1889 erhalten blieb. Nächste Restaurierung 1961: Neufassen der Raumschale, Restaurieren des Stucks. Unter den Bildern von 1889 wurden die barocken Fresken aufgedeckt und von Christian Seibold, Freising, restauriert. Gewölbesanierung 1987 mit Einbau von Zugstangen im {{Abk|LHs}}. 1988 Neufassung der Raumschale im Chor nach dem Befund von 1718 mit weißem Stuck auf gelbem, rosafarbenen und blauem Grund durch Harald Richter, Regensburg; Restaurierung der Deckenbilder durch Reiner Neugebauer, Prien.
+
+[[File:Band07_chunk002_p025_img003.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Die {{Abk|LHs}}-Decke ist nicht freskiert. Am Chorbogen eine Stuckkartusche ({{Entität|Liechtenfurtner|rolle=Stuckateur|id=qqpytl64}} 1718), darüber eine Krone, in ihr ein Lorbeerkranz mit zwei Palmzweigen. Zwei stuckierte Engel flankieren sie und halten ein Schriftband mit der Inschrift »{{Inschrift|NON CORONABITUR NISI LEGITIME CERTAVERIT|sprache=la|typ=Bibelzitat}}« ({{Abk|2 Tim}} 2,5).
+
+{{Entität|A|rolle=Deckenbild|titel=Putten mit Attributen des hl. Georg|bild=Band07_chunk003_p001_img002.jpg|id=ewln9y34}} '''PUTTEN MIT ATTRIBUTEN DES HL. GEORG''' Putten in Wolken, die Fahne, Schwert und Kranz halten. Zwei von ihnen töten mit einem langen Speer einen Drachen, der über dem unteren Bildrand dargestellt ist.
+
+In einer kleinen Stuckkartusche, die im O an den Bildrahmen anschließt, ist die Inschrift {{Inschrift|GEORGI/VS|sprache=la|typ=Beischrift}}. Um den Bildrahmen ist ein stuckiertes Schriftband geführt {{Inschrift|EccleSiae / DefenSor / Sub Christi / Vexillo|sprache=la|typ=Beischrift}}.
+
+[[File:Band07_chunk003_p001_img002.jpg|thumb|Das Chorgewölbe mit Fresko A Putten mit Attributen des hl. Georg, seitlichen Inschriftkartuschen und der Chorbogenkartusche]]
+
+{{Entität|B|rolle=Deckenbild|titel=St. Georg in der Glorie|bild=Band07_chunk003_p001_img001.jpg|id=fuetgvjn}} '''ST. GEORG IN DER GLORIE''' In Wolken ist der Heilige dargestellt, in römischer Kriegertracht, einen weiten roten Mantel um die Schultern. In der Linken hält er einen Palmzweig, das Zeichen seines Martyriums. St. Georg blickt zum Himmel, wo über ihm eine strahlende Glorie zu sehen ist. Inschriftband um den Rahmen {{Inschrift|Veni Dilecte Mi, Vt / Mecum Epuleris in Con/Vivio Meo, qd autem|sprache=la|typ=Beischrift}} ... (Rest zerstört).
+
+[[File:Band07_chunk003_p001_img001.jpg|thumb|B St. Georg in der Glorie]]
+
+{{Entität|W<sub>1–2</sub>|rolle=Deckenbild|titel=St. Georg als Patron|id=gdhgmj99}} '''ST. GEORG ALS PATRON''' An den Schildbogen der Stichkappen im Ansatz des Chorschlusses beziehen sich zwei Darstellungen auf das Hauptbild B. Inschriften in Medaillons an den darüberliegenden Stichkappen.
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Betende Hände|bild=Band07_chunk003_p002_img003.jpg|id=nqfu4vhh}} '''{{Inschrift|IN/VOCA ME / IN DIE / TRIBULATIONIS / ERIPIAM / TE|sprache=la|typ=Bibelzitat}}''' ({{Abk|Ps}} 49,15. Ruf mich an in der Not, so werde ich dich erretten). Zwei bittend gefaltete Hände; in Wolken erscheint, von Strahlen umgeben, der Name {{Inschrift|S. GEORGI/VS|sprache=la|typ=Beischrift}}. Dieses Bild fordert die Gläubigen auf, in jeder Not den Kirchenpatron anzurufen.
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Kirche von Eitting|bild=Band07_chunk003_p002_img006.jpg|id=wk42unqq}} '''{{Inschrift|IN / HAC AEDE / VIRESCIT|sprache=la|typ=Lemma}}''' (In diesem Haus grünt er) Kirche von Eitting, darüber ein Lorbeerkranz und ein Palmzweig. W<sub>2</sub> führt den Gedanken von W<sub>1</sub> fort: Die Bitte um Hilfe wird nicht vergebens sein, denn in dieser Kirche (von Eitting) ist der Patron St. Georg gegenwärtig.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk003_p002_img003.jpg|W<sub>1</sub> Betende Hände
+File:Band07_chunk003_p002_img006.jpg|W<sub>2</sub> Kirche von Eitting
+</gallery>
+
+{{Entität|W<sub>a–d</sub>|rolle=Deckenbild|titel=Embleme|id=ah4mrmox}} '''EMBLEME''' Kartuschen an den Schildbögen der zwei {{Abk|AR}}-Joche, Lemma bzw. Überschrift jeweils in einem ovalen Medaillon in der Stichkappe darüber.
+
+{{Entität|W<sub>a</sub>|rolle=Deckenbild|titel=Obelisk|bild=Band07_chunk003_p002_img001.jpg|id=gpdfsyhf}} '''{{Inschrift|VIR / MAGNVS / CORAM / OMNI PO/PULO|sprache=la|typ=Lemma}}''' (Ein großer Mann vor allem Volk). Pyramidenförmiger Obelisk, dessen Spitze in die Wolken ragt; dort erscheint im Strahlenkranz der Name {{Inschrift|S./ GEORGI/VS|sprache=la|typ=Beischrift}}. Wie die Pyramide von allen Seiten von der Sonne beleuchtet wird, so auch der Heilige vom Glanz des Ruhms (s. dazu {{Abk|Picinelli}}, Lib. XVI, Nr. 139, 141, s. v. pyramis. obeliscus).
+
+{{Entität|W<sub>b</sub>|rolle=Deckenbild|titel=Herzen unter schützendem Schild|bild=Band07_chunk003_p002_img002.jpg|id=ywgjyhm5}} '''{{Inschrift|NE / LAEDA/RIS|sprache=la|typ=Lemma}}''' (Damit du nicht verletzt werdest). Mehrere kleine, brennende Herzen liegen gedrängt unter einem Schild mit der Inschrift {{Inschrift|S. GEORGI/VS|sprache=la|typ=Beischrift}}. Am Himmel ein Unwetter. Der Schild ist Symbol für den Schutz, den der Patron den Menschen in Eitting gewährt ({{Abk|Picinelli}}, Lib. XXII, Nr. 134, s. v. scutum).
+
+{{Entität|W<sub>c</sub>|rolle=Deckenbild|titel=Drachen vor Turm|bild=Band07_chunk003_p002_img005.jpg|id=p5uqnk1f}} '''{{Inschrift|PERIMIT / ET / TUETUR|sprache=la|typ=Lemma}}''' (Vernichtet und schützt). Fester Turm mit angrenzender Wehrmauer. Vor dem Turm erscheint ein Drachen. Eine Hand geht vom Turm aus, die mit einem Schild (Aufschrift {{Inschrift|S./ GEOR/GI/VS|sprache=la|typ=Beischrift}}.) den Drachen abwehrt. Wie der hl. Georg den Drachen getötet hat, so schützt er auch das ihm anvertraute Dorf Eitting vor dem bösen Feind.
+
+{{Entität|W<sub>d</sub>|rolle=Deckenbild|titel=Pyramide im Sturm|bild=Band07_chunk003_p002_img004.jpg|id=zbcqxc08}} '''{{Inschrift|STAT / FIRMA / TAMEN|sprache=la|typ=Lemma}}''' (Steht trotzdem fest). Pyramide, auf die Winde blasen. Die Pyramide hält auch den heftigsten Stürmen Stand und ist damit Bild des Menschen, der dem wechselnden Geschick standhält ({{Abk|Picinelli}}, Lib. XVI, Nr. 148, s. v. pyramis. obeliscus), hier angewandt auf die Standhaftigkeit des hl. Georg im Martyrium (ähnlich Burgharting, S. 75 f.).
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk003_p002_img001.jpg|W<sub>a</sub> Obelisk
+File:Band07_chunk003_p002_img002.jpg|W<sub>b</sub> Herzen unter schützendem Schild
+File:Band07_chunk003_p002_img005.jpg|W<sub>c</sub> Drachen vor Turm
+File:Band07_chunk003_p002_img004.jpg|W<sub>d</sub> Pyramide im Sturm
+</gallery>
+
+== Quellen und Literatur ==
+
+* BHStA, HL 3, Fasz. 497 und 498: Kirchenrechnungen der in denen Freisingischen Hofmarken Zolling, Eitting, Ober- und Niederhummel, Burg- und Wippenhausen, wie auch Märzling gelegenen Gottshäusern. Anno 1692–1700, 1702–03, 1705–22.
+
+* StAM, LRA 147598: Restaurierung 1888/89, 1907.
+
+* AEM, Pfarrakten Eitting, 167 0001 01: Pfarrbeschreibung; 167 200205: Verlassenschaft Martin Aigners; 167 4001 01: Altäre, Ablässe, Kirchenweihe; 167 3002 01: Baufälle 1882–1927.
+
+* BLfD, Akt Eitting, Pfarrkirche St. Martin.
+
+* Wening, Rentamt Landshut, 1723, S. 11.
+
+* Schmidtsche Matrikel, Bd 2, S. 544–46.
+
+* Mayer-Westermayer, Bd, S. 368.
+
+* KDB I OB (2), S. 1218 f.
+
+* Hartig, Michael, Die in den Jahren 1661–1710 genehmigten und vollzogenen Kirchenbauten des Bistums Freising, in: Jahrbuch des Vereins für christliche Kunst 6, S. 286–94, Nr. 53.
+
+* Landkreis Erding 1963, S. 241.
+
+* Kemp, S. 187 f.
+
+* Brenninger 1982, S. 107.
+
+* Landkreis Erding 1985, S. 329 f.
+
+* Dehio 1990, S. 243.
+
+* Historischer Atlas I, Bd 58, Erding (Susanne Margarethe Herleth-Krentz), 1997, S. 170 f.
+
+* Niedermayr, Hans, Eitting. Geschichte einer Landgemeinde, Eitting 1998, Die neue Pfarrkirche S. 54–60.

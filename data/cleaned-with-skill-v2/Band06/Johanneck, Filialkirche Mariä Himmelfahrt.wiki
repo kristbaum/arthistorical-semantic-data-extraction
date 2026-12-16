@@ -1,0 +1,154 @@
+{{Artikel
+|Band=6
+|Chunk=6
+|Chunkseite=10
+|Originalseitenvon=266
+|Originalseitenbis=270
+|Lemma=Johanneck, Filialkirche Mariä Himmelfahrt
+|Meta=
+|Typ=Sakral
+|Ort=Johanneck
+|davor=Hohenkammer, Pfarrkirche St. Johannes Evangelist
+|danach=Neufahrn bei Freising, Alte Pfarrkirche Hl. Geist
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=mdg4nbo0}}, Gemeinde und Pfarrei Paunzhausen, Erzdiözese München und Freising; z. Z. der Ausmalung Pfarrsitz (seit 1682 wohnte der Pfarrvikar von Paunzhausen auf bischöfliche Anordnung im ehem. Benefiziatenhaus in Johanneck). Paunzhausen war Hofmark, deren Inhaber im 18. Jh. die Grafen von Hörwarth waren. Gericht Kranzberg
+
+'''Patrozinium:''' Mariä Himmelfahrt (bis zur Mitte des 17. Jh. Johannes-Patrozinium und -Wallfahrt)
+
+'''Zum Bauwerk:''' Gotischer Bau des 15. Jh. 1640 und 1651 werden »beträchtliche Bauschäden« erwähnt. 1670 neuer Altar und neue Kanzel; »von dem Maller ain Visier und Überschlag gemacht und ans Pfleggericht Kranzberg geschickt (AEM, PfA Paunzhausen, Filiale Johanneck). 1686 Renovierung der Kirche. 1711/1713 Barockisierung unter dem Freisinger Fürstbischof {{Entität|Johann Franz Eckher von Kapfing und Lichteneck|rolle=Person|id=zfd9bwzo}}. Überschlag für ein neues Gewölbe über 342 fl. am 14. 1. 1711 vom Kurfürstl. Geistl. Rat genehmigt: das alte Gewölbe, von 2 Säulen getragen, war baufällig, die Säulen waren »dem Gottshaus zur Unzier und den Wallfahrern beschwerlich«, daher wurde ein neues freistehendes Gewölbe geplant und durch {{Entität|Georg Hibler|rolle=Baumeister|id=cm5dwull}}, Maurermeister aus Kranzberg, ausgeführt, wegen des einbrechenden Winters 1711 aber nicht mehr verputzt. Emporenbau 1711 auf zwei eichenen Säulen. Der Chorbogen wurde durch einen neuen ersetzt ({{Abk|StAM}} Geistl. Rat, Kirchen- und Stiftungsrechnungen Gericht Kranzberg, Amt Allershausen 1711). 1777 wurde der Oberteil des Turmes nach einem Turmbrand 1768 neugebaut. Die Altäre stammen aus dem 17. Jh., Altarfiguren von {{Entität|Philipp Dirr|rolle=Person|id=eq2eca3y}}, 1631, und {{Entität|Konstantin Pader|rolle=Person|id=lry47dtm}}, um 1665; die Seitenaltarbilder wurden 1860 durch zeitgemäße von {{Entität|Balthasar Kraft|rolle=Person|id=urm1vstt}} aus Pfaffenhofen/Ilm, das Hochaltarbild 1949 von {{Entität|J. Graf|rolle=Person|id=lus9vpb2}}, München, ersetzt. Der Stuck, um 1715 zur Zeit der Barockisierung entstanden, kann {{Entität|Benedikt Heiß|rolle=Stuckateur|id=n2m3bt18}} aus Dachau zugeschrieben werden; für ihn sprechen die im Kreis angeordneten Putten (vgl. {{Abk|CBD}} Bd 4, Maisach, S. 190. Bogner 1966 schreibt ihn {{Entität|Nikolaus Liechtenfurtner|rolle=Stuckateur|id=ve4064kn}} zu). 1740 wurde der alte Gnadenaltar ausgebessert (Fassung {{Entität|Lorenz Callistus Kärpf|rolle=Vergolder|id=u6dtw9hy}}, Maler von Kranzberg).
+
+Saalbau (14 × 11 m) zu 4 Jochen, Gliederung durch Wandpfeiler mit Pilastern, Rundbogenfenster; Doppelempore im W; {{Entität|{{Abk|AR}}|rolle=Raum|id=c1r8ve2a}} (7 × 5,50 m) eingezogen und erhöht zu 3 Jochen, dreiseitig geschlossen, Tonnengewölbe auf Gesimskonsolen, Belichtung von N und O; an der S-Seite Sakristei und Oratorium in den Turmuntergeschossen.
+
+'''Auftraggeber:''' Amtierender Pfarrer war {{Entität|Josef Häberl|rolle=Auftraggeber|id=u9js9n7j}} (1710–41; Epitaph rechts am Chorbogen).
+
+'''Autor und Entstehungszeit:''' Autor unbekannt, um 1715. Die Deckenbilder sind in ihrer barocken Substanz so entstellt, daß sie nicht mehr stilistisch einzuordnen sind. Es ist anzunehmen, daß sie gleichzeitig mit der Stuckierung um 1715 entstanden sind; die Komposition und auch die Bildthematik passen in diese Zeit.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Entität|{{Abk|LHs}}|rolle=Raum|id=van9tuob}} und {{Abk|AR}} Tonnen mit Stichkappen
+
+'''Rahmen:''' sämtliche Rahmen Stuckprofil in Weiß, A–D verkröpfte Vierpaßformen, E–G Rechtecke, seitlich halbkreisförmig ausbuchtend, 1–6 und a–h ovale Medaillons
+
+'''Technik:''' Fresko; A–G, 1–6 polychrom; a–h monochrom karmin mit Weißhöhungen
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,60 m || 1,60 × 2,10
+|-
+| B || 8,60 m || 1,60 × 2,10
+|-
+| C || 8,60 m || 1,60 × 2,10
+|-
+| D || 9,50 m || 2,20 × 2,20
+|-
+| E || 9,50 m || 2,20 × 2,20
+|-
+| F || 9,50 m || 2,20 × 2,20
+|-
+| G || 9,50 m || 2,20 × 2,20
+|-
+| 1–6 || || 1,30 × 1,10
+|-
+| a–h || || 0,86 × 0,57
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1920 Renovierung der Stuckaturen, 1947/48 Behebung von Kriegsschäden im Inneren, 1978 Außenrenovierung. In einem Gutachten des {{Abk|BLfD}} von 1954 wurden die Bilder als stark übermalt bezeichnet und als Maßnahme Abkratzen angeordnet. Laut örtlicher Auskunft wurden sie in der Nachkriegszeit von Malern gegen Verpflegung übergangen. Das Hochaltargemälde ist signiert H. Graf (19)49. Die Deckengemälde müssen als Ruinen bezeichnet werden; von der barocken Substanz haben sich allenfalls die Bildanlagen erhalten.
+
+[[File:Band06_chunk006_p009_img001.jpg|thumb]]
+
+== Bildabfolge ==
+
+A–G, 1–6 '''MARIENZYKLUS''', beginnend im {{Abk|AR}} mit Richtung nach W
+
+{{Entität|A|rolle=Deckenbild|titel=Geburt Mariens|bild=Band06_chunk006_p009_img002.jpg|id=j494slc7}} Geburt Mariens
+
+{{Entität|B|rolle=Deckenbild|titel=Tempelgang Mariens|bild=Band06_chunk006_p009_img003.jpg|id=bnzbdt8z}} Tempelgang Mariens
+
+{{Entität|C|rolle=Deckenbild|titel=Verkündigung|bild=Band06_chunk006_p009_img004.jpg|id=v8sin4op}} Verkündigung
+
+{{Entität|D|rolle=Deckenbild|titel=Engel um die Heilig-Geist-Öffnung|bild=Band06_chunk006_p009_img005.jpg|id=hymldxfa}} Engel um die Heilig-Geist-Öffnung
+
+{{Entität|E|rolle=Deckenbild|titel=Aufnahme Mariens in den Himmel|bild=Band06_chunk006_p009_img006.jpg|id=ck2khqvz}} Aufnahme Mariens in den Himmel
+
+{{Entität|F|rolle=Deckenbild|titel=Immaculata|bild=Band06_chunk006_p009_img007.jpg|id=qdilj3nd}} Immaculata
+
+{{Entität|G|rolle=Deckenbild|titel=Name Mariens|id=iboagzig}} Name Mariens (keine Abb.)
+
+<gallery mode="packed" heights="160">
+File:Band06_chunk006_p009_img002.jpg|A Geburt Mariens
+File:Band06_chunk006_p009_img003.jpg|B Tempelgang Mariens
+File:Band06_chunk006_p009_img004.jpg|C Verkündigung
+File:Band06_chunk006_p009_img005.jpg|D Engel um die Heilig-Geist-Öffnung
+File:Band06_chunk006_p009_img006.jpg|E Aufnahme Mariens in den Himmel
+File:Band06_chunk006_p009_img007.jpg|F Immaculata
+</gallery>
+
+{{Entität|1–6|rolle=Deckenbild|titel=Mutterschaft Mariens|id=pajr76uh}} Ovalmedaillons in den Zwickeln des {{Abk|LHs}}, Zählung nach ikonographischer Reihenfolge, beginnend im SO
+
+{{Entität|1|rolle=Deckenbild|titel=Herbergsuche|bild=Band06_chunk006_p010_img001.jpg|id=dz9v3x6c}} Herbergsuche
+
+{{Entität|2|rolle=Deckenbild|titel=Anbetung der Hirten|bild=Band06_chunk006_p011_img001.jpg|id=ocffrial}} Anbetung der Hirten
+
+{{Entität|3|rolle=Deckenbild|titel=Anbetung der Könige|bild=Band06_chunk006_p011_img002.jpg|id=agglybu0}} Anbetung der Könige
+
+{{Entität|4|rolle=Deckenbild|titel=Beschneidung|bild=Band06_chunk006_p010_img003.jpg|id=k4irqby3}} Beschneidung
+
+{{Entität|5|rolle=Deckenbild|titel=Darbringung im Tempel|bild=Band06_chunk006_p010_img002.jpg|id=epkjqw26}} Darbringung
+
+{{Entität|6|rolle=Deckenbild|titel=Flucht nach Ägypten|bild=Band06_chunk006_p010_img004.jpg|id=jltw7dly}} Flucht nach Ägypten
+
+<gallery mode="packed" heights="160">
+File:Band06_chunk006_p010_img001.jpg|1 Herbergsuche
+File:Band06_chunk006_p011_img001.jpg|2 Anbetung der Hirten
+File:Band06_chunk006_p011_img002.jpg|3 Anbetung der Könige
+File:Band06_chunk006_p010_img003.jpg|4 Beschneidung
+File:Band06_chunk006_p010_img002.jpg|5 Darbringung im Tempel
+File:Band06_chunk006_p010_img004.jpg|6 Flucht nach Ägypten
+</gallery>
+
+{{Entität|a–h|rolle=Deckenbild|titel=Mariensymbole|id=ezzufqbw}} '''MARIENSYMBOLE''' Anrufungen aus der Lauretanischen Litanei – Ovalmedaillons in den Stichkappen des {{Abk|LHs}}
+
+{{Entität|a|rolle=Deckenbild|titel=Frauenkirche in München|bild=Band06_chunk006_p011_img003.jpg|id=pyezdddx}} (Frauenkirche in München, 20. Jh.)
+
+{{Entität|b|rolle=Deckenbild|titel=Turm Davids|bild=Band06_chunk006_p010_img005.jpg|id=qj0qji0n}} Turm Davids
+
+{{Entität|c|rolle=Deckenbild|titel=Lilie|bild=Band06_chunk006_p010_img006.jpg|id=za4gsdrc}} Lilie
+
+{{Entität|d|rolle=Deckenbild|titel=Sonne|bild=Band06_chunk006_p010_img007.jpg|id=lkuy4iw2}} Sonne
+
+{{Entität|e|rolle=Deckenbild|titel=Pforte des Himmels|bild=Band06_chunk006_p010_img010.jpg|id=jrrjvlsx}} Pforte des Himmels
+
+{{Entität|f|rolle=Deckenbild|titel=Rose ohne Dornen|bild=Band06_chunk006_p010_img009.jpg|id=os7iex96}} Rose ohne Dornen
+
+{{Entität|g|rolle=Deckenbild|titel=Arche des Bundes|bild=Band06_chunk006_p010_img008.jpg|id=g3usk4kx}} Arche des Bundes
+
+{{Entität|h|rolle=Deckenbild|titel=Kirche und Pfarrhaus von Johanneck|bild=Band06_chunk006_p011_img003.jpg|id=bp6vo2gn}} (Kirche und Pfarrhaus in Johanneck, 20. Jh.)
+
+<gallery mode="packed" heights="160">
+File:Band06_chunk006_p011_img003.jpg|a Frauenkirche in München; h Kirche und Pfarrhaus von Johanneck
+File:Band06_chunk006_p010_img005.jpg|b Turm Davids
+File:Band06_chunk006_p010_img006.jpg|c Lilie
+File:Band06_chunk006_p010_img007.jpg|d Sonne
+File:Band06_chunk006_p010_img010.jpg|e Pforte des Himmels
+File:Band06_chunk006_p010_img009.jpg|f Rose ohne Dornen
+File:Band06_chunk006_p010_img008.jpg|g Arche des Bundes
+</gallery>
+
+In den Stichkappen des ARs sind in Stuckmedaillons die Vier Kirchenväter in Stuckrelief dargestellt.
+
+== Quellen und Literatur ==
+
+* AEM, Pfarrakten Paunzhausen: Filiale Johanneck.
+* StAM, Geistl. Rat, Kirchen- und Stiftungsrechnungen Gericht Kranzberg, Amt Allershausen 1711, 1720, 1740.
+
+* Schmidtsche Matrikel, Bd 4, S. 407, 289.
+* Mayer-Westermayer, Bd 3, S. 65–67.
+* KDB I OB (1), S. 406.
+* Bogner, Josef, Freisinger Landkirchen aus der Zeit des Fürstbischofs Ecker, in: Amperland 2, 1966, S. 63–67.
+* Vitzthum, Werner, Schweitenkirchen. Hg. Kath. Pfarramt Schweitenkirchen 1984, S. 223–232.
+* Dehio 1990, S. 513.

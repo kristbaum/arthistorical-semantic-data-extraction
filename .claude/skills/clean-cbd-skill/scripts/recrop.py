@@ -87,7 +87,10 @@ def _scan_for(article: Path, page: str):
     for cdir, stem, _p in find_pages(article.parent.name, int(f["Chunk"]),
                                      int(f["Originalseitenvon"]),
                                      int(f.get("Originalseitenbis") or f["Originalseitenvon"])):
-        if stem == page:
+        # »p001«, or with its chunk when the article spans two:
+        # »Band07_chunk002/p001«, »chunk002_p001«, »Band07_chunk002_p001«
+        if page in (stem, f"{cdir.name}/{stem}", f"{cdir.name}_{stem}",
+                    f"{cdir.name.split('_', 1)[-1]}_{stem}", f"{cdir.name.split('_', 1)[-1]}/{stem}"):
             return cdir.name, source_paths(cdir, stem)["scan"]
     sys.exit(f"[ERROR] {page} is not one of the article's pages")
 
@@ -106,6 +109,7 @@ def _next_new_name(chunk: str, page: str) -> str:
 def cmd_cut(a) -> int:
     from pictures import find_regions, gray_of, snap
     chunk, scan_path = _scan_for(a.article, a.page)
+    a.page = a.page.rsplit("/", 1)[-1].rsplit("_", 1)[-1]  # the bare »p001« from here on
     scan = Image.open(scan_path)
     W, H = scan.size
     if a.region:

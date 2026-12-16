@@ -155,8 +155,11 @@ The user reads the report and the final summary, not a running commentary.
      whole `old` is that image's `[[File:…]]` line (empty `new` deletes it);
      in a `new`, `@@IMG p017_img003@@` re-inserts the line as SRC has it,
      `@@IMG p017_img003|A<sub>1</sub> Petrus@@` writes it with that caption,
-     `@@GAL p017_img003|A<sub>1</sub> Petrus@@` writes a gallery line. A
-     move is a delete edit plus the token in the edit after its entry.
+     `@@GAL p017_img003|A<sub>1</sub> Petrus@@` writes a gallery line,
+     `@@IMG p017_img003|@@` (bare `|`) writes it without a caption. A
+     move is a delete edit plus the token in the edit after its entry, in
+     either order (a re-inserted line never counts for the delete). Images
+     moved in by `move.py` (MOVE-IN) work as tokens too.
    - An empty `new` deletes the block (a deleted `@@L…@@` range takes its
      blank-line gap with it). Edits apply in order; if any fails,
      nothing is written, and the closest article line is printed.

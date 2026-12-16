@@ -108,6 +108,8 @@ def subscript_identifiers(text: str) -> str:
 
 
 _YEAR_RANGE_RE = re.compile(r"(?<![\w/.,-])(1[0-9]{3})-(\d{2}|1[0-9]{3})(?![\w/-]|,\d)")
+# early medieval life or reign dates in parentheses: »(886-911)«, »(747-64)«
+_EARLY_YEAR_RANGE_RE = re.compile(r"(?<=\()([1-9][0-9]{2})-(\d{2,3})(?=\))")
 _PAGE_RANGE_RE = re.compile(r"(?<=\bS\. )(\d{1,4})-(\d{1,4})(?![\w/-])")
 # verse ranges »Mt 16,18-19«, »Act 9,3-6« (chapter,verse-verse)
 _VERSE_RANGE_RE = re.compile(r"(?<![\w,.])(\d{1,3},\d{1,3})-(\d{1,3})(?![\w,/-])")
@@ -119,17 +121,18 @@ _SPACED_VERSE_RANGE_RE = re.compile(
 
 def dash_ranges(text: str) -> str:
     """En dash in unspaced year and page ranges (pass-2 rule 2):
-    »(1746-1759)«, »1737-70« -> »1746–1759«, »1737–70«; »S. 337-43« -> »S. 337–43«;
+    »(1746-1759)«, »1737-70« -> »1746–1759«, »1737–70«; »(886-911)«, »(747-64)« in parentheses; »S. 337-43« -> »S. 337–43«;
     verses »Mt 16,18-19«, »Lc 7, 37-50« -> »Mt 16,18–19«, »Lc 7, 37–50«.
     Only when the second year lies after the first; file names and templates
     are left alone."""
     def year(m: re.Match) -> str:
         a, b = m[1], m[2]
-        end = int(b) if len(b) == 4 else int(a[:2] + b)
+        end = int(b) if len(b) == len(a) else int(a[:len(a) - len(b)] + b)
         return f"{a}–{b}" if end > int(a) else m.group(0)
 
     def fix(chunk: str) -> str:
         chunk = _PAGE_RANGE_RE.sub(r"\1–\2", _YEAR_RANGE_RE.sub(year, chunk))
+        chunk = _EARLY_YEAR_RANGE_RE.sub(year, chunk)
         chunk = _VERSE_RANGE_RE.sub(r"\1–\2", chunk)
         return _SPACED_VERSE_RANGE_RE.sub(r"\1–\2", chunk)
 

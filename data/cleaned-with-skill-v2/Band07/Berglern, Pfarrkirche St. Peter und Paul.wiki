@@ -1,0 +1,305 @@
+{{Artikel
+|Band=7
+|Chunk=1
+|Chunkseite=22
+|Originalseitenvon=40
+|Originalseitenbis=53
+|Lemma=Berglern, Pfarrkirche St. Peter und Paul
+|Meta=
+|Typ=Sakral
+|Ort=Berglern
+|davor=Amelgering, Filialkirche St. Lambert
+|danach=Blainthal, Filialkirche St. Ulrich
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=ll88py7z}} (Pfarrverband Wartenberg), Gemeinde Berglern, Erzdiözese München und Freising. Zur Zeit der Ausmalung war Berglern Monatspfarrei. An der Pfarrkirche bestand eine Allerseelenbruderschaft, um 1751 wurde die St.-Anna-Bruderschaft eingeführt. Gericht Erding
+
+'''Patrozinium:''' St. Peter und Paul
+
+'''Zum Bauwerk:''' Konsens zum Neubau des baufälligen mittelalterlichen Langhauses am 18.1.1734, Grundsteinlegung im April 1734. Der gewölbte Chor sollte stehen bleiben und wurde als Interimskirche gebraucht ({{Abk|AEM}}). Die Visiere stammten »von dem Maurermaister zu München Michaeln Pröbstl ... nach welchen die Erdtingischen Handtwerchsleith ... Yberschläg verfasst haben« (StAL). Den Bau führte {{Entität|Johann Baptist Lethner|rolle=Baumeister|id=hpys4c6e}} aus Erding. Wölbung des {{Entität|{{Abk|LHs}}|rolle=Raum|id=ityg9uw4}} im September 1734. Abbruch und Neubau des Chorbogens. Entgegen der ursprünglichen Absicht wurde nun auch der Chor um 16 Schuh (= ca. 4,80 m) erhöht und neu gewölbt, »damit er gegen dem Gottshaus eine Gleichheit halte«. Im November 1734 fehlte nur noch der Verputz. Im {{Entität|{{Abk|AR}}|rolle=Raum|id=mwzjv2nw}} waren die Mauern »unberiehrter verbliben, das noch die alten Fenster darinen zu sehen« ({{Abk|AEM}}). Dekoration 1735/36.
+
+Saal zu fünf Jochen, Gliederung durch Pilaster vor flachen Wandvorlagen; Belichtung durch je fünf hochliegende Fenster von N und S; Doppelempore im W. Eingezogener {{Abk|AR}} zu zwei Jochen mit dreiseitigem Schluß, Gliederung wie {{Abk|LHs}}, Belichtung durch je zwei Fenster von S und in den Schlußschrägen.
+
+'''Auftraggeber:''' Pfarrer {{Entität|Martin Hellmayr|rolle=Auftraggeber|id=nzu0mby8}} von Berglern (1703–39). Inschrift an der Innenseite des Chorbogens {{Inschrift|17/35. / '''M'''it gröster Miehe und vill beschwer / '''H'''at mann in disem Jahr / '''A'''llhir z berglehrn zu Gottes Ehr, / '''E'''rbauth in diser pfarr, / '''R'''echt majestetisch diß gottshauß, / '''L'''ast euch dan liebe Seelln, / '''T'''reulich ermahnen, schlagts nit auß / '''M'''ann thue sich hier ein stellen / '''I'''n Aller Seell: und leibs gefahr / '''A'''uch in den grösten Nöthen / '''N'''it undterlasst auf dem Altar / '''Inb'''(r)instig Gott Anzbetten / '''R'''hümbt auch den erbauer und bettet für Ihn / Alsdan mit ihm Warth auf den / Ewigen gwinn|sprache=de|typ=Bauinschrift|jahr=1735}}. (Die Anfangsbuchstaben – im Original rot, hier fett – der ungeraden Zeilen ergeben den Vornamen, die der geraden Zeilen den Nachnamen des Pfarrers = MARTIN HELMAIR).
+
+Pfarrer Hellmayr war leidenschaftlich an der Ausmalung seiner Kirche interessiert und es gelang ihm, auch seine Gemeinde zu motivieren. Die Kosten der Ausmalung waren »allein von der dortigen Pfarrgmein aus sonderbahrer Devotion zusam geschossen« worden (StAL). Bei den Kreuzwegstationen sind die Namen der Stifter genannt (s. Inschriften in W<sub>1–14</sub>). Sie hatten »inclusive die Rammen darzu vergolden lassen« und »auf ihre neben dem H. Pfarrer darauf gewendte grosse Unkösten bey einer jeden Station ihre Nammen geschriben (AEM)«. Der Pfarrer hat »zu den Creuzgang Figurn aus aignen Mitlen ein Nambhafftes selbst beygesezt«. Hellmayr strebte offenbar das Entstehen einer Gnadenstätte mit Wallfahrt an, ähnlich wie Pfarrer Kirmayr von Hofkirchen in Großköchlham 1731 (S. 109), denn um die Kostenüberschreitung von 984 {{Abk|fl.}} zu rechtfertigen, schrieb er, es sei »ermelt Lobl. Gottshaus ... einwendig ohne Ruemb woll zierlich und glorios von Fresco mit St: Peter und Pauli an den Gwölb Historien und Emplematen ausgemahlen, unnd sambt dem eingeweichten Creuzweeg (W<sub>1–14</sub>) oder Passion figurirt: welche ... also herzbewöglich und eiffervoll in die Augen fahlen«, daß »durchraisente Wahlfahrter: und andere voll des Eiffers sich vernemben lassen: das ist ein recht freudenreicher und annemblicher Templ Gottes desgleichen weith und breith auf dem Landt nit bald anzutreffen seye« ({{Abk|AEM}}).
+
+[[File:Band07_chunk001_p021_img002.jpg|thumb|Der Kirchenraum]]
+
+'''Autor und Entstehungszeit:''' {{Entität|Franz Albert Aiglstorffer|rolle=Maler|id=gpdme7ed}} (*um 1675 Wartenberg †1741 Wartenberg; s. S. 238) 1735. Datum in der Inschrift an der Rückseite des Chorbogens (s.o.) und Chronogramm in CB<sub>1</sub> am Chorbogen {{Inschrift|Er hat fIIr Vnß aLLe seIn GeIst aVfgeben, / Das VoLgents Vnß zVekoMe ewIg zVLeben|sprache=de|typ=Chronogramm|jahr=1735}} (= 1735). Die Kreuzwegstationen entstanden im folgenden Jahr, Datierung an der Sargwand der 14. Station 1736 (mit kaum noch erkennbarer Signatur Aiglstorffers).
+
+Zuweisung an Aiglstorffer zuerst von Brenninger 1982 (S. 109 f.). Pfarrer Hellmayr erwähnte in einem Brief an den Fürstbischof, er habe »den Mahler von Wartenberg« (= Aiglstorffer) während der Arbeit am Kreuzweg »drey Wochen mit Kost und Trunckh, Ligerstadt und andern versehen« ({{Abk|AEM}}). Das Altarblatt des Hochaltars mit der Darstellung der Kreuzigung Petri ist bezeichnet {{Inschrift|Franz Aiglstorffer / Wartenberg / 1738|typ=Signatur|jahr=1738}}.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A–E, a–k) und {{Abk|AR}} (F,G, 1–9) Stichkappentonne
+
+'''Rahmen:''' Stuckprofilrahmen
+
+'''Technik:''' Fresko mit starken Secco-Übermalungen; A–G, CB<sub>1–3</sub>, a–k, W<sub>a–b</sub>, W<sub>1–14</sub> polychrom; 1–9 monochrom ocker
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 10,60 m || 2,40 × 4,60
+|-
+| B || 10,60 m || 2,40 × 4,60
+|-
+| C || 10,60 m || 2,40 × 4,60
+|-
+| D || 10,60 m || 2,40 × 4,60
+|-
+| E || 10,60 m || 2,40 × 4,60
+|-
+| F || 9,70 m || 3,10 × 2,70
+|-
+| G || 9,70 m || 2,80 × 2,50
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Restaurierungsdatum 1786 in der Inschrift in D {{Inschrift|ANNO A DIE INCARNATIONIS IESV CHRISTI / VL.IVLII RENOVATVM. CHP|sprache=la|typ=Bauinschrift|jahr=1786}}. Im späten 19. Jh. wurden die Deckenbilder übertüncht. »Die Zeit der letzten Restauration (in den achtziger Jahren des vergangenen Jahrhunderts) versah die Kirche mit Schablonenmalereien in den Gurten und mit Gemälden in den Stuckrahmen der Gewölbe« (Generalkonservatorium, 14. 10. 1912). Erst 1922/23, nach notwendigen Entfeuchtungsmaßnahmen am Bau fand durch die Firma Vitzthum und Schlee, Altötting, die nächste Innenrestaurierung statt, wobei die barocken Fresken entdeckt und aufgedeckt wurden. »Durch die Aufdeckung der alten Freskomalereien ist in der Kirche die frühere gute Raumwirkung wieder hergestellt ... Die vollständige Freilegung und Restaurierung der ebenfalls in Freskotechnik gemalten alten Kreuzwegbilder wird die genannte Firma im heurigen Jahr noch ausführen« (8. 3. 1923; Zitate nach {{Abk|StAM}}, LRA).
+
+Nächste Innenrestaurierung 1956 durch Peter Keilhacker, Taufkirchen an der Vils. Reinigung der Deckenbilder, Freilegen des Stucks unter den Tünchschichten, Neutönung der Raumschale. Letzte Restaurierung 1986 durch Heinrich Götz, Restaurator in München. Die Fresken wiesen starke Übermalungen auf, die schlecht gebunden waren und sich teilweise lösten. Diese wurden abgenommen, die Fresken trocken gereinigt, Risse geschlossen und Fehlstellen retuschiert. Die Neutönung der Raumschale folgte der Fassung von 1785 (nach genauen Befunduntersuchungen).
+
+[[File:Band07_chunk001_p021_img001.jpg|thumb]]
+
+[[File:Band07_chunk001_p023_img002.jpg|thumb|Chronogramm 1735 an der Innenseite des Chorbogens]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Verklärung Jesu|bild=Band07_chunk001_p022_img001.jpg|id=soc1b3lb}} '''VERKLÄRUNG JESU''' ({{Abk|Mt}} 17,1–9 u. {{Abk|Par.}}) {{Inschrift|Domine Bonum est nos hic esse|sprache=la|typ=Bibelzitat}} ({{Abk|Mc}} 9,5; {{Abk|Lc}} 9,33). Ansicht nach W; der untere Rand des Bildes ist wegen des Orgeleinbaus nicht vollständig zu sehen. Jesus schwebt verklärt über einem Hügel in der Mitte des Bildes. Links von ihm ist in Wolken Moses mit den Gesetzestafeln zu sehen, rechts Elias. Um den Hügel knien die Apostel Petrus, Jakobus d. Ä. und Johannes und blicken auf Jesus. {{Inschrift|herr da ist guett wohnen / da ist guett sein / weith yber die Sonnen / bist du mit deim Schein|sprache=de}}.
+
+[[File:Band07_chunk001_p022_img001.jpg|thumb|A Verklärung Jesu]]
+
+{{Entität|B|rolle=Deckenbild|titel=Ölberg|bild=Band07_chunk001_p022_img002.jpg|id=bkki7l48}} '''ÖLBERG''' ({{Abk|Mt}} 16,36–44 u. {{Abk|Par.}}) {{Inschrift|Simon Dormis|sprache=la|typ=Bibelzitat}} ({{Abk|Mc}} 14,37). Schauplatz ist der Ölberg, eine hügelige, baumbestandene Landschaft, über der der Mond steht, im Hintergrund eine unregelmäßig verlaufende Gartenmauer. Jesus steht in der Mitte und blickt auf die drei Jünger Petrus, Jakobus und Johannes, die eben aus dem Schlaf erwachen. Von hinten, aus dem Tal, naht bereits die Schar der Häscher. {{Inschrift|Was Thuet Ihr da machen / hat Jesus gefragt, / Betten, und Wachen, / solt ihr, hat er gsagt|sprache=de}}.
+
+[[File:Band07_chunk001_p022_img002.jpg|thumb|B Ölberg]]
+
+{{Entität|C|rolle=Deckenbild|titel=Gefangennahme Jesu / Petrus und Malchus|bild=Band07_chunk001_p022_img003.jpg|id=rgwhh540}} '''GEFANGENNAHME JESU / PETRUS UND MALCHUS''' ({{Abk|Mt}} 26,47–52 u. {{Abk|Par.}}) {{Inschrift|Mitte gladium Tuum in Vaginam|sprache=la|typ=Bibelzitat}} ({{Abk|Io}} 18,11). Nächtliche Landschaft am Ölberg. Von links hinten kommen die Häscher mit Spießen, Stangen und Fackeln; die vordersten ergreifen Jesus, Judas küßt ihn auf die Wange. Im Vordergrund ist Petrus zu sehen, der eben dem Malchus das Ohr abschlägt. Jesus breitet beschwichtigend die Arme aus. Rechts erscheint in Wolken der Leidenskelch, über dessen Rand Blut fließt und auf dem ein Kreuz liegt. {{Inschrift|Als Petrus war kurtz umb / zum fechten berait, / sagt Jesus stekh widerumb, / dein schwerd in die schaid|sprache=de}}.
+
+[[File:Band07_chunk001_p022_img003.jpg|thumb|C Gefangennahme Jesu/Petrus und Malchus]]
+
+{{Entität|D|rolle=Deckenbild|titel=Kreuzigung Petri|bild=Band07_chunk001_p022_img004.jpg|id=y9wcjoat}} '''KREUZIGUNG PETRI''' (Petrus-Apokryphen, {{Abk|Hennecke-Schneemelcher}}, Bd 2, S. 177–221) {{Inschrift|Non est Major Servus Domino suo. Johan/15|sprache=la|typ=Bibelzitat}} ({{Abk|Io}} 15,20). Eine Menge Volks umringt das Kreuz, an das der hl. Petrus geheftet ist, und das eben von drei Henkersknechten mit der Spitze nach unten aufgerichtet wird. Der Himmel ist dramatisch bewölkt; in der Mitte öffnet sich eine lichte Glorie, in der zwei Putten erscheinen.
+
+[[File:Band07_chunk001_p022_img004.jpg|thumb|D Kreuzigung Petri]]
+
+{{Entität|E|rolle=Deckenbild|titel=Anbetende Engel|bild=Band07_chunk001_p023_img001.jpg|id=wd147v2r}} '''ANBETENDE ENGEL''' Um die Hl.-Geist-Öffnung, auf deren hölzernen Deckel die Taube gemalt ist, erscheinen in Wolken anbetende und musizierende Engel. In den beiden westlichen Ausbuchtungen ist der Sternenhimmel gemalt.
+
+[[File:Band07_chunk001_p023_img001.jpg|thumb|E Anbetende Engel]]
+
+{{Entität|F|rolle=Deckenbild|titel=Maria, Petrus und Paulus als Patrone|bild=Band07_chunk001_p023_img003.jpg|id=nkzw7iyy}} '''MARIA, PETRUS UND PAULUS ALS PATRONE''' In Wolken thronen Gottvater und Christus und halten die Krone der Patrona Bavariae (= den Kurhut) über Maria, die unter ihnen kniet. Weiter unten in den Wolken knien die beiden Kirchenpatrone, links Petrus mit den Schlüsseln, seinem Kreuz und einer Giebelfassade als Hinweis auf Ecclesia, rechts Paulus mit dem Schwert. Am unteren Bildrand öffnet sich ein Einblick in das Fegfeuer, wo drei Arme Seelen in den Flammen zu sehen sind. {{Inschrift|den Himmel dir aufschliessen kan / S. PETER u. PAVLVS eben / mein mensch, dir vill erbitten kan / hie Vnd nach disem leben|sprache=de}}. Die Darstellung der Armen Seelen ist auf die Allerseelenbruderschaft in Berglern zurückzuführen.
+
+[[File:Band07_chunk001_p023_img003.jpg|thumb|F Maria, Petrus und Paulus als Patrone]]
+
+{{Entität|G|rolle=Deckenbild|titel=St. Petrus als Stern|bild=Band07_chunk001_p023_img004.jpg|id=mfcevh0r}} '''ST. PETRUS ALS STERN''' Das Bildfeld über dem Hochaltar zeigt einen Himmelsausblick, von einer Draperie gerahmt. In der Mitte strahlt ein heller Stern, umgeben von Putten, um ihn sind radial angeordnet die Buchstaben des Namens {{Inschrift|PETRVS|sprache=la|typ=Beischrift}}. Zwei Schriftbänder: {{Inschrift|SANCTVS|sprache=la|typ=Beischrift}} (Petrus) und {{Inschrift|Aliis Lucens|sprache=la|typ=Lemma}}. {{Inschrift|S. PETERS Stern, Alhier z berglehrn / schon etlich Huntert Jahr / Scheint Jederzeit, in dneh und dweith|sprache=de}} (in die Nähe und die Weite) / {{Inschrift|in disem ChorAltar|sprache=de}}.
+
+[[File:Band07_chunk001_p023_img004.jpg|thumb|G St. Petrus als Stern]]
+
+{{Entität|CB<sub>1–3</sub>|rolle=Deckenbild|titel=Fresken am Chorbogen|id=eq2tz57z}} Fresken am Chorbogen (Abb. S. 41)
+
+{{Entität|CB<sub>1</sub>|rolle=Deckenbild|titel=Kreuzabnahme Jesu|id=l8498tgy}} '''KREUZABNAHME JESU''' {{Inschrift|CONSUMATUM EST|sprache=la|typ=Bibelzitat}} ({{Abk|Io}} 19,30). Das Mittelbild am Chorbogen zeigt zwei Männer auf Leitern, die den Leichnam Jesu vom Kreuze abnehmen. Ein dritter löst den Kreuztitulus {{Inschrift|INRI|sprache=la|typ=Beischrift}}. Links stehen zwei Frauen bei der zusammengesunkenen Mutter Christi. Am Fuß des Kreuzes kniet Maria Magdalena, während Johannes das Geschehen beobachtet. {{Inschrift|Er hat fIIr Vnß aLLe seIn GeIst aVfgeben, / Das VoLgents Vnß zVekoMe ewIg zVLeben|sprache=de|typ=Chronogramm|jahr=1735}} (= 1735).
+
+{{Entität|CB<sub>2</sub>|rolle=Deckenbild|titel=Verleugnung Petri|id=nnynqemj}} '''VERLEUGNUNG PETRI''' ({{Abk|Mt}} 26,69–74 u. {{Abk|Par.}}) {{Inschrift|O Homo Non Sum|sprache=la|typ=Bibelzitat}} ({{Abk|Lc}} 22,57). Das Bild zeigt als Schauplatz den Hof im Hause des Hohenpriesters. Drei Soldaten wärmen sich an einem Feuer. Petrus und die Magd stehen sich gegenüber. Die Magd weist anklagend auf ihn, er aber hebt abwehrend die Hände. Im Hintergrund ist in einem offenen Torbogen eine Schar von Soldaten zu sehen, die Jesus mit sich zerren: Jesus wendet sich zu Petrus und sieht ihn an. {{Inschrift|Er wolt sich beschönen, / Laugnt, schwört gar darbey, / er thue ihn nit kennen, / Wer diser Mensch sey|sprache=de}}.
+
+{{Entität|CB<sub>3</sub>|rolle=Deckenbild|titel=Reue Petri|id=jq5nu7ov}} '''REUE PETRI''' ({{Abk|Mt}} 26,75 u. {{Abk|Par.}}). {{Inschrift|Egressus Foras Flevit amare|sprache=la|typ=Bibelzitat}} ({{Abk|Mt}} 26,75). Petrus kniet in einer Höhle an einem Stein, auf dem die Schlüssel, sein Attribut, liegen. Mit gerungenen Händen blickt er zum Himmel. {{Inschrift|Kaumb hat angefangen / das Hannen geschrey, / ist er hinauß gangen, / hat gweint, voller Reu|sprache=de}}.
+
+{{Entität|a–k|rolle=Deckenbild|titel=Embleme und Emblemähnliche Darstellungen|id=jsq659cj}} '''EMBLEME UND EMBLEMÄHNLICHE DARSTELLUNGEN''' Die Embleme in den {{Abk|LHs}}-Stichkappen beziehen sich durchwegs auf die angrenzenden Hauptbilder.
+
+{{Entität|a|rolle=Deckenbild|titel=Kompaß|bild=Band07_chunk001_p024_img001.jpg|id=cz7wdx7w}} {{Inschrift|Iuste et Recte|sprache=la|typ=Lemma}} (Recht und richtig). Kompaß. {{Inschrift|Nichts macht mich abwendig / ich zeige recht ohn ende, / Also mein mensch bstendig / zu gott dich auch wende|sprache=de}}. Das Bild bedeutet die Liebe zu Gott ({{Abk|Boschius}}, Classis II, Nr. 21; ähnlich das gegenüber liegende Emblem k, die Sonnenblume). Das tertium comparationis bei den Emblemen a und k und dem Hauptbild A ist das liebende Aufschauen und Hinwenden Petri zu Jesus.
+
+{{Entität|b|rolle=Deckenbild|titel=Uhr|bild=Band07_chunk001_p024_img002.jpg|id=e2wdvy7i}} {{Inschrift|Pungit et monet|sprache=la|typ=Lemma}} (Weckt und mahnt). Uhr, deren eines Gewicht ein Kreuz ist, das auf ein Herz gefallen ist. {{Inschrift|du darffst nit erschröken, / mein mensch, mörkh nur auf / wan Gott dich aufwöken / tueth steh fein gschwind auf|sprache=de}}. Das Bild bezieht sich wie das gegenüberliegende Bildfeld i auf das Thema des Hauptbildes B, die Szene am Ölberg, auf den schlafenden Petrus und den ihn wiederholt weckenden Jesus.
+
+{{Entität|c|rolle=Deckenbild|titel=Kanone|bild=Band07_chunk001_p024_img007.jpg|id=u5r4he56}} {{Inschrift|Sursum rapit ignis|sprache=la|typ=Lemma}} (Das Feuer reißt empor). Kanone, die eine Kugel abschießt. {{Inschrift|das feur, tueth man sprechen / Last sich nit spörn ein / ess mueß doch ausbrechen / kan anderst nit sein|sprache=de}}. Dieses Emblem ist als Bild der Liebe zu Gott, die der Seele Flügel verleiht, bei {{Abk|Picinelli}} verzeichnet (Lib. XXII, Nr. 87, s. v. pyrobolus, mit gleichem Lemma). Dieses Bild, das auch Jähzorn bedeuten kann (ebd., Nr. 82), ist der Malchus-Geschichte in C zugeordnet, ebenso wie Bild h.
+
+{{Entität|d|rolle=Deckenbild|titel=Kreuz Petri|bild=Band07_chunk001_p024_img008.jpg|id=n3vfy6x5}} {{Inschrift|Quis Nos Separabit|sprache=la|typ=Lemma}} (Wer wird uns scheiden). Das umgekehrte Kreuz Petri, an dem sich eine Schlingpflanze nach oben windet. Eine Hand aus den Wolken liegt oben auf dem Schaft. {{Inschrift|Nichts soll mich abscheiden / weill ich es nur hab / das Creutz und das Leiden / Erschrökh nit darab|sprache=de}}. Diese Darstellung ist wie Bild g dem Hauptbild D mit der Kreuzigung Petri zugeordnet und bezieht sich auf {{Abk|Rom}} 8,35: »Quis nos separabit a charitate Christi? tribulatio? an angustia? an fames? an nuditas? an periculum? an persecutio? an gladius?«
+
+{{Entität|e|rolle=Deckenbild|titel=Hahn|bild=Band07_chunk001_p024_img009.jpg|id=bxgzj9lg}} {{Inschrift|Contritio|sprache=la|typ=Lemma}} (Bedrückung). Hahn auf einem Sockel. {{Inschrift|Da gib mit seim schreyen / zwerstehen der han, / das Petrum wird Reuen, / was er hat gethan|sprache=de}}. Dieses Bild bezieht sich auf das nördliche Chorbogenbild CB<sub>2</sub>, das die Verleugnung Petri darstellt.
+
+{{Entität|f|rolle=Deckenbild|titel=Taube in Felsschlucht|bild=Band07_chunk001_p024_img011.jpg|id=ar24ddc3}} {{Inschrift|Quia unicus pauper est|sprache=la|typ=Lemma}} (Denn der Einsame ist arm). Einsame Taube in Felsenschlucht. {{Inschrift|Ich einsambe dauben / was ich leid für schmertz / kan niemandt mir glauben / schier bricht mir mein herz|sprache=de}}. Dieses Bild bezieht sich auf das südliche Chorbogenbild mit der Darstellung der Reue Petri. {{Abk|Boschius}} nennt die einsame Taube als Sinnbild der Buße mit dem Lemma GEMITIBUS GAUDET (Classis I, Nr. 693).
+
+{{Entität|g|rolle=Deckenbild|titel=Obelisk|bild=Band07_chunk001_p024_img010.jpg|id=hw0n7xvn}} {{Inschrift|Stat Firma Tamen|sprache=la|typ=Lemma}} (Steht trotzdem fest). Obelisk, von einer Hand aus den Wolken gehalten; zwei Winde blasen auf ihn. {{Inschrift|wan es noch so kläglich / mit mir kombt herauß, / steh doch unbeweglich, / und macht mir nichts auß|sprache=de}}. Das Emblem symbolisiert die Standhaftigkeit Petri im Martyrium, das im Hauptbild D gezeigt ist (vgl. {{Abk|Picinelli}}, Lib. XVI, Nr. 148, s. v. Pyramis. Obeliscus: IMMOTA MANET).
+
+{{Entität|h|rolle=Deckenbild|titel=Adler|bild=Band07_chunk001_p024_img101.jpg|id=h2gvi12r}} {{Inschrift|Nec Fulmina Terrent|sprache=la|typ=Lemma}} (Auch die Blitze schrecken nicht). Adler, auf dessen Kopf ein Blitz niederfährt. {{Inschrift|Wan sich auch erhitzen / die Wolkhen durchauß / mit donnern, und Plitzen / mir doch nit dran grauß|sprache=de}}. »Generosum ac imperterritum hominis pectus, quod nullo unquam discrimine percellitur, Aquilae symbolo significari potest, quae coelum turbidum, tempestuosum, ac fulminibus metuendum, pervolans, epigraphen tenet ... NIL FULMINA TERRENT« ({{Abk|Picinelli}}, Lib. IV, Nr 112, s.v. aquila). Das Emblem bezieht sich auf die Unerschrockenheit Petri bei der Gefangennahme Jesu.
+
+{{Entität|i|rolle=Deckenbild|titel=Bienenkorb|bild=Band07_chunk001_p024_img006.jpg|id=pt7s7qxt}} {{Inschrift|Ora et Labora|sprache=la|typ=Lemma}} (Bete und arbeite). Ein Geistlicher im Rauchmantel kniet betend an einem Tischchen; hinter ihm ist ein Bienenkorb zu sehen, umschwärmt von Bienen. {{Inschrift|Betten, und Arbeithen, / soll man auf der welt / sonst iss zu alln zeithen / sehr ybel bestelt|sprache=de}}. Die Biene bedeutet in der Emblematik u. a. Fleiß und Ausdauer.
+
+{{Entität|k|rolle=Deckenbild|titel=Sonnenblume|bild=Band07_chunk001_p024_img005.jpg|id=gobu16r3}} {{Inschrift|en Altiora Sequar|sprache=la|typ=Lemma}} (Schau, dem Höheren möchte ich folgen). Sonnenblume. {{Inschrift|Nur immer dahin ich / mich wendte alzeit, / Also auch mein mensch dich / zu gott wende alzeit|sprache=de}}. Das Bild bezieht sich auf das Hauptbild A: Petrus will bei der Verklärung bei Jesus bleiben. Die Sonnenblume mit dem Lemma NON INFERIORA SEQUAR bedeutet, daß man einem hohen Vorbild oder Vorsatz folgt ({{Abk|Picinelli}}, Lib. IX, Nr. 81, s. v. heliotropum).
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk001_p024_img001.jpg|a Kompaß
+File:Band07_chunk001_p024_img002.jpg|b Uhr
+File:Band07_chunk001_p024_img007.jpg|c Kanone
+File:Band07_chunk001_p024_img008.jpg|d Kreuz Petri
+File:Band07_chunk001_p024_img009.jpg|e Hahn
+File:Band07_chunk001_p024_img011.jpg|f Taube in Felsschlucht; a–k Petrus-und-Paulus-Embleme
+File:Band07_chunk001_p024_img010.jpg|g Obelisk
+File:Band07_chunk001_p024_img101.jpg|h Adler
+File:Band07_chunk001_p024_img006.jpg|i Bienenkorb
+File:Band07_chunk001_p024_img005.jpg|k Sonnenblume
+</gallery>
+
+[[File:Band07_chunk001_p024_img003.jpg|thumb]]
+
+[[File:Band07_chunk001_p024_img004.jpg|thumb]]
+
+{{Entität|1–9|rolle=Deckenbild|titel=Ecclesia – Petrus, der Fels|id=s20z612u}} '''ECCLESIA – PETRUS, DER FELS''' Die emblemähnlich gestalteten Darstellungen in den Stichkappen und Gewölbezwickeln des {{Abk|AR}} beziehen sich auf die Kirche.
+
+{{Entität|1|rolle=Deckenbild|titel=Ketzer bedrohen die Kirche|bild=Band07_chunk001_p025_img001.jpg|id=eqtb4lg5}} {{Inschrift|Perimit et Tuetur|sprache=la|typ=Lemma}} (Vernichtet und schützt). Kuppelkirche auf einem steil aufragenden Fels. Die Kuppel ist von Tiara und Schlüsseln gekrönt. Zu Füßen des Felsen sind vier Ketzer dargestellt. {{Inschrift|Ich bieth unter gottes schutz / Allen kötzern einen Trutz|sprache=de}}.
+
+{{Entität|2|rolle=Deckenbild|titel=Schlangen|bild=Band07_chunk001_p025_img002.jpg|id=oiszpf8m}} {{Inschrift|Non Timeo|sprache=la|typ=Lemma}} (Ich fürchte nicht). Am Fuße des Felsens, auf dem die Kirche steht, auf die aus dem Himmel Gnadenstrahlen fallen, sind verschiedene Schlangen dargestellt. {{Inschrift|Ob mich schon vill schlangen hassn / miessens mich doch leben lassn|sprache=de}}. Die Schlange ist Bild des Teufels, hier bedeuten die Schlangen die Feinde der Kirche.
+
+{{Entität|3|rolle=Deckenbild|titel=Kruzifix über Kirche|bild=Band07_chunk001_p025_img003.jpg|id=z9e5a807}} {{Inschrift|Certa Salus|sprache=la|typ=Lemma}} (Sicheres Heil). Über der Kirche auf dem Felsen ragt ein Kruzifixus auf, aus dessen Wunden Blutstrahlen auf die Kirche fallen. {{Inschrift|Gut ist Euch geworden zuteyl / den im Kreuz alein ist das einzige heyl|sprache=de}}.
+
+{{Entität|4|rolle=Deckenbild|titel=Monstranz über Kirche|bild=Band07_chunk001_p025_img004.jpg|id=i8tofvkg}} {{Inschrift|Corpus et Sanguis|sprache=la|typ=Lemma}} (Leib und Blut). Über der Kirche auf dem Felsen ragt eine Monstranz auf. {{Inschrift|In mir aleinig wird angebet / und austhailt das Brod|sprache=de}}. Die katholische Kirche ist hier als alleinige Verwalterin und Vermittlerin der Eucharistie gezeigt.
+
+{{Entität|5|rolle=Deckenbild|titel=Schiff|bild=Band07_chunk001_p025_img005.jpg|id=trte4omg}} Petrus sitzt in einem Schifflein. Ohne Inschrift. Das Schiff ist Bild der Kirche.
+
+{{Entität|6|rolle=Deckenbild|titel=Schlüssel und Papststab über Kirche|bild=Band07_chunk001_p025_img006.jpg|id=cmuyom2c}} {{Inschrift|Claves Coelorum|sprache=la|typ=Lemma}} (Schlüssel zum Himmel). Auf der Kirche sind Schlüssel und Papststab zu sehen. {{Inschrift|In mir aleinig man von Sinden / den Nachlaß kann finden|sprache=de}}. Hier wird auf die Binde- und Lösegewalt der Kirche hingewiesen.
+
+{{Entität|7|rolle=Deckenbild|titel=Kirche auf Felsen im Sturm|bild=Band07_chunk001_p025_img007.jpg|id=s0k75ah5}} {{Inschrift|Non divellor Fluctibus|sprache=la|typ=Lemma}} (Ich werde von den Wogen nicht weggerissen). Kirche auf dem Felsen in wildbewegter Flut. {{Inschrift|Obs schon brausent auf mich gehen / bleib ich doch bestendig stehen|sprache=de}}.
+
+{{Entität|8|rolle=Deckenbild|titel=Wölfe am Fuß der Kirche|bild=Band07_chunk001_p025_img008.jpg|id=gd10pd1m}} {{Inschrift|Non timet Lupos|sprache=la|typ=Lemma}} (Sie fürchtet Wölfe nicht). Am Fuß des Felsens, auf dem die Kirche steht, sind Wölfe dargestellt. Auf der Kuppellaterne der Kirche ist eine runde Sonne (Mond) zu sehen. {{Inschrift|Viel Wölfe mich umschleichen / werd ihnen niemals weichen|sprache=de}}.
+
+{{Entität|9|rolle=Deckenbild|titel=Kirche über Regenwolken|bild=Band07_chunk001_p025_img009.jpg|id=o13g0rw9}} {{Inschrift|Non Timet Imbres|sprache=la|typ=Lemma}} (Sie fürchtet Regen nicht). Kirche auf dem Fels, der über die Wolken emporragt. {{Inschrift|Woll öffter am berg sich ein wölkk ansetzt / kan doch was hoch oben nit werden benetzt|sprache=de}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk001_p025_img001.jpg|1 Ketzer bedrohen die Kirche
+File:Band07_chunk001_p025_img002.jpg|2 Schlangen
+File:Band07_chunk001_p025_img003.jpg|3 Kruzifix über Kirche
+File:Band07_chunk001_p025_img004.jpg|4 Monstranz über Kirche
+File:Band07_chunk001_p025_img005.jpg|5 Schiff
+File:Band07_chunk001_p025_img006.jpg|6 Schlüssel und Papststab über Kirche
+File:Band07_chunk001_p025_img007.jpg|7 Kirche auf Felsen im Sturm
+File:Band07_chunk001_p025_img008.jpg|8 Wölfe am Fuß der Kirche
+File:Band07_chunk001_p025_img009.jpg|9 Kirche über Regenwolken; 1–9 Ecclesia-Embleme
+</gallery>
+
+{{Entität|W<sub>a–b</sub>|rolle=Deckenbild|titel=Petrus und Paulus|id=m2edz4rq}} '''PETRUS UND PAULUS''' Anstelle der Fenster befinden sich an der N-Seite des {{Abk|AR}} zwei große Wandbilder, die die beiden Kirchenpatrone darstellen.
+
+{{Entität|W<sub>a</sub>|rolle=Deckenbild|titel=Petrus|bild=Band07_chunk001_p025_img010.jpg|id=tnueqaa9}} '''PETRUS''' {{Inschrift|Cuncta Patent|sprache=la|typ=Lemma}} (Alles ist offenbar). Auf einem Thronsessel sitzt Petrus an einem Tisch, gekleidet in Albe, roten Schulterkragen, Käppchen und Stola. Er hat die Hände lehrend erhoben. Auf dem Tisch liegt die Tiara. Rechts zeigt ein Ausblick einen Rundbau mit Türmen, das Bild der Ecclesia. Über ihr schweben zwei Putten mit den Schlüsseln Petri und einem kleinen Lorbeerkranz. {{Inschrift|die schlissl zum himmel, die schlissl zur höllen / beyde hat Christus S. Peter gegeben, / da kanst dir auß beden ietz einen erwöllen / den der zu dem Todt ghört, oder den zu leben|sprache=de}}.
+
+{{Entität|W<sub>b</sub>|rolle=Deckenbild|titel=Paulus|bild=Band07_chunk001_p025_img011.jpg|id=pxvllltb}} '''PAULUS''' {{Inschrift|cunctos docet|sprache=la|typ=Lemma}} (Alle lehrt er). Auf Stufen sitzt unter einer Draperie der Apostel Paulus und stützt sich auf ein Buch. Er weist mit der Rechten auf eine Szene im Hintergrund – die Bekehrung auf dem Weg nach Damaskus, auf die ein Schriftstrahl vom Himmel fällt {{Inschrift|Saule, Saule, quid me persequeris|sprache=la|typ=Bibelzitat}} ({{Abk|Act}} 9,3–7). Über Paulus schwebt ein Putto mit der Martyrerpalme. {{Inschrift|S. Paulus, kaumb alß er vom himmel / teth hören / das Sequere hat er sich alsbald bekhert / Teth wunder, miracul, vill Völkher teth lehren / drumb bittet ihr menschen das er euch auch lehrt|sprache=de}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk001_p025_img010.jpg|W<sub>a</sub> Petrus
+File:Band07_chunk001_p025_img011.jpg|W<sub>b</sub> Paulus
+</gallery>
+
+{{Entität|W<sub>1–14</sub>|rolle=Deckenbild|titel=Kreuzwegstationen|bild=Band07_chunk002_p002_img002.jpg|id=csj7isqu}} '''KREUZWEGSTATIONEN''' An den Wänden der vier östlichen {{Abk|LHs}}-Joche und an den Wänden der beiden {{Abk|AR}}-Joche sowie denen der Schlußschrägen befinden sich vierzehn große hochrechteckige Wandfresken, die die Stationen des Kreuzwegs darstellen. Die Reihe beginnt im {{Abk|LHs}} hinten an der N-Seite, führt nach vorn, um den {{Abk|AR}} und an der S-Seite des {{Abk|LHs}} zurück. Überschriften mit Stationszählung und Ablaßnennung. Deutsche gereimte Zweizeiler als Unterschriften, jeweils daneben der Name dessen, der das Bild bezahlte. Der Kreuzweg in der Pfarrkirche von Berglern gehört zu den frühen Beispielen dieser Andachtsform in unserem Bereich. Die Andacht zum Leiden Christi war zwar verbreitet, aber nicht die mit Ablässen privilegierte Form, wie sie in den Kirchen der Franziskaner geübt wurde. Papst Clemens XII. hatte am 16.1.1731 verfügt, daß »der schon aller Orthen hoch angesehene, und mit ungemeinen Gnaden und Ablässen gezierdte so genanthe Creizweg durch die unter dem Gehorsamb des P. Generalis des ganzen Franciscaner-Ordtens stehente Obern, auch in andern, dem erstgedachten P. General nit underworffenen Clöstern, Kirchen, und gottseeligen Orthen mit Consens eines R<sup>m</sup> Ordinarii, und Parochi loci, oder geistlichen Vorsteher des Orthes könne errichtet und eingeführt werden« (Brief des Franziskaner-Provinzials P. Sigismund Neudecker in: {{Abk|AEM}}, Pfarrakten Reichenkirchen, Pastoral- und Kultusgegenstände 1671–1890). Um den Kreuzweg zu bekommen trat der Pfarrer zunächst an den jeweiligen P. Provinzial des Franziskaner-Ordens heran, der allein befugt war, ihn einzuführen, und suchte danach um die Genehmigung beim Bischof nach, die erst nach einer Untersuchung erteilt wurde, ob nicht die neue Andacht älteren Andachten, Ablässen oder anderen Devotionsformen Abtrag tun könne.
+
+Es ist anzunehmen, daß Aiglstorffer für die Passionsbilder graphische Vorlagen benutzte, allerdings keine komplette Serie, denn die Kompositionen sind von unterschiedlicher Qualität.
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Verurteilung durch Pilatus|bild=Band07_chunk002_p001_img001.jpg|id=edimqets}} '''VERURTEILUNG DURCH PILATUS''' {{Inschrift|STATIO.I. Vollkommener Ablaß|sprache=de|typ=Beischrift}}. Schauplatz ist eine Tribüne vor dem Hause des Pilatus, der sich eben die Hände in Unschuld wäscht. Zwei Soldaten legen dem gefesselten Jesus den roten Mantel an und geben ihm den Schilfstengel in die Hand. Volksmenge am Fuße der Tribüne. {{Inschrift|der unschuldig Iesus, verdambt wird zum Creutz, / der doch keinem menschen gethan etwas Leyds./ Adm. Rdus. Nobilis Clarissimus, / D: Casparus Perneder SS. Theol. Lit.,/ Eittingensis ad S. Cruorem Ertingae Curat|sprache=de|typ=Bauinschrift}}.
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Kreuzauflegung|bild=Band07_chunk002_p001_img002.jpg|id=afkij2qj}} '''KREUZAUFLEGUNG''' {{Inschrift|STATIO.II. 7. Jahr Ablaß und 7. Quadrag|sprache=de|typ=Beischrift}}: Jesus umfängt das Kreuz, von einer Schar Soldaten und Knechte bedrängt. Links am Bildrand die Häuser Jerusalems. {{Inschrift|1=mit Freuden dein Iesus das Creutz=holtz umbfangt, / und will gar dran sterben, nicht anders verlangt./ Vithus Heigl und sein haus=/frau zu Nider Lehrn, Maria|sprache=de|typ=Bauinschrift}}.
+
+{{Entität|W<sub>3</sub>|rolle=Deckenbild|titel=Erster Fall unter dem Kreuz|bild=Band07_chunk002_p001_img003.jpg|id=popx1sxj}} '''ERSTER FALL UNTER DEM KREUZ''' {{Inschrift|STATIO.III. 7. Jahr Ablaß und 7. Quadragenen|sprache=de|typ=Beischrift}}. Vor einem Stadttor drängt eine Menschenmenge hinter Jesus her, der von einem Henkersknecht an einem Strick gezogen wird. Jesus ist unter der Last des Kreuzes zusammengebrochen. {{Inschrift|1=Sih mein Mensch! Wie dief sich dein Iesus hie bukht;/ wie ihn deine Sinden, und=s Creutz untter trukht./ Joseph Hagn wierth zu mitterlehrn / und Ursula sein Hausfrau|sprache=de|typ=Bauinschrift}}.
+
+{{Entität|W<sub>4</sub>|rolle=Deckenbild|titel=Jesus begegnet seiner Mutter|bild=Band07_chunk002_p001_img004.jpg|id=wmnme70k}} '''JESUS BEGEGNET SEINER MUTTER''' {{Inschrift|STATIO.IIII. 7. Jahr Ablaß, und 7. Quadragenen|sprache=de|typ=Beischrift}}. Jesus, auf dem Kreuzweg von Henkersknechten vorwärtsgedrängt und von zwei Männern im Vordergrund verhöhnt, blickt auf und sieht Maria am Weg stehen, das Schwert in der Brust (einer der sieben Schmerzen Mariä, die meist durch Schwerter dargestellt sind, war die Begegnung mit Jesus auf dem Kreuzweg). {{Inschrift|Trag doch Mitleiden o sindiges Herz;/ denkh was Iesus leidt und sein Muetter für schmertz./ Michael schleibinger göbhardt und / Maria sein hausfrau, von mitterlehrn|sprache=de|typ=Bauinschrift}}.
+
+{{Entität|W<sub>5</sub>|rolle=Deckenbild|titel=Simon hilft Jesus das Kreuz tragen|bild=Band07_chunk002_p001_img005.jpg|id=xltsteiv}} '''SIMON VON CYRENE HILFT JESUS DAS KREUZ TRAGEN''' {{Inschrift|STATIO.V. 7. Jahr und 7. Quadrag: Ablaß|sprache=de|typ=Beischrift}}. Hinter Jesus ist Simon von Cyrene getreten und umfaßt helfend den Schaft des Kreuzes. {{Inschrift|Mit Jesus das Creutz trag, wie Simon gethan, / der Creutzweg führt sicher zum Himmel hinan!|sprache=de|typ=Bauinschrift}} An diesem Bild ist kein Spender vermerkt.
+
+{{Entität|W<sub>6</sub>|rolle=Deckenbild|titel=Veronika reicht Jesus das Schweißtuch|bild=Band07_chunk002_p001_img006.jpg|id=akma0126}} '''VERONIKA REICHT JESUS DAS SCHWEISSTUCH''' {{Inschrift|STATIO.VI. 7. Jahr Ablaß und. 7. Quadrag|sprache=de|typ=Beischrift}}: Jesus hält auf seinem Weg inne und blickt auf Veronika; er reicht ihr das Schweißtuch wieder, auf dem der Abdruck seines Gesichtes zu sehen ist. Hinter Veronika stehen zwei weitere fromme Frauen. {{Inschrift|Betrachte das schweisduech mit Reu und mit schmertz / und trukh es fein offt in dein sindiges Hertz|sprache=de|typ=Bauinschrift}}./ ... (zerstört) / {{Inschrift|sebastian Osterloher bede / zu glässlehrn|sprache=de|typ=Bauinschrift}}
+
+{{Entität|W<sub>7</sub>|rolle=Deckenbild|titel=Jesus fällt zum zweiten Mal|bild=Band07_chunk002_p001_img008.jpg|id=vz81z39n}} '''JESUS FÄLLT ZUM ZWEITEN MAL UNTER DEM KREUZ''' {{Inschrift|STATIO.VII. 7. Jahr Ablaß und 7. Quadrag|sprache=de|typ=Beischrift}}: Jesus, von den begleitenden Soldaten getreten und geschlagen, ist tief unter dem Kreuz zusammengebrochen. {{Inschrift|1=Schon mermahls dein Iesus da ligt auf der Erdt, / dein sindenlast mein mensch ihn also beschwerth./ Frantz huefschmid schmid / zu Perg=, und Lorenz Mayr von glässlehrn|sprache=de|typ=Bauinschrift}}.
+
+{{Entität|W<sub>8</sub>|rolle=Deckenbild|titel=Jesus tröstet die weinenden Frauen|bild=Band07_chunk002_p001_img009.jpg|id=gs69rt2d}} '''JESUS TRÖSTET DIE WEINENDEN FRAUEN''' {{Inschrift|STATIO.VIII. 7. Jahr Ablaß und 7. Quadragenen|sprache=de|typ=Beischrift}}. Vor Jesus kniet eine Mutter mit ihrem Kind; zwei weitere Frauen treten von rechts hinzu. Jesus beugt sich tröstend zu ihnen. {{Inschrift|Nit Weinnen sagt Iesus solt ihr yber mich,/ Mensch! denkh deiner sinden, und weinn yber dich./ Barthlme füscher Wirth / zu Perglehrn und Anna sein / Hausfrau|sprache=de|typ=Bauinschrift}}.
+
+{{Entität|W<sub>9</sub>|rolle=Deckenbild|titel=Jesus fällt das dritte Mal|bild=Band07_chunk002_p001_img010.jpg|id=wy1qwfav}} '''JESUS FÄLLT DAS DRITTE MAL UNTER DEM KREUZ''' {{Inschrift|STATIO.IX. 7. Jahr und 7. Quadrag: Ablaß|sprache=de|typ=Beischrift}}. Jesus liegt am Boden unter dem Kreuz, angetrieben und geschlagen von vier Henkersknechten. {{Inschrift|1=Sih Mensch schau da liget dein heyland und gott, / dein sinden=lasst trukht ihn schier völlig zu Todt./ Lorenz obermair, und Veith / käser beede zu glässlehrn|sprache=de|typ=Bauinschrift}}.
+
+{{Entität|W<sub>10</sub>|rolle=Deckenbild|titel=Jesus wird seiner Kleider beraubt|bild=Band07_chunk002_p001_img011.jpg|id=b57ya5op}} '''JESUS WIRD SEINER KLEIDER BERAUBT''' {{Inschrift|STATIO.X. 7. Jahr und 7. quadrag: Ablaß|sprache=de|typ=Beischrift}}: Jesus steht auf dem Kreuz, das auf dem Boden liegt. Drei Knechte reißen ihm das Gewand vom Leib; links ein junger Mann, der die Kleider in einem Korb verwahrt. {{Inschrift|Sein kleyd Eingebachen|sprache=de}} (angetrocknet), {{Inschrift|in Bluettigen schweiß, / wird ihm herab grissen, verwundt auf ein neuß./ Sebast. Amberger / und Maria sein Hausfrau|sprache=de|typ=Bauinschrift}}.
+
+{{Entität|W<sub>11</sub>|rolle=Deckenbild|titel=Jesus wird ans Kreuz genagelt|bild=Band07_chunk002_p001_img012.jpg|id=kxc5wyo2}} '''JESUS WIRD ANS KREUZ GENAGELT''' {{Inschrift|STATIO.XI. Vollkommener Ablaß|sprache=de|typ=Beischrift}}. Ein Henkersknecht nagelt die Linke Jesu ans Kreuz, während ein anderer das Loch für den Nagel unten bohrt. Drei Soldaten bewachen sie dabei. {{Inschrift|Betracht die annaglung, o mensch! und den schmertz, / sag an ietzt, weinst noch nit, o sindiges Hertz./ Antoni Angermayr Aman, und / Balthasar schekhenhoffer sölmayr / beede am harth|sprache=de|typ=Bauinschrift}} (= Anton Angermayr, Amann am Hart, und Balthasar Scheckenhofer, Söllmayr am Hart).
+
+{{Entität|W<sub>12</sub>|rolle=Deckenbild|titel=Jesus stirbt am Kreuz|bild=Band07_chunk002_p001_img013.jpg|id=z8ck5cif}} '''JESUS STIRBT AM KREUZ''' {{Inschrift|STATIO.XII. Vollkommener Ablaß|sprache=de|typ=Beischrift}}. Jesus hängt zwischen den beiden Schächern am Kreuz. Die Sonne hat sich verfinstert. Unter dem Kreuz stehen Maria und Johannes. {{Inschrift|da sehe Mann, hie wird das heyl aller Welt, / ganz kläglich, o mensch dir vor augen gestelt./ Sebastian Pigelmair von / Perglehrn und Maria sein Hausfrau|sprache=de|typ=Bauinschrift}}.
+
+{{Entität|W<sub>13</sub>|rolle=Deckenbild|titel=Jesus wird vom Kreuz abgenommen|bild=Band07_chunk002_p002_img001.jpg|id=adxankas}} '''JESUS WIRD VOM KREUZ ABGENOMMEN''' {{Inschrift|STATIO.XIII. Vollkommener Ablaß|sprache=de|typ=Beischrift}}. Unter den drei leeren Kreuzen auf Golgatha hält Maria den Leichnam Jesu auf dem Schoß. Ein Schwert steckt in ihrer Brust. Maria Magdalena mit dem Salbgefäß kniet neben dem Leichnam. Dahinter steht weinend Johannes. {{Inschrift|1=Ein schwert hat durchtrungen, das müetterlich herz, / ein Wunder! das sie nit gar gstorben vor schmerz./ Pärthlme Pruner von Perg=/lehrn und Magdalena sein hausfrau|sprache=de|typ=Bauinschrift}}.
+
+{{Entität|W<sub>14</sub>|rolle=Deckenbild|titel=Jesus im Grab|bild=Band07_chunk002_p002_img002.jpg|id=d114dx1o}} '''JESUS LIEGT IM GRAB''' {{Inschrift|STATIO. XIV. Vollkommener Ablaß|sprache=de|typ=Beischrift}}. In einer rings geschlossenen Grabeshöhle liegt der Leichnam Jesu auf einem Stein, von zwei Engeln bewacht. {{Inschrift|da ligt er im grab ietzt o sinder betracht, / dein sind, und sein liebe hat ihn so weith bracht./ Simon Zolner Brod zu Perglehrn / und Maria sein hausfrau|sprache=de|typ=Bauinschrift}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk002_p001_img001.jpg|W<sub>1</sub> Verurteilung durch Pilatus
+File:Band07_chunk002_p001_img002.jpg|W<sub>2</sub> Kreuzauflegung
+File:Band07_chunk002_p001_img003.jpg|W<sub>3</sub> Erster Fall unter dem Kreuz
+File:Band07_chunk002_p001_img004.jpg|W<sub>4</sub> Jesus begegnet seiner Mutter
+File:Band07_chunk002_p001_img005.jpg|W<sub>5</sub> Simon hilft Jesus das Kreuz tragen
+File:Band07_chunk002_p001_img006.jpg|W<sub>6</sub> Veronika reicht Jesus das Schweißtuch
+File:Band07_chunk002_p001_img008.jpg|W<sub>7</sub> Jesus fällt zum zweiten Mal
+File:Band07_chunk002_p001_img009.jpg|W<sub>8</sub> Jesus tröstet die weinenden Frauen
+File:Band07_chunk002_p001_img010.jpg|W<sub>9</sub> Jesus fällt das dritte Mal
+File:Band07_chunk002_p001_img011.jpg|W<sub>10</sub> Jesus wird seiner Kleider beraubt
+File:Band07_chunk002_p001_img012.jpg|W<sub>11</sub> Jesus wird ans Kreuz genagelt
+File:Band07_chunk002_p001_img013.jpg|W<sub>12</sub> Jesus stirbt am Kreuz
+File:Band07_chunk002_p002_img001.jpg|W<sub>13</sub> Jesus wird vom Kreuz abgenommen
+File:Band07_chunk002_p002_img002.jpg|W<sub>14</sub> Jesus im Grab; W<sub>1–14</sub> Kreuzwegstationen
+</gallery>
+
+[[File:Band07_chunk002_p001_img007.jpg|thumb]]
+
+{{Entität|EB<sub>1–13</sub>|rolle=Deckenbild|titel=Christus Salvator Mundi und die zwölf Apostel|id=zwxy1oz2}} '''CHRISTUS SALVATOR MUNDI UND DIE ZWÖLF APOSTEL''' An der Brüstung der unteren Empore befindet sich ein Zyklus von dreizehn Bildern, Darstellungen der zwölf Apostel mit Christus Salvator in der Mitte, alle in Dreiviertelfigur, polychrom, jeweils mit Namensinschrift (keine Abb.).
+
+Von links nach rechts:
+
+{{Entität|EB<sub>1</sub>|rolle=Deckenbild|titel=S. Simon|id=s8kpbyo6}} '''{{Inschrift|S. SIMON|sprache=la|typ=Beischrift}}'''
+
+{{Entität|EB<sub>2</sub>|rolle=Deckenbild|titel=S. Bartholomevs|id=ewqnryuy}} '''{{Inschrift|S. BARTHOLOMEVS|sprache=la|typ=Beischrift}}'''
+
+{{Entität|EB<sub>3</sub>|rolle=Deckenbild|id=pibg1a97}} <i>{{Inschrift|S. IAKOBUS MAIOR|sprache=la|typ=Beischrift}}</i>
+
+{{Entität|EB<sub>4</sub>|rolle=Deckenbild|titel=S. Iohannes|id=pj6z0aww}} '''{{Inschrift|S. IOHANNES|sprache=la|typ=Beischrift}}'''
+
+{{Entität|EB<sub>5</sub>|rolle=Deckenbild|titel=S. Andreas|id=nf6qu5r4}} '''{{Inschrift|S. ANDREAS|sprache=la|typ=Beischrift}}'''
+
+{{Entität|EB<sub>6</sub>|rolle=Deckenbild|titel=S. Petrus|id=mr3vn8jp}} '''{{Inschrift|S. PETRUS|sprache=la|typ=Beischrift}}'''
+
+{{Entität|EB<sub>7</sub>|rolle=Deckenbild|id=x4lr4ash}} <i>{{Inschrift|IESVS SALVATOR MUNDI|sprache=la|typ=Beischrift}}</i>
+
+{{Entität|EB<sub>8</sub>|rolle=Deckenbild|titel=S. Paulus|id=z4sj0au9}} '''{{Inschrift|S. PAULUS|sprache=la|typ=Beischrift}}'''
+
+{{Entität|EB<sub>9</sub>|rolle=Deckenbild|id=dupf13pb}} <i>{{Inschrift|S. IAKOBUS|sprache=la|typ=Beischrift}}</i>
+
+{{Entität|EB<sub>10</sub>|rolle=Deckenbild|titel=S. Tommas|id=pcitk0y4}} '''{{Inschrift|S. TOMMAS|sprache=la|typ=Beischrift}}'''
+
+{{Entität|EB<sub>11</sub>|rolle=Deckenbild|titel=S. Philippus|id=h7r9rrat}} '''{{Inschrift|S. PHILIPPUS|sprache=la|typ=Beischrift}}'''
+
+{{Entität|EB<sub>12</sub>|rolle=Deckenbild|titel=S. Matheus|id=qn91jvli}} '''{{Inschrift|S. MATHEUS|sprache=la|typ=Beischrift}}'''
+
+{{Entität|EB<sub>13</sub>|rolle=Deckenbild|titel=S. Iudas Thadeus|id=kra0v4rd}} '''{{Inschrift|S. IUDAS THADEUS|sprache=la|typ=Beischrift}}'''
+
+== Quellen und Literatur ==
+
+* StAM, LRA 147 505: Baureparaturen und Restaurierungen im 19. Jh., Restaurierung 1922.
+
+* StAL, Regierung Landshut A 4068: Neubau 1733/37.
+
+* StAL, Kirchendeputation Landshut A 1950: Turmbau 1778.
+
+* AEM, Pfarrakten Berglern, 139 3002 01: Pfarrkirchenbauten 1734–1749; 139 3002 02: Pfarrkirche, Baufälle 1866–1922; 139 4001 01: Kirchenstühle, Kreuzweg, Prozessionen, mit Plan der geplanten Heiligen Stiege.
+
+* AEM, Kunsttopographie der Erzdiözese, Dekanat 23/Erding, Pfarrei Berglern, Pfarrkirche St. Peter (Georg Brenninger).
+
+* BLfD, Akt Berglern, Pfarrkirche St. Peter.
+
+* Schmidtsche Matrikel, Bd. 1, S. 547–49.
+
+* Mayer-Westermayer, Bd 1, S. 360–62.
+
+* KDB I OB (2), S. 1213 f.
+
+* Landkreis Erding 1963, S. 150, 225.
+
+* Brenninger 1980, S. 133–35.
+
+* Kemp 1981, S. 162–64.
+
+* Brenninger 1982, S. 109 f.
+
+* Landkreis Erding 1985, S. 317.
+
+* Gnadenstätten im Erdinger Land 1986, S. 79, 87.
+
+* Dehio 1990, S. 126.
+
+* Brenninger, Georg, Die Kirchen der Pfarrei Berglern (Kirchenführer), Berglern 1993.

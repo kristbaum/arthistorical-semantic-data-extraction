@@ -170,6 +170,9 @@ in the template already.
   - The neighbour already holds the same text (its cleaner restored it from
     the OCR): record the move anyway, nothing to insert — `move.py check`
     sees it as placed (Hohenfurch → Haunshofen).
+  - A move recorded by mistake: `move.py remove "$TARGET_ROOT" N` (N from
+    `move.py list`) drops it from the ledger and both report parts; never
+    edit `_moves.jsonl` by hand. Put back by hand what it already removed.
   Moves are only between articles of the same band. Content whose home you
   cannot decide stays where it is and is logged `FOREIGN`.
 - **The book's list of buildings of a place** at the top of the first article

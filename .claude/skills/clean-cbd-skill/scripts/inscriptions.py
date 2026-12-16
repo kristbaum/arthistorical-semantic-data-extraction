@@ -699,10 +699,12 @@ def main() -> None:
             if not free:
                 missed.append(t)
                 continue
+            if re.search(r"[a-zäöüß]{2}[.!?]\s+[A-ZÄÖÜ]\w*\s+\w", t):
+                print(f"  [WARN] --text runs over a sentence end, check its end: »{t}«")
             for i in free:
-                spans[(i, i + len(t))] = apply_overrides(
-                    guess_params(body, i, i + len(t)), over
-                )
+                # the same trim as for candidates: no trailing sentence period
+                s, e = _trim(body, i, i + len(t))
+                spans[(s, e)] = apply_overrides(guess_params(body, s, e), over)
     except ValueError as e:
         sys.exit(str(e))
     # a span inside another one (a shorter --text inside a longer one, in

@@ -58,7 +58,7 @@ def _before(text: str) -> str:
                 out.append(tok.lstrip("»"))
             break
         if tok != "/" and not re.search(r"[IVXLCDM]", re.sub(r"^[A-ZÄÖÜ]", "", tok)) \
-                and not re.fullmatch(r"[IVXLCDM][a-z]*\W*", tok):
+                and not re.fullmatch(r"[IVXLCDM][a-zäöüß]*\W*", tok):
             break
         out.append(tok)
     return " ".join(reversed(out)).strip("«» ")
@@ -105,7 +105,12 @@ def main() -> None:
     if a.text:
         items.append((a.text, a.year))
     if a.file:
-        body = _gloss(shown_text(a.file.read_text(encoding="utf-8")))
+        raw = a.file.read_text(encoding="utf-8")
+        body = _gloss(shown_text(raw))
+        # inscriptions already marked as chronograms: their whole text is the
+        # chronogram (also the line before a » / «)
+        marked = [_gloss(shown_text(t)).strip() for t in re.findall(
+            r"\{\{Inschrift\|([^|{}]*)\|[^{}]*typ=Chronogramm[^{}]*\}\}", raw)]
         # »… (= 1779)« and the prose form »DeXtra … VInDex IgnaVos ergibt die
         # Jahreszahl 1735« (chronogram right before the verb)
         for m in re.finditer(r"(?:\(|(?<=«) )\s*=\s*(1[0-8]\d\d)\s*[),]"
@@ -116,7 +121,9 @@ def main() -> None:
             # short one is reported
             short, whole = _before(body[:m.start()]), _segment(body[:m.start()])
             pick = short
-            for cand in (short, whole, _segment(body[:m.start()], colons=False)):
+            before = body[:m.start()].rstrip(" «»")
+            own = [t for t in marked if t and before.endswith(t)]
+            for cand in (*own, short, whole, _segment(body[:m.start()], colons=False)):
                 if total(cand, a.strict, a.w)[0] == year:
                     pick = cand
                     break

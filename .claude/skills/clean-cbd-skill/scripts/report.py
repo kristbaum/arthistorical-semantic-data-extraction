@@ -189,6 +189,12 @@ def cmd_start(target: Path, src: Path, redo: bool) -> int:
                  if ln.startswith("- MOVED")]
         print(f"[RESTART] {part.relative_to(target)}: unfinished part from an earlier "
               f"run discarded" + (f" ({len(moved)} MOVED entries kept)" if moved else ""))
+    # and moves recorded before this part existed (move.py skips a missing part)
+    try:
+        from move import entry_lines
+        moved += [ln for ln in entry_lines(target, f"{band}/{lemma}") if ln not in moved]
+    except Exception as e:  # noqa: BLE001 — a broken ledger must not block a start
+        print(f"[WARN] MOVED entries from the ledger not restored: {e}")
     part.parent.mkdir(parents=True, exist_ok=True)
     part.write_text(f"## {band} / {lemma}\n<!-- started: {now()} -->\n"
                     + "".join(ln + "\n" for ln in moved), encoding="utf-8")
