@@ -1,0 +1,172 @@
+{{Artikel
+|Band=7
+|Chunk=5
+|Chunkseite=2
+|Originalseitenvon=201
+|Originalseitenbis=208
+|Lemma=Lengdorf, Pfarrkirche St. Petrus
+|Meta=
+|Typ=Sakral
+|Ort=Lengdorf
+|davor=Langengeisling, Friedhofskapelle
+|danach=Maria Thalheim, Pfarrkuratie- und Wallfahrtskirche Mariä Himmelfahrt
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=lyml2ssu}}, Gemeinde Lengdorf, Erzdiözese München und Freising. Die Pfarrei Lengdorf war seit 1738 dem Kollegiatstift St. Zeno in Isen inkorporiert. An der Kirche bestand die Skapulier-Bruderschaft (errichtet 1678). Gericht Erding
+
+'''Patrozinium:''' St. Petrus
+
+'''Zum Bauwerk:''' Spätgotischer Bau (einhüftige Staffelhalle) aus der Zeit vor 1500; Anbau der Bruderschaftskapelle im 18. Jh. (Brenninger, Kunsttopographie). Barockisierung 1760/61: Durch {{Entität|Johann Lethner|rolle=Baumeister|id=c26vnpkb}} wurden die Gewölberippen abgeschlagen, die gotischen Pfeiler umkleidet und der spitzbogige Chorbogen barockisiert. Schöner Rokokostuck. 1919/20 Erweiterung der Kirche um zwei Joche nach W.
+
+{{Abk|LHs}} zu fünf (ursprünglich drei) Jochen, Gliederung an der N-Seite durch Wandvorlagen; tiefe Empore in den zwei westlichen Jochen (Anbau 1919). An der S-Seite des {{Abk|LHs}} öffnet sich eine pfeilergetragene Arkade zu einem Seitenschiff in voller Länge des {{Abk|LHs}}. In den zwei östlichen Jochen des Seitenschiffs schließt nach S die Bruderschaftskapelle an. Belichtung des {{Abk|LHs}} von N durch Rundbogenfenster, von W durch je zwei Fenster ober- und unterhalb der Empore, von S über das belichtete Seitenschiff (bzw. Kapelle). Eingezogener {{Abk|AR}} zu zwei Jochen mit dreiseitigem Schluß, Gliederung durch Wandpfeiler wie im {{Abk|LHs}}; Belichtung von N und S durch je ein Fenster im östlichen Joch und durch zwei Fenster in den Schlußschrägen.
+
+'''Auftraggeber:''' Das Erdinger Gericht meldete am 30.6.1763, die Kirche sei 1762 »durch Guetthättigkeit des Pfarrers mit Stockador: und Mahler Arbeit ausgeziehret worden« (StAL). Pfarrvikar von Lengdorf war {{Entität|Ladislaus Benno Ignaz von Stoixner|rolle=Auftraggeber|id=if9s5mmn}} (seit 1755), Kanonikus von St. Zeno in Isen, der 1765 als Dekan von Isen gewählt wurde, im folgenden Jahr aber (nach dem raschen Tod seines Nachfolgers Rauscher in Lengdorf) als Dekan resignierte und wieder als Pfarrer nach Lengdorf zog. Dort starb er am 3.2.1805 im achtzigsten Lebensjahr (zu Stoixner s. Kat. Freising 1989, S. 232 f.).
+
+'''Autor und Entstehungszeit:''' {{Entität|Joseph Unterleutner|rolle=Maler|id=w82k5qfv}} (*1708 Kiefersfelden †1772 Freising; s. {{Abk|CBD}}, Bd 6, S. 280) 1761/62. Signatur in B (verdorben) {{Inschrift|Joh. Un...erger / pinx. 1761|sprache=la|typ=Signatur|jahr=1761}}. Chronogramm in einer der fünf Chronogramm-Kartuschen am Schalldeckel der Kanzel {{Inschrift|BASILICA / AD HONOREM / PETRI / GLORIOSI APOSTOLI / RENOVATA|sprache=la|typ=Chronogramm|jahr=1761}} (= 1761). Zuschreibung an Unterleutner erstmals durch Brenninger 1981. Ein Vergleich mit den signierten Fresken in Pfrombach ({{Abk|CBD}}, Bd 6, S. 280–89) bestätigt sie. Trotz des sehr schlechten Zustands der Lengdorfer Fresken lassen sich zahlreiche Übereinstimmungen nennen, u.a. die auffallende Vorliebe für achsensymmetrische Kompositionen, oder der Aufbau der Himmelspartien durch parallel verlaufende zarte Wolkenstreifen im Hintergrund, auf denen kissenartige Wolkenringe als Glorienbildungen platziert sind. Bei den besser erhaltenen Figuren in Lengdorf lassen sich auch große Ähnlichkeiten mit den Pfrombacher Figuren feststellen, in den Gesichtstypen, in der rotbraunen bis ockerfarbenen Binnenzeichnung des Inkarnats und in den sorgfältig gezeichneten Gewandfalten.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} und {{Abk|AR}} gotische Gewölbe, deren Rippen abgeschlagen sind; K<sub>1–2</sub> Gewölbe mit Stichkappen
+
+'''Rahmen:''' A Stuckprofil; B mit Rocaille-Ornamenten besetzter Stuckrahmen; A<sub>1–2</sub>, A<sub>a–d</sub>, B<sub>1–2</sub>, B<sub>a–d</sub> Rocaille-Stuckkartuschen; K<sub>1–2</sub> feine Stuckleisten, sparsam mit Ornamenten besetzt
+
+'''Technik:''' Fresko; A und B, K<sub>1–2</sub> polychrom; A<sub>1–2</sub>, A<sub>a–d</sub>, B<sub>1–2</sub>, B<sub>a–d</sub> monochrom Grau-Karmin
+
+'''Maße:'''
+{| class="wikitable"
+! Bereich !! Höhe !! Maße
+|-
+| A || 9,50 m || 7,00×4,30
+|-
+| B || 9,50 m || 5,20×4,00
+|-
+| K<sub>1–2</sub> || 5,40 m || 2,80×2,20
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Inschrift an der Kanzel-Innenseite: {{Inschrift|Renoviert. Joh: Ev: Mang. Mahler / Herr von Puchbah. 1792|sprache=de|typ=Bauinschrift|jahr=1792}}. Sie bezieht sich wohl auf eine Freskenrestaurierung, denn {{Entität|Johann Evangelist Mang|rolle=Person|id=mrkyox6y}} hat im ausgehenden 18. Jh. mehrfach Fresken restauriert. Auf eine farbige Fassung der Raumschale 1861 bezieht sich das Chronogramm {{Inschrift|ECCLESIA EXALBATA / COLORATAQVE / ET IAMQVE ALTARIA / VIRGINIS SCAPVLARIS / GLORIOSIQVE IOSEPHI / EXSTRVCtA|sprache=la|typ=Chronogramm|jahr=1861}} (= 1861). Damals wurden die barocken Fresken mit Ölbildern übermalt. Weitere Inschrift an der Kanzel-Innenseite {{Inschrift|Renovirt v. Ant. Vitzthum Maler u. / Vergolder v. Schwaben 1882|sprache=de|typ=Bauinschrift|jahr=1882}}.
+
+Innenrestaurierung nach dem Umbau 1919/20. Die barocken Deckenbilder wurden aufgefunden, durch {{Entität|Karl Weinzierl|rolle=Person|id=w0h241fk}} aus Isen freigelegt und durch {{Entität|Jakob Huwyler|rolle=Maler|id=ssexm7o8}} aus Valley restauriert. Huwyler malte zwei neue Deckenbilder in den westlich angebauten Jochen, die Bekehrung Pauli und Engel mit den Marterwerkzeugen Petri und Pauli, dazu vier Kartuschenbilder sowie fünf Deckenbilder im Seitenschiff mit den Darstellungen der Geheimnisse des freudenreichen Rosenkranzes. Der Kirchenanbau wurde neu stuckiert.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk005_p002_img001.jpg|Zwickelbilder von Jakob Huwyler 1926 im westlichen Anbau von 1919
+File:Band07_chunk005_p002_img002.jpg|Zwickelbilder von Jakob Huwyler 1926 im westlichen Anbau von 1919
+</gallery>
+
+1956 wurden die Deckenbilder gereinigt und die Raumschale neu gefaßt (Fa. Karl Eixenberger, München). Bei der Restaurierung 1984/85 durch Ludwig und Elisabeth Keilhacker, Taufkirchen an der Vils zeigten sich die Fresken »mit zahlreichen späteren Übermalungen und Ausbesserungen, die sich fast durchwegs farblich verändert haben. Bei der Abnahme der rußigen Schmutzschicht und der Reinigung der Malereien kamen unzählige Fehlstellen zum Vorschein. Breite Putzbänder von Restaurierungsmaßnahmen ziehen sich durch die Gemälde. Die Übermalungen wurden so weit abgenommen, als sich dies ohne Beschädigung der originalen Malerei ausführen ließ. Sämtliche Fehlstellen wurden mit Kaseinfarben retuschiert« (Schreiben Keilhacker, {{Abk|BLfD}}). Trotz sorgfältiger Restaurierung sind die beiden Hauptfresken eigentlich Ruinen.
+
+Inwieweit die Kartuschenbilder noch original sind, fragt sich (vgl. die neuen Kartuschenbilder Huwylers von 1919/20 in den westlichen {{Abk|LHs}}-Jochen). Bei den beiden Bildern in der Bruderschaftskapelle K<sub>1–2</sub> ist nicht mehr viel originale Substanz erhalten.
+
+[[File:Band07_chunk005_p001_img002.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Die Inschrift am Chorbogen {{Inschrift|TU ES PETRUS / ET SUPER / HANC PETRAM / AEDIFICABO / ECCLESIAM MEAM|sprache=la|typ=Bibelzitat}} stammt aus der Zeit der Kirchenerweiterung 1919/21.
+
+{{Entität|A|rolle=Deckenbild|titel=Kreuzigung Petri|bild=Band07_chunk005_p002_img003.jpg|id=hlbb2mmb}} '''KREUZIGUNG PETRI''' Das große Fresko überspannt die beiden östlichen Gewölbejoche des {{Abk|LHs}}. Es zeigt als Schauplatz eine weite Wiese vor den Stadtmauern Roms. Die architektonische Kulisse mit Mauern, Kuppeln und Palästen hinterfängt das Geschehen, sich von Bildrand zu Bildrand ziehend. Dadurch und durch das distanzierende dunkle Repoussoir mit Staffage-Figuren versucht Unterleutner, Räumlichkeit zu schaffen. In der Mitte – auch kompositionell in der Bildachse – wird das Kreuz, an das der Apostel mit dem Kopf nach unten bereits geheftet ist, von drei Henkersknechten aufgestellt. Rechts beobachten ein Offizier, Soldaten und Volk das Geschehen, links ein Liktor mit dem Liktorenbündel, ein Berittener, Soldaten und Volk.
+
+Über der Szene dehnt sich der Himmel mit Engeln und Putten. Hier erscheint ganz oben in den Wolken Christus. Er zeigt seine Wundmale und hat zum Empfang des hl. Petrus die Arme weit ausgebreitet. Ein großer Engel, der über der Kreuzigungsszene schwebt, hält Palmzweig und Lorbeerkranz als Siegeszeichen des Martyrers. Neben ihm streut ein Engel Rosen.
+
+[[File:Band07_chunk005_p002_img003.jpg|thumb|A Kreuzigung Petri]]
+
+A<sub>1–2</sub> und A<sub>a–d</sub> PETRUS-SZENEN UND -EMBLEME Die mittleren Kartuschen an den Gewölbezwickeln des {{Abk|LHs}} (A<sub>1–2</sub>) zeigen Szenen aus dem Leben Petri, die äußeren Kartuschen (A<sub>a–d</sub>) Embleme, wobei bei A<sub>a</sub> und A<sub>d</sub> ein Bezug zur zugehörigen Mittelkartusche festzustellen ist. Bei A<sub>b</sub> und A<sub>c</sub> fehlen die Lemmata.
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Heilung des Lahmen|bild=Band07_chunk005_p003_img002.jpg|id=kxhp82ny}} '''HEILUNG DES LAHMEN''' ({{Abk|Act}} 3,1–8) {{Inschrift|Aur: et Argent: non habet / surge et ambula|sprache=la|typ=Lemma}} (s. {{Abk|Act}} 3,6: »Argentum et aurum non est mihi; quod autem habeo, hoc tibi do: In nomine Jesu Christi Nazareni surge, et ambula«). Vor einer säulengeschmückten Torarchitektur steht Petrus und reicht dem Lahmen ein Brot.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Simon Petrus überwindet Simon Magus|bild=Band07_chunk005_p003_img005.jpg|id=rl83xm7a}} '''SIMON PETRUS ÜBERWINDET SIMON MAGUS''' ({{Abk|Act}} 8,9–24). {{Inschrift|Deus superbis resiscat|sprache=la|typ=Lemma}} (= resistit?) / {{Inschrift|Simon a Simone superatur|sprache=la|typ=Lemma}} (Gott widersteht den Übermütigen – Simon wird durch Simon besiegt). Weiter Platz, von Bauten umgeben. Aus dem Himmel stürzt Simon Magus; Petrus weist auf ihn.
+
+{{Entität|A<sub>a</sub>|rolle=Deckenbild|titel=Wundertätige Hand|bild=Band07_chunk005_p003_img001.jpg|id=fr0fpy2w}} {{Inschrift|Manus mirabilis|sprache=la|typ=Lemma}} (Wunderbare Hand). Eine Hand erscheint aus den Wolken; aufgehende Sonne. Das Bild bezieht sich auf die Wunderkraft des hl. Petrus, die Thema des daneben liegenden Bildes A<sub>1</sub> ist.
+
+{{Entität|A<sub>b</sub>|rolle=Deckenbild|titel=Sonnenblume|bild=Band07_chunk005_p003_img003.jpg|id=qgdwzm0a}} Sonnenblume, die sich zur Sonne wendet. Häufiges Bild für die Gottesliebe der Heiligen, bei {{Abk|Picinelli}} auch für Petrus genannt (Lib. XI, Nr. 60, s. v. heliotropium).
+
+{{Entität|A<sub>c</sub>|rolle=Deckenbild|titel=Engel|bild=Band07_chunk005_p003_img006.jpg|id=dxr7z39l}} Engel, der zur Sonne fliegt. Es dürfte sich um eine Verfälschung der ursprünglichen Darstellung handeln.
+
+{{Entität|A<sub>d</sub>|rolle=Deckenbild|titel=Sturz des Ikarus|bild=Band07_chunk005_p003_img004.jpg|id=wspunls3}} {{Inschrift|Lapsu gravi perium|sprache=la|typ=Lemma}} (sic; wohl pereunt. Durch schweren Fehler gehen sie zugrunde). Sturz des Ikarus. »Icarus, Emblemate propositus, epigraphen tenet. UT LAPSU GRAVIORE RUANT, TOLLUNTUR IN ALTUM« ({{Abk|Picinelli}}, Lib. III, Nr. 72, s. v. Icarus). »Eos omnes hoc Emblema notat, qui ultra ingenii, nobilitatis, aut opum suarum vires ad dignitatum praecipitia evehi cupiunt. Vesano hoc ausu excoecatus Simon Magus, cum daemonum ope ad coelos evolare contenderet, subito prostratus, supino, ruptoque corpore in imam terram recidit« ({{Abk|loc. cit.}}, Nr. 74). Das Bild bezieht sich auf den Sturz des Simon Magus in A<sub>2</sub>.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk005_p003_img002.jpg|A<sub>1</sub> Heilung des Lahmen; A<sub>1–2</sub>, A<sub>a–d</sub> Petrus-Szenen und -Embleme
+File:Band07_chunk005_p003_img005.jpg|A<sub>2</sub> Simon Petrus überwindet Simon Magus; A<sub>1–2</sub>, A<sub>a–d</sub> Petrus-Szenen und -Embleme
+File:Band07_chunk005_p003_img001.jpg|A<sub>a</sub> Wundertätige Hand; A<sub>1–2</sub>, A<sub>a–d</sub> Petrus-Szenen und -Embleme
+File:Band07_chunk005_p003_img003.jpg|A<sub>b</sub> Sonnenblume; A<sub>1–2</sub>, A<sub>a–d</sub> Petrus-Szenen und -Embleme
+File:Band07_chunk005_p003_img006.jpg|A<sub>c</sub> Engel; A<sub>1–2</sub>, A<sub>a–d</sub> Petrus-Szenen und -Embleme
+File:Band07_chunk005_p003_img004.jpg|A<sub>d</sub> Sturz des Ikarus; A<sub>1–2</sub>, A<sub>a–d</sub> Petrus-Szenen und -Embleme
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Einsetzung Petri zum Oberhaupt der Kirche|bild=Band07_chunk005_p004_img002.jpg|id=c8wd8lqp}} '''EINSETZUNG PETRI ZUM OBERHAUPT DER KIRCHE''' ({{Abk|Mt}} 16,16–19 u. {{Abk|Par.}}) Inmitten einer weiten Landschaft kniet Petrus vor Christus, von den übrigen Aposteln umgeben. Zwischen Petrus und Jesus ist Judas mit dem Beutel zu sehen, klein und nur mit dem Oberkörper sichtbar, als wenn er aus einer nach hinten abfallenden Bildtiefe käme. Die weite Himmelsdarstellung umschließt am W-Rand des Bildes die Hl.-Geist-Öffnung mit der Taube.
+
+In mehreren Motiven wird auf Begebenheiten angespielt, die Petrus zum Oberhaupt der Kirche machten. Über der Szene halten zwei Putten gekreuzt zwei große Schlüssel, einen goldenen und einen silbernen. Hinter der Szene ragt ein steiler Felsen, das Symbol des hl. Petrus, mit einem Rundtempel, dem Symbol der Ecclesia, auf. Ecclesia in päpstlichen Gewändern mit Tiara und dreifachem Kreuzstab sitzt rechts im Vordergrund auf einem Thronsessel. Zu ihren Füßen sind die Gesetzestafeln des Moses zu sehen, vor ihr auf der Wiese weiden weiße Lämmer. Ein dunkleres Zicklein greift ein höllisches Ungeheuer an, das von links aus einem Abgrund kommt. Ein Blitz zuckt von der Spitze des dreifachen Kreuzstabes und trifft das Untier.
+
+Das Bild ist eine Kompilation dreier Szenen aus dem Neuen Testament. Mehrere Motive erinnern an {{Abk|Mt}} 16, 18f.: »Du bist Petrus, der Fels, und auf diesen Felsen will ich meine Kirche bauen (Fels mit Rundtempel), und die Pforten der Hölle werden sie nicht überwältigen (Höllentier im Vordergrund). Ich will Dir die Schlüssel des Himmelsreiches geben (Putten mit Schlüsseln)«; an {{Abk|Jo}} 21,17: »Weide meine Lämmer« (Schafe im Vordergrund, s. auch das anschließende Kartuschenbild B<sub>a</sub>) und an die Berufung Petri in {{Abk|Mt}} 4,19: »Von nun an werdet ihr Menschenfischer sein« (Fischer auf dem See im Hintergrund).
+
+[[File:Band07_chunk005_p004_img002.jpg|thumb|B Einsetzung Petri zum Oberhaupt der Kirche]]
+
+B<sub>1–2</sub> und B<sub>a–d</sub> PETRUS-SZENEN UND -EMBLEME Die mittleren Kartuschen an den Gewölbezwickeln des {{Abk|AR}} (B<sub>1–2</sub>) zeigen Szenen aus dem Leben Petri, die äußeren Kartuschen (B<sub>a–d</sub>) Embleme.
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Petrus wandelt über das Wasser|bild=Band07_chunk005_p003_img008.jpg|id=f0rwy603}} '''PETRUS WANDELT ÜBER DAS WASSER''' ({{Abk|Mt}} 14, 22–31). {{Inschrift|Sequere me|sprache=la|typ=Lemma}} (Folge mir). Durch die Inschrift auf der Darstellung des über das Wasser gehenden Petrus wird darauf angespielt, daß Petrus Christus nicht nur über das Wasser, sondern auch in den Tod nachfolgte: Nach der dreifachen Frage »Liebst Du mich?« sagte Christus Petrus dessen Tod voraus. »Hoc autem dixit significans qua morte clarificaturus esset Deum. Et cum hoc dixisset, dicit ei: Sequere me« ({{Abk|Jo}} 21,19).
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Petrus, liebst du mich?|bild=Band07_chunk005_p003_img011.jpg|id=s9fzqqhz}} '''PETRUS, LIEBST DU MICH''' ({{Abk|Jo}} 21, 15–17). {{Inschrift|Ames Petrus|sprache=la|typ=Lemma}}. Christus steht vor Petrus und weist auf ihn. Die dreifache Frage Christi nach seiner Auferstehung, ob Petrus ihn liebe, »Simon Ioannis, diligis me plus his? ... Simon Ioannis, diligis me? ... Simon Ioannis, amas me?« bejahte Petrus dreimal, worauf Christus ihm den Auftrag gab »Weide meine Lämmer ... weide meine Schafe« (s. die angrenzende Darstellung der Lämmer im Hauptbild B).
+
+{{Entität|B<sub>a</sub>|rolle=Deckenbild|titel=Hirtenamt Petri|bild=Band07_chunk005_p003_img007.jpg|id=drw59kqo}} {{Inschrift|Pacem nobis dona|sprache=la|typ=Lemma}} [Domine]. (Gib uns Frieden). Hirte mit zwei Schafen. Das Bild spielt auf das Hirtenamt Petri an.
+
+{{Entität|B<sub>b</sub>|rolle=Deckenbild|titel=Adler fliegt zur Sonne|bild=Band07_chunk005_p003_img009.jpg|id=qs7399xp}} {{Inschrift|Matris ad exemplum|sprache=la|typ=Lemma}} (Nach dem Beispiel der Mutter). Adler fliegt mit seinen Jungen zur Sonne. Das häufig gebrauchte Bild bezieht sich hier auf Petrus, der Jesus nachfolgte ({{Abk|Picinelli}}, Lib. IV, Nr. 186, s. v. aquila: EXEMPLA TRAHUNT).
+
+{{Entität|B<sub>c</sub>|rolle=Deckenbild|titel=Petrus als Fels im Sturm|bild=Band07_chunk005_p003_img012.jpg|id=iuacdssl}} {{Inschrift|Non praevalebunt|sprache=la|typ=Lemma}} (Sie sind nicht stärker). Fels in stürmischen Wellen; zwei Windgötter blasen auf ihn. Der Fels ist hier Bild der Kirche, die unüberwindlich fest steht.
+
+{{Entität|B<sub>d</sub>|rolle=Deckenbild|titel=Petrus als Fels der Kirche|bild=Band07_chunk005_p003_img010.jpg|id=e0wrzqd6}} {{Inschrift|Petrus vincit|sprache=la|typ=Lemma}} (Petrus siegt). Felsen. Das Emblem sagt dasselbe aus wie B<sub>c</sub>.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk005_p003_img008.jpg|B<sub>1</sub> Petrus wandelt über das Wasser; B<sub>1–2</sub>, B<sub>a–d</sub> Petrus-Szenen und -Embleme
+File:Band07_chunk005_p003_img011.jpg|B<sub>2</sub> Petrus, liebst du mich?; B<sub>1–2</sub>, B<sub>a–d</sub> Petrus-Szenen und -Embleme
+File:Band07_chunk005_p003_img007.jpg|B<sub>a</sub> Hirtenamt Petri; B<sub>1–2</sub>, B<sub>a–d</sub> Petrus-Szenen und -Embleme
+File:Band07_chunk005_p003_img009.jpg|B<sub>b</sub> Adler fliegt zur Sonne; B<sub>1–2</sub>, B<sub>a–d</sub> Petrus-Szenen und -Embleme
+File:Band07_chunk005_p003_img012.jpg|B<sub>c</sub> Petrus als Fels im Sturm; B<sub>1–2</sub>, B<sub>a–d</sub> Petrus-Szenen und -Embleme
+File:Band07_chunk005_p003_img010.jpg|B<sub>d</sub> Petrus als Fels der Kirche; B<sub>1–2</sub>, B<sub>a–d</sub> Petrus-Szenen und -Embleme
+</gallery>
+
+== Bruderschaftskapelle ==
+
+Zwei Fresken sind am Gewölbe der südlich an das Seitenschiff angebauten Bruderschaftskapelle, in der einst der Altar der Skapulier-Bruderschaft stand. Der Altar des 18. Jh. zeigte eine Statue »Mariae de Monte Carmelo haltend auf den linkhen Armb das Jesulein« und 2 Skapuliere (1732; durch eine neubarocke Gruppe ersetzt). Dieses Marienbild galt als wundertätig (Schmidt). An der Rückwand ein ehemaliges Altargemälde, Maria und Heilige verehren das Jesuskind, von {{Entität|Franz Joseph Degle|rolle=Person|id=gy7zqld2}} 1755.
+
+{{Entität|K<sub>1</sub>|rolle=Deckenbild|titel=Name Mariens|bild=Band07_chunk005_p004_img001.jpg|id=nc5xej2q}} '''NAME MARIENS''' In einer lichten Strahlenglorie der Name Mariens, aus dünnen Ranken gebildet. In den Ecken des Bildes sind mehrere Puttenköpfchen zu erkennen. Das Bild dürfte 1919/20 weitgehend erneuert worden sein.
+
+[[File:Band07_chunk005_p004_img001.jpg|thumb|Fresko in der Bruderschaftskapelle K<sub>1</sub> Name Mariens]]
+
+{{Entität|K<sub>2</sub>|rolle=Deckenbild|titel=Skapulierübergabe an den hl. Simon Stock|bild=Band07_chunk005_p005_img001.jpg|id=jswoq739}} '''SKAPULIERÜBERGABE AN DEN HL. SIMON STOCK''' Simon Stock kniet links im Bild. Er trägt den graubraunen Habit der Karmeliter und darüber einen weißen Mantel. Vor ihm erscheint Maria mit dem Kind auf einer Wolke. Sie neigt sich ihm zu und überreicht ihm das Skapulier. Ein Putto hält ein Schriftband {{Inschrift|Signum Salutis|sprache=la|typ=Beischrift}}. Rechts unten ist das Fegfeuer zu sehen, darin drei Arme Seelen. Die mittlere Seele hat ein Skapulier um den Hals. Ein Engel neigt sich ihr zu und zieht sie an den Bändern des Skapuliers aus den Flammen. Darüber hält ein zweiter, kleiner Engel ein Skapulier und beugt sich nach unten, wie um eine weitere Seele zu erretten. Weite Partien des Bildes scheinen erneuert, wenn auch die Komposition wohl original ist.
+
+[[File:Band07_chunk005_p005_img001.jpg|thumb|Fresko in der Bruderschaftskapelle K<sub>2</sub> Skapulierübergabe an den hl. Simon Stock]]
+
+Nach der Überlieferung erschien dem Karmeliten Simon Stock am 16.7.1251 in Cambridge die Jungfrau Maria und überreichte ihm das Skapulier mit den Worten: »Empfange mein geliebter Sohn dieses Skapulier deines Ordens. Es ist das besondere Gnadenzeichen, welches ich für Dich und die Kinder am Berge Karmel erfleht habe«. Das Skapulier galt als Unterpfand des Heiles für alle jene, die mit ihm bekleidet starben. Eine der Aufgaben der Bruderschaftsmitglieder bestand darin, für die Armen Seelen zu beten und sie damit aus dem Fegfeuer zu erlösen. Darauf spielt das Motiv des Engels an, der die Arme Seele am Skapulier aus den Flammen zieht.
+
+== Quellen und Literatur ==
+
+* BHStA I, Landshuter Abgabe 1993, 193: Seitenaltäre 1737/38; 194: Turmerneuerung 1740.
+
+* StAM, LRA 147786: Erweiterung der Kirche 1919/21 und Restaurierung 1921.
+
+* StAL, Regierung Landshut A 4100: Barockisierung, Altäre 1760–63.
+
+* AEM, Pfarrakten Lengdorf: Pfarrbeschreibung; Pastoral- und Kultusgegenstände: Altäre 1846/47; Bauten II: Innenrestaurierung 1921.
+
+* AEM, Kunsttopographie der Erzdiözese, Dekanat 21/Dorfen, Pfarrei Lengdorf, Pfarrkirche St. Peter (Georg Brenninger).
+
+* BLfD, Akt Lengdorf, Pfarrkirche St. Peter.
+
+* Schmidtsche Matrikel, Bd 2, S. 101 f.
+
+* Mayer-Westermayer, Bd 1, S. 207–10.
+
+* KBD I OB (2), S. 1262 f.
+
+* J.S., Zur Kirchweihe in Lengdorf, in: Dorfener Zeitung vom 10.7.1921 (Ausschnitt im AEM, Bauten II).
+
+* Kemp, S. 238 f.
+
+* Brenninger, Georg, Josef Unterleutner, ein Freisinger Maler der Barockzeit, in: Amperland 17, 1981, S. 151–55.
+
+* Gandl, Anton, Lengdorf und die Filialen, in: Lengdorf 1090–1990. Bilder, Dokumente, Erinnerungen aus einer Landgemeinde im Isental, Lengdorf 1990, S. 249–94.
+
+* Greimel, Angela, Bruderschaften in Lengdorf, in: Lengdorf 1090–1990. S. 295–302.
+
+* Landkreis Erding 1985, S. 367 f.
+
+* Dehio 1990, S. 593.

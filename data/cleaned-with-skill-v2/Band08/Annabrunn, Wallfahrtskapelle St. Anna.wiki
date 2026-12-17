@@ -1,0 +1,112 @@
+{{Artikel
+|Band=8
+|Chunk=1
+|Chunkseite=15
+|Originalseitenvon=27
+|Originalseitenbis=30
+|Lemma=Annabrunn, Wallfahrtskapelle St. Anna
+|Meta=
+|Typ=Sakral
+|Ort=Annabrunn
+|davor=Ampfing, Friedhofskapelle Schmerzhafte Mutter Gottes
+|danach=Au am Inn, ehem. Augustiner-Chorherrenstift
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Wallfahrtskapelle|rolle=Bauwerk|id=qlxmxm9u}}, Pfarrei Flossing, Verwaltungsgemeinschaft Polling, Erzdiözese München und Freising; z.Z. der Ausmalung war die Pfarrei Flossing dem Kollegiatstift in Mühldorf inkorporiert, Erzdiözese Salzburg. Ehem. Gericht Mörmoosen
+
+'''Patrozinium:''' St. Anna
+
+'''Zum Bauwerk:''' Neubau einer steinernen Kapelle an der Stelle einer hölzernen 1628/29 durch den Mühldorfer Ratsherrn und Handelsmann {{Entität|Wolfgang Schmid|rolle=Stifter|id=l7atgm31}} und seine Ehefrau Ursula. Grundsteinlegung 1628 durch den Archidiakon und Propst von Gars, {{Entität|Peter Mittmann|rolle=Propst|id=z19v3wzg}}, Weihe am Annafest (26.7.) 1629 durch {{Entität|Johann Christoph von Liechtenstein|rolle=Bischof|id=omn52aco}}, Bischof von Chiemsee (Weiheinschrift an der S-Wand von 1629). Barockisierung der kleinen Kirche wohl in zeitlichem Zusammenhang mit den Umbaumaßnahmen in Polling, Oberneukirchen und Grünbach im Gericht Mörmosen um 1757/59. Kreilinger (S. 118) vermutet als Baumeister {{Entität|Franz Alois Mayr|rolle=Baumeister|id=iqp13lks}} und schreibt diesem auch die Freskorahmen zu.
+
+Kleiner Saalbau (8,00×4,50 m) zu zwei Jochen, gleichbreite Altarnische (1,50×4,50m), dreiseitig geschlossen. Turmvorbau im W, der im Erdgeschoß als Vorhalle ausgebildet ist, Sakristeianbau im S. Pilastergliederung. Belichtung durch Rechteckfenster mit geschwungenen Abschlüssen, zwei nördlich, eins südlich.
+
+Nahe bei der Kirche befindet sich eine Quelle, der als heilkräftig geltende Annabrunnen.
+
+'''Auftraggeber:''' Pfarrvikar von Flossing war {{Entität|Franz Ignaz Erber|rolle=Auftraggeber|id=ihlfqpos}} (1742–69), der in seiner Amtszeit auch in den Kirchen von Oberflossing, Oberneukirchen, Grünbach und Polling Barockisierungen durchführte.
+
+Die Annahme liegt nahe, daß {{Entität|Joseph Schmid|rolle=Stifter|id=e2rav5h3}}, der 1748 den Hochaltar renovieren ließ (Stifterinschrift an der W-Wand {{Inschrift|... anno 1748 ist dieser Altar widerum von Herrn / Joseph Schmidt auch Bürger und Handelsmann mit seiner Hausfrau Maria / Katharina Schmidt geborne Perghofferin wider neu renovirt wor / den ...|sprache=de|typ=Bauinschrift|jahr=1748}}), auch die Ausmalung bezahlte. Vorgänger von Pfarrvikar Erber war Pfarrer {{Entität|Wolfgang Joseph Schmid|rolle=Pfarrer|id=quwknjtw}} (†1736), der ein Legat für Kirchenzier hinterließ (S. auch Oberflossing, Seelenkapelle, S. 203).
+
+'''Autor und Entstehungszeit:''' Autor unbekannt, um 1757/59. Es handelt sich um eine einfache ländliche Rokokomalerei. Mit einem der bekannten Freskanten im Bereich Mühldorf läßt sie sich nicht in Verbindung bringen. Aus historischen Gründen liegt die Autorschaft eines Mühldorfer Malers nahe. {{Entität|Paul Kurz der Jüngere|rolle=Maler|id=otp2g4cc}} kann als Freskomaler in St. Katharina in Mühldorf abgegrenzt werden, wo er sich als ein gewandterer Maler zeigt. Um 1750 war in der Pfarrei Flossing mehrfach der Neuöttinger Maler {{Entität|Johann Michael Lechner|rolle=Maler|id=fc2qzn3o}} beschäftigt (siehe S. 347). Sein Malstil ist noch unbekannt.
+
+Im Zusammenhang mit dem Baumeister Franz Alois Mayr ist auch ein Maler aus Trostberg vorstellbar. 1761 ließ sich {{Entität|Franz Joseph Soll|rolle=Maler|id=baqq1tfr}} dort nieder; möglicherweise war er auch schon vorher in der Gegend tätig. Goerge vermutet Soll schon 1754 als Fassmaler »Joseph« neben {{Entität|Johann Baptist Zimmermann|rolle=Maler|id=jj2msshc}} in Margarethenberg, Lkr. Altötting (Dieter Goerge, Johann Nepomuk della Croce 1736–1819. Leben und Werk. Burghauser Geschichtsblätter 50, 1998, S. 312.) Solls frühe Werke zeigen teilweise ähnliche Staffagefiguren, die fast körperlos und ähnlich Strichmännchen gemalt sind. Auch unlogisch gestaltete Schauplätze und Architekturstaffagen finden sich hier noch. Die gemalte Rocailledekoration in Annabrunn ist der in Neufahrn (S. 186f.) durchaus ähnlich. Unter diesem Gesichtspunkt könnten die Fresken in Annabrunn als frühe Arbeiten Franz Joseph Solls zur Diskussion gestellt werden (s. S. 349).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' A–C Flachtonne mit Stichkappen, die sich fast im Scheitel treffen und die in halber Fensterhöhe auf dem Pilastergebälk ruhen
+
+'''Rahmen:''' A–C geschwungenes Stuckprofil, ockerfarben mit gelber Innenleiste, 1–4 gemalte Rocaillemedaillons in karmin
+
+'''Technik:''' Fresko; A–C polychrom, 1–4 monochrom ocker
+
+'''Maße:'''
+{| class="wikitable"
+! Bereich !! Höhe !! Maße
+|-
+| A || 4,15 m || 1,30×2,60
+|-
+| B || 4,15 m || 2,60×2,60
+|-
+| C || 4,15 m || 1,30×2,60
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1870 ({{Abk|Mayer-Westermayer}}, S. 104) und 1947. Bei einer Restaurierung vor 1976 wurde das Wandfresko mit dem Annabrunnen freigelegt. Letzte Restaurierung 1982 durch Karl Holzner, Ampfing. Die Hintergründe wurden freigelegt und die Ornamente nachgebessert, ein Apostelkreuz wurde freigelegt und durch 11 weitere ergänzt. Die Fresken wurden gereinigt unter Belassung der Übermalungen von 1947. Ein Fresko an der O-Wand des Außenbaus ist signiert gem 1982 / K. Holzner.
+
+[[File:Band08_chunk001_p014_img003.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Alle Gewölbeflächen außerhalb der Bildfelder sind mit violettroten Rocaille-Ornamenten ausgefüllt, die mit goldfarbenen Blütenranken und Puttoköpfchen durchwirkt sind. Das Programm beschäftigt sich mit der Kirchenpatronin Anna. A zeigt die Verheißung der Geburt Mariens, B die Geburt und C St. Anna als Patronin. Am Altar ist eine plastische Gruppe der Anna Selbdritt. Die vier Anna-Szenen (1–4), die B umgeben, bilden keine ikonographisch einheitliche Serie, sondern sind ganz verschiedenen Charakters (biblisch, typologisch, emblematisch, lokalhistorisch). In drei Darstellungen wird auf die Lokalgeschichte und die Gnadenquelle von Annabrunn eingegangen (3, 4, W).
+
+{{Entität|A|rolle=Deckenbild|titel=Verheißung der Geburt Mariens an Anna und Joachim|bild=Band08_chunk001_p015_img003.jpg|id=gfbadl0j}} '''VERHEISSUNG DER GEBURT MARIENS AN ANNA UND JOACHIM''' Der Schauplatz ist zweigeteilt: Links sitzt vor einem Torbau, der von zwei Sockelbauten mit bekrönenden Vasen flankiert wird, Anna im gelben Umhang und rosa Kleid, den Kopf mit einem blaugrauen Tuch bedeckt. Sie hat die Hände gefaltet und blickt zu einem Engel auf, der ihr in einem Medaillon ein Bild des Mädchens Maria zeigt. Rechts sitzt unter einem Baum, die Hirtenschippe in der Hand, Joachim bei seinen ruhenden Schafen. Auch er erblickt einen Engel, der von Licht umgeben auf ihn zuschwebt. In den Wolken erscheint die Dreifaltigkeit, begleitet von Engeln.
+
+Die Vorgeschichte der Mariengeburt erzählt die Legenda aurea ({{Abk|LA-Benz}}, S. 679): Joachim und Anna, die zwanzig Jahre kinderlos waren, zogen nach Jerusalem, um im Tempel zu opfern. Der Priester wies Joachim als Unfruchtbaren in aller Öffentlichkeit zurück, und aus Scham versteckte sich Joachim bei seinen Hirten. Dort erlebte er die Erscheinung eines Engels, der ihm eine Tochter verhieß. Derselbe Engel erschien auch Anna, die um den vermißten Joachim trauerte, und beide hieß er, an der Goldenen Pforte in Jerusalem aufeinander zu warten. Das Tor ist Hinweis auf die Goldene Pforte und die Begegnung von Joachim und Anna, die mit dem Ereignis der Empfängnis Mariens gleichgesetzt wird.
+
+[[File:Band08_chunk001_p015_img003.jpg|thumb|A Verheißung der Geburt Mariens an Anna und Joachim]]
+
+{{Entität|B|rolle=Deckenbild|titel=Geburt Mariens|bild=Band08_chunk001_p015_img001.jpg|id=r31ihk4n}} '''GEBURT MARIENS''' Bildschauplatz ist ein Innenraum, durch das große Bett links als Schlafraum gekennzeichnet, in den himmlisches Licht einbricht. Putten schweben in lichten Wolken um das Trinitätssymbol. Rechts geht über eine Brüstung der Blick ins Freie. In der Mitte sitzt Anna, das neugeborene Kind Maria im Arm, hinter ihr Joachim mit einer Blume in der Hand. Ein Putto richtet die Wiege her.
+
+[[File:Band08_chunk001_p015_img001.jpg|thumb|B Geburt Mariens]]
+
+{{Entität|C|rolle=Deckenbild|titel=Patronin St. Anna|bild=Band08_chunk001_p015_img002.jpg|id=wq00hgtr}} '''PATRONIN ST. ANNA''' Die hl. Anna, begleitet von zwei Engeln, hat sich auf einer Wolke auf der Erde niedergelassen, nahe der Annakapelle. Gottvater (im Maßstab stark verkleinert) ist darüber in Wolken zu sehen. In der Landschaft von Annabrunn sind Bittflehende und Stifter dargestellt: links neben der Kirche der Pfarrer und ein vornehmer Bürger mit zwei Frauen in historisierender frühbarocker Tracht, allem Anschein nach der Ratsherr Wolfgang Schmid aus Mühldorf (†1634) mit seiner Frau {{Entität|Ursula Behr|rolle=Stifterin|id=l5vw1jn4}} (†1657). Die andere Frau könnte die verstorbene erste Frau Schmids sein. In dem Pfarrer ist entweder der amtierende Pfarrer Ignaz Erber von Flossing dargestellt oder dessen 1736 verstorbener Vorgänger Wolfgang Joseph Schmid von Flossing, der auch zur Stifterfamilie Schmid gehörte. Auf der rechten Seite kniet neben einem Blinden und einem Krüppel ein junges Paar, einfacher gekleidet. Sie sind als Pendant zu den Stifterfiguren links dargestellt und vermutlich die Stifter der Hochaltarrenovierung von 1748 Joseph Schmid und seine Frau Katharina.
+
+[[File:Band08_chunk001_p015_img002.jpg|thumb|C Patronin St. Anna]]
+
+{{Entität|1|rolle=Deckenbild|titel=Anna vor dem Hohenpriester|bild=Band08_chunk001_p016_img001.jpg|id=q262byi7}} '''ANNA VOR DEM HOHENPRIESTER''' Eine Frau kniet zu Füßen der Tempeltreppe. Im Tor erscheint ein Hoherpriester. Die Szene erinnert daran, daß Anna und Joachim alljährlich im Tempel von Jerusalem um ein Kind beteten, das sie dem Dienst Gottes weihen wollten. Joachim wurde wegen seiner Unfruchtbarkeit dabei einmal vom Opfer zurückgewiesen. Möglicherweise erinnert das Bild auch an das antetypische Vorbild für diese Szene: Hannah betete im Tempel um Fruchtbarkeit und wurde von dem Hohenpriester Eli zurechtgewiesen, weil sie den Eindruck einer Trunkenen machte. Sie gebar aber dann doch Samuel ({{Abk|1 Sam}} 1,9–18).
+
+{{Entität|2|rolle=Deckenbild|titel=Perlmuschel|bild=Band08_chunk001_p016_img002.jpg|id=rm7v0w43}} '''PERLMUSCHEL''' Auf eine Perle in der Muschel scheint die Sonne. Das Emblem bezieht sich auf die Schwangerschaft: Die Perle ruht so lange in der Muschel, bis sie durch die Sonne offenbar wird. Das Bild bezieht sich auf die Worte des Engels an Joachim: »... so der Herr den Leib eines Weibes verschließt, so tut er es allein, daß er ihn hernach desto wunderbarlicher öffne; auf daß offenbar werde, daß das Kind ein Gottes Geschenk sei und nicht eine Frucht leiblicher Gier ...«. (Legenda-aurea, S. 680).
+
+{{Entität|3|rolle=Deckenbild|titel=Geschichte von Annabrunn|bild=Band08_chunk001_p016_img003.jpg|id=chp5j9yp}} '''GESCHICHTE VON ANNABRUNN''' Ein Mann mit einem Hut steht in der Mitte des Geländes und zeigt auf die Stelle, wo die Kapelle erbaut werden soll. Zwei vornehme Männer führen einen mit Pocken übersäten Kranken hinzu. Die Szene bezieht sich offenbar auf eine Wunderheilung an dem späteren Standort der Kapelle.
+
+{{Entität|4|rolle=Deckenbild|titel=Annabrunnen|bild=Band08_chunk001_p016_img004.jpg|id=imdi1v1d}} '''ANNABRUNNEN''' Im Vordergrund sieht man ein großes Becken, das mit Wasser gefüllt ist. Darüber die hl. Anna auf Wolken, von Engeln begleitet. Sie hält eine Art Ruder in der Hand und bringt das Wasser im Becken in Wallung. Die Annaquelle wird in dieser Darstellung mit dem Teich Bethesda gleichgesetzt und erinnert daran, daß die Heilkraft der Quelle der hl. Anna zu verdanken ist. Bittflehende haben sich um das Becken versammelt, eine Frau wird auf einem Krankenwagen herbeigeschoben. – Nach der Überlieferung wurde die Quelle im Forst in der Nähe vom Siechhaus von Köhlern und Waldarbeitern entdeckt, die sich bei ihr niederließen.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk001_p016_img001.jpg|1 Anna vor dem Hohenpriester; 1–4 Anna-Zyklus
+File:Band08_chunk001_p016_img002.jpg|2 Perlmuschel; 1–4 Anna-Zyklus
+File:Band08_chunk001_p016_img003.jpg|3 Aus der Geschichte von Annabrunn; 1–4 Anna-Zyklus
+File:Band08_chunk001_p016_img004.jpg|4 Annabrunnen; 1–4 Anna-Zyklus
+</gallery>
+
+W '''ST.-ANNA-HEILSBRUNNEN''' An der Rückwand der Kapelle ist ohne Rahmung ein Brunnenbecken mit zwei überfließenden Muschelschalen gemalt, auf dem als Bekrönung die Halbfigur der hl. Anna dargestellt ist. Unter dem Brunnen ist eine holzgeschnitzte Kartusche mit der Stifterinschrift angebracht (keine Abbildung).
+
+An der Außenwand des Chors befindet sich ebenfalls ein Fresko mit dem St.-Anna-Heilsbrunnen (1982).
+
+== Quellen und Literatur ==
+
+* AEM, Pfarrakten Flossing V/1, Kapelle Annabrunn.
+
+* BLfD, Akt Annabrunn, Kapelle.
+
+* KDB I OB (3), S. 2150.
+
+* Mayer-Westermayer, Bd 2, S. 102–04.
+
+* Mittermaier, Joseph, 300 Jahre Wallfahrt Annabrunn, Festschrift 1929.
+
+* Hartmann, Adolf, Annabrunn, eine Gnadenstätte besonderer Art, in: Das Mühlrad 18, 1976, S. 48–52.
+
+* Historischer Atlas Bd 36, Mühldorf (Helmuth Stahleder), München 1976, S. 351.
+
+* Kreilinger, Kilian, Der bayerische Rokokobaumeister Franz Alois Mayr (= Jahrbuch des Vereins für christliche Kunst 9), München 1976, S. 118.
+
+* Dehio 1990, S. 50.

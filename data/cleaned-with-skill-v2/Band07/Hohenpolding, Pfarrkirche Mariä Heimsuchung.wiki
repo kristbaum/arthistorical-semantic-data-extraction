@@ -1,0 +1,306 @@
+{{Artikel
+|Band=7
+|Chunk=4
+|Chunkseite=4
+|Originalseitenvon=154
+|Originalseitenbis=166
+|Lemma=Hohenpolding, Pfarrkirche Mariä Heimsuchung
+|Meta=
+|Typ=Sakral
+|Ort=Hohenpolding
+|davor=Hinterholzhausen, Filialkirche Hl. Kreuzauffindung
+|danach=Hohenpolding, ehem. Friedhofskapelle
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=mms1u1sj}}, Pfarrverband Holzland (Sitz Steinkirchen), Gemeinde Hohenpolding, Erzdiözese München und Freising; z.Z. der Ausmalung Filiale der Pfarrei Steinkirchen (1865 Expositur, seit 1883 Pfarrei). Die große Pfarrei Steinkirchen (seit 1374 der Dompropstei Freising inkorporiert) besaß sieben Filialen, darunter neben Hohenpolding Amelgering (s. S. 32), Schröding (s. S. 281), Kirchberg (s. S. 183) und Niederstraubing (s. S. 231). Die Kirche Hohenpolding hatte »für sich stattliche Mittel und ein tröffliches Einkhommen« ({{Abk|AEM}}, Pfarrbeschreibung). Die Wallfahrt zu Unserer Lieben Frau von Hohenpolding (Ablaßbrief Clemens XII. vom 7. 12. 1733) hatte nur lokale Bedeutung. Gericht Erding
+
+'''Patrozinium:''' Mariä Heimsuchung
+
+'''Zum Bauwerk:''' Wegen Baufälligkeit der alten Kirche, einer Chorturmanlage, Planung eines Neubaus ab 1749, Ratifizierung am 20.5.1749. Nach dem Abbruch des {{Abk|LHs}} im Frühjahr 1750 zeigte sich der Chorturm, der eigentlich stehen bleiben sollte, ebenfalls baufällig. Der Neubau der Kirche mit {{Abk|AR}} und {{Abk|LHs}} war im gleichen Jahr im Rohbau fertig, eingedeckt, aber noch ungewölbt. Ratifizierung des Turmbaus 7.5.1751, Bau noch im gleichen Jahr, Wölbung und Fertigstellung der Kirche ebenfalls 1751, Innendekoration erst 1752. Am 26.7.1752 schrieb das Gericht Erding, die Kirche sei »sowoll an Grösse und Herrlichkeit: als auch wegen ausgeschmuckhter Stuckhador= und Mahler-Arbeith im Gericht Erting unter die schönste Gottshäuser zu zehlen« ({{Abk|BHStA}}). Weihe am 14.8.1753. Maurermeister war {{Entität|Johann Baptist Lethner|rolle=Baumeister|id=vhyq50uo}} aus Erding, Zimmermeister {{Entität|Abraham Kirschenhofer|rolle=Person|id=qxukppnx}}, Stuckator {{Entität|Johann Paul Wagner|rolle=Stuckateur|id=oo3m8xh9}} aus Vilsbiburg. Reiche Rokoko-Einrichtung ab 1753 ebenfalls durch Wagner.
+
+{{Abk|LHs}} zu vier Jochen mit gerundeten Ecken und Doppelempore im W; eingezogener {{Abk|AR}} zu einem Joch mit halbrundem Schluß. Gliederung in {{Abk|AR}} und {{Abk|LHs}} durch flache, ornamental ausgestaltete Pilaster auf Wandvorlagen, die je ein verkröpftes Gebälkstück tragen. Gleichmäßige Belichtung von N und S, im {{Abk|LHs}} durch je vier, im {{Abk|AR}} durch je zwei hohe Rundbogenfenster mit Ausbuchtungen im oberen und im unteren Drittel.
+
+'''Auftraggeber:''' {{Entität|Matthäus Hoffmayr|rolle=Auftraggeber|id=e9zddbtv}}, Pfarrvikar von Steinkirchen (1737–59), Bartholomäer (dazu s.S. 136) und ein leidenschaftlicher Bauherr. Am 7.7.1748 schrieb er an das Gericht Erding: »Nachdeme mit grosser Miehe, und noch gressern meinen aignen Unkosten mein Pfarrgottshaus in einen solcher schönen Standt gebracht, das es in inwendiger Ausziehrung ... manche Stadtsgotteshäußern nit derfft weichen, möchte ich gern auch die Ehr Gottes, und seiner Heilligen zu befördert die Hand auf meine Filialgottshäußer anlegen« ({{Abk|BHStA}}). Unter ihm als Pfarrer entstanden außer der Barockisierung von Steinkirchen sechs Ausmalungen, in Kirche und Friedhofskapelle Hohenpolding, in Amelgering, Niederstraubing, Kirchberg und Schröding. Hoffmayr starb am 16.12.1759. Zu Erben setzte er seine Pfarrkirche und das Seminar der Bartholomäer in Ingolstadt ein.
+
+Hoffmayr griff mit dem jüngeren Aiglstorffer für die Wallfahrtskirche Hohenpolding das Bildsystem wieder auf, mit dem {{Entität|Franz Albert Aiglstorffer|rolle=Maler|id=uuva0ez9}} so erfolgreich war.
+
+[[File:Band07_chunk004_p003_img001.jpg|thumb]]
+
+[[File:Band07_chunk004_p003_img002.jpg|thumb|Der Kirchenraum]]
+
+Die finanzielle Beteiligung der Gemeinde an der Dekoration, die grundsätzlich fast überall anzunehmen ist, ist für Hohenpolding nachzuweisen. Bei der Verteilung der Kirchenstühle in der neuen Kirche gab es Ärger und die Bauern protestierten mit dem Argument, sie haben Fuhren und andere Arbeit geleistet, und »haben Geld zur Stuckhadorarbeit gegeben« ({{Abk|AEM}}). Am Chorbogen befinden sich zwei Wappen, links das von Johann Theodor, Herzog von Bayern, Fürstbischof von Freising, rechts das kurbayerische Wappen, beide mit Fürstenhut und Schwert sowie den weißblauen und den Rautenfahnen der Wittelsbacher. Die Wappen waren vor der letzten Restaurierung falsch übermalt. Sie sind hier, wie mehrfach im Bereich des Gerichts Erding, Hinweis auf die geistliche und weltliche Obrigkeit.
+
+'''Autor und Entstehungszeit:''' Zuweisung an {{Entität|Franz Joseph Aiglstorffer|rolle=Maler|id=pgp5oaih}} (*um 1713 Wartenberg †1790 Wartenberg, s. S. 146) 1752. Chronogramm in einer Kartusche am Chorbogen {{Inschrift|CaeLI aC terrae DoMInae|sprache=la|typ=Chronogramm|jahr=1752}} (= 1752).
+
+Georg Brenninger schreibt die Ausmalung von Hohenpolding {{Entität|Joseph Unterleutner|rolle=Maler|id=mll5ouwr}} zu (Joseph Unterleutner, ein Freisinger Maler der Rokokozeit, in: Amperland 17, 1981, S. 151–55); eine Mitarbeit Franz Joseph Aiglstorffers schließt er nicht aus (Brenninger 1982, S. 111, Die Kirchen der Pfarrei Hohenpolding, S. 2). Der schlechte Zustand der Deckenbilder in Hohenpolding erschwert die Zuschreibung. Vergleicht man Fresko B von Hohenpolding mit dem kompositionell ähnlichen Fresko B in Pfrombach von Unterleutner (1763, s. {{Abk|CBD}} Bd 6, S. 283), so zeigt sich, daß Unterleutners Fresko ungleich qualitätvoller ist als das in Hohenpolding, in der Figurenkomposition, in der Darstellung von Gewändern und Körpern, im Aufbau des Schauplatzes, in architektonischen und landschaftlichen Details. Die Organisation der Bildfläche, die Figurenkompositionen, die Verteilung der Engelchen in den Wolken und die Wolkenbildungen in Hohenpolding sprechen andererseits für Aiglstorffer, ebenso wie die Figuren von Maria, Elisabeth und Zacharias.
+
+Im gleichen Jahr wie Hohenpolding entstand das Fresko von Salmannskirchen, das mit Sicherheit von der gleichen Hand ist wie die Ausmalung von Hohenpolding (vgl. die Himmelsdarstellung in A mit der von Salmannskirchen) und sich mit Reichenkirchen, Niederstraubing, Hecken und Amelgering der von Aiglstorffer signierten Freskierung von Hinterholzhausen (1754, s. S. 146) zuordnen läßt. In diese Werkgruppe, die innerhalb von nur fünf Jahren entstand, gehört zweifellos auch die Ausmalung von Kirche und Friedhofskapelle Hohenpolding.
+
+An dieser Stelle ist an die Innendekoration der regotisierten Pfarrkirche Steinkirchen zu erinnern (s.o., nicht erhalten, Freskierung 1905 von {{Entität|Hans Kögl|rolle=Maler|id=ngwwgl56}}, München-Pasing), die vor 1748 entstanden und nach den Worten des Pfarrers Hoffmayr schöner als in mancher Stadtkirche war. Vermutlich hatte sie Deckenbilder; ob diese ebenfalls von Aiglstorffer waren, ist nicht bekannt.
+
+== Befund ==
+
+'''Träger der Malerei:''' {{Abk|LHs}} (A, 1–19) Stichkappentonne; 20–22 obere Emporenbrüstung; 23–25 Westwand; 26–30 untere Emporenbrüstung; 31–33 nördliche {{Abk|LHs}}-Wand; 34–36 südliche {{Abk|LHs}}-Wand. {{Abk|AR}} (B, a–f) Stichkappentonne, im {{Abk|AR}} im O abgemuldet
+
+'''Rahmen:''' A und B kräftige Stuckprofile, von Ornamenten übergriffen, begleitet an der Außenseite von Ornamentrahmen mit Lambrequin- und Bandwerkmotiven. 1–36, a–f, W<sub>1–2</sub> Rocaille-Ornamentkartuschen
+
+'''Technik:''' Fresko; A und B, 1 und 23, W<sub>1–2</sub> sind polychrom. 4, 10, 11, 26, 31, 34 und 36 haben zartfarbige Darstellungen auf monochromem Grund. Die übrigen Darstellungen sind monochrom: 3, 9, 12, 18, 20, 22, 28, 32, 35, a und f monochrom karmin; 2, 6, 15, 19, 21 30, 33, c und d monochrom ocker; 5, 7, 8, 13, 14, 16, 17, 27, 29, b und e monochrom grün- oder blaugrau
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 10,80 m || 8,00 × 4,00
+|-
+| B || 10,00 m || 4,00 × 2,60
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' An der O-Seite des Chorbogens sind folgende Restaurierungsdaten: {{Inschrift|1866, 1912, 1939, 1971|typ=Bauinschrift}}. Die gleichen Daten finden sich anstelle der ehemaligen Inschrift auf dem Schild der Stuckfigur des Propheten David: {{Inschrift|Renovirt / ad laudem B.M.V. 1866 / et 1912, 1971 / 1939|sprache=la|typ=Bauinschrift}}.
+
+1866 wurden die beiden Hauptbilder A und B übermalt (»retuschiert«, s. {{Abk|StAM}}, Landbauämter), 1912 wieder freigelegt: »Die beiden großen Deckengemälde sind entfernt; anstelle des kleineren (Mariä Heimsuchung) ist ein Fresko ganz deutlich zum Vorschein gekommen; anstelle des größeren (Mariä Himmelfahrt) ist ebenfalls ein Fresko erkennbar geworden, aber ganz schwach; beide dasselbe Thema darstellend wie früher« (BLFD, Bericht vom 11.5.1912). Restaurierung durch {{Entität|Martin Herz|rolle=Person|id=d7664liw}}, Erneuerung der Schriftbänder durch {{Entität|Peter Keilhacker|rolle=Person|id=g5v0h540}}, Taufkirchen an der Vils, nach Angaben von Herz. 1939 Tünchung und Tönung des Innenraums sowie Reinigung der Deckenbilder durch Peter Keilhacker.
+
+1970/72 Restaurierung des Innenraums mit Freilegung und Wiederherstellung der originalen Raumtönung durch Ludwig Keilhacker. Restaurierung der Fresken 1971/72 durch Alois Kaseder, Mühldorf am Inn. Beide Hauptfresken waren mit Leimfarben völlig übermalt (offenbar das Werk von Martin Herz 1912). Sie wurden nun abermals freigelegt, waren aber sehr schadhaft und mußten weitgehend neu gemalt werden. Die beiden ebenfalls übermalten Wandbilder W<sub>1–2</sub> wurden nicht aufgedeckt.
+
+Von den beiden Hauptbildern ist bei A nur die ursprüngliche Komposition erhalten, bei B ist mehr vom originalen Bestand zu sehen. Die Nebenbilder sind recht gut erhalten (Konturen nachgezogen).
+
+== Beschreibung und Ikonographie ==
+
+Die Ausmalung beschäftigt sich mit dem Kirchenpatrozinium (B, Inschriften an den alttestamentlichen Figuren im Chor), vor allem aber mit Maria als Gnadenmutter (1–36, B<sub>a–f</sub>). Der gleichzeitig mit der Dekoration entstandene Hochaltar von Johann Paul Wagner zeigt im Zentrum das Gnadenbild, Maria mit dem Kind, darüber die Taube des hl. Geistes und zuoberst Gottvater in der Glorie. Seitenfiguren sind Anna und Elisabeth, über den seitlichen Durchgängen stehen die Figuren von Joseph und Joachim.
+
+Die Vier Evangelisten befinden sich als Ganzfiguren an der Kanzel, die Zwölf Apostel als Stuckfiguren über den Apostelleuchtern.
+
+{{Entität|A|rolle=Deckenbild|titel=Maria als Beschützerin von Hohenpolding|bild=Band07_chunk004_p004_img001.jpg|id=yrlwaaxj}} '''MARIA ALS BESCHÜTZERIN VON HOHENPOLDING''' In Wolken erscheint Christus, begleitet von Engeln, um die Pfeile des göttlichen Strafgerichts auf die Welt zu schleudern. Unter ihm kniet auf Wolken Maria, ein Engel breitet ihren weiten Mantel aus, um Hohenpolding zu schützen, das unter einem Regenbogen am unteren Bildrand dargestellt ist. Maria zeigt mit der Linken nach oben, wo gegenüber der Gruppe von Christus Engel die Arma Christi vorweisen: Kreuz, Nägel, Dornenkrone und Schilfrohr.
+
+Maria ist hier als Fürbitterin dargestellt, die auf den Kreuzestod ihres Sohnes hinweist, durch den er die Menschheit erlöst hat. Zwei Schutzmotive sind ihr Mantel und der Regenbogen, das alte Versöhnungszeichen, über Hohenpolding. Das Bild nimmt bezug auf die Wallfahrt zu Unserer Lieben Frau von Hohenpolding, deren Hauptfest Mariä Heimsuchung am 2. Juli mit einem vollkommenen Ablaß ausgezeichnet war. An diesem Tag kam die ganze Pfarrei Steinkirchen in Prozessionen nach Hohenpolding.
+
+Auf Maria als Schutzherrin bezieht sich auch die Inschrift an der O-Seite des Chorbogens: {{Inschrift|Voll gnad und gbenedeyet / Aus allen Weibern du gworden bist / So oft dein Kind zu dir auch schreyet / Ihm gnade Sye Zu ieder Frist|sprache=de}} (mit Restaurierungsdaten, s. o.).
+
+[[File:Band07_chunk004_p004_img001.jpg|thumb|A Maria als Beschützerin von Hohenpolding]]
+
+{{Entität|1–36|rolle=Deckenbild|titel=Anrufungen aus der Lauretanischen Litanei|id=uium7aog}} '''ANRUFUNGEN AUS DER LAURETANISCHEN LITANEI''' In sechsunddreißig Nebenbildern des {{Abk|LHs}} sind die Anrufungen der Lauretanischen Litanei dargestellt, in der 1560 eingeführten und heute noch gültigen Reihenfolge. Der Zyklus beginnt in der Kartusche im W des {{Abk|LHs}}-Gewölbes, geht nach O im Uhrzeigersinn über die Kartuschenfelder in den Stichkappen und an den Gewölbezwickeln des {{Abk|LHs}}-Gewölbes weiter, fährt an der oberen Emporenbrüstung fort, es folgen die Wandbilder der W-Wand und dann die untere Emporenbrüstung (sämtlich von S nach N); die Fortsetzung folgt in den Wandbildern der nördlichen und südlichen {{Abk|LHs}}-Wand unter den Fenstern (jeweils von W nach O).
+
+Die Anrufungen in deutscher Sprache sind auf Schriftbändern oben, deutsche Verse unten in den Bildern. Die Bilder ergeben zusammen mit den Versen oft ein Emblem, dessen Bedeutung der jeweilige Ehrentitel Mariens ist.
+
+Ein Teil der Bilder lehnt sich mehr oder weniger eng an Darstellungen in einem zeitgenössischen Andachtsbuch an, das als Vorbild diente: »Lauretanische Litaney, so zu Lob und Ehr de ... Himmelskönigin MARIAE ... gebetten wird«, Augsburg 1749, Text von {{Entität|Franz Xaver Dornn|rolle=Person|id=gmwj99db}}, Stiche von Joseph und Johann Klauber, Staatsbibliothek Augsburg, 8° Th Pr 62 (freundlicher Hinweis Sabine von Poschinger, München, die über dieses Buch 1988 in München magistrierte). Ausgehend davon hat offenbar Matthäus Hoffmayr selbständig Embleme gebildet, die nicht immer ganz schlüssig sind (18). Dabei legt Hoffmayr in seinen erklärenden Inschriften weit mehr als Dornn Gewicht auf das Bedeutungsfeld der Inkarnation (s. 21 22) und der Interzession (18), was mit dem Patrozinium der Kirche und der Wallfahrt zusammenhängt.
+
+Kartusche im W am {{Abk|LHs}}-Gewölbescheitel
+
+{{Entität|1|rolle=Deckenbild|titel=Heilige Maria|bild=Band07_chunk004_p005_img001.jpg|id=wk8o4xqh}} {{Inschrift|Heilige Maria|sprache=de|typ=Beischrift}} (Sancta Maria). Mariä Namen ist vor einem Sternenhimmel dargestellt, darüber die Sonne, darunter der liegende Halbmond. {{Inschrift|All Himmels Gnad, und Zird / Mariä Nahmen fihrt|sprache=de}}.
+
+Kartuschen an der N-Seite, von W nach O
+
+{{Entität|2|rolle=Deckenbild|titel=Gottesgebärerin|bild=Band07_chunk004_p005_img002.jpg|id=vmw4fkds}} {{Inschrift|Du Gottes Gebäherin|sprache=de|typ=Beischrift}} (= Gebärerin; Sancta Dei Genitrix). Wagen in Wolken, von drei Pferden gezogen. Der Wagen ist leer. Auf der Rückwand ist eine strahlende Sonne dargestellt. {{Inschrift|Das Heyl zutragen, / ist diser Wagen|sprache=de}}. Maria wird hier mit dem Sonnenwagen verglichen. Wie dieser Helios zum Himmel hochtrug, so trug Maria Christus, der durch das Bild der Sonne symbolisiert wird (s. {{Abk|Forster}}, S. 350 f.).
+
+{{Entität|3|rolle=Deckenbild|titel=Jungfrau aller Jungfrauen|bild=Band07_chunk004_p005_img003.jpg|id=a029dn8p}} {{Inschrift|Heilige Jungfrau Aller Jungfrauen|sprache=de|typ=Beischrift}} (Sancta Virgo Virginum). Hochaufragende weiße Lilie mit drei Blüten zwischen anderen Lilien. {{Inschrift|In dem reinen Tulgen|sprache=de}} (= Lilgen) {{Inschrift|Flor, / dringet meine Schönheit vor|sprache=de}}. »Maria wird durch eine reine und zwar dreyfache Lilie fürgestellt, zum Zeichen, daß sie eine reine Jungfrau vor= in= und nach der Geburt gewesen seye« (Dornn, Nr. 12).
+
+{{Entität|4|rolle=Deckenbild|titel=Mutter Christi|bild=Band07_chunk004_p005_img004.jpg|id=y44h2kg4}} {{Inschrift|Mutter Christi|sprache=de|typ=Beischrift}} (Mater Christi). Auf einem Berg ein brennendes Nest, davon auffliegend ein Phönix. {{Inschrift|Was keinen Ursprung kennet, / Mich seine Mutter nennet|sprache=de}}. Der Phönix ist hier als Bild Mariens und ihrer jungfräulichen Mutterschaft gewählt, weil er sich nicht auf gewöhnliche Weise fortpflanzt: »sicuti enim sine carnis commixtione est genitus, ita nec alios generat« ({{Abk|Picinelli}}, Lib. IV, Nr. 593, s. v. phoenix).
+
+{{Entität|5|rolle=Deckenbild|titel=Mutter der göttlichen Gnaden|bild=Band07_chunk004_p005_img005.jpg|id=hg9iabai}} {{Inschrift|Mutter der göttlichen Gnaden|sprache=de|typ=Beischrift}} (Mater divinae gratiae). Über einer Landschaft entleert sich ein Füllhorn, aus dem Blumen und Kronen fallen. {{Inschrift|Mit alln Gnaden / IberLaden|sprache=de}}.
+
+{{Entität|6|rolle=Deckenbild|titel=Reinste Mutter|bild=Band07_chunk004_p005_img006.jpg|id=ligpq70t}} {{Inschrift|Aer|sprache=de|typ=Beischrift}} (Aller) {{Inschrift|Reiniste Mutter|sprache=de|typ=Beischrift}} (Mater purissima). Vor einem Sternenhimmel sind auf der Terrasse eines Observatoriums ein Globus und ein Stechzirkel dargestellt, sowie zwei Fernrohre, die von Händen auf den Mond gerichtet werden, der über der Szene schwebt. {{Inschrift|Ein hell liechter Schein / ohne Mackhl gantz Rein|sprache=de}}. Das Bild wiederholt bis ins Detail die Darstellung bei Dornn (Nr. 15), der Maria mit dem Mond vergleicht (pulchra ut luna); während dieser aber Flecken habe, sei Maria auch bei genauester Betrachtung makellos.
+
+{{Entität|7|rolle=Deckenbild|titel=Keuscheste Mutter|bild=Band07_chunk004_p005_img007.jpg|id=cyvh3pd7}} {{Inschrift|Aller Keuschiste Mutter|sprache=de|typ=Beischrift}} (Mater castissima). Auf einem Tischchen eine Perlmuschel mit Perle. {{Inschrift|Die Kostbarkeit, / die Reinigkeit|sprache=de}} (s. c in Hinterholzhausen, S. 150 f.). Die Perle in der Muschel ist Bild der Reinheit.
+
+{{Entität|8|rolle=Deckenbild|titel=Unverletzte Mutter|bild=Band07_chunk004_p005_img008.jpg|id=xy3r7anc}} {{Inschrift|Unbefleckhte Mutter|sprache=de|typ=Beischrift}} (Mater inviolata). Lilie unter Dornen. {{Inschrift|Im Ergötzen / ohn Verletzen|sprache=de}}. »Joseph ... wuste, daß Maria seye unter den Jungfrauen, was die Lilien unter den Dörneren; ja gleichwie die Dörner verwunden, nit aber die Lilien, also hat die Schönheit Mariae niemand zur unreinen Lieb angereitzt« (Dornn, Nr. 12).
+
+{{Entität|9|rolle=Deckenbild|titel=Unbefleckte Mutter|bild=Band07_chunk004_p005_img009.jpg|id=j2hso30s}} {{Inschrift|Unbeflekte Mutter|sprache=de|typ=Beischrift}} (Mater intemerata). Weite Landschaft mit Sonnenfinsternis: Himmel mit Sternen und dem Mond, der fast zur Gänze die Sonnenscheibe verdeckt. {{Inschrift|Wan schon auch finster würd die Erden / doch Ich nit kan Verfinstert werden|sprache=de}}. Das Bild der Sonnenfinsternis für die Unbeflecktheit der Mutterschaft Mariens ist überraschend.
+
+{{Entität|10|rolle=Deckenbild|titel=Liebliche Mutter|bild=Band07_chunk004_p005_img010.jpg|id=p6qncpv3}} {{Inschrift|Liebliche Muetter|sprache=de|typ=Beischrift}} (Mater amabilis). Zwei Hände aus Wolken, die obere reicht der unteren einen Ring. {{Inschrift|Der liebe Underpfand, / Mariä Gnadenhand|sprache=de}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk004_p005_img001.jpg|1 Heilige Maria
+File:Band07_chunk004_p005_img002.jpg|2 Gottesgebärerin
+File:Band07_chunk004_p005_img003.jpg|3 Jungfrau aller Jungfrauen
+File:Band07_chunk004_p005_img004.jpg|4 Mutter Christi
+File:Band07_chunk004_p005_img005.jpg|5 Mutter der göttlichen Gnaden
+File:Band07_chunk004_p005_img006.jpg|6 Reinste Mutter
+File:Band07_chunk004_p005_img007.jpg|7 Keuscheste Mutter
+File:Band07_chunk004_p005_img008.jpg|8 Unverletzte Mutter; 1–36 Anrufungen aus der Lauretanischen Litanei
+File:Band07_chunk004_p005_img009.jpg|9 Unbefleckte Mutter
+File:Band07_chunk004_p005_img010.jpg|10 Liebliche Mutter
+</gallery>
+
+Kartuschen an der S-Seite, von O nach W
+
+{{Entität|11|rolle=Deckenbild|titel=Wunderbarliche Mutter|bild=Band07_chunk004_p006_img001.jpg|id=eqf7pvj7}} {{Inschrift|Wunderbarliche Muetter|sprache=de|typ=Beischrift}} (Mater admirabilis). Palmlilie (Yucca) in einem Holzkübel. {{Inschrift|Alle Wunder ibersteiget / wan sich ihre blumme zeiget|sprache=de}}.
+
+{{Entität|12|rolle=Deckenbild|titel=Mutter des Schöpfers|bild=Band07_chunk004_p006_img004.jpg|id=gx71havn}} {{Inschrift|Mutter des Schöpfers|sprache=de|typ=Beischrift}} (Mater Creatoris). Sonne, umgeben vom Zodiakus, auf dem die Sternbilder zu sehen sind. {{Inschrift|Dem Schöpfer Himmels und der Erden / Muest ich zu einer Mutter werden|sprache=de}}.
+
+{{Entität|13|rolle=Deckenbild|titel=Mutter des Erlösers|bild=Band07_chunk004_p006_img007.jpg|id=axp8mfca}} {{Inschrift|Mutter des Erlösers|sprache=de|typ=Beischrift}} (Mater Salvatoris). Aufgehende Sonne. {{Inschrift|Das Gnaden Licht / durch mich anbricht|sprache=de}}. Dornn (Nr. 11) bemerkt dazu, daß Maria die Morgenröte, Christus aber die Sonne sei.
+
+{{Entität|14|rolle=Deckenbild|titel=Allerweiseste Jungfrau|bild=Band07_chunk004_p006_img002.jpg|id=vzy7ugg7}} {{Inschrift|Allerweisiste Jungfrau|sprache=de|typ=Beischrift}} (Virgo prudentissima). Adler fliegt zur Sonne auf. {{Inschrift|Ein kluger Sin, / fiehrt mich dahin|sprache=de}}. Der Adler, der zur Sonne auffliegt, kann Bild für die Weisheit sein, die die Welt verschmäht und Gott sucht ({{Abk|Picinelli}}, Lib. IV, Nr. 161, s. v. aquila).
+
+{{Entität|15|rolle=Deckenbild|titel=Ehrwürdige Jungfrau|bild=Band07_chunk004_p006_img005.jpg|id=fxdb1dc4}} {{Inschrift|Ehrwürdige Jungfrau|sprache=de|typ=Beischrift}} (Virgo veneranda). Säule, auf der der von Strahlen umgebene Namen Mariä zu sehen ist. {{Inschrift|Glueck bescheren, / bringt Verehren|sprache=de}}. Hier steht die Säule mit dem Namen Mariä stellvertretend für das Gnadenbild, das verehrt wird (Dornn, Nr. 24).
+
+{{Entität|16|rolle=Deckenbild|titel=Lobwürdige Jungfrau|bild=Band07_chunk004_p006_img008.jpg|id=rokl0ytv}} {{Inschrift|Lobwürdige Jungfrau|sprache=de|typ=Beischrift}} (Virgo praedicanda). Über einer Landschaft vier Trompeten, in alle vier Himmelsrichtungen gerichtet. An jeder Trompete steht auf dem Behang Maria. {{Inschrift|dises Nahmens freuden Schall, / soll erklingen iberall|sprache=de}}. Die Darstellung folgt dem Bild bei Dornn (Nr. 25): »Das Bild stellt für, wie der Lob= und Glorwürdige Nam Maria auf vier Seithen, das ist, fast in allen vier Welt=Theilen verkünd und geprysen wird zum Zeichen, daß Maria seye eine Lobwürdige Jungfrau.«
+
+{{Entität|17|rolle=Deckenbild|titel=Mächtige Jungfrau|bild=Band07_chunk004_p006_img003.jpg|id=igeosedl}} {{Inschrift|Mächtige Jungfrau|sprache=de|typ=Beischrift}} (Virgo potens). Landschaft mit zwei Zeltlagern, im Vordergrund Berittene und eine Kanone. Darüber der Namen Mariä. {{Inschrift|Die Feind zu besigen / mit Stärkhe im Krigen|sprache=de}}. Von der Darstellung bei Dornn (Nr. 26) wurden hier nur die zwei Zeltlager übernommen.
+
+{{Entität|18|rolle=Deckenbild|titel=Gütige Jungfrau|bild=Band07_chunk004_p006_img006.jpg|id=al8hx3nk}} {{Inschrift|Gütige Jungfrau|sprache=de|typ=Beischrift}} (Virgo clemens). Vor einer Höhle liegt ein Löwe, vor ihm steht ein Lamm. {{Inschrift|Bevor der Löw aufwache, / vermittle ich die Rache|sprache=de}}. Bei diesem Emblem wird der Gedanke des Hauptbildes A von der Vermittler-Rolle Mariens aufgegriffen. Der Löwe ist hier Bild Christi als des strafenden Richters, das Lamm Bild Mariens. Die furchtbare Stimme des Löwen kann mit dem Posaunenschall zum Jüngsten Gericht verglichen werden ({{Abk|Picinelli}}, Lib. V, Nr. 416, s. v. leo), auch mit Christus als Weltenrichter (Nr. 438).
+
+{{Entität|19|rolle=Deckenbild|titel=Getreue Jungfrau|bild=Band07_chunk004_p006_img009.jpg|id=pdqf8aly}} {{Inschrift|Gedreue Jungfrau|sprache=de|typ=Beischrift}} (Virgo fidelis). Pilger in einem Labyrinth, in der Mitte des Irrgartens ein Turm. Eine große Hand reicht vom Turm einen Faden, um den Pilger aus dem Labyrinth zu leiten. {{Inschrift|Zu allen sich neiget, / Ihr Treue bezeiget|sprache=de}}. Vorbild für dieses seltene Sinnbild ist Dornn (Nr. 28): »Den Theseum hat Ariadne mit einem Faden aus dem Irr=Garten geführet, eine grosse Treu! Aber Maria hat noch grössere Treu erzeigt, indem sie als eine getreue Mutter von Christo bis in den Tod sich nit hat abgesöndert, sondern alles im Hertzen empfunden, was er am Leib gelitten hat …«.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk004_p006_img001.jpg|11 Wunderbarliche Mutter
+File:Band07_chunk004_p006_img004.jpg|12 Mutter des Schöpfers
+File:Band07_chunk004_p006_img007.jpg|13 Mutter des Erlösers
+File:Band07_chunk004_p006_img002.jpg|14 Allerweiseste Jungfrau
+File:Band07_chunk004_p006_img005.jpg|15 Ehrwürdige Jungfrau
+File:Band07_chunk004_p006_img008.jpg|16 Lobwürdige Jungfrau
+File:Band07_chunk004_p006_img003.jpg|17 Mächtige Jungfrau
+File:Band07_chunk004_p006_img006.jpg|18 Gütige Jungfrau
+File:Band07_chunk004_p006_img009.jpg|19 Getreue Jungfrau
+</gallery>
+
+Obere Emporenbrüstung, von S nach N
+
+{{Entität|20|rolle=Deckenbild|titel=Spiegel der Gerechtigkeit|bild=Band07_chunk004_p007_img001.jpg|id=rywbkf4y}} {{Inschrift|Spiegel der Gerechtigkeit|sprache=de|typ=Beischrift}} (Speculum iustitiae). Spiegel unter einer Waage. Auf dem Medaillon, das von der Kette hängt, die die Wagschalen verbindet, ist der Namen Mariä. {{Inschrift|Ein gerechter Spiegel jener ist zu nenen / Worin / all Tugend Gleichgewicht zu kenen|sprache=de}}. Die Waagschalen kommen bei Dornn (Nr. 29) ebenfalls vor, doch weicht die Deutung bei Dornn von der ab, die in Hohenpolding von der Inschrift gegeben ist.
+
+{{Entität|21|rolle=Deckenbild|titel=Sitz der Weisheit|bild=Band07_chunk004_p007_img002.jpg|id=szt9wth0}} {{Inschrift|Sitz der Weisheit|sprache=de|typ=Beischrift}} (Sedes sapientiae). Thron, über dem der Namen Mariä erstrahlt. {{Inschrift|Den Weisesten aus allen, / hat dieser Tron gefallen|sprache=de}}. Der Titel leitet sich vom Thron Salomons als typologischem Vorbild Mariens her. Die Inschrift weist darauf hin, daß Gott bei der Menschwerdung auf (in) diesem Thron geruht hat.
+
+{{Entität|22|rolle=Deckenbild|titel=Ursache unseres Heils|bild=Band07_chunk004_p007_img003.jpg|id=ecn0hfl8}} {{Inschrift|Ursache unseres Heils|sprache=de|typ=Beischrift}} (Causa nostrae laetitiae). Säulenarchitektur, darin eine Wiege mit einem Kind, über dem Kind der strahlende Namen Mariä. {{Inschrift|Mehr dan des Heilands Bitterkeit / uns dieses Kindlein machet freid|sprache=de}}. »… gewißlich durch Mariam als einer Mutter des Heylands und Welt-Erlösers … ist unser Traurigkeit in Freud verkehrt worden, indeme wir durch ihren Sohn … vom ewigen Tod seynd errettet worden« (Dornn, Nr. 31).
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk004_p007_img001.jpg|20 Spiegel der Gerechtigkeit
+File:Band07_chunk004_p007_img002.jpg|21 Sitz der Weisheit
+File:Band07_chunk004_p007_img003.jpg|22 Ursache unseres Heils
+</gallery>
+
+Westliche {{Abk|LHs}}-Wand, von S nach N
+
+{{Entität|23|rolle=Deckenbild|titel=Geistliches Gefäß|bild=Band07_chunk004_p007_img004.jpg|id=amwp8lxj}} {{Inschrift|Geistliches Gefäß|sprache=de|typ=Beischrift}} (Vas spirituale). Kelch, darauf der Namen Jesu; um den Kelch ist das Velum gehängt, auf ihm eine Krone. Strahlen umgeben das Gefäß. Rechts und links Meßkännchen. {{Inschrift|Aus disen gniessen / tut recht erspriessen|sprache=de}}. Hier war wieder die Abbildung bei Dornn (Nr. 32) Vorbild: »Das Bild stellet für einen Kelch und noch andere zum Altar und heiligen Meß=Opffer gehörige geistliche Geschirr, zum Zeichen, daß Maria von der Kirchen billichist ein geistliches Gefäß betittlet werde; dann gleichwie in den Kelch wehrenden Meß=Opffer das Allerheiligiste Blut Jesu Christi wird aufbehalten, also ist in dem Jungfräulichen Leib Mariae als in einem geistlichen Gefäß Christus mit Fleisch und Blut neun gantzer Monath aufbehalten worden«.
+
+[[File:Band07_chunk004_p007_img004.jpg|thumb|23 Geistliches Gefäß]]
+
+24 und 25 (Keine Abb.) Die beiden Bilder sind vom Orgeleinbau verdeckt, in der Lauretanischen Litanei folgen an dieser Stelle die Anrufungen »Ehrwürdiges Gefäß« (Vas honorabile) und »Vortreffliches Gefäß der Andacht« (Vas insigne devotionis).
+
+Untere Emporenbrüstung
+
+{{Entität|26|rolle=Deckenbild|titel=Geistliche Rosen|bild=Band07_chunk004_p007_img006.jpg|id=soogmb8x}} {{Inschrift|Geistliche Rosen|sprache=de|typ=Beischrift}} (Rosa mystica). Garten mit Springbrunnen und Postamenten. In der Mitte eine große Rose, darüber der Namen Mariä. {{Inschrift|Aus allen bluemmen der vorgang mir gebiehrt, lieblicher Gruch, Röthe, weisse ist mein ziert|sprache=de}}. Vorbild war die Darstellung bei Dornn (Nr. 35). Die Inschrift nimmt auf die Erklärung Dornns bezug, Maria sei mit einer Rose aus drei Gründen zu vergleichen: Wie die Rose Königin der Blumen, ist Maria Königin des Himmels; die Rose ist eine Jungfrauen-Blume, denn ihre Farben Weiß und Rot symbolisieren Reinheit und Schamhaftigkeit; ihr Geruch ist so stark und süß wie die Tugenden Mariens, die die Tugenden aller Menschen übertreffen.
+
+{{Entität|27|rolle=Deckenbild|titel=Turm Davids|bild=Band07_chunk004_p007_img008.jpg|id=vi8iamj6}} {{Inschrift|Thurm Davids|sprache=de|typ=Beischrift}} (Turris Davidica). Festungsanlage, darauf ein Turm. Der Turm ist rings mit Schilden behängt. Über dem Turm der Namen Mariä. {{Inschrift|Aller Treuen diener schaar, / Hilffe, schick und bewahr|sprache=de}}. Die Darstellung ist übernommen aus Dornn (Nr. 36).
+
+[[File:Band07_chunk004_p007_img013.jpg|thumb]]
+
+{{Entität|28|rolle=Deckenbild|titel=Elfenbeinerner Turm|bild=Band07_chunk004_p007_img005.jpg|id=qatftzo2}} {{Inschrift|Helffenbeinerner Thurn|sprache=de|typ=Beischrift}} (Turris eburnea). In einer weiten Landschaft steht ein Turm, aus dessen Fenstern drei Elefanten mit langen Rüsseln schauen. Über dem Turm der Namen Mariä. {{Inschrift|Mein stärckhe, kunst, und schutz / ist allen Menschen Nutz|sprache=de}}. Das Motiv des aus dem Fenster schauenden Elefanten, um den Turm als ›elfenbeinern‹ zu bezeichnen, findet sich bei Dornn auf dem Vorsatzblatt. Die Inschrift Hoffmayrs läßt vermuten, daß sie von der Erklärung Dornns (Nr. 37) ausging. Das Elfenbein wird dort mit Maria verglichen, weil es Sinnbild der Stärke sei. Weil es schön und weiß, und damit Sinnbild der Reinheit sei. Endlich, weil es Schutz gebe: Der Eisvogel legt ein Stück Elfenbein ins Nest, denn es hat die Kraft, das Wüten des Meeres zu stillen.
+
+{{Entität|29|rolle=Deckenbild|titel=Goldenes Haus|bild=Band07_chunk004_p007_img007.jpg|id=nhbrl0f8}} {{Inschrift|Goldenes Hauss|sprache=de|typ=Beischrift}} (Domus aurea). Schloßbau, über dem zwei Engel schweben und die Casa di Loreto halten. {{Inschrift|Ein Hauß, wans auch sein solt pur gold, / so ist doch obigs noch mehr hold|sprache=de}}. Darstellung nach Dornn (Nr. 38), der Sinn, den die Inschrift dem Bild gibt, daß nämlich das Haus von Loreto ein Haus von Gold übertreffe, ist Zutat.
+
+{{Entität|30|rolle=Deckenbild|titel=Arche des Bundes|bild=Band07_chunk004_p007_img009.jpg|id=khg5pbxh}} {{Inschrift|Arch des Bunds|sprache=de|typ=Beischrift}} (Foederis arca). Bundeslade mit Cherubim und Tragestangen. Aus den Wolken fallen Strahlen auf sie. {{Inschrift|Wem dise Arch gefällt, die Sicherheit erhält|sprache=de}}. Vorbild der Darstellung ist der Stich bei Dornn (Nr. 39). »O Maria! wann einstens bey denen Israelitern die Arch eine überaus grosse Freud, Trost, und Hoffnung verursachet hat, weilen in selber die Wunder=Ruthen Aarons: das Himmel=Brod, und die Gesatz Moyses aufbehalten ware. Was ungemein grössere Freud erweckest du in unseren Hertzen O lebendige Arch, als in welcher Christus selbsten neun gantze Monath geruhet hat?«
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk004_p007_img006.jpg|26 Geistliche Rosen
+File:Band07_chunk004_p007_img008.jpg|27 Turm Davids
+File:Band07_chunk004_p007_img005.jpg|28 Elfenbeinerner Turm
+File:Band07_chunk004_p007_img007.jpg|29 Goldenes Haus
+File:Band07_chunk004_p007_img009.jpg|30 Arche des Bundes
+</gallery>
+
+Nördliche {{Abk|LHs}}-Wand, von W nach O
+
+{{Entität|31|rolle=Deckenbild|titel=Pforte des Himmels|bild=Band07_chunk004_p007_img010.jpg|id=zzwtcpck}} {{Inschrift|Pforte des Himmels|sprache=de|typ=Beischrift}} (Janua caeli). Säulenbesetztes Portal, dessen Türflügel geöffnet sind und Ausblick auf einen Garten geben. Über dem Portal der Namen Mariä. {{Inschrift|Das man in Himmel gehe ein / Mues dise Thür eröffnet sein|sprache=de}}.
+
+{{Entität|32|rolle=Deckenbild|titel=Morgenstern|bild=Band07_chunk004_p007_img011.jpg|id=fp8olnx3}} {{Inschrift|Du Morgenster|sprache=de|typ=Beischrift}} (Stella matutina). Großer Stern mit dem Namen Mariä in Wolken. Rechts geht die Sonne auf. Löwen, Tiger und Fledermäuse fliehen vor dem Licht in ihre Höhlen. {{Inschrift|Die Gnaden Stundt, / verkindt mein Mundt|sprache=de}}. Die Darstellung folgt wieder Dornn (Nr. 41): »so bald der Morgen-Stern aufgehet, fliehen die Nacht=Eulen, und verbergen sich alle Liecht scheuhenden Thier; also ist der Marianische Morgen-Stern ein Schröcken der Ketzer, und der Teuffel, so als ein brillender Löw auf Seelen laustert, und fliehet vor den Glantz dises Sterns«.
+
+{{Entität|33|rolle=Deckenbild|titel=Heil der Kranken|bild=Band07_chunk004_p007_img012.jpg|id=wxy1hfuk}} {{Inschrift|Du Heil der Kranken|sprache=de|typ=Beischrift}} (Salus infirmorum). Apothekenraum mit vielen Gläsern, Gefäßen und Schubladen in Regalen. Im Zentrum der Namen Mariä. {{Inschrift|Die Hilff ist ohn Verweillen / den khranken zuezueyllen|sprache=de}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk004_p007_img010.jpg|31 Pforte des Himmels
+File:Band07_chunk004_p007_img011.jpg|32 Morgenstern
+File:Band07_chunk004_p007_img012.jpg|33 Heil der Kranken
+</gallery>
+
+Südliche {{Abk|LHs}}-Wand, von W nach O
+
+{{Entität|34|rolle=Deckenbild|titel=Zuflucht der Sünder|bild=Band07_chunk004_p007_img014.jpg|id=aat6zmok}} {{Inschrift|Zuflucht der Sünder|sprache=de|typ=Beischrift}} (Refugium peccatorum). Weite Landschaft mit mehreren Städten. Auf einer Wolke sind Herzen angehäuft, darauf liegt ein Schild. {{Inschrift|Besonders die ihr Sünden breuen|sprache=de}} (bereuen), / {{Inschrift|Meinen Schutz ich lass angedeyen|sprache=de}}.
+
+{{Entität|35|rolle=Deckenbild|titel=Trösterin der Betrübten|bild=Band07_chunk004_p007_img015.jpg|id=m257kdov}} {{Inschrift|Trösterin der Betruebten|sprache=de|typ=Beischrift}} (Consolatrix afflictorum). Leuchtturm und Schiffe in wildbewegtem Wasser. Über den Wogen in Wolken der strahlende Namen Mariä. {{Inschrift|Wan der Hoffnungs Anckher bricht, / Tröstet annoch dises licht|sprache=de}}.
+
+{{Entität|36|rolle=Deckenbild|titel=Helferin der Christen|bild=Band07_chunk004_p007_img016.jpg|id=f52061bx}} {{Inschrift|Du Helferin der Christen|sprache=de|typ=Beischrift}} (Auxilium Christianorum). Säule, an die Kriegsgerät und Fahnen geheftet sind, darüber eine Hand, die eine Fahne schwenkt, auf der ein rundes Bild zu sehen ist: Maria als Königin mit Zepter und Krone. Das Kind auf ihrem Arm tötet mit einem langen Kreuzstab den Drachen. {{Inschrift|Die Christen nit sind unterligen / durch mich sye alle feindt besigen|sprache=de}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk004_p007_img014.jpg|34 Zuflucht der Sünder
+File:Band07_chunk004_p007_img015.jpg|35 Trösterin der Betrübten
+File:Band07_chunk004_p007_img016.jpg|36 Helferin der Christen
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Heimsuchung|bild=Band07_chunk004_p008_img001.jpg|id=ytojjloh}} '''HEIMSÜCHUNG''' Das vierpaßförmige Chorfresko zeigt vor bergiger Landschaft Elisabeth und Zacharias, die aus dem Torbogen ihres Hauses Maria entgegeneilen, die von der linken Bildseite kommt, wo sich von einem Haus aus ein Weg in den Vordergrund schlängelt. Auf der Brust Mariens erscheint, von Strahlen umgeben, das Jesuskind. Elisabeth neigt sich, die rechte vor die Brust gelegt, vor Maria und dem Kind. Über ihr schwebt der Heilige Geist in Gestalt der Taube, darüber ist Gottvater dargestellt, von Engeln begleitet. {{Inschrift|Et intravit in domum Zachariae et salutavit Elisabeth / Benedicta tu inter mulieres et benedictus fructus ventris tui|sprache=la|typ=Bibelzitat}} (s. {{Abk|Lc}} 1, 40–43). Die Geisttaube über Elisabeth erinnert daran, daß diese vom Heiligen Geist erfüllt war, als sie in dem Kind Mariens Gott erkannte.
+
+[[File:Band07_chunk004_p008_img001.jpg|thumb|B Heimsuchung]]
+
+{{Entität|a–f|rolle=Deckenbild|titel=Lobpreis Mariens|id=aajvkqbo}} '''LOBPREIS MARIENS''' Sechs Stuckkartuschen sind an Stichkappen und Gewölbezwickeln des Chors. Fünf davon haben Inschriften aus dem Hohenlied, kombiniert mit Mariensymbolen (Lilie, Taube, Sonne und Mond). Eine ({{Entität|B<sub>e</sub>|rolle=Deckenbild|id=gmzgzxx2}}) kombiniert das Mariensymbol Spiegel mit einer Stelle aus dem Buch der Weisheit. Texte und Bilder betonen die Auserwähltheit Mariens und haben von daher einen Bezug auf das Hauptbild mit der Darstellung der Heimsuchung, denn eigentliches Thema der Heimsuchung ist das Erkennen der Göttlichkeit des Kindes und der Lobpreis der Gottesmutter durch Elisabeth, beantwortet von Maria im Magnificat.
+
+{{Entität|a|rolle=Deckenbild|titel=Lilie unter Dornen|bild=Band07_chunk004_p008_img002.jpg|id=zyrqufct}} Lilie unter Dornen. Dahinter weite Landschaft mit Bergen am Horizont, darüber in einem Wolkenkranz strahlende Sonne. {{Inschrift|Sicut lilium inter spinas / Sic amica mea inter filias. cant 2. V. 2|sprache=la|typ=Bibelzitat}}. ({{Abk|Cant}} 2,2).
+
+{{Entität|b|rolle=Deckenbild|titel=Maria im Sternenkranz|bild=Band07_chunk004_p008_img003.jpg|id=q0uol0ai}} Maria als Königin. Sie hat den Sternenkranz um das Haupt und ist von Licht und Strahlen umgeben (Darstellung neu). {{Inschrift|Quae est ista quae progreditur / Quasi aurora consurgens. C. 6. V. 9|sprache=la|typ=Bibelzitat}}. ({{Abk|Cant}}. 6,9).
+
+{{Entität|c|rolle=Deckenbild|titel=Taube im Glorienschein|bild=Band07_chunk004_p008_img004.jpg|id=yhmp17k3}} Taube im Glorienschein. Sie wendet ihren Kopf nach unten, wo vor weiter Landschaft eine zweite Taube auf einer Lade oder einem ornamentierten Podest sitzt. Ein Gnadenstrahl geht von der oberen zur unteren Taube. {{Inschrift|Innocua|sprache=la|typ=Bibelzitat}}(?) {{Inschrift|munera placent|sprache=la|typ=Bibelzitat}} (Inschrift verdorben) / {{Inschrift|Una est columba mea. c. 6. V. 8|sprache=la|typ=Bibelzitat}}. ({{Abk|Cant}} 6,8).
+
+{{Entität|d|rolle=Deckenbild|titel=Sonne und Mond|bild=Band07_chunk004_p008_img007.jpg|id=ir488mvx}} Strahlende Sonne und Mondsichel über Landschaft. Hier sind zwei Textstellen zitiert, oben {{Inschrift|Ecce ancilla Domini|sprache=la|typ=Bibelzitat}} ({{Abk|Lc}} 1,38), unten {{Inschrift|Pulchra ultima|sprache=la|typ=Bibelzitat}} (= ut luna) {{Inschrift|electa ut sol. C. 6. l|sprache=la|typ=Bibelzitat}}. ({{Abk|Cant}}. 6,9).
+
+{{Entität|e|rolle=Deckenbild|titel=Spiegel ohne Makel|bild=Band07_chunk004_p008_img006.jpg|id=ko1bl2ro}} Spiegel auf Wolken. Ein Putto reibt ihn mit einem Tuch klar. {{Inschrift|Speculum sine macula majestatis / Et imago bonitatis illius. S. 7|sprache=la|typ=Bibelzitat}}. ({{Abk|Sap}} 7,26).
+
+{{Entität|f|rolle=Deckenbild|titel=Taube und zwei Kronen|bild=Band07_chunk004_p008_img005.jpg|id=dzutdmr7}} Auffliegende Taube über Landschaft. Zwei Hände aus den Wolken halten zwei Kronen bereit. {{Inschrift|Veni de libano Sponsa mea / In nubibus veni, coronaberis. c. 6. V. S|sprache=la|typ=Bibelzitat}}. ({{Abk|Cant}} 4,8).
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk004_p008_img002.jpg|a Lilie unter Dornen
+File:Band07_chunk004_p008_img003.jpg|b Maria im Sternenkranz
+File:Band07_chunk004_p008_img004.jpg|c Taube im Glorienschein
+File:Band07_chunk004_p008_img007.jpg|d Sonne und Mond; a–f Lobpreis Mariens aus dem Hohenlied
+File:Band07_chunk004_p008_img006.jpg|e Spiegel ohne Makel
+File:Band07_chunk004_p008_img005.jpg|f Taube und zwei Kronen
+</gallery>
+
+{{Entität|W<sub>1–2</sub>|rolle=Deckenbild|titel=Heilige Familie|id=dv1ro8o2}} '''HEILIGE FAMILIE''' Im {{Abk|AR}} befinden sich im N ({{Entität|W<sub>1</sub>|rolle=Deckenbild|id=rc4gf10a}}) eine Darstellung des hl. Joseph mit dem Jesusknaben, im S ({{Entität|W<sub>2</sub>|rolle=Deckenbild|id=s2vcdnkx}}) eine von Maria mit dem Kind (laut Akten im {{Abk|BLfD}} sind beide Bilder übermalt, die Themen aber wohl ursprünglich. Keine Abb.).
+
+STUCKFIGUREN Auf das Thema der Heimsuchung (Visitatio) beziehen sich im Wortsinn noch die Inschriften auf Kartuschenschildern bei vier Stuckfiguren, die im Chor auf den Gebälkstücken der Wandgliederung thronen. Es sind Personen des Alten Testaments. Die Inschrift bei der Figur des David ist verloren.
+
+MOSES (NW) {{Inschrift|Deus / visitabit vos / et ascendere / vos facit de / ter|sprache=la|typ=Bibelzitat}}(r){{Inschrift|a ista. / I. Mos. 50. 29|sprache=la|typ=Bibelzitat}} ({{Abk|Gen}} 50,23).
+
+ISAIAS (NO) {{Inschrift|bonam|sprache=la|typ=Bibelzitat}} (ponam) {{Inschrift|visitationem / tuam pacem / Is. 60. 17|sprache=la|typ=Bibelzitat}}. ({{Abk|Is}} 60,17).
+
+JOB (SO) {{Inschrift|Visitatio tua / custodivit / spiritum meum. Job|sprache=la|typ=Bibelzitat}}. ({{Abk|Iob}} 10,12).
+
+DAVID (SW) Statt der Inschrift Restaurierungsdaten (s. o.).
+
+== Quellen und Literatur ==
+
+* BHStA I, Landshuter Abgabe 1993, 184: Neubau und Einrichtung 1749/53.
+
+* StAM, LRA 147730: Restaurierungen 1899, 1912; LRA 147727: Restaurierung 1939.
+
+* StAM, Landbauämter 509: Restaurierung 1866/67.
+
+* AEM, Pfarrakten Steinkirchen, Filiale Hohenpolding.
+
+* AEM, Kunsttopographie der Erzdiözese, Dekanat 21/Dorfen, Pfarrei Hohenpolding, Pfarrkirche Mariä Heimsuchung (Georg Brenninger).
+
+* BLfD, Akt Hohenpolding, Pfarrkirche Mariä Heimsuchung.
+
+* Schmidtsche Matrikel, Bd 2, S. 150.
+
+* Mayer-Westermayer, Bd 3, S. 473 f.
+
+* Landkreis Erding 1963, S. 269 f.
+
+* Kemp, S. 212–15.
+
+* Brenninger, Georg, Neues zum Werk des Vilsbiburger Bildhauers Johann Paul Wagner, in: Der Storchenturm 15 (1980), Heft 30, S. 33 f.
+
+* –, Joseph Unterleutner, ein Freisinger Maler der Rokokozeit, in: Amperland 17, 1981, S. 151–55.
+
+* Brenninger 1982, S. 111.
+
+* Landkreis Erding 1985, S. 345.
+
+* Gnadenstätten im Erdinger Land, S. 40.
+
+* Brenninger, Georg, Die Kirchen der Pfarrei Hohenpolding, Kirchenführer, Steinkirchen <sup>2</sup>1987.
+
+* Poschinger, Sabine von, Die Augsburger Lauretanischen Litaneien und ihr Bildschmuck, ungedr. Mag. München 1988, S. 14–17.
+
+* Brenninger, Georg, Freisinger Künstler und Kunsthandwerker vor 1800, in: Freising. 1250 Jahre Geistliche Stadt, Katalog der Ausstellung Freising 1989, München/Dillingen/Donau 1989, S. 106–21, S. 121.
+
+* Dehio 1990, S. 453.

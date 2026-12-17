@@ -1,0 +1,13 @@
+## Band07 / Langengeisling, Pfarrkirche St. Martin
+<!-- started: 2026-12-17T19:27:36+01:00 -->
+- LEFTOVER p020–p023: Subtitle line "Pfarrkirche Friedhofskapelle" (the book's cross-reference "Friedhofskapelle S. 194"), the page number "188", running headers "== LANGENGEISLING ==" / "LANGENGEISLING", a Maße line turned into a heading ("== B Höhe … ==") and the signature "A. B." removed.
+- RESTORED p020–p021: Heigl's Überschlag quote was broken over the page and full of OCR errors. Rewritten from the scan as one blockquote with the printed line breaks as <br>, ending at "Mahler.«". Fixes include "Schuel" → "Schueh", "Glor" → "Glori", "Auf zug" → "Aufzug", "waf" → "waß", "Totter" → "Totten", "Stukhoto" → "Stukhotor", "Zie rathen", "meh" → "mehr", "ver menren" → "vermehren", "Farber … fevn" → "Farben … feyn", "Heri" → "Herr", plus the consensus readings "accortierter" and "Stukh".
+- OCR p020: "21.9.1677 Nach" → "21.9.1677. Nach", "1766 67" → "1766/67", "westlicher" → "westlichen", the missing period and comma restored, "Langengeis ling", "verkoste" → "verköstigte", "sinn gemäß mit die ganze Pfarrei" → "sinngemäß mit ›die ganze Pfarrei‹", "ein Sammlung" → "eine Sammlung". The chronogram's added guillemets were removed (printed italic, without quotation marks).
+- OCR p021–p022: "Dekorationsmalere", "Renauer Restaurierung" (comma), "grauem" → "grauen", "linker" → "linken", "is" → "ist", "verkünde ten", "EMBLEMAHNLICHE DAR- STELLUNGEN", "Seelenhirte" → "Seelenhirt" (scan); identifiers A<sub>a</sub>, A<sub>d</sub>, A<sub>e</sub>, A<sub>a–d</sub>, B<sub>a–b</sub> set as subscripts.
+- LAYOUT p021: Befund: Technik split off from Rahmen; garbled Maße rebuilt as a table from the scan (A 9,70 m, 13,70×6,30; B 9,45 m, 6,10×4,20).
+- CAPTION p020: img001 is the floor plan (no caption, legend "A–B, A<sub>a–d</sub>, B<sub>a–b</sub> Martin-Programm"); img002 is A. The A caption was on the plan, and both have been fixed.
+- CAPTION p022–p023: A<sub>a</sub>–A<sub>d</sub> and B<sub>a</sub>/B<sub>b</sub> captions restored from the scan. p022 img002 had carried "A. Sonne …" (it is A<sub>b</sub> Brennende Kerze), and the p023 images had no caption.
+- GALLERY: A<sub>a–d</sub> after A<sub>d</sub>; B<sub>a–b</sub> after B<sub>b</sub>.
+- ENTITY: A<sub>e</sub> (an emblem in Buch, cited for comparison) left without an entity. Restorers from 1956 on (Pfohmann, Keilhacker, Götz, Zunhamer) and the informant Koschade are not marked (DSGVO rule).
+- INSCRIPTION: 5 wrapped: the chronogram (1767), Quis / ut / Deus, HAC ME / VESTE CONTEXIT, St. MAR/TINE, ORA / PRO / NOBIS. DAT VIRES and INCUSTODITA RAPIT are Picinelli quotations and are not wrapped.
+<!-- done: 2026-12-17T19:28:14+01:00 -->

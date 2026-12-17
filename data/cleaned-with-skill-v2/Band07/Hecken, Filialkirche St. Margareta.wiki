@@ -1,0 +1,104 @@
+{{Artikel
+|Band=7
+|Chunk=3
+|Chunkseite=17
+|Originalseitenvon=130
+|Originalseitenbis=133
+|Lemma=Hecken, Filialkirche St. Margareta
+|Meta=
+|Typ=Sakral
+|Ort=Hecken
+|davor=Grünbach, Filialkirche St. Andreas
+|danach=Heilig Blut bei Erding, Wallfahrtskirche
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=tlv9cvv9}}, Pfarrei und Gemeinde Bockhorn, Erzdiözese München und Freising. Gericht Erding
+
+'''Patrozinium:''' St. Margareta
+
+'''Zum Bauwerk:''' Antrag auf Ratifizierung der Pläne zum Neubau der baufälligen Kirche am 25. 10. 1754. Ausführung 1755 durch {{Entität|Johann Baptist Lethner|rolle=Baumeister|id=mhcsvnka}}, Maurermeister in Erding; Benedizierung im September 1755. Drei Altäre und Kanzel 1758 durch den Bildhauer und Stuckator {{Entität|Johann Paul Wagner|rolle=Stuckateur|id=wuxw2np6}} aus Vilsbiburg; von Wagner stammt auch der Stuck.
+
+{{Entität|{{Abk|LHs}}|rolle=Raum|id=p8aql384}} zu drei Jochen mit gerundeten Ecken, Empore im W, Gliederung durch Pilaster vor Wandvorlagen; gleichmäßige Belichtung in allen Jochen von N und S durch hohe Rundbogenfenster. Eingezogener {{Entität|{{Abk|AR}}|rolle=Raum|id=vtsjp1h7}} zu einem Joch mit halbrundem Schluß, Gliederung wie {{Abk|LHs}}, im S Sakristei mit darüberliegendem Oratorium; Belichtung durch ein Fenster von N und zwei seitliche in der Rundung.
+
+'''Auftraggeber:''' Hecken wurde unter Pfarrer {{Entität|Maximilian Graf von Trauner|rolle=Auftraggeber|id=gq1w6wai}} (1730–75) erbaut und ausgestattet. Trauner war Domkapitular in Freising, wo er auch residierte. Pfarrvikar war {{Entität|Johann Baptist Humplmayr|rolle=Person|id=q4lkb8k1}} (1744–56). Hecken gehörte mit Salmannskirchen und Grünbach zur ersten Kooperatur der Pfarrei Bockhorn, die 1752–58 durch {{Entität|Johann Franz Pfättisch|rolle=Person|id=fiigkfvn}} betreut wurde. Vor dem Chorbogen befinden sich zwei stuckierte Wappenkartuschen, die die Wappen von Kurbayern (mit Kurhut, links) und Freising (mit Mitra, Pedum, Fürstenhut und Schwert, rechts) als Hinweis auf die weltliche und geistliche Obrigkeit zeigen.
+
+'''Autor und Entstehungszeit:''' {{Entität|Franz Joseph Aiglstorffer|rolle=Maler|id=mhc0si6s}} (*um 1713 Wartenberg †1790 Wartenberg; s. S. 146) 1755. Datum am Chorbogen {{Inschrift|MDCCLV|typ=Bauinschrift|jahr=1755}}.
+
+Überzeugende Zuweisung durch Brenninger 1980 (S. 135) und 1982 (S. 112 f.). Die Übereinstimmungen mit der einzigen für den jüngeren Aiglstorffer gesicherten Freskierung von Hinterholzhausen (S. 146 f.) sind unübersehbar.
+
+Dem jüngeren Aiglstorffer kann man auch die wenige Jahre vorher entstandenen Fresken in der ebenfalls zur Pfarrei Bockhorn gehörigen Filialkirche Salmannskirchen zuweisen (S. 271).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A) und {{Abk|AR}} (B, a–d) Tonne mit Stichkappen, im {{Abk|AR}} nach O abgemuldet
+
+'''Rahmen:''' A und B geschwungene Rahmen in kräftigem Stuckprofil, in den Diagonalen besetzt mit Rocaille-Ornamenten.
+
+'''Technik:''' Fresko; A und B polychrom, a und d monochrom ocker, b und c monochrom blau
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,70 m || 4,70 × 2,80
+|-
+| B || 8,40 m || 2,80 × 1,80
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1858 ist die Kirche »in geradezu schauerlicher Weise restauriert worden, sodaß der schöne Innenraum gänzlich entstellt ist« (Gutachten {{Abk|BLfD}} 1954). Innenrestaurierung 1960 durch Christian Seibold und Johann Eder. (Datum an der Innenseite des Chorbogens {{Inschrift|Renoviert A. 1960 D|sprache=de|typ=Bauinschrift|jahr=1960}}.). Freilegen des Stucks, Reinigen der Deckenbilder, Abnehmen der Übermalungen, Einstimmen der Fehlstellen. Jetzt wieder zahlreiche schwarze Flecken (Befall von Mikro-Organismen an den Secco-Übermalungen).
+
+[[File:Band07_chunk003_p016_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Das Bildprogramm beschäftigt sich mit der Kirchenpatronin Margareta von Antiochien, die nach der legendären Überlieferung zu Beginn des 4. Jh. unter Diokletian den Martertod erlitt. Margareta war Tochter vornehmer heidnischer Eltern und Christin. Als sie fünfzehnjährig die Schafe ihrer Amme hütete, erblickte sie der heidnische Präfekt Olibrius und entbrannte in Liebe zu ihr (B). Margareta erhörte ihn nicht, worauf er sie ins Gefängnis warf, wo sie mit dem Kreuzzeichen den höllischen Drachen vertrieb und bei einem weiteren Aufenthalt vom Hl. Geist getröstet wurde (A, Ansicht nach W). Sie wurde verschiedenen Martern unterworfen und endlich enthauptet (A, Ansicht nach O).
+
+{{Entität|A|rolle=Deckenbild|titel=Martyrium der hl. Margareta|bild=Band07_chunk003_p016_img002.jpg|id=bz9teahu}} '''MARTYRIUM DER HL. MARGARETA''' Zweiansichtige Bildanlage, Ansichten nach O und W, wobei die beiden Ansichten in der Bildmitte durch einen Ring aus Wolken um eine Glorienöffnung geschieden sind. In der Ansicht nach W ist die hl. Margareta in einem finsteren Kerker dargestellt, auf einem Stein sitzend, mit Ketten gefesselt, die Linke auf die Brust gelegt und die Rechte bittend ausgestreckt. Vor ihr erscheint ein großes Kreuz mit der Taube des hl. Geistes an der Spitze. Das Kreuz ist Waffe und Abwehr gegen den höllischen Drachen, der vor Margareta am Boden zu sehen ist.
+
+Die Erscheinung des Teufels in Drachenform wird in Bildzyklen der hl. Margareta von Antiochien häufig dargestellt. Meist erscheint die Heilige dabei mit einem Kreuz in der Hand; doch erzählt die Legende, daß sie den höllischen Drachen mit einem Kreuzzeichen ihrer Hand vertrieben habe (LA Benz, S. 465). Darauf bezieht sich Aiglstorffers Darstellung, der das Kreuz als himmlische Erscheinung zeigt. Die lichtumstrahlte Taube an der Spitze des Kreuzes erinnert an eine zweite Vision Margaretas im Kerker, als ihr der Hl. Geist erschien und sie tröstete.
+
+Die Ansicht nach O zeigt die Enthauptung Margaretas. Sie kniet auf einem Podest im Bildvordergrund, hinter ihr steht der Henker und holt mit dem Schwert zum tödlichen Streich aus. Die Landschaft fällt jäh nach hinten ab und läßt dadurch keinen Bildraum für die Figuren entstehen. So erscheinen die Assistenzfiguren ohne räumlich-logische Einordnung: eine dunkle Rückenfigur als Repoussoir rechts, ein Berittener im Vordergrund, ein von hinten nahender Zug mit dem Präfekten Olibrius zu Pferd an der Spitze und dicht gedrängtes Volk.
+
+[[File:Band07_chunk003_p016_img002.jpg|thumb|Das Langhausgewölbe mit A Martyrium der hl. Margareta, der Heiliggeist-Öffnung und den Wappen von Kurbayern und Hochstift Freising]]
+
+{{Entität|B|rolle=Deckenbild|titel=Margareta und Olibrius|bild=Band07_chunk003_p017_img005.jpg|id=rusp74j6}} '''MARGARETA UND OLIBRIUS''' Margareta steht in der Bildmitte, vornehm gekleidet, den Hirtenstab in der Linken, die Rechte auf die Brust gelegt. Zu ihren Füßen weiden Schafe. Eine Landschaft mit Zäunen, Fluß und Buschwerk weitet sich in die Tiefe bis zu den Bergen am Horizont. Zwischen der Herde und dem Fluß sitzt ein Hirte und bläst die Schalmei. In diese Idylle dringen zwei Reiter am jenseitigen Flußufer ein: der Präfekt Olibrius, der mit dem Finger auf Margareta weist, und ein Begleiter.
+
+[[File:Band07_chunk003_p017_img005.jpg|thumb|B Margareta und Olibrius]]
+
+{{Entität|a–d|rolle=Deckenbild|titel=Margareta-Embleme|id=et1j74uh}} '''MARGARETA-EMBLEME''' Vier Stuckkartuschen in den seitlichen Stichkappen zeigen Embleme, die sich mit der hl. Margareta beschäftigen. Deutsche Lemmata auf Schriftbändern unten im Bild.
+
+{{Entität|a|rolle=Deckenbild|titel=Lilie in der Wüste|bild=Band07_chunk003_p017_img001.jpg|id=n31y2zsj}} {{Inschrift|Auch schön aus dem Wuest|sprache=de|typ=Lemma}}. Lilie zwischen Dornen vor einer Landschaft. Das Lemma erklärt die Lilie, die in Wüste und Ödnis wächst, als Symbol der Tugend, die auch in heidnischer Umwelt möglich ist ({{Abk|Picinelli}}, Lib. XI, Nr. 123 f., s. v. lilium).
+
+{{Entität|b|rolle=Deckenbild|titel=Perlmuschel|bild=Band07_chunk003_p017_img002.jpg|id=ph5tysvo}} {{Inschrift|Klein und kostbar|sprache=de|typ=Lemma}}. Perlmuschel. Die Perle in der Muschel (lat. margarita) ist ein beliebtes Bild für die hl. Margareta.
+
+{{Entität|c|rolle=Deckenbild|titel=Tugendquelle wird zum Fluß|bild=Band07_chunk003_p017_img003.jpg|id=px1vlgia}} {{Inschrift|Mit der Zeit nimt zu|sprache=de|typ=Lemma}}. Quelle. Aus einem Felsen links in weiter Landschaft entspringt eine Quelle, die im Tal allmählich zum Fluß wird. Das Bild bezieht sich auf die Tugend der Heiligen, die, von Kindheit an vorhanden, im Laufe des Lebens immer größer wurde: »Prudentiae, divitiarum, aut virtutum profectus e flumine dignosci potest, quod ACQUIRIT, aut CRESCIT EUNDO« ({{Abk|Picinelli}}, Lib. II, Nr. 417, s. v. flumen, torrens).
+
+{{Entität|d|rolle=Deckenbild|titel=Säule im bewegten Meer|bild=Band07_chunk003_p017_img004.jpg|id=ag9o6tuu}} {{Inschrift|1=Steht all=zeit fest!|sprache=de|typ=Lemma}} Säule im wildbewegten Meer, auf die vier Puttenköpfe blasen. Das Bild ist Symbol der Standhaftigkeit in Heimsuchungen: »Heroicum ac imperterritum hominis pectus dum adversantis fortunae impetu valide arietatur, columnae non absimilem se probat, quae ventorum, grandinum ac pluviarum iniuriis allisa« ({{Abk|Picinelli}}, Lib. XVI, Nr. 42. s. v. columna).
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk003_p017_img001.jpg|a Lilie in der Wüste
+File:Band07_chunk003_p017_img002.jpg|b Perlmuschel
+File:Band07_chunk003_p017_img003.jpg|c Tugendquelle wird zum Fluß
+File:Band07_chunk003_p017_img004.jpg|d Säule im bewegten Meer; a–d Margareta-Embleme
+</gallery>
+
+== Quellen und Literatur ==
+
+* BHStA I, Landshuter Abgabe 1993, 179: Antrag auf Neubau 1754 (mit Plan).
+
+* StAL, Regierung Landshut A 4080: Bau 1754/55 und Altarausstattung.
+
+* AEM, Pfarrakten Bockhorn. 144 0001 01: Pfarrbeschreibung mit Rechnungsextrakten 1748–57; 144 8300 01: Filiale Hecken.
+
+* AEM, Kunsttopographie der Erzdiözese, Dekanat 23/Erding, Pfarrei Bockhorn, Filialkirche St. Margareta Hecken (Georg Brenninger).
+
+* BLfD, Akt Hecken, Kirche St. Margareta.
+* Schmidtsche Matrikel, Bd 1, S. 520 f.
+* Mayer-Westermayer, Bd 1, S. 364.
+* Landkreis Erding 1963, S. 228.
+* Brenninger 1980, S. 135.
+* Brenninger 1982, S. 112 f.
+* Landkreis Erding 1985, S. 321.
+* Dehio 1990, S. 412 f.

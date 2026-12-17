@@ -89,7 +89,7 @@ ROOM_RE = re.compile(
     r"garderobe|bibliothek|oratorium|loggia|grotte|antiquarium)\w{0,2}\b", re.I)
 # subscripts are numbers or letters: A<sub>1–4</sub>, W<sub>a–b</sub>, also
 # Roman numerals (Vilgertshofen ED<sub>I</sub>)
-_SUBS = r"(?:\d+|[a-f]|[IVX]{1,4})(?:–(?:\d+|[a-f]|[IVX]{1,4}))?"
+_SUBS = r"(?:\d+|[a-m]|[IVX]{1,4})(?:–(?:\d+|[a-m]|[IVX]{1,4}))?"
 _HEAD_IDENT = rf"(?:{_CAP}(?:<sub>{_SUBS}</sub>)?|\d{{1,2}})"
 # lower-case fields: cartouche grids run a … k (Winkl: a–h, i, k; »j« is skipped in print)
 _LC = r"[a-m]"
@@ -109,7 +109,7 @@ _COMPASS = {"N", "S", "O", "W", "NO", "SO", "SW", "NW"}
 _CAPS_WORDS = {"ET", "IN", "AD", "EX", "DE", "UT", "SI", "NE", "AB", "OB", "EI", "ME", "TE",
                "SE", "MI", "TU", "NO", "IM", "AM", "AN", "UM", "ZU", "DA", "SO", "ES", "ER",
                "DU", "WO", "JA", "IO", "VT", "QU"}
-_SUB_RE = re.compile(r"(?<![\w:|=])(" + _CAP + r"<sub>(?:\d+|[a-f]|[IVX]{1,4})</sub>)(?![\w–-])")
+_SUB_RE = re.compile(r"(?<![\w:|=])(" + _CAP + r"<sub>(?:\d+|[a-m]|[IVX]{1,4})</sub>)(?![\w–-])")
 _LINK_OR_TPL_RE = re.compile(r"\[\[[^\]]*\]\]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}")
 _DETAIL_RE = re.compile(r"\b(?:Ausschnitt|Detail|Teilansicht|aus gesehen)\b")
 # a caption that only names the viewpoint is no title (Wies: »ED<sub>2</sub> vom Altarraum aus gesehen«)
@@ -292,7 +292,7 @@ def image_map(body: str, heads: frozenset | None = None) -> dict[str, tuple[str,
             out[ident] = (fname, own, rank)
         # a range »A<sub>1–4</sub>« also stands for its members A<sub>1</sub> … A<sub>4</sub>
         # (shared crop, no title of their own)
-        r = re.fullmatch(rf"({_CAP})<sub>(\d+|[a-f])–(\d+|[a-f])</sub>", ident)
+        r = re.fullmatch(rf"({_CAP})<sub>(\d+|[a-m])–(\d+|[a-m])</sub>", ident)
         if r and r[2].isdigit() == r[3].isdigit():
             lo, hi = (int(r[2]), int(r[3])) if r[2].isdigit() else (ord(r[2]), ord(r[3]))
             for i in range(lo, hi + 1) if hi - lo < 30 else ():

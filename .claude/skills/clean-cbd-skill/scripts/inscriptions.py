@@ -178,7 +178,9 @@ def guess_year(text: str, after: str = "") -> str:
     m = _PRINTED_YEAR_RE.match(after)
     if m:
         return m.group(1)
-    for rm in _ROMAN_RE.finditer(text):
+    # a Roman year split by a printed line break: »MDCC/LXII«, »MDCC / LXII«
+    joined = re.sub(r"(?<![A-Za-z])(M{1,2}[DCLXVI]*)\s*/\s*(?=[DCLXVI]+(?![A-Za-z]))", r"\1", text)
+    for rm in _ROMAN_RE.finditer(joined):
         if len(rm.group(1)) >= 4 and 1000 <= (v := _roman(rm.group(1))) <= 2010:
             return str(v)
     am = re.search(r"(?<!\d)(1[0-9]\d\d)(?!\d)", text)

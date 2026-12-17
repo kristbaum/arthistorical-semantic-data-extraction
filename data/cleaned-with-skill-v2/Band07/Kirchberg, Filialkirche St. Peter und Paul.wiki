@@ -1,0 +1,106 @@
+{{Artikel
+|Band=7
+|Chunk=4
+|Chunkseite=18
+|Originalseitenvon=183
+|Originalseitenbis=186
+|Lemma=Kirchberg, Filialkirche St. Peter und Paul
+|Meta=
+|Typ=Sakral
+|Ort=Kirchberg
+|davor=Jaibing, Filialkirche Johannes der Täufer
+|danach=Landersdorf, Filialkirche St. Martin
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=eny9gnn8}}, Pfarrei Schröding (Pfarrverband Holzland) Gemeinde Kirchberg, Erzdiözese München und Freising; z. Z. der Ausmalung Filiale der Pfarrei Steinkirchen. Gericht Erding
+
+'''Patrozinium:''' St. Peter und Paul
+
+'''Zum Bauwerk:''' Neubau der baufälligen Kirche 1728/30 (Konsens zur Grundsteinlegung 22.4. 1728, kurfürstl. Ratifizierung 12.5.1728). Anfang Dezember 1730 fehlten nur noch der Außenputz und die Friedhofsmauer. Baumeister war {{Entität|Anton Kogler|rolle=Baumeister|id=e4havu6z}} (nach dessen Tod 1729 der bei der Witwe angestellte {{Entität|Hans Georg Mayr|rolle=Baumeister|id=n91k98r8}}, Palier aus München), Zimmermeister {{Entität|Martin Fräberger|rolle=Person|id=fu16xqsx}} von Niederstraubing. Altarausstattung und Kanzel 1730. Innendekoration erst 1759.
+
+{{Abk|LHs}} zu vier Jochen, einfache Pilastergliederung, Empore im W; gleichmäßige Belichtung durch je drei Fenster und ein verkürztes im W-Joch von N und S. Eingezogener {{Abk|AR}} zu einem Joch mit halbrundem Schluß, Pilastergliederung; Belichtung durch zwei Fenster von N und eines von S.
+
+'''Auftraggeber:''' {{Entität|Matthäus Hoffmayr|rolle=Auftraggeber|id=rkntxrbi}}, Pfarrvikar von Steinkirchen (1737–59, s.S. 154). Die Ausmalung entstand im Todesjahr Hoffmayrs (†16. 12. 1759).
+
+'''Autor und Entstehungszeit:''' Zuweisung an {{Entität|Franz Xaver Zellner|rolle=Maler|id=cjhrc1it}} (*1738 Furth i. W. †1788 Erding, s. S. 281) 1759. Chronogramm in B {{Inschrift|zerbreChe / gLeICher Massen / VnserIge SIInDen / Ketten|sprache=de|typ=Chronogramm|jahr=1759}} (= 1759).
+
+Überzeugende Zuweisung durch Brenninger 1980 (S. 133). Das Deckenbild in Schröding (S. 281), im gleichen Jahr entstanden und unverkennbar von der gleichen Hand, ist signiert.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} und {{Abk|AR}} Stichkappentonne, im {{Abk|AR}} nach O abgemuldet
+
+'''Rahmen:''' Gemalte illusionistische Rahmung
+
+'''Technik:''' Secco; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,60 m || 9,80×6,40
+|-
+| B || 7,90 m || 4,80×4,60
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1851 »Verschönerung« des völlig heruntergekommenen Kircheninnern ({{Abk|StAM}}, LRA 147553 unter Burgharting). Bei der Innenrestaurierung 1919/20 durch {{Entität|Ludwig Ametsberger|rolle=Person|id=t3huqm6e}} wurde die Raumfassung erneuert, Restaurierung der Deckenbilder durch {{Entität|Hans Kögl|rolle=Maler|id=u9q61exy}}, München-Pasing: »Reinigung der Deckengemälde, Ausfüllen der Stichkappen durch Gemälde ... Ausfüllen des Chorbogens mit Ornamenten« ({{Abk|StAM}}, LRA). 1977 Innenrestaurierung durch Johann Eder, Vaterstetten, bei der die Deckenbilder gereinigt und die originale Raumfassung freigelegt wurden. Gemalte Stuckkartusche auf der {{Abk|AR}}-Seite des Chorbogens {{Inschrift|1977 / Renoviert / 1919|sprache=de|typ=Bauinschrift|jahr=1977}}. Laut Gutachten von Sigmund Benker (22.6.1976, {{Abk|BLfD}}) sind »die Fresken im Farbwert reduziert und aus dem Gleichgewicht gekommen«.
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Kreuzigung Petri|bild=Band07_chunk004_p018_img002.jpg|id=drrw054w}} '''KREUZIGUNG PETRI''' Die ornamental-dekorative Malerei der Rahmenzone am {{Abk|LHs}}-Gewölbe geht von der Idee einer umlaufenden Brüstung über einer Hohlkehle mit Voluten aus, variiert und geschmückt durch Rocaille-Kartuschen, Blumenschalen und ädikula-ähnlichen Sims-Architekturen. Die Stichkappenflächen zeigen Rocaille-Kartuschen mit Symbolen, die auf den Kirchenpatron hinweisen (Hans Kögl, 1919). In der Hauptansicht setzt über der Brüstung sofort eine gebirgige Landschaft mit kühn getürmten Felsen und jähen Abstürzen an, die Schauplatz der Kreuzigung ist. An Rom erinnert nur ein fragiles Bogenelement, das sich, in keinem logisch erfaßbaren Zusammenhang stehend, über die Gebirgsszene schwingt. Die Kreuzigung nimmt die Bildmitte ein. Das Kreuz, an das Petrus geheftet ist, wird von zwei Henkersknechten aufgestellt. Rechts im Bild sind, von Felsen bedrängt, mehrere Zuschauer in jähen Verkürzungen und in bizarren Längungen dargestellt. Zwei Putten bringen Tiara und dreifachen Papststab sowie Palme und Kranz als Zeichen des Papsttums und des Martyriums. Neben ihnen erscheint Christus, der mit der Rechten sein Kreuz umfängt, die Linke aber dem Heiligen entgegenstreckt.
+
+Die eigentliche szenische Handlung ist nur schwer zu erkennen: Die spitzkantig und bizarr gemalten Felsen mit den dunklen Abschattungen unterscheiden sich in der Art der Darstellung kaum von den Figuren. So sind Schauplatz und Handlung anschaulich eins, zumal die Figuren auch farblich nicht hervorgehoben sind – ein Prinzip, das an Zellners Marmorierungen erinnert. Die Farbigkeit ist – wie auch bei Fresko B – ungewöhnlich, fast monochrom, in grauen und ockerfarbenen Tönen; Buntfarben gibt es nicht. Blau erscheint als Graublau, Rot als dunkles Braunrot.
+
+Der Chorbogen ist an Stirn- und Rückwand mit Rocaillen und Blumengebinden dekoriert (Hans Kögl, 1919), die Leibung ist von Zellner in Marmor-Art ausgemalt.
+
+[[File:Band07_chunk004_p018_img002.jpg|thumb|A Kreuzigung Petri]]
+
+[[File:Band07_chunk004_p017_img002.jpg|thumb]]
+
+{{Entität|B|rolle=Deckenbild|titel=Befreiung Petri aus dem Gefängnis|bild=Band07_chunk004_p018_img001.jpg|id=cn5dt04s}} '''BEFREIUNG PETRI AUS DEM GEFÄNGNIS''' ({{Abk|Act}} 12, 3–19) Über der Rahmenzone, die sich bis tief in die Gewölbezwickel erstreckt, setzen Stufen, Felsen, Sockel, Balustraden und Pfeiler an, in jähen Verkürzungen, seitlich mit den Fluchtlinien wie stürzend, unübersichtlich geschichtet. Es entsteht nicht eigentlich ein Bildraum, sondern ein gedrängtes und konfuses Relief, in das die Figuren wie eingezwängt erscheinen, ohne daß ihnen Bewegungs- und Handlungsspielraum gegeben wäre. Die Komposition ist nicht unähnlich der Spezialität Zellners, die ihn in seinem Bereich berühmt gemacht hat: In das ornamentale und wie zufällig erscheinende Muster der Marmorierungen szenische Darstellungen einzufügen, ja, sie für den flüchtigen Blick zu verstecken. Auch hier im Deckenbild erkennt man erst auf den zweiten Blick die Figur des Petrus, der in der Bildmitte auf Stufen kniet – dicht bedrängt von Kerkermauer und stürzenden Architektur-Teilen – und seine Arme einem Engel entgegenstreckt, der über ihm erscheint, unter einem Gewölbebogen mit einem kleinen, vergitterten, runden Fenster. Von den Armen Petri fallen eiserne Fesseln ab. Zwei Wächter sind in den Vordergrund eingebaut. Zwischen ihnen liegt ein Schlüssel, wohl weniger Hinweis auf das Öffnen des Kerkers als Attribut des Heiligen.
+
+Nach der Apostelgeschichte sagte Petrus nach seiner Befreiung: »Nun weiß ich in Wahrheit, daß der Herr seinen Engel gesandt hat« ({{Abk|Act}} 12,11). Darauf bezieht sich die Inschrift in der Kartusche über dem Hochaltar. Das Hauptaltarblatt zeigt die Schlüsselübergabe ({{Entität|Johann Anton Vogl|rolle=Person|id=ndmk7b3w}}, Landshut).
+
+[[File:Band07_chunk004_p018_img001.jpg|thumb|B Befreiung Petri aus dem Gefängnis]]
+
+In den gemalten Kartuschen der {{Abk|LHs}}-Stichkappen stammen acht Petrus-Symbole von Hans Kögl (1919).
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk004_p019_img001.jpg|1 Schwert; Petrus-Symbole im Langhaus von Hans Kögl 1919/20
+File:Band07_chunk004_p019_img003.jpg|2 Schiff; Petrus-Symbole im Langhaus von Hans Kögl 1919/20
+File:Band07_chunk004_p019_img004.jpg|3 Kirche auf Fels; Petrus-Symbole im Langhaus von Hans Kögl 1919/20
+File:Band07_chunk004_p019_img005.jpg|4 Hahn; Petrus-Symbole im Langhaus von Hans Kögl 1919/20
+File:Band07_chunk004_p019_img008.jpg|5 Schlüssel; Petrus-Symbole im Langhaus von Hans Kögl 1919/20
+File:Band07_chunk004_p019_img007.jpg|6 Lämmer; Petrus-Symbole im Langhaus von Hans Kögl 1919/20
+File:Band07_chunk004_p019_img006.jpg|7 Fische; Petrus-Symbole im Langhaus von Hans Kögl 1919/20
+File:Band07_chunk004_p019_img002.jpg|8 Netz; Petrus-Symbole im Langhaus von Hans Kögl 1919/20
+</gallery>
+
+== Quellen und Literatur ==
+
+* BHStA, Landshuter Abgabe 1993, 187: Neubau 1728/30.
+
+* StAM, LRA 147945: Restaurierung 1921.
+
+* StAL, Kirchenrechnungen Gericht Erding 1730, fol. 1631 ff.
+
+* AEM, Pfarrakten Steinkirchen: Filiale Kirchberg.
+
+* BLfD, Akt Kirchberg, St. Peter und Paul.
+
+* Schmidtsche Matrikel, Bd 2, S. 149.
+
+* Mayer-Westermayer, Bd 3, S. 485.
+
+* Landkreis Erding 1963, S. 273.
+
+* Brenninger 1780, S. 133.
+
+* Brenninger, Georg, Die Kirchen der Pfarreien Schröding und Burgharting (Kirchenführer), Selbstverlag<sup>2</sup> 1983.
+
+* Landkreis Erding 1985, S. 356.
+
+* Dehio 1990, S. 529.
+
+* Brenninger, Georg, Kirchberg, Filialkirche St. Peter und Paul (Kirchenführer), Kirchberg 1990.

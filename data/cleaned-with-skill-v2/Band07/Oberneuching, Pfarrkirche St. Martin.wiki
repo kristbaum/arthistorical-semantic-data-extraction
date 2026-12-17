@@ -1,0 +1,185 @@
+{{Artikel
+|Band=7
+|Chunk=5
+|Chunkseite=24
+|Originalseitenvon=245
+|Originalseitenbis=253
+|Lemma=Oberneuching, Pfarrkirche St. Martin
+|Meta=
+|Typ=Sakral
+|Ort=Oberneuching
+|davor=Oberbierbach, Filialkirche St. Martin
+|danach=Reichenkirchen, Pfarrkirche St. Michael
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=phw8m2o5}}, Gemeinde Neuching, Erzdiözese München und Freising; z.Z. der Ausmalung war Oberneuching Monatspfarrei. Den Edelsitz Oberneuching zusammen mit der angrenzenden Hofmark Ottenhofen besaßen die Grafen von Perusa (bis 1821), die zwar die Verwaltung des Kirchenvermögens innehatten, aber nicht das Präsentationsrecht. An der Kirche bestand eine Rosenkranzbruderschaft (seit 1629). Im N der Kirche angebaut war die Neuchinger Kapelle als Grablege der Neuchinger, der ehem. Inhaber des Edelsitzes. Gericht Schwaben
+
+'''Patrozinium:''' St. Martin
+
+'''Zum Bauwerk:''' Mittelalterlicher Bau. Das {{Abk|LHs}} hat noch romanische Bausubstanz, der Chor und die Neuchinger Kapelle sind gotisch. Große Kirchenreparatur mit Neubau des Turms über dem alten Untergeschoß 1664. Barockisierung mit Neuwölbung 1965/66 durch den Erdinger Gerichtsmaurermeister {{Entität|Johann Lethner|rolle=Baumeister|id=mlac0fhd}} und Zimmermeister {{Entität|Anton Arnold|rolle=Person|id=zb7cvv7a}} aus Schwaben (PfA Oberneuching, frdl. Mitt. Stefan Nadler).
+
+Erweiterung der Kirche durch Anbau eines südlichen Seitenschiffs 1967. Gleichzeitig wurde die ehemals von der Kirche abgeschlossene Neuchinger Kapelle in drei Bögen zum Hauptraum hin geöffnet, so daß sie jetzt als nördliches Seitenschiff dient.
+
+Die sog. Neuchinger oder St.-Anna-Kapelle, 1343 erbaut durch die Familie der Neuchinger von Neuching, war Sepultur der Familien Neuching und Armansperg. Sie war bis 1967 ein eigener abgeschlossener Raum und wurde in die Barockisierung nicht einbezogen.
+
+{{Abk|LHs}} zu vier Jochen, begleitet von Seitenschiffen in ganzer Länge, Empore im W; Belichtung über die Seitenschiffe. Eingezogener {{Abk|AR}} zu zwei Jochen mit dreiseitigem Schluß; Belichtung durch zwei Fenster von N, eines von S und zwei in den Schlußschrägen.
+
+[[File:Band07_chunk005_p023_img002.jpg|thumb|Der Kirchenraum]]
+
+[[File:Band07_chunk005_p023_img003.jpg|thumb]]
+
+'''Auftraggeber:''' {{Entität|Joseph Ignaz Mayr|rolle=Auftraggeber|id=jo1nc9t3}}, Pfarrer von Oberneuching (1763–79). Sein Epitaph im Chor nennt ihn »{{Inschrift|Templi huius Restaurator|sprache=la|typ=Beischrift}}«. An der Innenseite des Chorbogens befindet sich eine Stifterinschrift {{Inschrift|New Gewölbt Durch Beitrag der Pfarrs Gemaind aus/gemahlen Anno 1765 I. I. M. P.|sprache=de|typ=Bauinschrift|jahr=1765}} (= Johann Ignaz Mayr Pfarrer). Die drei Personen in Fresko B halten Rosenkränze. Sie verweisen auf die Rosenkranzbruderschaft, die schon 1765 zur »Hauptbau-Reparation« einen Geldbetrag und 1766 nochmals 550f. vorstreckte. Der bärtige Mann, der die Bittschrift hält, stellt wohl Pfarrer Joseph Ignaz Mayr dar, den Präses der Bruderschaft. In der Kirchenrechnung von 1766 (Pfarrarchiv Oberneuching) wird im Zusammenhang mit dem »gefährlichen Bau-Fahl« und den Überschlägen auch die Ausmalung erwähnt, die keine Unkosten verursacht habe: »Hierauf nun hat der dermahlige H: Pfarrer Joseph Mayr … nicht nur allein den ganzen Tachstuhl bestens reparieren, sondern auch das ganze Gwölb völlig Neu einrichten ... ein Neues Pflaster von Weissen Marmor einlegen, ganz Neue Kirchen Stüell verfertigen – und ohne Unkösten des Gottshaus von oben herum durchaus mit guten farben al fresco ausmallen ... lassen ...« (Für die Auszüge aus dem Pfarrarchiv danken wir Stephan Nadler, München.)
+
+'''Autor und Entstehungszeit:''' {{Entität|Johann Nikolaus Miller|rolle=Maler|id=crskgrtn}} 1765. Datum am Chorbogen innen (s. o.).
+
+In der Kirchenrechnung von 1766 wird der Maler Nikolaus Miller für seine Fresken mit 120fl. bezahlt: ... »wurde weiters von Ausmallung der Kirchen von oben herum al fresco, dem Nicolaus Miller burgerl: Maller zu Erting accordirtermassen ... bezalt 120fl:«.
+
+Die Fresken gelten schon seit Brenninger als Arbeiten Nikolaus Millers ({{Abk|AEM}}, Kunsttopographie). Die Ähnlichkeit mit Millers 1766 entstandenen Fresken in Walpertskirchen ist groß, besonders die Ähnlichkeit der beiden {{Abk|LHs}}-Fresken, die beide die Himmelfahrt Mariens zeigen, sowohl in der Gestaltung des Schauplatzes als auch in den Figurentypen und Bewegungsmotiven, wenn sich auch Miller 1766 in Walpertskirchen sichtlich um eine Variation der Oberneuchinger Komposition von 1765 bemüht.
+
+Auch in den beiden {{Abk|AR}}-Fresken finden sich viele Übereinstimmungen. Die Landschaftsdarstellung, die Stifter mit dem Schriftblatt, die Figur des Patrons auf der Wolke und die Wolkenlandschaft mit der wirbelähnlichen Vertiefung zur Hl.-Geist-Öffnung sind sehr ähnlich, bis hin zu der Reihe der Engelsköpfchen unter einem dunkleren Wolkenzug am oberen Bildrand.
+
+Johann Nikolaus Miller (*1708 †1981 Erding) hatte 1729–40 die Malergerechtigkeit in Kraiburg inne, die er durch Heirat mit {{Entität|Genoveva Huber|rolle=Person|id=ek5hnhjv}} erlangte, der Tochter des Kraiburger Malers {{Entität|Johann Michael Huber|rolle=Maler|id=f0bze3r7}}. In dieser Zeit freskierte er die Wallfahrtskirche Heiligenstatt bei Altötting (signiert und datiert 1736). In zweiter Ehe heiratete er {{Entität|Rosina Heippl|rolle=Person|id=ctjpywn0}}, Tochter des Verwalters der Fürstenfelder Hofmark Walkersaich. Zwischen 1740 und 1750 ist er als Maler im Bereich Fürstenfeld faßbar. Aus dieser Zeit stammt die Ausmalung von Walkersaich (Lkr. Mühldorf; signiert und datiert 1750).
+
+Nach dem Tod des Erdinger Malers {{Entität|Johann Michael Rieder|rolle=Maler|id=oj8xhmz7}} am 10.2.1760 wurde Miller dessen Werkstattnachfolger (frdl. Mitt. Gerhard Koschade). Im Gericht Erding sind die Fresken in Oberneuching und Walpertskirchen für Nikolaus Müller gesichert. Eschlbach kann ihm zugewiesen werden.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, 1–14) und {{Abk|AR}} (B, B<sub>1–6</sub>) Tonne mit Stichkappen, im {{Abk|AR}} nach O abgemuldet
+
+'''Rahmen:''' Gemalte Rahmung; A ockerfarbener Ornamentrahmen; B ockerfarbene Leiste, von Rocaillen übergriffen; 1–14, B<sub>1–6</sub> dünne Ornamentrahmen
+
+'''Technik:''' Fresko; A und B polychrom, 1,3,5,7,8,10,12,14, monochrom karmin, 2,4,6,9,11,13 monochrom grau; B<sub>1</sub>, B<sub>3–4</sub>, B<sub>6</sub> monochrom karmin, B<sub>2</sub>, B<sub>5</sub> monochrom grau
+
+'''Maße:'''
+{| class="wikitable"
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,00 m || 8,40×4,00
+|-
+| B || 7,50 m || 4,10×3,10
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Ehem. Inschrift am Chorbogen {{Inschrift|Renovirt im Jahre 1882|sprache=de|typ=Bauinschrift|jahr=1882}}. Reinigung und Neutönung des Raums 1922 durch den Malermeister {{Entität|Heuet|rolle=Person|id=q2prnggg}} aus Plattling mit Renovierung der Fresken durch Kunstmaler {{Entität|Niedermaier|rolle=Maler|id=zl1gy3kq}} von Hohenbrunn. In einem Gutachten des {{Abk|BLfD}} vom 25.2.1957 schreibt Blatner, die Fresken seien durch unsachgemäße frühere Restaurierungen völlig vergraut. Dazu kamen Schäden durch die Feuchtigkeit des Mauerwerks. Eine Restaurierung des Raums mit Reinigung der Fresken erfolgte erst 1968 nach der Kirchenerweiterung. Beginn einer Gesamtrestaurierung mit dem Außenbau 1999, Restaurierung der Deckenbilder durch Michael Hornsteiner, Dorfen, in Vorbereitung. Die Deckenbilder sind stark übermalt, am meisten Fresko B.
+
+== Beschreibung und Ikonographie ==
+
+A und 1–14 ROSENKRANZGEHEIMNISSE Das Bildprogramm im {{Abk|LHs}} ist bestimmt von der Rosenkranzbruderschaft. Die vierzehn großen Kartuschenbilder 1–14 bilden zusammen mit dem Hauptbild A die fünfzehn Geheimnisse des Freudenreichen, Schmerzhaften und Glorreichen Rosenkranzes. Die Reihe führt an der S-Seite von O nach W und wird an der N-Seite von W nach O fortgesetzt.
+
+Vorbild für Millers Darstellungen 1–14 waren die Stiche Bergmüllers der »Quindecim Mysteria Sacri Rosarii« von 1723/24, deren Kompositionen Miller aber nicht völlig detailgetreu wiederholte, sondern meist etwas vereinfachte.
+
+[[File:Band07_chunk005_p024_img001.jpg|thumb|A Krönung Mariens und 1–5, 10–14 Freudenreicher und Glorreicher Rosenkranz]]
+
+{{Entität|A|rolle=Deckenbild|titel=Krönung Mariens|bild=Band07_chunk005_p024_img001.jpg|id=mxuj15js}} '''KRÖNUNG MARIENS''' Elf Apostel umringen den Sarkophag Mariens; der Kopf des Thomas, der zu spät kam, ist links am Bildrand sichtbar. Die Figuren des Petrus (rechts) und des Johannes (links) im Vordergrund, dunkler als die übrigen, gehören noch der verschatteten Repoussoirzone an und geben durch die Distanzierung in der Tiefe dem engen Mittelgrund des Bildes Räumlichkeit. Hinter dem Sarkophag sind die zwei Frauen, die nach der Legende bei der Himmelfahrt zugegen waren, mit dem Leichentuch beschäftigt. Antikisierende Monumente, Palmen und andere Bäume schließen den Mittelgrund im Halbkreis ab. Über dem Sarg schwebt Maria, die den Fuß auf die Mondsichel setzt, zum Himmel, auf einer Wolke, die bis tief herunter in den irdischen Bereich gezogen ist. Ein großer Engel trägt die Wolke, zwei Putten präsentieren einen Kranz aus roten Rosen, Hinweis auf den Rosenkranz. Über Maria erscheint die Dreifaltigkeit. Christus kommt auf der Wolke Maria entgegen und reicht ihr das Zepter der Himmelskönigin. Mit Gottvater hält er die Krone über ihr Haupt. Über der Krone schwebt, auf den Deckel der Hl.-Geist-Öffnung gemalt, die Taube des hl. Geistes. Um den obersten Bildrand zieht sich ein Wolkenstreifen, unter dem Millers Kennzeichen, die Reihe aus Puttenköpfchen, zu sehen ist.
+
+Die Farbigkeit ist im Unterschied zu Walpertskirchen sehr hell, teilweise bis zur Farblosigkeit aufgelichtet. Der Bildschauplatz in hellem Grau, Graugelb und Graugrün dominiert die wenigen etwas kräftigeren Buntfarben in den Gewändern, die nur in den Figuren von Petrus, Johannes und Maria auftreten.
+
+{{Entität|1–5|rolle=Deckenbild|titel=Freudenreicher Rosenkranz|id=sricqbzq}} '''FREUDENREICHER ROSENKRANZ'''
+
+{{Entität|1|rolle=Deckenbild|titel=Verkündigung|bild=Band07_chunk005_p025_img001.jpg|id=piiea9m0}} Den Du, o Jungfrau, vom Heiligen Geist empfangen hast (Verkündigung) Maria kniet an ihrem Betpult, in einem Innenraum, der durch Stufen und einen Pfeiler rechts angedeutet ist. Wolken und Putten dringen in den Raum, der Verkündigungsengel mit der Lilie weist auf die Taube des Hl. Geistes, die in einem breiten Gnadenstrahl vom Himmel niederschwebt.
+
+{{Entität|2|rolle=Deckenbild|titel=Heimsuchung|bild=Band07_chunk005_p025_img004.jpg|id=f64orccx}} Den Du, o Jungfrau, zu Elisabeth getragen hast (Heimsuchung) Von rechts kommen über Stufen Maria und Joseph zum Portal des Hauses von Zacharias. Elisabeth begrüßt Maria mit ausgebreiteten Armen. In der Türöffnung ist der Kopf des Zacharias zu sehen. Den Bildhintergrund bilden eine Pyramide und eine Quadermauer, über die Bäume ragen.
+
+{{Entität|3|rolle=Deckenbild|titel=Geburt Jesu|bild=Band07_chunk005_p025_img002.jpg|id=jz3hkpnf}} Den Du, o Jungfrau, geboren hast (Geburt Jesu) Aus Quadern und Brettern ist der Stall von Bethlehem gebaut. Maria zeigt auf das Jesuskind, das in übernatürlichem Licht erstrahlt. Joseph steht hinter ihr. Von rechts kommen drei Hirten, um das Kind anzubeten.
+
+{{Entität|4|rolle=Deckenbild|titel=Darstellung im Tempel|bild=Band07_chunk005_p025_img005.jpg|id=kig1dntl}} Den Du, o Jungfrau, im Tempel aufgeopfert hast (Darstellung im Tempel) Der Tempel ist als hoher, gewölbter Rundbau gezeigt, in dem hinten quer der Tempelvorhang verläuft. Auf Stufen im Vordergrund steht der Hohepriester und hält den Jesusknaben im Arm. Vor ihm kniet Maria. Joseph, links im Bild, hat das vorgeschriebene Opfer, die beiden Tauben, in einem Korb bei sich.
+
+{{Entität|5|rolle=Deckenbild|titel=Zwölfjähriger Jesus im Tempel|bild=Band07_chunk005_p025_img006.jpg|id=mosdz34o}} Den Du, o Jungfrau, im Tempel wiedergefunden hast (Der Zwölfjährige Jesus im Tempel) Auf einem Podest im hohen Tempelrund steht der zwölfjährige Jesus mit ausgebreiteten Armen. Zwei Gelehrte im Hintergrund und einer, der im Vordergrund lagert und auf eine geöffnete Schriftrolle weist, hören ihm zu. Von rechts hinten sind Maria und Joseph auf der Suche nach Jesus herangekommen.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk005_p025_img001.jpg|1 Verkündigung
+File:Band07_chunk005_p025_img004.jpg|2 Heimsuchung
+File:Band07_chunk005_p025_img002.jpg|3 Geburt Jesu
+File:Band07_chunk005_p025_img005.jpg|4 Darstellung im Tempel
+File:Band07_chunk005_p025_img006.jpg|5 Zwölfjähriger Jesus im Tempel
+</gallery>
+
+{{Entität|6–10|rolle=Deckenbild|titel=Schmerzhafter Rosenkranz|id=awunkjop}} '''SCHMERZHAFTER ROSENKRANZ'''
+
+{{Entität|6|rolle=Deckenbild|titel=Ölberg|bild=Band07_chunk005_p025_img008.jpg|id=n0mtzgnz}} Der für uns Blut geschwitzt hat (Ölberg) Auf einem Hügel kniet Jesus mit weit gebreiteten Armen. Vor ihm erscheint der Engel mit dem Leidenskelch; er hält das Kreuz in Händen. Im Vordergrund sind die schlafenden Apostel gezeigt, im Hintergrund die herandrängenden Häscher.
+
+{{Entität|7|rolle=Deckenbild|titel=Geißelung|bild=Band07_chunk005_p025_img007.jpg|id=u6yvktar}} Der für uns gegeißelt worden ist (Geißelung) Die Szene spielt im Hof eines Palastes, wo rechts ein Podest und eine Säule mit Draperie den Schauplatz abschließen. Jesus ist gebunden, zwei Henkersknechte dringen mit Geißeln und Rute auf ihn ein, einer bindet eine Rute.
+
+{{Entität|8|rolle=Deckenbild|titel=Dornenkrönung|bild=Band07_chunk005_p025_img009.jpg|id=i483p7sm}} Der für uns mit Dornen gekrönt worden ist (Dornenkrönung) Jesus sitzt auf einer niedrigen Stützmauer vor einem links aufragenden Haus. Er hat einen Mantel um die nackten Schultern und das Schilfrohr in Händen. Ein Henkersknecht drückt ihm mit einem Stock die Dornenkrone aufs Haupt, ein zweiter neigt sich höhnend vor ihm. Ein dritter beugt sich mit erhobener Keule über die Gruppe.
+
+{{Entität|9|rolle=Deckenbild|titel=Kreuztragung|bild=Band07_chunk006_p001_img001.jpg|id=wmh10lp6}} Der für uns das schwere Kreuz getragen hat (Kreuztragung) Jesus ist auf dem Kreuzweg unter dem Kreuz zusammengebrochen. Zwei Soldaten, die ihn an einem Strick führen, schlagen auf ihn ein. Rechts kniet Veronika und reicht Jesus das Schweißtuch.
+
+{{Entität|10|rolle=Deckenbild|titel=Kreuzigung|bild=Band07_chunk006_p001_img002.jpg|id=v8ruqs5w}} Der für uns gekreuzigt worden ist (Kreuzigung) Drei Kreuze erheben sich auf dem Hügel von Golgotha; die der beiden Schächer, rechts und links, sind nur zum Teil zu sehen. Jesus hängt am mittleren Kreuz, dessen Stamm Maria Magdalena umfaßt, die zu Füßen Jesu hingesunken ist. Rechts sitzt Maria trauernd auf einem Stein, von Johannes gestützt.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk005_p025_img008.jpg|6 Ölberg
+File:Band07_chunk005_p025_img007.jpg|7 Geißelung
+File:Band07_chunk005_p025_img009.jpg|8 Dornenkrönung
+File:Band07_chunk006_p001_img001.jpg|9 Kreuztragung; A, 1–14 Rosenkranzgeheimnisse
+File:Band07_chunk006_p001_img002.jpg|10 Kreuzigung; A, 1–14 Rosenkranzgeheimnisse
+</gallery>
+
+11–14 und A GLORREICHER ROSENKRANZ
+
+{{Entität|11|rolle=Deckenbild|titel=Auferstehung|bild=Band07_chunk006_p001_img003.jpg|id=z4jpwhfl}} Der von den Toten auferstanden ist (Auferstehung) Von rechts ragt der Sarkophag Christi ins Bild, mit der schweren Steinplatte, die von einem Engel zur Seite geschoben wird. Darüber erscheint Christus, strahlend im Licht, das vom Himmel fällt, die Wundmale weisend und eine Fahne in Händen. Links zwei zu Boden taumelnde Grabwächter.
+
+{{Entität|12|rolle=Deckenbild|titel=Himmelfahrt Christi|bild=Band07_chunk006_p001_img004.jpg|id=uy1x29ef}} Der in den Himmel aufgefahren ist (Christi Himmelfahrt) Christus fährt zum Himmel auf; auf dem Boden sind die Abdrücke seiner Füße zu sehen. Rechts und links sind die Apostel dargestellt, deren Figuren, vom Boden überschnitten, nur zum Teil zu sehen sind.
+
+{{Entität|13|rolle=Deckenbild|titel=Pfingsten|bild=Band07_chunk006_p001_img005.jpg|id=nxkxuquw}} Der uns den Heiligen Geist gesandt hat (Pfingsten) Zu Füßen einer Säule sind Maria und die Apostel auf Stufen und hinter einer Brüstung versammelt. Über ihren Häuptern sind die Pfingstflammen zu sehen. Oben schwebt von Licht umgeben die Taube des Heiligen Geistes.
+
+{{Entität|14|rolle=Deckenbild|titel=Himmelfahrt Mariens|bild=Band07_chunk006_p001_img006.jpg|id=ym81cgp3}} Der Dich, o Jungfrau, in den Himmel aufgenommen hat (Mariä Himmelfahrt) Der offene, leere Sarkophag Mariens mit der weggeschobenen Grabplatte und dem Leichentuch steht im Vordergrund des Bildes. Darüber wird Maria von einem Engel und Putten auf einer Wolke zum Himmel emporgetragen. Der Engel läßt Rosen auf die Erde fallen.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk006_p001_img003.jpg|11 Auferstehung; A, 1–14 Rosenkranzgeheimnisse
+File:Band07_chunk006_p001_img004.jpg|12 Himmelfahrt Christi; A, 1–14 Rosenkranzgeheimnisse
+File:Band07_chunk006_p001_img005.jpg|13 Pfingsten; A, 1–14 Rosenkranzgeheimnisse
+File:Band07_chunk006_p001_img006.jpg|14 Himmelfahrt Mariens; A, 1–14 Rosenkranzgeheimnisse
+</gallery>
+
+A Der Dich, o Jungfrau, im Himmel gekrönt hat (Marienkrönung) Das letzte Geheimnis des Glorreichen Rosenkranzes, die Krönung Mariens im Himmel, wird durch das Hauptbild A (s. o.) dargestellt.
+
+B, {{Entität|B<sub>1–6</sub>|rolle=Deckenbild|titel=Martin-Zyklus|bild=Band07_chunk006_p002_img001.jpg|id=wk6oxymi}} '''MARTIN VON TOURS''' Das Bildprogramm im Chor beschäftigt sich mit dem Kirchenpatron. Die sechs Kartuschen zeigen Szenen aus dem Leben des Heiligen oder erinnern an seine Wundertaten.
+
+{{Entität|B|rolle=Deckenbild|titel=St. Martin als Patron von Oberneuching|bild=Band07_chunk006_p001_img007.jpg|id=vgkb5way}} '''ST. MARTIN ALS PATRON VON OBERNEUCHING''' In der Mitte einer weiten bäuerlichen Landschaft mit Hügeln, Wiesen und Feldern ist in der Mitte die Kirche von Oberneuching zu sehen, im Hintergrund liegt auf einem Hügel die Kirche von Niederneuching. Auf einem kleinen Hügel im Bildvordergrund knien Stifter und Bittflehende. Ein bärtiger Herr mittleren Alters mit Kniebundhosen, langem rotbraunen Rock und gefälteltem Kragen, der ein Blatt in Händen hält <i>{{Inschrift|H. / Martin bitt für / uns!|sprache=de|typ=Beischrift}}</i> und ein Paar in bürgerlicher Tracht zeigen individuelle Züge und sind sicher Porträts. Die Rosenkränze, die sie in den Händen halten, weisen sie als Angehörige der Oberneuchinger Rosenkranzbruderschaft aus. Mehr im Mittelgrund sind zwei jüngere Frauen mit Kindern dargestellt, die eher allgemein typische Gesichtszüge zeigen. Im Himmel ist der Kirchenpatron Martin von Tours dargestellt, dem ein Putto Mitra und Pedum hält. Eine Wolkenbank zieht sich nach rechts oben und spiralförmig um den Deckel der Hl.-Geist-Öffnung. Rechts sieht man drei musizierende Engel, am oberen Bildrand eine Reihe von Puttenköpfchen.
+
+Die Farbigkeit ist hell und freundlich, wenn auch nicht bunt. Vor dem gedämpften Grün der Landschaft und dem zarten Graugelb der Wolken erscheinen in den Gewändern vor allem ein gedämpftes Rot und wenig Blau.
+
+[[File:Band07_chunk006_p001_img007.jpg|thumb|B St. Martin als Patron von Oberneuching]]
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Mantelspende|bild=Band07_chunk006_p002_img001.jpg|id=lxdwddx3}} '''MANTELSPENDE''' Das Bild zeigt einen Platz vor den Mauern und Türmen der Stadt Amiens. Im Vordergrund liegt ein Bettler mit Krücke und Binde um den Kopf, nur mit Fetzen bekleidet. Er streckt bittend seine Hand zu dem römischen Soldaten Martin aus, der auf einem Pferd vorüberreitet. Martin teilt seinen Mantel mit dem Schwert.
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Traumvision|bild=Band07_chunk006_p002_img004.jpg|id=g10chqhi}} '''TRAUMVISION''' In einem weiten, plattenbelegten Innenraum kniet Martin, mit Rüstung, Helm und Mantel, gesenkten Hauptes betend am Boden. Vor ihm erscheint in hellen Wolken Christus, von Engeln begleitet, und weist den halben Mantel vor.
+
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Abwenden des Feuers|bild=Band07_chunk006_p002_img002.jpg|id=z43awcdk}} '''MARTIN LENKT DAS FEUER''' Das Bild zeigt eine Dorfstraße mit einer Kirche im Hintergrund. Über dem Dorf wütet ein Unwetter. Blitze schlagen in alle Häuser ein und entflammen Brände. Im Vordergrund steht der hl. Martin mit ausgebreiteten Armen. Das hier dargestellte Feuerpatronat des Heiligen beruft sich auf zwei legendäre Ereignisse. Martin von Tours hatte an einen heidnischen Tempel Feuer gelegt. Der Sturm trieb ganze Feuergarben auf das Nachbarhaus. Martin stieg dort auf das Dach und trieb das Feuer gegen die Windrichtung zurück zum Tempel ({{Entität|Sulpicius Severus|rolle=Person|id=a3jxobsd}}, Vita 14). Bei einer Visitation in einem Pfarrhof wurde Martin nachts vom Feuer überrascht. Auf sein Gebet hin wichen die Flammen zurück (Sulpicius Severus, erster Brief an Eusebius; Hinweis auf die mehrfache Abwendung von Feuersgefahr in Dialog 1,25).
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Teufelsaustreibung|bild=Band07_chunk006_p002_img005.jpg|id=eb669p0m}} '''MARTIN HEILT EINEN BESESSENEN''' In einem kuppelüberwölbten Kirchenraum steht Martin segnend vor einem Besessenen, der von einem Begleiter gehalten wird. Aus dem Mund des Kranken fliehen kleine schwarze Teufel. Mit dieser Darstellung wird an zwei Besessenenheilungen erinnert, an die Heilung des besessenen Knechts des Tetradius und des besessenen Kochs (Sulpicius Severus, Vita 17).
+
+{{Entität|B<sub>5</sub>|rolle=Deckenbild|titel=Krankenheilung|bild=Band07_chunk006_p002_img003.jpg|id=mh5m3798}} '''MARTIN HEILT KRANKE''' An einem Kirchenportal steht der Bischof Martin und hebt segnend die Rechte. Am Fuße der Treppe haben sich Kranke versammelt: ein Lahmer mit Krücke, der auf seinen verbundenen Kopf weist, eine liegende junge Frau, ein Pestkranker mit Glöckchen und eine Mutter mit Kind rechts. Der Hintergrund zeigt eine weit in die Tiefe laufende prachtvolle Straße, gebildet aus Palästen, die von Statuenreihen bekrönt sind. Diese allgemeine Szene einer Krankenheilung (Sulpicius Severus berichtet von mehreren) schließt auch die Heilung des lahmen Mädchens ein, zu dessen Heilung Martin bei einem Besuch in Trier die Kirche verließ (Sulpicius Severus, Vita 15).
+
+{{Entität|B<sub>6</sub>|rolle=Deckenbild|titel=Totenerweckung|bild=Band07_chunk006_p002_img006.jpg|id=y6r22irz}} '''MARTIN ERWECKT TOTE''' Martin steht segnend in einem weiten Friedhof mit vielen Kreuzen und einem Beinhaus am linken Bildrand, durch dessen rundbogige Öffnung Schädel zu sehen sind. Vor ihm erhebt sich ein Toter aus seinem Grab. Von Martin von Tours berichtet Sulpicius Severus mehrere Totenerweckungen. Hier ist keine bestimmte dargestellt, sondern die Macht, die der Heilige durch sein Gebet selbst über den Tod hatte.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk006_p002_img001.jpg|B<sub>1</sub> Mantelspende; B<sub>1–6</sub> Martin-Zyklus
+File:Band07_chunk006_p002_img004.jpg|B<sub>2</sub> Traumvision; B<sub>1–6</sub> Martin-Zyklus
+File:Band07_chunk006_p002_img002.jpg|B<sub>3</sub> Abwenden des Feuers; B<sub>1–6</sub> Martin-Zyklus
+File:Band07_chunk006_p002_img005.jpg|B<sub>4</sub> Teufelsaustreibung; B<sub>1–6</sub> Martin-Zyklus
+File:Band07_chunk006_p002_img003.jpg|B<sub>5</sub> Krankenheilung; B<sub>1–6</sub> Martin-Zyklus
+File:Band07_chunk006_p002_img006.jpg|B<sub>6</sub> Totenerweckung; B<sub>1–6</sub> Martin-Zyklus
+</gallery>
+
+== Quellen und Literatur ==
+
+* Pfarrarchiv Oberneuching, 2000 bearbeitet von Dr. Stefan Nadler und Mitarbeitern (und uns freundlicherweise mitgeteilt).
+
+* StAM, LRA 147851: Gutachten 1910/17.
+
+* AEM, Pfarrakten Oberneuching: Kirchenrechnungsextrakte 1664–1786; Bauten II; Benefizium 1594–1791.
+
+* AEM, Kunsttopographie der Erzdiözese, Dekanat 23/Erding, Pfarrei Oberneuching, Pfarrkirche St. Martin (Georg Brenninger).
+
+* BLfD, Akt Oberneuching, Pfarrkirche St. Martin.
+
+* Schmidtsche Matrikel, Bd 2, S. 525–28.
+
+* Mayer-Westermayer, Bd 3, S. 118–21.
+
+* KDB I OB (2), S. 1279 f.
+
+* Historischer Atlas I, Bd 48, Gericht Schwaben (Gottfried Mayr und Susanne Margarethe Herleth-Krenz), 1989, S. 254, 294–96, 329 f.
+
+* Dehio 1990, S. 909 f.

@@ -1,0 +1,171 @@
+{{Artikel
+|Band=7
+|Chunk=6
+|Chunkseite=4
+|Originalseitenvon=254
+|Originalseitenbis=261
+|Lemma=Reichenkirchen, Pfarrkirche St. Michael
+|Meta=
+|Typ=Sakral
+|Ort=Reichenkirchen
+|davor=Oberneuching, Pfarrkirche St. Martin
+|danach=Riding, Pfarrkirche St. Georg
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=zas19rk4}}, Gemeinde Fraunberg, Erzdiözese München und Freising. Seit 1181 war die Pfarrei Reichenkirchen dem Domkapitel in Freising inkorporiert. Seit 1640 bestand an der Kirche die Bruderschaft der hl. Elisabeth zum Trost der Armen Seelen. Gericht Erding
+
+'''Patrozinium:''' St. Michael
+
+'''Zum Bauwerk:''' Neubau eines größeren {{Abk|LHs}} anstelle des baufälligen {{Abk|LHs}} der spätgotischen Kirche und Erhöhung des Chors 1753 durch {{Entität|Johann Baptist Lethner|rolle=Baumeister|id=zipxo93u}}, Maurermeister von Erding. Altäre und Kanzel 1756–59 von dem Landschuter Schreiner {{Entität|Andreas Rauscher|rolle=Kistler|id=zk1r4les}} mit vielen Skulpturen von {{Entität|Christian Jorhan|rolle=Person|id=bhbvajoj}}. 1913/14 wurde der {{Abk|AR}} abgetragen, dem {{Abk|LHs}} im O ein fünftes Joch angefügt, dann ein Querschiff vorgelegt und ein neuer Altarraum gebaut (Architekt {{Entität|Franz Xaver Huf|rolle=Baumeister|id=yu8bo2at}}).
+
+{{Abk|LHs}} zu fünf Jochen, Gliederung durch Pilaster vor flachen Wandvorlagen, Doppelempore im W; Belichtung durch je vier Fenster von N und S in den westlichen {{Abk|LHs}}-Jochen. Die Fresken befinden sich in den vier westlichen (alten) Jochen des Langhauses.
+
+[[File:Band07_chunk006_p003_img001.jpg|thumb]]
+
+'''Auftraggeber:''' Pfarrvikar von Reichenkirchen z. Z. der Ausmalung war {{Entität|Simon Krimmer|rolle=Auftraggeber|id=lkem2sw8}} (1733–61). Eine Beteiligung der Elisabeth-Bruderschaft an den Kosten der Ausmalung ist anzunehmen.
+
+'''Autor und Entstehungszeit:''' {{Entität|Franz Joseph Aiglstorffer|rolle=Maler|id=ybz0vy4k}} (*um 1713 Wartenberg †1790 Wartenberg, s. S. 146) 1753/55. Überzeugende Zuschreibung an Aiglstorffer durch Brenninger 1982 (S. 112). Die Freskierung ist nicht datiert. 1753 ist als Datum des Kirchenbaus überliefert, die Freskierung entstand also wohl 1754.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Tonne mit seichten Stichkappen
+
+'''Rahmen:''' A und C einfache Stuckprofilrahmung; bei B ist das Stuckprofil an einigen Stellen von sparsamen Stuckornamenten überspielt
+
+'''Technik:''' Fresko; sämtliche Deckenbilder sind polychrom
+
+'''Maße:'''
+{| class="wikitable"
+! Bereich !! Höhe !! Maße
+|-
+| A || 10,40 m || 2,90×4,00
+|-
+| B || 10,40 m || 6,80×4,00
+|-
+| C || 10,40 m || 2,90×4,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1887/88 wurde die Raumschale von {{Entität|Pius Zach|rolle=Person|id=gxy7i3gj}} aus Wartenberg neu gefaßt; {{Entität|Anton Ranzinger|rolle=Maler|id=zi1rdvex}} malte neue Hauptfresken. Damals wurden wahrscheinlich die Nebenbilder übertüncht. 1913/14 Restaurierung nach der Kirchenerweiterung. Letzte Innenrestaurierung 1961/62, bei der anläßlich der Neufassung der Raumschale durch Ludwig Keilhacker, Taufkirchen, die übertünchten Nebenbilder und die von Ranzinger übermalten Hauptfelder wieder aufgedeckt wurden (der Vorzustand ist photographisch dokumentiert). Die Deckenbilder wurden von Alois Kaseder, Mühldorf restauriert. Die Fresken haben durch Übermalen und Wiederaufdecken sehr gelitten. In A, B und C Längsrisse.
+
+[[File:Band07_chunk006_p003_img002.jpg|thumb|Der Kirchenraum nach Westen]]
+
+== Beschreibung und Ikonographie ==
+
+Da der Chor des 18. Jh. fehlt, ist das Programm der Reichenkirchener Pfarrkirche nicht mehr vollständig, doch kann man annehmen, daß die Fresken im {{Abk|AR}} dem Kirchenpatron, dem Erzengel Michael gewidmet waren. Die Bildthemen im {{Abk|LHs}} zeigen das Bemühen, Reichenkirchen als Gnadenstätte zu interpretieren und zu fördern: Die Kreuzreliquie wird als Zuflucht vor Augen geführt und das Vertrauen in die einzelnen Patrone gefördert, indem ihre Wunderwerke gezeigt werden; dabei nimmt die Gnade, die die hl. Elisabeth einem Reichenkirchener, dem Pfarrer {{Entität|Michael Sullinger|rolle=Person|id=bt50koeg}}, erwiesen hatte, eine wichtige Stelle ein, gleichsam als Affirmation für das Gnadewalten am Ort. Von der Elisabethbruderschaft zum Trost der Armen Seelen ausgehend, wird auf die Hilfe der Heiligen für die Seelen im Fegfeuer großes Gewicht gelegt. Diese Darstellungen waren wohl auch Weiterführung und Ergänzung zur – vermuteten – Michaelsthematik des Chors.
+
+{{Entität|A|rolle=Deckenbild|titel=Die hl. Elisabeth hilft Pfarrer Sullinger|bild=Band07_chunk006_p004_img001.jpg|id=ss1758vw}} '''DIE HL. ELISABETH HILFT DEM PFARRER MICHAEL SULLINGER IN SCHWERER KRANKHEIT''' Das Fresko über der Empore (Ansicht nach W) zeigt einen Mann im Krankenbett. An den kahlen Wänden des Zimmers hängen Albe und Stola, um ihn als Priester zu kennzeichnen. In Wolken erscheint dem Pfarrer die hl. Elisabeth im Gewand einer Franziskaner-Terziarin, eine Krone auf dem Haupt. Sie neigt sich ihm mit ausgestreckter Hand zu.
+
+Hier handelt es sich um eine Darstellung der Heilung des Reichenkirchener Pfarrers Michael Sullinger (†28. 3. 1644), der sich in einer schweren Krankheit zu Elisabeth von Thüringen verlobt hatte. Nach seiner wunderbaren Heilung stiftete er Messen in die Elisabeth-Kapelle auf dem Friedhof (sie fiel der Kirchenerweiterung 1913/14 zum Opfer) und förderte die Devotion zur hl. Elisabeth. Die Elisabeth-Bruderschaft wurde von ihm in Reichenkirchen eingeführt ({{Abk|AEM}}).
+
+[[File:Band07_chunk006_p004_img001.jpg|thumb|A Die hl. Elisabeth hilft Pfarrer Sullinger]]
+
+{{Entität|B|rolle=Deckenbild|titel=Schlacht an der Milvischen Brücke|bild=Band07_chunk006_p004_img003.jpg|id=d9gsa3tc}} '''SCHLACHT AN DER MILVISCHEN BRÜCKE''' Ansicht nach W. Eine weite Landschaft mit Bergen im Hintergrund ist in naiver Aufsicht dargestellt. Aus dem Hintergrund kommt als breiter Strom der Tiber, die mauerumgebene Stadt am rechten Bildrand mit den zahlreichen Türmchen stellt Rom dar. Am Ufer des Tiber tobt eine in vielen drastischen Details dargestellte Schlacht. Die Tiberbrücke ist unter dem Ansturm der Kämpfenden eingebrochen, Stürzende sind zu sehen, ertrinkende Männer und Pferde in den Fluten. Am jenseitigen Ufer fliehen Berittene zurück nach Rom. Am diesseitigen, linken Ufer reitet Kaiser Konstantin durch das Getümmel und schleudert eine Lanze. Mit Konstantin dringen seine Truppen siegreich vor. Über der Schlacht öffnet sich eine von Wolken umgebene Glorie, in deren Zentrum, auf den Deckel der Pfingstöffnung gemalt, die Worte {{Inschrift|IN HOC / SIGNO / VINCES|sprache=la|typ=Beischrift}} zu sehen sind. Ein Engel hält ein Kreuz, ein zweiter einen Palmzweig. Das Bild malte Aiglstorffer sicher nach der gleichen graphischen Vorlage wie Fresko A in Hinterholzhausen. Kaiser Konstantin errang im Jahr 312 an der Milvischen Brücke den Sieg über Maxentius, nachdem er in der vorangegangenen Nacht eine Vision gehabt hatte, in der ihm der Sieg verheißen wurde, wenn er im Zeichen des Kreuzes in die Schlacht ziehen würde.
+
+Die Hl.-Kreuz-Thematik hier in Reichenkirchen leitet sich von einem Kreuzpartikel her, den die Kirche besaß und der auf dem Hochaltar zur Verehrung ausgesetzt wurde (»exponi solet authentica particula s. Crucis«, Schmidt, S. 542).
+
+[[File:Band07_chunk006_p004_img003.jpg|thumb|B Schlacht an der Milvischen Brücke]]
+
+{{Entität|C|rolle=Deckenbild|titel=Mariä Verkündigung|bild=Band07_chunk006_p004_img002.jpg|id=qkydt8ya}} '''MARIÄ VERKÜNDIGUNG''' Seichter Bildraum, in den ein Sockel einführt und von dem aus eine Tür in die Bildtiefe führt und Ausblick auf eine einfache Gebirgslandschaft gibt. Links ist unter einer Draperie Mariens Betpult mit dem aufgeschlagenen Buch dargestellt. Maria erhebt sich vom Pult und wendet sich zu dem Verkündigungsengel, der von rechts auf Wolken in den Raum eingedrungen ist. Der Engel weist nach oben, wo die Taube des hl. Geistes einen Gnadenstrahl auf Maria sendet.
+
+[[File:Band07_chunk006_p004_img002.jpg|thumb|C Mariä Verkündigung]]
+
+a–h, 1–6 '''PATRONE VON REICHENKIRCHEN''' Acht Darstellungen in den Stichkappen (a–h) und sechs Darstellungen an den Gewölbezwickeln (1–6). Die nördlichen Stichkappenfelder (a–d) beschäftigen sich wie das Hauptbild B mit dem Kreuz, die nördlichen Zwickelfelder (1–3) mit Elisabeth von Thüringen. Der nördliche Seitenaltar war der Elisabeth-Bruderschafts-Altar.
+
+Die südlichen Zwickelfelder (4–6) beziehen sich auf Leonhard von Noblac, dem der rechte Seitenaltar geweiht ist. Nebenpatron dieses Seitenaltars ist Nikolaus von Tolentino, an den die südlichen Stichkappenfelder (e–h) erinnern.
+
+{{Entität|1|rolle=Deckenbild|titel=Elisabeth heilt Kranke|bild=Band07_chunk006_p005_img001.jpg|id=upwd797l}} ELISABETH HEILT KRANKE Auf einer Wiese stehen zwei Bahren mit Kranken, ein Krüppel mit Stock und Holzbein, ein Mann mit einem Blatt Papier, eine Mutter mit Kind und eine weitere Frau. Sie wenden sich mit Blick und Gesten an die hl. Elisabeth, die über ihnen in Wolken erscheint, in der Tracht des Dritten Ordens des hl. Franziskus, über dem Schleier eine Krone, die auf ihre königliche Herkunft als Tochter des Königs Andreas II. von Ungarn hinweist. {{Inschrift|Die H: Elisabetha heilt blinde / Krankhe Krüppel und Lahme|sprache=de|typ=Beischrift}}.
+
+{{Entität|2|rolle=Deckenbild|titel=E. rettet durch Gebet ihre ermordete Mutter|bild=Band07_chunk006_p005_img002.jpg|id=qxg6v3d1}} '''ELISABETH ERRETTET DURCH IHR GEBET IHRE ERMORDETE MUTTER AUS DEM FEGFEUER''' Elisabeth kniet betend in einem Innenraum. Vor ihr sind Arme Seelen im Fegfeuer dargestellt. In Wolken erscheint Christus, zeigt seine Wundmale und sendet einen Gnadenstrahl auf die Heilige, während sich ein Engel den Armen Seelen zuwendet. Eine der Seelen, die ermordete Mutter Elisabeths, in weißem Kleid, schwebt aus dem Feuer nach oben. {{Inschrift|Die H: bettende Elisabetha erleset ihr / Königliche Muetter, und andre aus / dem Fegfeur heraus|sprache=de|typ=Beischrift}}.
+
+Das Thema dieses Bildes wurde wegen der Elisabeth-Bruderschaft zum Trost der Armen Seelen gewählt. Es schildert eine legendäre Begebenheit: Elisabeths Mutter Gertrud aus dem Geschlecht der Grafen von Andechs-Meran ist als eine herrschsüchtige und habgierige Frau überliefert, die in Ungarn äußerst unbeliebt war. Sie wurde von ungarischen Adeligen ermordet. Die Erzählung von der Erlösung der Mutter aus dem Fegfeuer kommt in den frühen Viten und Berichten über Elisabeth von Thüringen nicht vor. Sie gehört zu den Wunderszenen, die seit dem 14. Jh. verbreitet wurden ({{Abk|LCI}}, Bd 6, Sp. 140).
+
+{{Entität|3|rolle=Deckenbild|titel=Elisabeth speist Arme und pflegt Kranke|bild=Band07_chunk006_p005_img003.jpg|id=f8sococn}} '''ELISABETH SPEIST ARME UND PFLEGT KRANKE''' Elisabeth, in fürstlichem Gewand, sitzt im Garten auf einer Steinbank und verteilt aus einem Korb Brote an Arme, die flehend herankommen. Ein junger Mann kniet vor Elisabeth, die ihm die Hand auf den Kopf legt. Diese Geste ist ein Hinweis auf eine schon in den frühesten Viten überlieferte Erzählung, nach der Elisabeth einen Knaben pflegte, der an einem schweren Ausschlag auf dem Kopf litt. {{Inschrift|Die H: Fürstin Elisabetha saübert / die Preshaffte und speiset die arme|sprache=de|typ=Beischrift}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk006_p005_img001.jpg|1 Elisabeth heilt Kranke; 1–3 Elisabeth-Zyklus
+File:Band07_chunk006_p005_img002.jpg|2 E. rettet durch Gebet ihre ermordete Mutter; 1–3 Elisabeth-Zyklus
+File:Band07_chunk006_p005_img003.jpg|3 Elisabeth speist Arme und pflegt Kranke; 1–3 Elisabeth-Zyklus
+</gallery>
+
+{{Entität|4|rolle=Deckenbild|titel=Leonhard als Patron der Gefangenen|bild=Band07_chunk006_p005_img004.jpg|id=b12phuqb}} '''LEONHARD ALS PATRON DER GEFANGENEN''' In einer Landschaft ist links ein Turm gezeigt, an den ein Gefangener gekettet ist. Rechts ist ein Kerkerbau mit vergittertem Rundfenster und Kellerverließ dargestellt, unter dessen Gitter ein weiterer Gefangener nach oben blickt und flehend die Arme ausbreitet. Ein kleiner Pfad führt zu einer Kapelle im Hintergrund, vor der ein Mann mit ausgebreiteten Armen steht. Über der Szene erscheint in Wolken der Heilige als Benediktinerabt, von dem zwei Gnadenstrahlen zu den beiden Gefangenen ausgehen. {{Inschrift|Der H. Leonard / erlediget die gefangene / aus dem Kerker|sprache=de|typ=Beischrift}}.
+
+{{Entität|5|rolle=Deckenbild|titel=Leonhard als Patron der Gebärenden|bild=Band07_chunk006_p005_img005.jpg|id=ap150zi5}} '''LEONHARD ALS PATRON DER GEBÄRENDEN''' Die Szene ist in zwei Schauplätze geteilt. Links liegt in einem baldachinüberwölbtem Bett eine vornehme Frau, bei ihr sind zwei Damen in höfischer Tracht. Eine von diesen weist nach oben, wo in Wolken der hl. Leonhard mit der Kette erscheint und einen Gnadenstrahl auf die Wöchnerin sendet. In der rechten Bildhälfte stehen drei Damen an einem weißgedeckten Tisch und sind mit dem Neugeborenen beschäftigt. {{Inschrift|Der H. Leonard erbittet / der Notigen ein glikbliche / geburth|sprache=de|typ=Beischrift}}.
+
+{{Entität|6|rolle=Deckenbild|titel=Brunnenwunder des hl. Leonhard|bild=Band07_chunk006_p005_img006.jpg|id=hzgas6mh}} '''BRUNNENWUNDER DES HL. LEONHARD''' In einer weiten Landschaft ist links im Hintergrund das Kloster Noblac dargestellt. Leonhard steht in der Bildmitte, er hat ein Wasserschaff bei sich und erhebt segnend die Hand. Vor ihm entspringt eine Quelle in Form eines kleinen Springbrunnens. Nach der Überlieferung mangelte es beim Bau des Klosters Noblac an Wasser; auf Leonhards Gebet hin entsprang ein Brunnen. Das Vieh auf der Wiese weist auf das Viehpatronat des Heiligen hin. {{Inschrift|Der H: Leonard erhaltet durch / das gebett ein frischen Brunnen|sprache=de|typ=Beischrift}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk006_p005_img004.jpg|4 Leonhard als Patron der Gefangenen; 4–6 Leonhard-Zyklus
+File:Band07_chunk006_p005_img005.jpg|5 Leonhard als Patron der Gebärenden; 4–6 Leonhard-Zyklus
+File:Band07_chunk006_p005_img006.jpg|6 Brunnenwunder des hl. Leonhard; 4–6 Leonhard-Zyklus
+</gallery>
+
+{{Entität|a|rolle=Deckenbild|titel=Kreuz als Zuflucht der Bedrängten|bild=Band07_chunk006_p006_img001.jpg|id=jyz1pgrr}} '''DAS KREUZ ALS ZUFLUCHT DER BEDRÄNGTEN''' Auf einem Hügel erstrahlt das Kreuz. Davor sind Bittflehende zu sehen: eine Mutter mit Kind, eine Kranke in ihrem Bett und ein Krüppel mit Stock sowie eine weitere Frau. {{Inschrift|Das Heil. Kreuz Jesu ist eine sichere Zuflucht in allen Beträngnissen|sprache=de|typ=Beischrift}}.
+
+{{Entität|b|rolle=Deckenbild|titel=Rückführung des Kreuzes nach Jerusalem|bild=Band07_chunk006_p006_img003.jpg|id=p3k35z65}} '''RÜCKFÜHRUNG DES KREUZES NACH JERUSALEM''' Das Bild zeigt Kaiser Heraklius, der, nachdem er das Kreuz aus den Händen des persischen Königs Chosroas befreit hatte, es im Triumph nach Jerusalem zurückbringen wollte. Solange er kaiserliche Kleider trug, blieb das Tor verschlossen, als er sie ablegte, öffneten sie sich auf wunderbare Weise. Der Kaiser, barfuß und in einfachem Soldatengewand, trägt das Kreuz. Ihm geht ein Bischof voran. Angeführt wird der Zug von einem Fahnenträger. {{Inschrift|Keyser Heraclius kann das eroberte Kreuz Jesu, nur nach ablegen des ksl: Schmuckes tragen|sprache=de|typ=Beischrift}}.
+
+{{Entität|c|rolle=Deckenbild|titel=Kreuzwunder|bild=Band07_chunk006_p006_img005.jpg|id=qywvs7j6}} '''KREUZWUNDER''' Ein Bischof, begleitet von einem Geistlichen, legt in einem Innenraum das Kreuz Christi auf eine Kranke in ihrem Bett. Die Kranke richtet sich auf. Das Bild ist wie das folgende Bild d eine Variante der Kreuzesprobe. Nach der Auffindung der drei Kreuze auf Golgotha erkannte Bischof Makarius das wahre Kreuz, indem er nach der Legende die Kreuze mit einem Toten bzw. einer Kranken in Berührung brachte. Der Tote erwachte bei der Berührung des Kreuzes Christi zum Leben, die Kranke wurde gesund. {{Inschrift|Durch Berührung d: Chreutz Jesu wird ein Todtkrankhe Frau gesund Brev. Rom|sprache=de|typ=Beischrift}}.
+
+{{Entität|d|rolle=Deckenbild|titel=Kreuzwunder|bild=Band07_chunk006_p006_img008.jpg|id=xw285e2l}} '''KREUZWUNDER''' Im Vordergrund liegt das Kreuz auf einer Wiese, ein Toter in Leichentüchern, der darauf gelegt wurde, richtet sich auf. Assistenzfiguren beobachten das Geschehen, von hinten kommt – aus einer durch Tor und Turm angedeuteten Stadt – ein Bischof, begleitet von einem Ministranten. {{Inschrift|Durch Auflegen des hl. Kreutzes wird ein Todter wieder zum Leben erweckt|sprache=de|typ=Beischrift}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk006_p006_img001.jpg|a Kreuz als Zuflucht der Bedrängten; a–d Kreuz-Zyklus
+File:Band07_chunk006_p006_img003.jpg|b Rückführung des Kreuzes nach Jerusalem; a–d Kreuz-Zyklus
+File:Band07_chunk006_p006_img005.jpg|c Kreuzwunder; a–d Kreuz-Zyklus
+File:Band07_chunk006_p006_img008.jpg|d Kreuzwunder; a–d Kreuz-Zyklus
+</gallery>
+
+{{Entität|e|rolle=Deckenbild|titel=Zuflucht der Armen Seelen|bild=Band07_chunk006_p006_img009.jpg|id=uu3oas2j}} '''NIKOLAUS VON TOLENTINO ALS ZUFLUCHT DER ARMEN SEELEN''' Die Armen Seelen sind in Felsen und höllischen Flammen zu sehen, in Wolken darüber der Heilige. {{Inschrift|Erbarme dich unser H: Vatter Nicolae, Erbarme dich unser erbarme dich unser|sprache=de|typ=Beischrift}}. Nikolaus von Tolentino ist Patron der Seelen im Fegfeuer. Dieses Patronat geht auf eine Vision zurück, die er als junger Ordensmann hatte. Ihm erschien die Seele des Mitbruders Peregrinus und bat ihn, eine Messe für ihn und andere Seelen zu lesen. Er zeigte ihm auf einer Wiese nahe dem Kloster eine große Schar von Seelen, die in den Flammen des Fegfeuers litten und ihn um Hilfe anflehten (Inschrift). Nachdem Nikolaus eine Messe für sie gelesen hatte, erschien ihm Peregrinus wieder, um sich für die Errettung zu bedanken ({{Abk|AASS}}, Sept. Tom. III, S. 646 f.). Das Thema der Darstellung ist wegen der Bruderschaft der Hl. Elisabeth zum Trost der armen Seelen gewählt.
+
+[[File:Band07_chunk006_p005_img004.jpg|thumb]]
+
+[[File:Band07_chunk006_p005_img005.jpg|thumb]]
+
+[[File:Band07_chunk006_p005_img006.jpg|thumb]]
+
+das eroberte Kreuz Jesu, nur nach ablegen des ksl: Schmuckes tragen.
+
+(Inschrift). Nachdem Nikolaus eine Messe für sie gelesen hatte, erschien ihm Peregrinus wieder, um sich für die Errettung zu bedanken ({{Abk|AASS}}, Sept. Tom. III, S. 646 f.). Das Thema der Darstellung ist wegen der Bruderschaft der Hl. Elisabeth zum Trost der armen Seelen gewählt.
+
+{{Entität|f|rolle=Deckenbild|titel=Rettung Cordobas vor der Pest|bild=Band07_chunk006_p006_img006.jpg|id=lyrg4nuz}} '''RETTUNG CORDOBAS VOR DER PEST''' Das Bild zeigt eine Straße mit einer Kirche im Hintergrund. Eine lange Prozession bewegt sich aus der Kirche nach vorn, an ihrer Spitze der Fahnenträger, auf dessen Fahne das Bild des hl. Nikolaus von Tolentino zu sehen ist. Der Zug begegnet einem Kreuzträger: Der getragene Kruzifixus und der hl. Nikolaus von Tolentino auf der Fahne umarmen sich. {{Inschrift|Der H: Nicolaus erlediget durch seine Vürbitt die Stadt Corduba von der Pest a: 1602|sprache=de|typ=Beischrift|jahr=1602}}.
+
+Die Wunder, die Nikolaus von Tolentino 1601/02 während der Pest in Cordoba wirkte, waren so viele, daß Cordoba ein »theatrum miraculorum Thaumaturgi nostri« genannt wurde ({{Abk|AASS}}, {{Abk|loc. cit.}}, S. 700). Das dargestellte Wunder (von der Überlieferung etwas abweichend dargestellt) ereignete sich am 7.6. 1602. Das schreckliche Wüten der Krankheit veranlaßte den Rat der Stadt, die Statue des Heiligen von der Klosterkirche der Augustiner-Eremiten aus zu einem Spital zu tragen, in dem viele Pestkranke litten. {{Entität|Jacobus de Vargas y Caravajal|rolle=Person|id=ljt0nk4i}}, »corrector et iudex maior Cordubensis«, ging an der Spitze dieser Prozession mit 24 Abgeordneten. Am Spital wurden sie von dem Franziskanerpater {{Entität|Joannes de Navas|rolle=Person|id=kd5v52lt}} empfangen, der ein großes Kruzifix in Händen trug. Vor dem Kruzifix ging der Geistliche, der die Statue des hl. Nikolaus trug, in die Knie. Dabei wurde beobachtet, daß die Statue die Füße des Kruzifixus küßte. Auf dieses wunderbare Geschehen hin ereigneten sich bei den Kranken, die in großer Zahl zugegen waren, viele Heilungen, und das Wüten der Pest milderte sich ({{Abk|AASS}}, {{Abk|loc. cit.}}, S. 706–08).
+
+{{Entität|g|rolle=Deckenbild|titel=Auferweckung des gekochten Kindes|bild=Band07_chunk006_p006_img004.jpg|id=q5gk2vvy}} '''AUFERWECKUNG DES GEKOCHTEN KINDES''' In einer weiten Halle stehen ein Augustiner-Eremit, ein vornehmer Herr und zwei Damen an einem Tisch. Der Heilige segnet das Skelett eines kleinen Kindes, das vor ihm liegt. Daneben ist das Kind lebendig zu sehen. Im Hintergrund ist ein Koch an einem großen Kessel über einem Feuer beschäftigt, ein Rückblick auf das unheilvolle Geschehen, das zum Tod des Kindes geführt hatte. Im Ausblick aus dem Haus steht ein Mann, der um Hilfe ruft. {{Inschrift|Der H. Nicolaus gibet ein im kössl Versothenes kind seinen Eltern frisch zurück|sprache=de|typ=Beischrift}}. Das dargestellte Wunder ist postum. Ein kinderloser Edelmann aus Grenoble verlobte sich zum hl. Nikolaus von Tolentino und bekam daraufhin einen Sohn, den er dem Heiligen weihte und Nikolaus nannte. Als das Kind zwei Jahre alt war, feierten seine Eltern mit Freunden das Fest des Heiligen. Das Kind war unbeaufsichtigt, kam in die Küche und fiel in einen Kessel mit kochendem Wasser. Als die Eltern heimkamen, fanden sie ihn schon in Stücke zerfallen vor. Außer sich vor Schmerz, warfen sie sich vor dem Bild des Heiligen auf die Knie. Da kam ein Augustiner-Eremit des Weges, wurde gerufen, ließ sich die Reste des Kindes bringen, legte sie auf einem Tisch in der gehörigen Ordnung auf und flehte den Himmel um ein Wunder an. Da wurde das Kind wieder lebendig, gesund und fröhlich wie vorher ({{Abk|AASS}}, {{Abk|loc. cit.}}, S. 695 f.).
+
+{{Entität|h|rolle=Deckenbild|titel=Zuflucht in allen Nöten|bild=Band07_chunk006_p006_img002.jpg|id=had3x8gx}} '''NIKOLAUS VON TOLENTINO ALS ZUFLUCHT IN ALLEN NOTEN''' In einer nur angedeuteten Landschaft sind Bittflehende versammelt: Lahme, eine Mutter mit Kind, ein Knabe mit dem Pestglöckchen, ein Besessener, der am Boden liegt und aus dessen Mund der böse Geist in Gestalt eines schwarzen Vogels entweicht. Über der Szene erscheint in Wolken der hl. Nikolaus von Tolentino im Habit der Augustiner-Eremiten, die Lilie, sein Attribut, in der Linken. Er blickt zum Himmel und weist im Fürbittgestus auf die Menschen, die ihn um seine Hilfe anflehen. {{Inschrift|Der H: Nicolaus ist ein sichere Zueflucht in allen Nöthen|sprache=de|typ=Beischrift}}.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk006_p006_img009.jpg|e Zuflucht der Armen Seelen; e–h Nikolaus von Tolentino-Zyklus
+File:Band07_chunk006_p006_img006.jpg|f Rettung Cordobas vor der Pest; e–h Nikolaus von Tolentino-Zyklus
+File:Band07_chunk006_p006_img004.jpg|g Auferweckung des gekochten Kindes; e–h Nikolaus von Tolentino-Zyklus
+File:Band07_chunk006_p006_img002.jpg|h Zuflucht in allen Nöten; e–h Nikolaus von Tolentino-Zyklus
+</gallery>
+
+== Quellen und Literatur ==
+
+* BHStA I, Landshuter Abgabe 1993, 204: Neubau 1752/53.
+
+* StAM, LRA 147910: Restaurierung 1888, Erweiterung 1913/14.
+
+* StAL, Kirchenrechnungen Gericht Erding 1720, Bd 2, Reichenkirchen.
+
+* AEM, Pfarrakten Reichenkirchen: Kirchen- und Pfarrhofbauten 1657–1782; Pastoral- und Kultusgegenstände 1671–1890; Kapelle St. Elisabeth (Bericht über die Heilung des Pfarrers Michael Sullinger).
+
+* BLfD, Akt Reichenkirchen, St. Michael.
+
+* Schmidtsche Matrikel, Bd 1, S. 541–43.
+
+* Mayer-Westermayer, Bd 1, S. 388–90.
+
+* Landkreis Erding 1963, S. 307.
+
+* Mayer, Mathias und Hugo Schnell, Reichenkirchen (= KKF Nr. 1026), München und Zürich 1975.
+
+* Brenninger 1980, S. 135.
+
+* Brenninger 1982, S. 112.
+
+* Dehio 1990, S. 1009.
+
+* Mayer, Sebastian, Pfarrei St. Michael Reichenkirchen (Peda-Kunstführer Nr. 152), Passau 2000.

@@ -1,0 +1,68 @@
+{{Artikel
+|Band=7
+|Chunk=4
+|Chunkseite=20
+|Originalseitenvon=187
+|Originalseitenbis=187
+|Lemma=Landersdorf, Filialkirche St. Martin
+|Meta=
+|Typ=Sakral
+|Ort=Landersdorf
+|davor=Kirchberg, Filialkirche St. Peter und Paul
+|danach=Langengeisling, Pfarrkirche St. Martin
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=q9jsgl57}}, Pfarrei Oberdorfen, Stadt Dorfen, Erzdiözese München und Freising; z.Z. der Ausmalung war die Pfarrei Oberdorfen dem Priesterhaus in Dorfen inkorporiert. Gericht Erding
+
+'''Patrozinium:''' St. Martin
+
+'''Zum Bauwerk:''' Neubau der Kirche ab 1761: Grundsteinlegung am 21.4.1761, Rohbau noch im gleichen Jahr, Vollendung des Baus 1762. Baumeister war der Erdinger Maurermeister {{Entität|Johann Baptist Lethner|rolle=Baumeister|id=m1esrb00}}.
+
+{{Abk|LHs}} zu drei Achsen, gerundete Ecken, Empore im W; wenig eingezogener {{Abk|AR}} zu einem Joch mit halbrundem Schluß, Gliederung durch Pilaster vor flachen Wandvorlagen; Belichtung durch ein Fenster von N und zwei in der Schlußrundung. Das Fresko befindet sich im {{Abk|AR}}.
+
+'''Auftraggeber:''' Pfarrer von Oberdorfen zur Zeit der Ausmalung war {{Entität|Simon Ellinger|rolle=Auftraggeber|id=btzf5z2w}} (1761–63), Direktor des Priesterhauses in Dorfen. 1761 war der für die Oberdorfener Filialen Landersdorf, Geislbach und Esterndorf zuständige Kooperator {{Entität|Korbinian Puechperger|rolle=Person|id=m396vsgu}}.
+
+'''Autor und Entstehungszeit:''' Autor unbekannt, 1762. Datum am Chorbogen {{Inschrift|MDCC/LXII|sprache=la|typ=Bauinschrift|jahr=1762}}
+
+Das Deckenbild unterscheidet sich deutlich von den Arbeiten des jüngeren Aiglstorffer (Zuschreibung Brenninger 1982 S. 114); es ist vom gleichen Maler wie das in Jaibing (1762). Als Autor kommt der in Dorfen ansässige Maler {{Entität|Franz Xaver Gruber|rolle=Person|id=cwmupfqn}} in Frage (s. S. 181).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|AR}} Tonne mit Stichkappen, im O abgemuldet
+
+'''Rahmen:''' Stuckprofil; aus C-Bögen gebildete Vierpaßform
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:''' Höhe 8,50 m; 3,50×2,80
+
+'''Erhaltungszustand und Restaurierungen:''' 1859 wurde der Kirchenraum im neoromanischen Stil verändert. Damals wohl wurden Fresko und Dekorationsmalereien am Gewölbe des {{Abk|AR}} übertüncht. 1913 wurden »unter dem jetzigen neuen und unschönen Deckengemälde im Chor« das alte Fresko und in den Gewölbezwickeln »alte, in kaltem Rot al fresco gemalte Ornamente« gefunden. Freilegung durch Maler {{Entität|Kaspar Auer|rolle=Person|id=upw3mnv8}} aus Dorfen, Restaurierung durch {{Entität|Max Vogt|rolle=Person|id=cz7wiffh}} aus München, der das {{Abk|LHs}}-Gewölbe mit ähnlichen Ornamenten bemalte. Im Bildfeld des {{Abk|LHs}} wurde nur eine alte Ornamentmalerei gefunden. Es wurde durch {{Entität|Josef Albrecht|rolle=Person|id=n2ayhwec}}, München, mit einer Darstellung der Anbetung der Hirten bemalt. 1974 Restaurierung der Raumschale durch Ludwig Keilhacker, Taufkirchen/Vils.
+
+== Beschreibung und Ikonographie ==
+
+'''{{Entität|HL. MARTIN|rolle=Deckenbild|titel=Hl. Martin|bild=Band07_chunk004_p019_img009.jpg|id=t52fpgox}}''' In der Konstruktion des Bildschauplatzes bemühte sich der Maler in naiver Ungeschicklichkeit, eine untersichtige Perspektive zu erreichen (vgl. Jaibing). Schauplatz ist eine barock geschwungene Treppenanlage, die nach oben zum Vorplatz einer Kirche führt, wo auf dem Altar die Monstranz mit dem Allerheiligsten steht. Auf den Stufen ist Bischof Martin von Tours dargestellt, sein Attribut, die Gans, zu seinen Füßen. Vom Dreifaltigkeitssymbol in einer Glorie fallen Strahlen auf den Heiligen.
+
+[[File:Band07_chunk004_p019_img009.jpg|thumb|Hl. Martin]]
+
+== Quellen und Literatur ==
+
+* StAM, LRA 147836: Restaurierung 1913.
+
+* AEM, Pfarrakten Oberdorfen, Bauten II.
+
+* AEM, Kunsttopographie der Erzdiözese, Dekanat 21/Dorfen, Pfarrei Oberdorfen, St. Martin Landersdorf (G. Brenninger).
+
+* BLfD, Akt Landersdorf St. Martin.
+
+* Schmidtsche Matrikel, Bd 2, S. 124.
+
+* Mayer-Westermayer, Bd 1, S. 221 f.
+
+* Gammel, Josef, Die Heimat und ihre Geschichte: Landersdorf, in: Das Mühlrad 5, 1955, S. 18–21. Nachdruck in Gammel/Gribl, S. 371–74.
+
+* Landkreis Erding 1963, S. 339.
+
+* Brenninger 1982, S. 114.
+
+* Landkreis Erding 1985, S. 302.

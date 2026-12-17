@@ -1,0 +1,229 @@
+{{Artikel
+|Band=7
+|Chunk=7
+|Chunkseite=10
+|Originalseitenvon=316
+|Originalseitenbis=327
+|Lemma=Wörth, Pfarrkirche St. Petrus
+|Meta=
+|Typ=Sakral
+|Ort=Wörth
+|davor=Walpertskirchen, Pfarrkirche St. Erhard
+|danach=Bildnachweis (Band 7)
+|AutorIn1=Bauer-Wild, Anna
+}}
+
+{{Entität|Pfarrkirche|rolle=Bauwerk|id=xcwkby0o}}, Gemeinde Wörth, Erzdiözese München und Freising; z.Z. der Ausmalung war die Pfarrei Monatspfarrei. In Wörth bestand eine Allerseelen-Bruderschaft. Gericht Erding
+
+'''Patrozinium:''' St. Petrus
+
+'''Zum Bauwerk:''' Ratifikation der Pläne zum Neubau anstelle der baufälligen alten Kirche 28.9.1734, bischöflicher Konsens 12. 11. 1734. Der Bau zog sich bis Ende 1737 hin. Erlaubnis zu Benedizierung 11.12.1737. Die neue Kirche war um 15 Schuh (ca. 5 m) länger und um 10 Schuh (über 3 m) breiter als die alte. Baumeister war {{Entität|Johann Baptist Lethner|rolle=Baumeister|id=yri588xx}} aus Erding, Zimmermeister {{Entität|Abraham Kirschenhofer|rolle=Zimmermeister|id=rd2q16y7}} aus Erding (nach StAL, Kirchenrechnung Erding 1740 und Regierung Landshut A 4125). Hochaltar 1747 ({{Entität|Martin Fiehrer|rolle=Schreiner|id=e5kmkc0b}}, Schreiner und {{Entität|Johann Michael Hiernle|rolle=Bildhauer|id=udoy2dkt}}, Bildhauer; Fassung von {{Entität|Johann Michael Rieder|rolle=Fassmaler|id=rr9gq2ns}}, alle aus Erding).
+
+{{Abk|LHs}} zu vier Jochen mit abgerundeten Ecken; Gliederung durch Doppelpilaster mit umlaufendem Gebälk. Doppelempore im W. Gleichmäßige Belichtung von N und S durch hohe Rundbogenfenster in allen Jochen. Eingezogener {{Abk|AR}} zu einem Joch mit halbrundem Schluß, Gliederung durch Doppelpilaster wie im {{Abk|LHs}}. Gleichmäßige Belichtung von N und S durch je zwei Fenster. Turm im W. Sakristeianbau im O.
+
+'''Auftraggeber:''' {{Entität|Johann Paul Ostermayr|rolle=Auftraggeber|id=e1w38adw}}, Pfarrer von Wörth (1711–48), der die Kirche St. Peter in Wörth zu seinem Haupterben einsetzte. Zur Einrichtung seiner Pfarrkirche trug er mehrmals aus eigenem Vermögen bei ({{Abk|AEM}}). Hinweis auf einen privaten Spender der Ausmalung könnte der Knabe in Bild A sein, ein blondes, barfüßiges Kind in bäuerlicher Tracht, dessen Gesicht individuelle Züge aufweist. Es ist der Bildkomposition ganz sichtlich hinzugefügt.
+
+'''Autor und Entstehungszeit:''' Autor unbekannt, 1737
+
+Die Ausmalung ist nicht datiert und signiert. Als Entstehungsdatum ist der Sommer/Herbst 1737 anzunehmen, vor der Benedizierung der Kirche im Dezember 1737.
+
+Zuweisung durch Brenninger an {{Entität|Joseph Unterleutner|rolle=Maler|id=i1eizxsr}} (1981, S. 152). Ihr schließen wir uns nicht an. Was auf den ersten Blick auffällt, ist eine Nachbarschaft des Wörther Malers zu {{Entität|Johann Baptist Zimmermann|rolle=Maler|id=iazzq1sf}} (bes. in Fresko B, Heilung des Lahmen), ein unbefangenes Herangehen an Großformate und eine routinierte Art, Schauplatz und Handlung ohne Details und kleinteilige Arrangements aufs Wesentliche zu beschränken. Bei der Darstellung der Bäume (A und C) und landschaftlicher Vordergründe fällt eine Minimalisierung des Malaufwands auf, andererseits Routine im Erzielen von Effekten. Vor allem die Fresken A und B zeigen Übung in der Darstellung von Architekturkulissen und Stadtprospekten. Der Autor von Wörth war wohl in erster Linie Dekorations- oder Theatermaler; er kann Mitarbeiter bei einem guten Freskanten gewesen sein, von dem er viele Kompositions- und Bewegungsmotive übernommen hat, die er aber nicht wirklich beherrschte. Das Volkstümliche seiner Figuren mit ihrer theatralischen Kostümierung, den rollenden Augen und den plumpen Füßen distanziert ihn von Zimmermann. Hier ist eine Nähe zu den Münchner Malern {{Entität|Johann Georg Sang|rolle=Maler|id=lf75ax2p}} und {{Entität|Joseph Ignaz Schilling|rolle=Maler|id=mgm6vcj1}} festzustellen.
+
+Eine Stuckierung war offensichtlich nie geplant, durch Lethner wurde eine einfache Gliederung der Gewölbefläche durch Stuckrahmen-Felder angebracht, wie sie auch in Niederstraubing 1754 und Amelgering 1757 zu sehen ist.
+
+Brenninger nimmt an, daß die Nebenbilder von {{Entität|Franz Albert Aiglstorffer|rolle=Maler|id=m77m4sbs}} gemalt wurden. Sie zeigen motivisch große Ähnlichkeit mit dessen Emblemen, sind aber deutlich qualitätvoller. Es spricht nichts dagegen, daß sie vom gleichen Maler sind wie die Hauptbilder.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, B, C, A<sub>a–h</sub>, B<sub>a–b</sub>, C<sub>a–h</sub>) und {{Abk|AR}} (D, D<sub>a–h</sub>) flache Tonne mit Stichkappen, im {{Abk|AR}} nach O abgemuldet
+
+'''Rahmen:''' Einfache Stuckleistenrahmung. Die Bildfelder A<sub>a</sub>, A<sub>h</sub>, C<sub>d–e</sub>, D<sub>a</sub> und D<sub>h</sub> sind von der Westwand bzw. vom Chorbogen halbiert
+
+'''Technik:''' Fresko; sämtliche Deckenbilder sind polychrom
+
+'''Maße:'''
+{| class="wikitable"
+! Bereich !! Höhe !! Maße
+|-
+| A || 11,60 m || 4,50×4,50
+|-
+| B || 11,60 m || 3,00×4,50
+|-
+| C || 11,60 m || 4,50×4,50
+|-
+| D || 11,00 m || 5,50×2,60
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1855 Neutönung des Raums in lichter Steinfarbe. 1890 zeigte das {{Abk|LHs}}-Gewölbe Risse und wurde mit Eisenstäben und Schrauben am Dachgebälk aufgehängt. Reparatur der Risse. Man bedauerte die schlechte Wirkung der »durch die Deckenbilder kreuz- und quergehenden Eisenstäbe« ({{Abk|StAM}}, LRA). Nächste Innenrestaurierung 1908/09: Entfeuchten der Kirche, Putzreparatur im Innern. »Nach dem Kostenvoranschlage des Maler- und Vergoldermeisters {{Entität|Martin Irl|rolle=Maler|id=b88vsiv4}} in Erding sollen Wände und Gewölbe gereinigt und getüncht, die darauf befindlichen Bilder abgestaubt und mit schwacher Temperalasur getränkt« werden ({{Abk|AEM}}). 1932 »Tünchen der inneren Seitenwände ohne die Gewölbe« ({{Abk|BLfD}}). 1957 Entfeuchten des Raums durch Sanieren der Sockelzone. Die lange geplante Gesamtrestaurierung begann 1978 am Außenbau. 1980/81 Restaurierung der Raumschale und der Fresken durch Helmut Knorr, Grafing. Unter den Raumfassungen von 1908/09 und 1855 wurde die ursprüngliche Fassung freigelegt. Schließen der Risse, Ausbessern der Stuckrahmen. Das Brokatmuster an der Chorbogenuntersicht und das Zifferblatt am Chorbogen wurden freigelegt und restauriert. Die Deckenbilder »wurden trocken gereinigt, Übermalungen entlang der schon früher vorhandenen Risse und in den Himmelspartien wurden mit destilliertem Wasser abgelöst. Die Fixierung der kreidenden Dunkeltöne erfolgte durch 6maliges Besprühen mit reinem Barytwasser... Die Farbretuschen wurden mit schwach gebundenen Kaseinfarben ausgeführt« ({{Abk|BLfD}}, Restaurierungsbericht Knorr). Die Armierungseisen im Bildbereich wurden gereinigt und entrostet.
+
+[[File:Band07_chunk007_p009_img001.jpg|thumb]]
+
+[[File:Band07_chunk007_p009_img002.jpg|thumb|Der Kirchenraum]]
+
+== Beschreibung und Ikonographie ==
+
+Die Fresken A–D des Petruszyklus von Wörth zeigen mit Berufung, Schlüsselübergabe, Heilung des Lahmen und Tod die wichtigsten Bestandteile der Petrus-Vita: Die Erwählung als Apostel durch Jesus und das prompte Befolgen des Rufs; die Ernennung zum Oberhaupt der Kirche und damit die Einsetzung der Kirche; das Wirken von Wundern in Jesu Namen und das Martyrium, das Petrus mit Standhaftigkeit ertrug.
+
+Szenen, die die menschliche Schwäche Petri zeigen wie der Schlaf am Ölberg, die Verleugnung und Reue, die Flucht aus Rom (Domine quo vadis) sind ausgeklammert. Die Hauptbilder sind jeweils begleitet von deutenden Emblemen bzw. emblemähnlichen Darstellungen.
+
+{{Entität|A|rolle=Deckenbild|titel=Abschied der Apostel Petrus und Paulus und Martyrium|bild=Band07_chunk007_p010_img001.jpg|id=vyam7xwh}} '''ABSCHIED DER APOSTEL PETRUS UND PAULUS UND MARTYRIUM''' Das Bild über der Orgelempore (Ansicht nach W) zeigt als Schauplatz eine steinige Wiese vor der Stadt Rom mit ihren Mauern und aufragenden Türmen. Im Zentrum stehen die beiden Apostel Petrus und Paulus einander zugewandt, reichen sich die Hände und blicken sich an. Jeder von ihnen wird durch einen Soldaten an einem Strick geführt und zurückgehalten, was ihre unmittelbar bevorstehende Trennung anzeigt. Ein Knabe rechts (s. o.) blickt mit ehrfürchtig erhobenen Händen auf den Abschied der beiden verurteilten Apostel. Rechts und links gibt das Bild Ausblick auf Szenen in der Bildtiefe zu beiden Seiten der dargestellten Stadt. Hier werden die beiden Martyrien gezeigt: Links das des Apostels Petrus, der mit dem Kopf nach unten gekreuzigt wird, rechts das des Paulus, der eben enthauptet wird.
+
+Der Schauplatz ist sehr hell, gleichmäßig ausgeleuchtet bis in die Tiefe. Nur im Vordergrund links deutet die Figur eines Soldaten mit Hellebarde, der auf einem sehr seichten dunkleren Bodenstreifen steht, einen Repoussoir-Effekt an. Vor dem hellen Himmel mit seinen teils weißgelblichen, teils rosigen Wolkenstreifen erscheint die Silhouette der Stadt Rom in fast durchscheinender Helligkeit. Die Figurengruppe allein ist Träger der intensiveren Farben, des Ocker und Graublau in den Gewändern des Apostels Petrus und des stumpfen Rot in den Figuren des Apostels Paulus und des Soldaten links vorn.
+
+Der Abschied von Petrus und Paulus vor dem Martyrium, ein beliebtes Thema im 18. Jh., ist legendär. Danach fanden die beiden Martyrien gleichzeitig statt, außerhalb der Stadtmauer Roms, an den entgegengesetzten Seiten der Stadt. Dem folgt die Darstellung. Jacobus de Voragine zitiert Dionysius von Korinth, nach dem Paulus beim Abschied zu Petrus sprach: »Friede sei mit dir, du Grundstein der Kirche, du Hirte der Schafe und Lämmer Christi« ({{Abk|LA-Benz}}, S. 433: s. auch {{Abk|Ribadeneira-Hornig}}, Bd 1, S. 899).
+
+[[File:Band07_chunk007_p010_img001.jpg|thumb|A Abschied der Apostel Petrus und Paulus und Martyrium]]
+
+{{Entität|A<sub>a–h</sub>|rolle=Deckenbild|titel=Embleme zu den Apostelmartyrien|id=h5duo2od}} '''EMBLEME ZU DEN APOSTELMARTYRIEN''' Die acht Embleme, die in den Stichkappen und an den Gewölbezwickeln des {{Abk|LHs}} dem Fresko A benachbart liegen, beziehen sich auf Tod und Martyrium Petri und Pauli. Einige sind nicht reine Embleme, sondern nur symbolische Darstellungen in Emblemform.
+
+{{Entität|A<sub>a</sub>|rolle=Deckenbild|titel=Herz auf Säule|bild=Band07_chunk007_p011_img001.jpg|id=ei318fay}} (halbiert) {{Inschrift|PROPTER / CONSTANTIAM|sprache=la|typ=Lemma}} (Wegen der Standhaftigkeit). Herz auf einer Säule; eine Hand aus den Wolken krönt es. Am Himmel die Sonne. Die Inschrift erinnert an {{Abk|Act}} 4,13: »videntes autem Petri constantiam, admirabantur«. Das Herz auf der Säule, dem Symbol der Standhaftigkeit, steht hier für den bis zum Tod standhaften Martyrer, der die Krone des Lebens erlangen wird.
+
+{{Entität|A<sub>b</sub>|rolle=Deckenbild|titel=Krone|bild=Band07_chunk007_p011_img003.jpg|id=nhuc3ya4}} '''{{Inschrift|1=CURSU / CON=/SUMMATO|sprache=la|typ=Lemma}}''' (Nach vollendetem Lauf). Vor einer strahlenden Sonne eine Krone. Die Darstellung bezieht sich auf ein Pauluswort ({{Abk|2 Tim}} 4,7 f.) »Ich habe den guten Kampf gekämpft, den Lauf vollendet (cursum consummavi), den Glauben bewahrt. Im übrigen harrt meiner die Krone der Gerechtigkeit« (S. dazu {{Abk|Picinelli}}, Lib. XXV, Nr. 36 s. v. corona, der ausdrücklich auf {{Abk|2 Tim}} 4,7 verweist).
+
+{{Entität|A<sub>c</sub>|rolle=Deckenbild|titel=Krone mit Zepter und Palme|bild=Band07_chunk007_p011_img004.jpg|id=pczve34e}} '''{{Inschrift|CONSTANTER ET SINCERE|sprache=la|typ=Lemma}}''' (Standhaft und rein). Krone mit Zepter und Palmzweigen. Der Palmzweig, Symbol für den himmlischen Lohn, den der Martyrer erhält, ist hier mit den Herrscherinsignien Krone und Zepter vereint. Das Bild dürfte Hinweis auf die Machtfülle im Himmel sein, die Petrus nach seiner Standhaftigkeit im Martyrium erlangte.
+
+{{Entität|A<sub>d</sub>|rolle=Deckenbild|titel=Brennendes Herz|bild=Band07_chunk007_p012_img001.jpg|id=rjkv78t6}} '''{{Inschrift|ARDET ILLIS / A FAVILLIS|sprache=la|typ=Lemma}}''' (Er brennt durch jene Funken). Brennendes, geflügeltes Herz, auf das vom Himmel Gnadenstrahlen fallen. Es ist Sinnbild der Liebe zu Gott, die durch Gottes Liebe entzündet wurde ({{Abk|Picinelli}}, Lib. III, Nr. 556, Nr. 559, s. v. cor).
+
+{{Entität|A<sub>e</sub>|rolle=Deckenbild|titel=Pelikan|bild=Band07_chunk007_p012_img005.jpg|id=og825c5p}} '''{{Inschrift|IN MORTE VITA|sprache=la|typ=Lemma}}''' (Im Tod Leben). Pelikan. Der Pelikan, der seine Jungen mit seinem eigenen Blut vor dem Verhungern rettet, ist häufig gebrauchtes Bild für die Nächstenliebe. Das Lemma weist darauf hin, dass es hier als Bild für den Martertod des hl. Petrus zu sehen ist, der für ihn das ewige Leben bedeutete.
+
+{{Entität|A<sub>f</sub>|rolle=Deckenbild|titel=Adler fliegt zur Sonne|bild=Band07_chunk007_p011_img007.jpg|id=uz3caeu8}} '''{{Inschrift|NON EST MORTALE QUOD OPTO|sprache=la|typ=Lemma}}''' (Es ist nicht sterblich, was ich wünsche). Adler, der zur Sonne auffliegt. Das Bild ist ganz allgemein Hinweis auf den Heiligen, der die Welt verachtet und Gott sucht; hier bedeutet es wohl (Lemma) die Verachtung des zeitlichen Todes durch das Martyrium.
+
+{{Entität|A<sub>g</sub>|rolle=Deckenbild|titel=Zwei Herzen|bild=Band07_chunk007_p011_img006.jpg|id=ynd1l49k}} {{Inschrift|Corda sursum / Tenent cursum|sprache=la|typ=Lemma}} (Die Herzen nehmen ihren Lauf nach oben). Zwei geflügelte, brennende Herzen fliegen nach oben, wo das Dreifaltigkeitssymbol in einer hellen Glorie erscheint. Das Bild des Gott suchenden oder Gott liebenden Herzens ist hier doppelt und bezieht sich auf Petrus und Paulus.
+
+{{Entität|A<sub>h</sub>|rolle=Deckenbild|titel=Pyramide|bild=Band07_chunk007_p011_img005.jpg|id=h3u7734k}} (halbiert) {{Inschrift|ARCUS TALIS / TRIUMPHALIS|sprache=la|typ=Lemma}} (Solch ein Triumphbogen/Triumphzeichen). Pyramide auf einem Sockel, von Lorbeer umwunden, mit Palmzweigen an ihrem Fuß. Das Bild ist motivisch ähnlich wie das gegenüberliegende Emblem a. Die Pyramide kann Symbol des Ruhmes sein, worauf hier auch das Lemma hinweist. Diese Bedeutung wird durch Lorbeer und Palmzweige noch unterstrichen. Gemeint ist die himmlische Glorie des hl. Petrus.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk007_p011_img001.jpg|A<sub>a</sub> Herz auf Säule
+File:Band07_chunk007_p011_img003.jpg|A<sub>b</sub> Krone
+File:Band07_chunk007_p011_img004.jpg|A<sub>c</sub> Krone mit Zepter und Palme
+File:Band07_chunk007_p012_img001.jpg|A<sub>d</sub> Brennendes Herz
+File:Band07_chunk007_p012_img005.jpg|A<sub>e</sub> Pelikan
+File:Band07_chunk007_p011_img007.jpg|A<sub>f</sub> Adler fliegt zur Sonne
+File:Band07_chunk007_p011_img006.jpg|A<sub>g</sub> Zwei Herzen
+File:Band07_chunk007_p011_img005.jpg|A<sub>h</sub> Pyramide
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Petrus heilt einen Lahmen|bild=Band07_chunk007_p010_img002.jpg|id=rs5uuxqf}} '''PETRUS HEILT EINEN LAHMEN''' ({{Abk|Act}} 3,1–8) Der Schauplatz erinnert an ein Bühnenbild: Links ragt ein prächtiges Portal auf, ein ornamentierter Rundbogen, von Marmorsäulen flankiert, der Einblick in eine Säulenhalle gibt. Die Szene spielt vor dem Tor, auf dem Stufenpodest und auf der steinigen Straße, die als enge Gasse in jäher Verkürzung in die Tiefe führt. Links an der Gasse steht ein Palast, rechts eine Quaderarchitektur, überhöht von einem steinernen Obelisken, und im Hintergrund erscheint ein runder Kuppelbau. Auf dem Stufenpodest steht Petrus. Vor ihm erhebt sich ein Lahmer mit Krücke von seinem steinernen Sitz am Portal und bittet um eine Gabe; Petrus streckt die Rechte aus und blickt zum Himmel. Auf der Straße hinter ihm steht Johannes, eine jugendliche Gestalt mit lockigem Haar und grün-roter Tracht, und beobachtet die Szene. Dargestellt ist der Moment, in dem Petrus nach der Apostelgeschichte zum Lahmen spricht: »Silber und Gold besitze ich nicht. Doch was ich habe, will ich dir geben: Im Namen Jesu Christi aus Nazareth, geh umher!« Die hellen Farben des Schauplatzes, das Ockergelb der Architektur, die Rosenfarbe in den Wolken, das Himmelsblau und das Grün des Baumes erscheinen in den Gewändern der Apostel verdichtet und intensiviert wieder.
+
+[[File:Band07_chunk007_p010_img002.jpg|thumb|B Petrus heilt einen Lahmen]]
+
+{{Entität|B<sub>a–b</sub>|rolle=Deckenbild|titel=Embleme zur Wunderheilung|id=octj14td}} '''EMBLEME ZUR WUNDERHEILUNG''' Zwei Embleme an den Gewölbezwickeln in der Querachse des Bildes B beziehen sich auf die Heilung des Lahmen im Namen Jesu.
+
+{{Entität|B<sub>a</sub>|rolle=Deckenbild|titel=Name Jesu|bild=Band07_chunk007_p012_img002.jpg|id=yiyeh2a5}} '''{{Inschrift|JESU NOMEN FAUSTUM OMEN|sprache=la|typ=Lemma}}''' (Der Name Jesu ist ein glückliches Vorzeichen). Große, weiße Blüte, aus der der Name Jesu, aus Lorbeerblättern gebildet, wächst.
+
+{{Entität|B<sub>b</sub>|rolle=Deckenbild|titel=Name Jesus|bild=Band07_chunk007_p012_img006.jpg|id=lqdgrjf1}} '''{{Inschrift|HAEC DIVINA MEDICINA|sprache=la|typ=Lemma}}''' (Das ist göttliche Arznei). Name JESUS, auf den Strahlen vom Himmel fallend.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk007_p012_img002.jpg|B<sub>a</sub> Name Jesu
+File:Band07_chunk007_p012_img006.jpg|B<sub>b</sub> Name Jesus
+</gallery>
+
+{{Entität|C|rolle=Deckenbild|titel=Berufung Petri – Wunderbarer Fischzug|bild=Band07_chunk007_p011_img008.jpg|id=qbj6rul6}} '''BERUFUNG PETRI – WUNDERBARER FISCHZUG''' ({{Abk|Lc}} 5,4–8) Ein seichter dunkler Felsstreifen, der sich links dem Rahmen folgend auch an der nördlichen Bildseite entlangzieht und mit einem Baum endet, stellt das Ufer des Sees Genezareth dar. Den Großteil des Bildfeldes nimmt der See selbst ein, eine weite, wildbewegte Wasserfläche mit einer Uferlandschaft im Hintergrund unter leicht bewölktem Himmel. Quer über die Bildbreite hinweg ist das Fischerboot dargestellt; hier holen Fischer ein riesiges Netz ein, das bis zum Bildvordergrund reicht, wo zwei Fischer, die im seichten Uferwasser stehen, beim Einholen des Netzes helfen. Das Netz ist übervoll von großen Fischen. Jesus steht aufgerichtet links im Boot, die Hände gegen Petrus ausgestreckt, der im Boot kniet und mit gefalteten Händen zu Jesus aufblickt. Im Hintergrund sieht man ein weiteres Boot auf dem Wasser, dessen Insassen Gesten der Verehrung und des Erstaunens zeigen. Das Geschehen im Vordergrund schildert den wunderbaren Fischzug und die anschließende Berufung Petri nach Lukas ({{Abk|Lc}} 5,4–10): Nach einer Predigt am Ufer des Sees Genezareth forderte Jesus den Petrus auf, zum Fischfang hinauszufahren. Petrus antwortete, er habe den ganzen Tag gefischt und nichts gefangen. Doch auf Jesu Wort hin wolle er noch einmal die Netze auswerfen. »Sie taten es und fingen eine große Menge Fische. Sie winkten ihren Gefährten im anderen Boot, sie möchten kommen und ihnen helfen; und sie kamen und füllten beide Boote, so daß sie fast versanken. Als Simon Petrus dies sah, fiel er Jesus zu Füßen ... denn Bestürzung hatte ihn ... ergriffen über den Fischfang, den sie gemacht hatten, in gleicher Weise auch Jakobus und Johannes, die Söhne des Zebedäus, welche Simons Gefährten waren ... und sie verließen alles und folgten ihm«.
+
+Der Fischer im Boot mit weißem Haar und Bart und rotem Gewand, der zu Jesus voll Hingebung aufblickt, ist Andreas, der Bruder des Simon Petrus, der nach {{Abk|Mc}} 1,16–18 zusammen mit ihm berufen wurde; der junge Mann mit grünem Gewand und rotem Mantel im zweiten Boot ist Johannes. Dessen Bruder Jakobus, der mit Johannes zu den ersten vier Berufenen gehörte, ist unter den Insassen des zweiten Bootes nicht gekennzeichnet.
+
+Die Szene vom wunderbaren Fischzug endet mit den Worten Christi: »Fürchte dich nicht. Von jetzt an sollst du Menschen fangen« ({{Abk|Lc}} 4,10).
+
+[[File:Band07_chunk007_p011_img008.jpg|thumb|C Berufung Petri – Wunderbarer Fischzug]]
+
+{{Entität|C<sub>a–h</sub>|rolle=Deckenbild|titel=Embleme zur Berufung Petri|id=ukb77ci2}} '''EMBLEME ZUR BERUFUNG PETRI''' Die acht Embleme und emblemähnlichen Darstellungen in den Stichkappen und an den Zwickeln des {{Abk|LHs}}-Gewölbes, die dem Hauptbild C zunächst liegen, zielen auf die Berufung und darauf, daß und wie Petrus der Berufung Folge leistete: mit Bereitwilligkeit, Freudigkeit (C<sub>a</sub>), Schnelligkeit (C<sub>d</sub>), Unbeirrbarkeit (C<sub>g</sub>) und Unbedingtheit (C<sub>b</sub> und C<sub>c</sub>).
+
+{{Entität|C<sub>a</sub>|rolle=Deckenbild|titel=Wanduhr|bild=Band07_chunk007_p012_img003.jpg|id=owvow2co}} '''{{Inschrift|NEC MORA / NEC REQUIES|sprache=la|typ=Lemma}}''' (Kein Innehalten, keine Ruhe). Wanduhr. Wie die Wanduhr rastlos geht, so nahmen auch die Apostel alle Mühen freudig auf sich, die ihre Berufung mit sich brachte: »ita S. Apostoli, ut toto orbe Evangelium annuntiarent, tormenta ac plagas lubenti acceperunt animo« ({{Abk|Picinelli}}, Lib. XXI, Nr. 143, s. v. horologium rotatum).
+
+{{Entität|C<sub>b</sub>|rolle=Deckenbild|titel=Paradiesvogel|bild=Band07_chunk007_p012_img008.jpg|id=yyhwmb7r}} '''ALTIORA PETO''' (Ich erstrebe das Höhere). Auffliegen des Paradiesvogels. Das häufig verwendete Bild des Paradiesvogels, der nie die Erde berührt, nie ißt und trinkt, verweist auf einen asketisch lebenden Menschen ({{Abk|Picinelli}}, Lib. IV, Nr. 483, s. v. monocodiata). In diesem Sinn ist es hier auf die Apostel bezogen, die irdische Annehmlichkeiten hinter sich ließen, als sie Jesus folgten.
+
+{{Entität|C<sub>c</sub>|rolle=Deckenbild|titel=Adler|bild=Band07_chunk007_p012_img009.jpg|id=rj5gel2x}} '''{{Inschrift|AD / TE LEVAVI / OCULOS|sprache=la|typ=Lemma}}''' (Zu dir erhebe ich meine Augen). Adler, der zur Sonne fliegt. Er ist Bild des Menschen, der sich von allem Irdischen abwendet und nur Gott zuwendet ({{Abk|Picinelli}}, Lib. IV, Nr. 102, s. v. aquila, mit gleichem Lemma).
+
+{{Entität|C<sub>d</sub>|rolle=Deckenbild|titel=Aufsteigende Rakete|bild=Band07_chunk007_p012_img010.jpg|id=fljfai5c}} (halbiert) {{Inschrift|SPLENDET / ET ASCENDIT|sprache=la|typ=Lemma}} (Leuchtet und steigt auf). Aufsteigende Rakete. Die Rakete kann wie die Kanonenkugel Bild der Liebeskraft sein, die die Menschen um des Himmels willen die Erde verlassen läßt. »Ea sancti amoris vis est, ut mortales illius beneficio passim e terris ad coelo evolent« ({{Abk|Picinelli}}, Lib. XXII, Nr. 87, s. v. pyrobolus).
+
+{{Entität|C<sub>e</sub>|rolle=Deckenbild|titel=Papstkreuz|bild=Band07_chunk007_p012_img013.jpg|id=fqkho7ob}} (halbiert) {{Inschrift|REGIT ET SERVAT|sprache=la|typ=Lemma}} (Regiert und dient). Dreifaches Papstkreuz. Das Bild ist Hinweis auf Petrus als Diener Gottes und der Kirche einerseits und Kirchenfürst andererseits.
+
+{{Entität|C<sub>f</sub>|rolle=Deckenbild|titel=Phönix von Sonne verzehrt|bild=Band07_chunk007_p012_img012.jpg|id=lgqg32cr}} '''{{Inschrift|ACCENDOR / LVMINE SOLO|sprache=la|typ=Lemma}}''' (Vom Licht allein werde ich entzündet). Phönix, darüber strahlende Sonne. Die Flammen, die den Phönix verzehren, sind nicht irdisch, sondern kommen von der Sonne. So wurde die Liebe Petri zu Gott durch Jesus selbst entzündet (s. {{Abk|Picinelli}}, Lib. IV, Nr. 594, s. v. phoenix).
+
+{{Entität|C<sub>g</sub>|rolle=Deckenbild|titel=Pfeil auf Stern zielend|bild=Band07_chunk007_p012_img011.jpg|id=ukjew8wo}} '''{{Inschrift|RECTA AD METAM|sprache=la|typ=Lemma}}''' (Geradewegs aufs Ziel). Pfeil, der auf einen großen Stern unter vielen kleinen Sternen zufliegt. Er bedeutet den Menschen, der auf direktem Pfad zum Himmel geht ({{Abk|Picinelli}}, Lib. XXII, Nr. 17, s. v. arcus). Im Zusammenhang der Folge C<sub>a–h</sub> bedeutet dieses Bild die Unbeirrbarkeit, mit der Petrus Jesus folgte.
+
+{{Entität|C<sub>h</sub>|rolle=Deckenbild|titel=Lorbeerzweige und Kreuz|bild=Band07_chunk007_p012_img007.jpg|id=j6q47ost}} '''{{Inschrift|IN / VIRTUTE / TUA|sprache=la|typ=Lemma}}''' (In deiner Tugend). Zwei Lorbeerzweige, zum Kranz gebunden, darüber Kreuz. Dieses Bild ist Symbol dafür, was die Folge dessen war, daß Petrus Jesus nachfolgte: das Martyrium und die himmlische Glorie.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk007_p012_img003.jpg|C<sub>a</sub> Wanduhr
+File:Band07_chunk007_p012_img008.jpg|C<sub>b</sub> Paradiesvogel
+File:Band07_chunk007_p012_img009.jpg|C<sub>c</sub> Adler
+File:Band07_chunk007_p012_img010.jpg|C<sub>d</sub> Aufsteigende Rakete
+File:Band07_chunk007_p012_img013.jpg|C<sub>e</sub> Papstkreuz
+File:Band07_chunk007_p012_img012.jpg|C<sub>f</sub> Phönix von Sonne verzehrt
+File:Band07_chunk007_p012_img011.jpg|C<sub>g</sub> Pfeil auf Stern zielend
+File:Band07_chunk007_p012_img007.jpg|C<sub>h</sub> Lorbeerzweige und Kreuz
+</gallery>
+
+{{Entität|D|rolle=Deckenbild|titel=Schlüsselübergabe|bild=Band07_chunk007_p013_img007.jpg|id=erknnkxb}} '''SCHLÜSSELÜBERGABE''' ({{Abk|Mt}} 16,16–19) Das lange, schmale Bildfeld zeigt eine steinige Felsenlandschaft, die sich in der Mitte zu einem steil ansteigenden Berg erhebt, auf dem ein Rundtempel, das Symbol der Kirche, steht. Darüber schwebt vor einer Lichtscheibe die Taube des Hl. Geistes und sendet Strahlen nach unten. In der felsigen Öde steht Jesus und weist zum Himmel. Er gibt Petrus, der vor ihm kniet, zwei große Schlüssel.
+
+Die Szene der Schlüsselübergabe ist die wichtigste Szene der Petrus-Vita. Auf sie hauptsächlich geht die Sonderstellung Petri in der Schar der Apostel, der Primat, zurück. Jesus sagt zu ihm: »Du bist Petrus, der Fels, und auf diesen Felsen will ich meine Kirche bauen, und die Pforten der Hölle werden sie nicht überwältigen. Ich will Dir die Schlüssel des Himmelreiches geben: Was Du auf Erden binden wirst, soll auch im Himmel gebunden sein; und was du auf Erden lösen wirst, soll auch im Himmel gelöst sein« ({{Abk|Mt}} 16,18 f.).
+
+Mit dieser Szene wird in Petrus- oder Ecclesia-Zyklen meist die Gründung der Kirche dargestellt und mit der Bestellung Petri zum ersten Stellvertreter Christi die Einsetzung des Papsttums.
+
+[[File:Band07_chunk007_p013_img007.jpg|thumb|D Schlüsselübergabe]]
+
+{{Entität|D<sub>a–h</sub>|rolle=Deckenbild|titel=Ecclesia-Embleme|id=niyx3wit}} '''ECCLESIA-EMBLEME''' Die acht Embleme, die die Darstellung der Schlüsselübergabe begleiten, beziehen sich auf die Kirche.
+
+{{Entität|D<sub>a</sub>|rolle=Deckenbild|titel=Gepfropftes Stämmchen|bild=Band07_chunk007_p013_img001.jpg|id=kt86jkof}} (halbiert) {{Inschrift|Fructus in Tempore|sprache=la|typ=Lemma}} (Frucht mit der Zeit). Stämmchen, auf das zwei Reiser gepfropft sind. Die beiden Reiser bedeuten Petrus und Paulus, der Stamm die Kirche. Als Christus die beiden Apostel berufen und seiner Kirche innig verbunden hatte, trug sie nach kurzer Zeit reiche Frucht. »Arbor inoculata, si debitum vigorem acquirat, brevi in robustos ramos excrescit, et paucorum annorum intervallo uberes ac pretiosos fructus profert ... Certe Saulus, vix Ecclesiae Christianae insertus, continuo in synagogis praedicabat Iesum ... Petrus quoque, Apostolorum Princeps, vix a Christo vocatus amoris Divini indicia edidit prorsus prodigiosa« ({{Abk|Picinelli}}, Lib. IX, Nr. 466, s. v. surculus inoculatus).
+
+{{Entität|D<sub>b</sub>|rolle=Deckenbild|titel=Baum im Wind|bild=Band07_chunk007_p013_img002.jpg|id=z3s9kfoc}} {{Inschrift|non moveor|sprache=la|typ=Lemma}} (Ich werde nicht bewegt). Baum, auf den Winde blasen. Bei dem Baum handelt es sich wohl um eine Eiche, die in der Emblematik Bild der Festigkeit ist, hier der Festigkeit der Kirche. Das Emblem bezieht sich auf die Worte Christi bei der Schlüsselübergabe.
+
+{{Entität|D<sub>c</sub>|rolle=Deckenbild|titel=Sonne über Erde|bild=Band07_chunk007_p013_img003.jpg|id=zms0vomf}} {{Inschrift|non sibi sed mundo|sprache=la|typ=Lemma}} (Nicht sich, sondern der Welt). Strahlende Sonne über der Erde. Die strahlende Sonne ist als Bild der Ecclesia nicht üblich, doch läßt sich das Emblem aus dem Lemma erklären: Wie Licht und Wärme der Sonne nicht Selbstzweck sind, sondern (in Gottes Schöpfung) dafür da, die Welt zu erleuchten und zu wärmen, ist auch die Kirche nicht Selbstzweck, sondern vermittelt der Welt das Heil.
+
+{{Entität|D<sub>d</sub>|rolle=Deckenbild|titel=Tiara als Mond|bild=Band07_chunk007_p014_img001.jpg|id=u9iby1tx}} {{Inschrift|Librata Refulget|sprache=la|typ=Lemma}} (Im Gleichgewicht leuchtet sie zurück). Tiara, die über dem Erdball schwebt und Strahlen auf ihn sendet. Die Tiara ist hier als Mond gezeigt, der vom Schöpfungsplan in seiner Bahn gehalten wird und das Licht der Sonne widerstrahlt. Übertragen ist folgende Erklärung möglich: Die Kirche (Tiara), von Gott eingesetzt und von seinem Heilsplan gehalten (librata), vermittelt Gott (refulget) den Menschen (Strahlen auf den Erdball).
+
+{{Entität|D<sub>e</sub>|rolle=Deckenbild|titel=Segelschiff im Sturm|bild=Band07_chunk007_p014_img002.jpg|id=jjdgddcq}} '''{{Inschrift|FRUSTRA OBSTANT|sprache=la|typ=Lemma}}''' (Vergebens hindern sie). Segelschiff in wildbewegtem Meer. Das Schiff ist ein gebräuchliches Symbol der Kirche, die stürmischen Wellen bedeuten die Angriffe ihrer Feinde. Das Lemma erinnert an die Worte Jesu bei der Schlüsselübergabe »... die Pforten der Hölle werden sie nicht überwältigen«.
+
+[[File:Band07_chunk007_p014_img003.jpg|thumb|Der Kirchenraum nach Westen mit Christus Salvator und den Zwölf Aposteln an der Emporenbrüstung]]
+
+{{Entität|D<sub>f</sub>|rolle=Deckenbild|titel=Diamant auf Amboß|bild=Band07_chunk007_p013_img006.jpg|id=fcpyklq5}} '''{{Inschrift|SEMPER ADAMAS|sprache=la|typ=Lemma}}''' (Immer Diamant). Diamant auf Amboß, zwei Hände aus Wolken schlagen ihn mit Hämmern. Hier wird die Kirche mit dem Diamant verglichen. Der Diamant ist Bild der Standhaftigkeit und – wie das Lemma besagt – der Unwandelbarkeit.
+
+{{Entität|D<sub>g</sub>|rolle=Deckenbild|titel=Fels in Welle und Wind|bild=Band07_chunk007_p013_img005.jpg|id=txp1l4xn}} '''{{Inschrift|NESCIA FRANGIT|sprache=la|typ=Lemma}}''' (Sie zerbricht die Unwissenheit). Zwei Winde blasen auf einen Felsen in stürmisch hochgehenden Wellen. Die Kirche, gegründet auf den Felsen Petrus, kann nicht erschüttert werden.
+
+{{Entität|D<sub>h</sub>|rolle=Deckenbild|titel=Sonnenblume|bild=Band07_chunk007_p013_img004.jpg|id=uv9u5ddw}} (halbiert) {{Inschrift|TIBI SOLI|sprache=la|typ=Lemma}} (Dir allein). Sonnenblume, die sich zur Sonne wendet. Das häufig gebrauchte Bild der ausschließlichen Liebe zu Gott kann in dem Sinne auch auf Ecclesia bezogen werden, daß sich die Kirche allein nach Gott richtet.
+
+<gallery mode="packed" heights="160">
+File:Band07_chunk007_p013_img001.jpg|D<sub>a</sub> Gepfropftes Stämmchen
+File:Band07_chunk007_p013_img002.jpg|D<sub>b</sub> Baum im Wind
+File:Band07_chunk007_p013_img003.jpg|D<sub>c</sub> Sonne über Erde
+File:Band07_chunk007_p014_img001.jpg|D<sub>d</sub> Tiara als Mond
+File:Band07_chunk007_p014_img002.jpg|D<sub>e</sub> Segelschiff im Sturm
+File:Band07_chunk007_p013_img006.jpg|D<sub>f</sub> Diamant auf Amboß
+File:Band07_chunk007_p013_img005.jpg|D<sub>g</sub> Fels in Welle und Wind
+File:Band07_chunk007_p013_img004.jpg|D<sub>h</sub> Sonnenblume
+</gallery>
+
+Eine Kartusche hinter dem Hochaltar trägt die Inschrift: {{Inschrift|Omne patet nihil latet|sprache=la}}.
+
+== Quellen und Literatur ==
+
+* BHStA, Landshuter Abgabe 1993, 226: Hochaltar 1747.
+
+* StAM, LRA 147985: Restaurierung 1855; 147988: Entfeuchten 1908; 147991: Arbeiten 1890.
+
+* StAL, Kirchenrechnungen Pfleggericht Erding 1740, Bd 1, fol. 554 ff.: Kirchenrechnung Wörth.
+
+* AEM, Pfarrakten Wörth: Bauten II; Pastoral- und Kultgegenstände 1671–1882; Resignations- und Verlassenschaftsakten.
+
+* BLfD, Akt Wörth, Pfarrkirche St. Peter.
+
+* Schmidtsche Matrikel, Bd 1, S. 503–05.
+
+* Mayer-Westermayer, Bd 1, S. 409–11.
+
+* KDB I OB (2), S. 1281.
+
+* Landkreis Erding 1963, S. 337.
+
+* Kemp, S. 327 f.
+
+* Brenninger, Georg, Joseph Unterleutner, ein Freisinger Maler der Rokokozeit, in: Amperland 17, 1981, S. 151–55, S. 152.
+
+* Brenninger 1982, S. 110, 114, 283.
+
+* Schierl, Wolfgang, St. Peter in Wörth. Faltblatt, Wörth 1982.
+
+* Landkreis Erding 1985, S. 414.
+
+* Dehio 1990, S. 1294.
