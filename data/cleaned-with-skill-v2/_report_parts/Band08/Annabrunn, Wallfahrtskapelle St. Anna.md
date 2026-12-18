@@ -10,4 +10,5 @@
 - INSCRIPTION p014: Stifterinschrift of 1748 wrapped (de, Bauinschrift); »renovirt worden« restored to the printed »renovirt wor / den«.
 - ENTITY p014/p015: Karl Holzner (Restaurierung 1982) not marked; his signature »gem 1982 / K. Holzner« on the modern exterior fresco left unwrapped (modern person, DSGVO). Dieter Goerge, Mittermaier, Hartmann, Kreilinger, Stahleder (authors) not marked.
 - LAYOUT p016: bibliography heading »Quellen und Literatur« was run into the first source — restored as heading; one source per paragraph; missing »Dehio 1990, S. 50.« restored from Transkribus/scan; signature »C. B.« removed.
+- ENTITY: wall painting W marked as Deckenbild on a later rerun of finalize (entities.py now accepts a compass identifier before a bold caps title)
 <!-- done: 2026-12-17T20:44:55+01:00 -->

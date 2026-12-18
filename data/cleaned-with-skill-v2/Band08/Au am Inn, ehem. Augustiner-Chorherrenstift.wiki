@@ -1,0 +1,471 @@
+{{Artikel
+|Band=8
+|Chunk=1
+|Chunkseite=17
+|Originalseitenvon=31
+|Originalseitenbis=53
+|Lemma=Au am Inn, ehem. Augustiner-Chorherrenstift
+|Meta=
+|Typ=Sakral
+|Ort=Au am Inn
+|davor=Annabrunn, Wallfahrtskapelle St. Anna
+|danach=Au am Inn, ehem. Augustiner-Chorherrenstift, Sakristei
+|AutorIn1=Bauer-Wild, Anna
+|AutorIn2=Böhm, Cordula
+}}
+
+{{Entität|Ehem. Augustiner-Chorherrnstift|rolle=Bauwerk|id=rt8jy21r}} heute Generalat der Franziskanerinnen von Au am Inn mit Internat und Sonderschule Pfarrverband und Gemeinde Gars, Erzbistum München und Freising. Ehem. Erzbistum Salzburg, Archidiakonat Gars Gericht Neumarkt
+
+* Ehemalige Klosterkirche, jetzt Pfarrkirche
+* Sakristei S. 54
+* Ehemalige Krankenkapelle, jetzt Klosterkapelle S. 58
+* Ehemalige Bibliothek S. 59
+
+'''Zur Geschichte:''' Gründung als Benediktinerkloster im späten 8. Jh., bis zum 10. Jh. erloschen. Wiedergründung als Augustiner-Chorherrenstift wohl kurz nach 1122, nachdem das Gut durch eine Zustiftung des Grafen Kuno von Megling und dessen Gemahlin Adelheid von Eppan vergrößert worden war. 1133 Weihe von Kirche und Kloster. Hofmarksgerechtigkeit 1314, Pontifikalien 1483. Dem Stift waren die Pfarreien Ampfing, Heldenstein, Reichertsheim, Fraham, Pürten, Mittergars und Unterholzhausen inkorporiert. 1714 Anschluß an die Lateranensische Kongregation. Verhandlungen mit Salzburg wegen des Baus einer großen barocken Klosteranlage ab 1682. Abbruch des alten Klosters 1686 (der angebliche Brand von 1686 beruht auf einer mißverstandenen und seitdem falsch weitergegebenen Angabe von Wening, die sich auf frühere Brände bezieht, ebenso wie der angebliche Turmbrand von 1717 auf einer falschen Wiedergabe von Notizen Rödles beruht und in Wirklichkeit 1735 stattgefunden hat). Baubeginn 1687 durch den Altöttinger Baumeister {{Entität|Domenico Cristoforo Zuccalli|rolle=Baumeister|id=kc136s1j}} (Grundsteinlegung 2.4.1687). 1689 Fertigstellung des Konvent- und Prälaturstocks und Weihe der Kapelle im Konventstock. In diese Bauphase gehört auch die neue Sakristei. Weiterbau unter Propst {{Entität|Franz Millauer|rolle=Person|id=v55fj0wg}} 1690 mit dem Torbau und dem Forstamtsbau (dem jetzigen Pfarrhaus) im NW sowie Baubeginn der Wirtschaftsgebäude im S, die erst nach 1757 fertiggestellt wurden.
+
+Säkularisierung 1803. Kauf eines Teils der Klostergebäude 1853 durch die Dillinger Franziskanerinnen, Errichtung eines Mädcheninstituts, heute Heim für Behinderte. Das Kloster wurde Mutterhaus einer eigenen Kongregation. Um 1900 wurde der ehemals quadratische Hof an der Südseite der Kirche durch einen Verbindungstrakt unterteilt. Die übrigen Klostergebäude sind im Privatbesitz.
+
+Die zeitgenössische Klosteranlage ist auf dem Gemälde des hl. Isidor an der Rückwand der 3. südlichen Seitenkapelle, auf einer Ansicht im Kloster und auf dem Stich Wenings zu sehen. Sie wurde aber nicht in vollem Umfang ausgeführt.
+
+== Ehem. Stiftskirche, jetzt Pfarrkirche ==
+
+'''Patrozinium:''' Mariä Himmelfahrt, Nebenpatrone Hll. Felicitas und Vitalis. An der Kirche bestanden die Namen-Jesu-Bruderschaft und die 1705 gegründete St.-Anna-Bruderschaft.
+
+'''Zum barocken Bauwerk:''' 1708/15 Umbau der gotischen Hallenkirche in eine barocke Wandpfeilerkirche mit {{Entität|Seitenkapellen|rolle=Raum|id=xod5jowd}} und darüberliegenden {{Entität|Emporen|rolle=Raum|id=bq9qu8ce}} wohl nach Plänen Cristoforo Zuccalis, in enger Anlehnung an die Stiftskirche Gars. {{Entität|Simon Pöllner|rolle=Baumeister|id=gu1efs9c}} aus Trostberg war der verantwortliche Baumeister, {{Entität|Wolf Högler|rolle=Baumeister|id=jh59wgjn}} aus Waging der ausführende Maurermeister (Vertrag vom 8. 10. 1707). 1708/12 Abtragen des gotischen Gewölbes im {{Entität|Hauptschiff|rolle=Raum|id=pj3v35lg}}, Erneuerung der südlichen Kapellen, Einziehen der Emporen (Datum an der Tür zur Sakristei 1708). Ab 1715 wurde die nördliche Kapellenreihe der südlichen gleich gestaltet.
+
+Der Neubau des {{Entität|Altarraums|rolle=Raum|id=q6mspl8q}} in Form einer Rotunde ist vermutlich gegen 1722 entstanden. Auf der Ansicht bei Wening (1715) ist noch der gotische Chor zu sehen; erstmals auf Fresko A ist die Chorrotunde mit den Kapellentürmen abgebildet. Als Entwerfer wurde der Zangberger bzw. Freisinger (ab 1715) Hofmaurermeister {{Entität|Dominikus Glasl|rolle=Baumeister|id=cfluwbov}} in Vorschlag gebracht, der ähnliche Gesimsgestaltungen in Mettenheim und in Pfaffing vorgenommen hat (Brenninger, Kunsttopographie).
+
+Innenausstattung 1715/22, Datum an der Kanzel 1717, am Speisgitter 1722. Die auffallend reiche Rokoko-Dekoration der beiden dritten Langhauskapellen K<sub>3</sub> und K<sub>10</sub> entstand um 1737 bzw. 1754.
+
+Die ausstattenden Künstler sind nicht bekannt, und die Archivalien geben auch nur indirekte Hinweise: Von einer Visitation von 1724, die im Zusammenhang mit schweren Anschuldigungen des Kapitels gegen Propst Joachim stattfand, sind Rechnungsextrakte für die Jahre 1715–23 erhalten ({{Abk|AEM}}, Kloster Akten 27). Aus ihnen geht hervor, daß nach 1715 für das Bauwesen keine, unter der Rubrik »Sakristei und Chor« 1719/22 dagegen größere Summen ausgegeben wurden.
+
+Die Zuweisung des Stucks an den Umkreis {{Entität|Nikolaus Liechtenfurtners|rolle=Stuckateur|id=r5c7r4t9}} (Brenninger) kann m. E. auf den Meister selbst eingegrenzt werden. Liechtenfurtner hat in der Schloßkapelle in Wasserburg (1710), in der Klosterkirche Attel (1715), den Pfarrkirchen Mettenheim (1720) und Pfaffing (1730) sehr ähnliche Stuckierungen durchgeführt. Für Liechtenfurtner sprechen seine Eigenart der flächendeckenden Verzierung mit Akanthusranken, die Verknüpfung von Bildfeldern mit Agraffen einer ganz bestimmten Gestalt. Es finden sich hier auch das bekannte Repertoire von Girlanden aus Trauben, aus Sonnenblumen und aus Rosen. Die gleichen Formen zeigt auch der Stuck im ehemaligen Sommersitz der Auer Pröpste in Unterholzhausen, {{Abk|LKr.}} Altötting, der in diesem Zusammenhang ebenfalls Liechtenfurtner zugeschrieben werden kann.
+
+Die südliche Kapelle mit der Pietà wurde um 1737 mit Stuck und Fresko und mit einem neuen Altar ausgestattet. Der Stuck ist {{Entität|Benedikt Zöpf|rolle=Stuckateur|id=hk9iuc29}} zuzuschreiben, die Pietà-Gruppe und die Engel an dem bühnenartigen Altar dem Wasserburger Bildhauer {{Entität|Georg Ferdinand Hartmann|rolle=Person|id=vsc2cvj5}}. Die Ausstattung der nördlichen Kapelle hängt mit der 1400-Jahrfeier der Geburt des hl. Augustinus im Jahr 354 zusammen; Datum in der Fensterlaibung der nördlichen Kapelle {{Inschrift|MD/LCCIV|sprache=la|typ=Bauinschrift}}. Die plastische Szene der Bekehrung des hl. Augustinus am nördlichen Bühnenaltar kann als ein frühes Werk des Bildhauers {{Entität|Johann Georg Kapfer|rolle=Person|id=f1n8k06p}}, der bis 1752 in Neumarkt lebte und dann in Trostberg ansässig wurde, identifiziert werden. Nicht aufgelöst werden können die Initialen A V des sehr kräftig modellierten Stucks dieser Kapelle.
+
+Die Altarbilder stammen – laut {{Abk|Meidinger 1790}} – von {{Entität|Franz Mareis|rolle=Maler|id=iupchk19}} und von Meissner, einem sonst nicht bekannten Maler. Drei Altarbilder stammen noch von der Altarausstattung von 1630 und wurden von dem ›Maler {{Entität|Johann Crammer|rolle=Person|id=oesigf0v}} aus Landshut‹ gemalt, einem ebenfalls sonst nicht bekannten Maler (das vierte, hl. Augustinus, hängt jetzt am Augustinus-Altar in Gars). Die Figuren im Chor auf dem Gesims sind von {{Entität|Hans Wolfard|rolle=Person|id=t8ic766f}} aus Landshut ({{Abk|AEM}}, KB 13, Klosterrechnungen 1630). 1796 wurden zwei Gemälde von Mareis am Hochaltar und am Dreifaltigkeitsaltar durch neue von {{Entität|Johann Nepomuk della Croce|rolle=Person|id=xjc5ut49}} ersetzt (signiert und datiert).
+
+Wandpfeilerkirche in relativ gedrückten Maßen zu sieben Langhausjochen und einem Turmjoch; über den Kapellenräumen Emporen. {{Abk|AR}} in Form eines angeschnittenen Rundbaus mit Pilastergliederung. Zwei Treppentürmchen (zu den Emporen) an den Flanken als Verbindung zwischen Langhaus und Rotunde. Vorjoch im W mit seitlichen Turmgeschossen, das westliche Joch ist als Eingangsjoch ausgebildet; darüber Empore. Eingänge von W und N. Die beiden östlichen Langhausjoche sind länger; durch Stufen werden sie optisch schon dem Altarbereich zugeordnet bzw. haben eine querhausartige Wirkung. Zugänge zu Kloster und Sakristei in den beiden südöstlichen Jochen.
+
+'''Auftraggeber:''' Propst {{Entität|Joachim Böheim|rolle=Auftraggeber|id=x2gtau0q}} (1715–48), dessen Wappen sich mit dem des Propstes Franz Millauer (1690–1710) in Fresko B über der Empore befindet, mit der Inschrift {{Inschrift|INCHOANTE HOC FINIENTE|sprache=la|typ=Bauinschrift}} (sinngemäß: Vom einen begonnen, vom anderen vollendet). Propst Joachim Böheim sorgte 1715/22 für die Stuckierung, die Ausmalung und für neue Seitenaltäre.
+
+Bei der 1735 erfolgten Suspension von Joachim Böheim wurde {{Entität|Patritius Zwick|rolle=Auftraggeber|id=rur0ywtp}} 1737 pro tempore Administrator. In diesem Jahr ließ er die Kapelle K<sub>3</sub> (Pietà-Kapelle) ausstatten, zu der er eine besondere Beziehung hatte: Auf ihrem Altar las er täglich die Messe (Rödle). Er ließ das Fresko mit der Darstellung der Bekehrung des hl. Augustinus neu malen. In dieser Episode sah er eine Parallele zu seinem eigenen Leben: auch er hatte eine Vision, die sein Leben entscheidend beeinflußte (s. Rödle, {{Abk|fol.}} 33 ff.). Die Kapelle K<sub>10</sub> ließ er vermutlich aus Gründen der Symmetrie mit K<sub>3</sub> 1754 neu ausstatten, als er schon Propst war (1748–61).
+
+'''Autor und Entstehungszeit:''' Für die Gesamtkonzeption und für die Fresken des Mittelschiffs und des Chors (A–H) {{Entität|Benedikt Albrecht|rolle=Maler|id=eugyjtyr}} (*um 1655 Berg bei Starnberg †1730 München, s.S. 100–102 und S. 345) und {{Entität|Johann Eustachius Kendlbacher|rolle=Maler|id=q1lpxodz}} (*1660 Lickov in Böhmen †1725 München, s. S. 347) 1722
+
+Mitarbeit am Chorfresko H, den Fresken der {{Abk|LHs}}-Kapellen (K<sub>1–12</sub>), der Emporen (ED<sub>1–14</sub>) und der Emporenunterseite (V, EU<sub>1–5</sub>) Franz Mareis (*1664 Wasserburg †1743 Wasserburg, s.S. 348) um 1722
+
+Fresko der Pietà-Kapelle (K<sub>3</sub>) Zuschreibung an {{Entität|Johann Baptist Rabensteiner|rolle=Maler|id=m2l9fxui}} (*um 1700 unbekannt †1753 Neumarkt, s.S. 348) um 1737
+
+Meidinger nennt 1790 als Autor der Ausmalung von Au Franz Mareis. Von Mareis existiert als gesichertes Werk nur das Altargemälde ›Joachim lehrt Maria‹ (signiert Fra Mareis 1717). Es ist von so bescheidener Qualität, daß es mit dem Freskenzyklus im Langhaus von Au nicht in Verbindung gebracht werden kann. Bestenfalls kann man Ähnlichkeiten zwischen den Engeln auf diesem Bild und denen im Chorfresko finden. Die Fresken in den Seitenschiffen und Emporengewölben entsprechen stilistisch und qualitätsmäßig eher dem Altarbild von Mareis: Sie zeigen wie dieses eine einfache, eher naive Malweise in weichen runden Formen.
+
+Die Gewölbefresken von Mittelschiff und Chor sind ohne Zweifel ein Gemeinschaftswerk von Benedikt Albrecht und Johann Eustach Kendlbacher. Sie zeigen mit Kaisersaal und Fürstenzimmer (1713/15) im ehem. Augustiner-Chorherrnstift Herrenchiemsee, deren Ausmalung für Kendlbacher/Albrecht archivalisch gesichert ist, überzeugende stilistische Übereinstimmungen in jeder Hinsicht, umso überzeugender, als sowohl die Fresken in Au wie die in Herrenchiemsee hervorragend erhalten sind. Ein Vergleich mit den Fresken in Gars, die Kendlbacher und Albrecht unmittelbar vor Au schufen, ist schwieriger, weil die Garser Ausmalung weitgehend zerstört ist. Nicht nur die weitreichenden Übereinstimmungen der beiden Bildprogramme, sondern auch motivische Wiederholungen, etwa in den beiden Augustinus-Fresken (E in Gars und D in Au), in den Bruderschaftsmitgliedern (D in Gars und F in Au) sowie in der architektonisch-ornamentalen Malerei sind Argumente für das Malerteam.
+
+[[File:Band08_chunk001_p017_img002.jpg|thumb|Wappen der Stifter Kuno von Megling und Adelheid von Eppan an der Rückwand der Kirche]]
+[[File:Band08_chunk001_p017_img003.jpg|thumb]]
+[[File:Band08_chunk001_p018_img001.jpg|thumb|Die Kuppel nach dem Brand 1969]]
+
+Die monumentalen Architekturen, die von Putten gerafften Draperien, kraftvoll gebildete, fest konturierte Figuren, die rötliche Binnenzeichnung am Inkarnat sind zwar allgemeine Kennzeichen der Münchner Freskomalerei um 1700, wie sie auch bei Gumpp und Steidl vorkommen. Aber das Team Albrecht/Kendlbacher erkennt man an der Darstellung der Köpfe mit kubisch geformten langen Gesichtern, gescheiteltem Haar, niedriger Stirn und breiten Schläfen, unter denen in großen flachen Augenhöhlen die halbmondförmigen Augenlider scharf ausgeschnitten sind. Stereotyp sind eine lange gerade Nase und als Kontrast ein kleiner roter Mund mit hochgezogenen Mundwinkeln.
+
+Unmittelbare Auskunft über die Arbeit von Kendlbacher und Albrecht in Au geben die Quellen nicht, doch kann durch die Tagebücher des Dekans von Gars immerhin die Anwesenheit Benedikt Albrechts und Johann Kendlbachers in Au nachgewiesen werden: Albrecht machte am 9.2.1715 von Au aus einen Besuch in Gars und speiste am 21.9.1716, von Au kommend, in Gars mit dem Dekan. Am 25.7. 1722 schließlich kamen beide Maler aus Au nach Gars zu Besuch: »Adfuere mane duo pictores ex Au, D. Albrecht & D. Kendlpacher ... «. In diesem Jahr muß die Ausmalung von Au abgeschlossen worden sein, denn schon im Februar 1723 nahm Albrecht die Ausmalung der dem Kloster Gars inkorporierten Wallfahrtskirche in Ranoldsberg in Angriff (nicht erhalten), in diesem Fall in Zusammenarbeit mit dem noch unbekannten Maler Ständl. In den Jahren zwischen 1716 und 1722 gab es brieflichen Kontakt zwischen dem Dekan von Gars und Albrecht; in dieser Zeit scheint er sich nicht in Au aufgehalten zu haben.
+
+Nach diesen spärlichen Quellen gab es also erste Kontakte Benedikt Albrechts mit dem damaligen Auer Propst Augustin Ostermayr (†18.4. 1715) schon 1715. 1716 wurde die Sakristei mit Stuck und Fresken (Albrecht und Liechtenfurtner?), ab 1717 das {{Abk|LHs}} mit Altären und Stuck ausgestattet. 1722 wurde freskiert. Der Kirchenbau war zu diesem Zeitpunkt vollendet; Fresko A zeigt den fertigen Bau mit der Chorrotunde. Eine Händescheidung von Kendlbacher und Albrecht ist möglich, weil es im Gegensatz zu Benedikt Albrecht von Kendlbacher eigenhändige Fresken gibt, z.B. in Schloß Aurolzmünster ({{Abk|OÖ}}, um 1700), in Gartlberg bei Pfaffenkirchen ({{Abk|NB}}, 1713) und in der Pfarrkirche von Kallham bei Grieskirchen ({{Abk|OÖ}}, 1720). Mit der Kompositionsweise dieser Fresken läßt sich besonders die des Kuppelfreskos H in Au vergleichen. Die Engel in der Chorkuppel von Au gleichen frappant denen in der Apsis von Kallham (ein Charakteristikum sind die in verschiedenen Farben changierenden Engelsflügel). Von den vergleichbaren Figuren sind besonders zu nennen der hl. Rupert in Au und der hl. Wolfgang in Kallham, sowie die Marienkrönungen in Au und Kallham. Aus Gars ist bekannt, daß Albrecht für Architektur- und Ornamentmalerei zuständig war (S. 100). Daraus kann gefolgert werden, daß der Anteil Kendlbachers beim Gesamtwerk im figuralen Bereich lag.
+
+Ein Gemäldezyklus von vier Heiligen, Johann Nepomuk und Isidor (an den Rückwänden der Kapellen, Isidor mit einer Ansicht der Klosteranlage mit Chorrotunde), sowie Florian und Sebastian (im Kloster), können ebenfalls als eigenhändige Werke Johann Kendlbachers angesehen werden (vgl. Altarbild mit der Darstellung des hl. Nikolaus in Reichersberg. Für die freundliche Überlassung ihrer Magisterarbeit und des Bildmaterials danke ich Bärbel Elisabeth Seidl, Dachau).
+
+[[File:Band08_chunk001_p018_img002.jpg|thumb|Das südliche Emporengewölbe mit ED<sub>1</sub> Vermählung, nach dem Brand 1969]]
+
+[[File:Band08_chunk001_p018_img003.jpg|thumb|Der Kirchenraum]]
+
+=== Pietà-Kapelle ===
+
+Das Fresko K<sub>3</sub> ›Bekehrung des hl. Augustinus‹, ist dem Neumarkter Maler Johann Baptist Rabensteiner zuzuschreiben, wie der Vergleich mit den 1737 entstandenen Fresken Rabensteiners in der Seelenkapelle in Ampfing ergibt (S. 23 f.; vgl. auch die Altarbilder in der Pfarrkirche von Winhöring und in der Kirche der Englischen Fräulein in Burghausen, {{Abk|LKr.}} Altötting). Meidinger erwähnt Rabensteiner als Freskanten in Au, allerdings irrtümlich für die Bibliothek. Das Fresko ist im Zusammenhang mit dem späteren Propst Patritius Zwick zu bringen, der 1737 Administrator war, und in diese Zeit zu datieren (s. S. 33).
+
+Für das leere Feld der gegenüberliegenden Seitenkapelle war vermutlich auch ein Deckenbild von Rabensteiner vorgesehen, zu dessen Ausführung es vielleicht nicht kam, weil er 1753 starb; Datum am Stuck MDLCCIV.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Tonnengewölbe (A–G) mit tief einschneidenen Stichkappen (A<sub>1–2</sub>-G<sub>1–2</sub>); {{Abk|AR}} angeschnittene Kuppel mit durchfensterter Laterne. Kapellen K<sub>1–12</sub> und EU<sub>4–5</sub> böhmische Kappen, Emporendecken ED<sub>1–14</sub> Quertonnen, Emporenunterseite EU<sub>1–3</sub> Flachdecke, {{Entität|Vorhalle|rolle=Raum|id=a8ur6931}} V verschliffenes Kreuzgewölbe
+
+'''Rahmen:''' Alle Fresken sind von Stuckprofil gerahmt; das Chorfresko H ist mit einer stuckierten Balustrade eingefaßt, die sechseckige Laterne von einem stuckierten Rahmen
+
+'''Technik:''' Fresko; A–H, K<sub>3</sub>, V, EU<sub>1–3</sub> polychrom; B<sub>1–4</sub>–G<sub>1–2</sub> monochrom karmin; EU<sub>4–5</sub> Grisaillen, K<sub>1–12</sub> (außer K<sub>3</sub>) monochrom ocker, ED<sub>1–14</sub> monochrom blaugrau
+
+'''Maße:''' Langhaus 35 × 15 m; {{Abk|AR}} 10 × 9 m; Kapellen von O nach W 5 × 3, 4 × 3 bzw. 3 × 3 m;
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße !! Bemerkung
+|-
+| A || 5,00 m (von der Empore) || 2,40 × 1,70 ||
+|-
+| B || 9,50 m || 2,30 × 2,30 ||
+|-
+| C || 9,50 m || 4,00 × 3,80 ||
+|-
+| D || 9,50 m || 4,00 × 3,50 ||
+|-
+| E || 9,50 m || 4,00 × 3,80 ||
+|-
+| F || 9,50 m || 4,00 × 3,50 ||
+|-
+| G || 9,50 m || 4,00 × 3,80 ||
+|-
+| H || 16,00 m mit Laterne, Laternenansatz 14,00, Kuppelansatz 9,00 m || 10,00 × 8,30 || Durchmesser Laterne 2,00
+|-
+| colspan="4" | Kapellen:
+|-
+| K<sub>1,12</sub> || 4,40 m || 1,50 × 2,20 ||
+|-
+| K<sub>2,11</sub> || 4,65 m || 1,50 × 2,20 ||
+|-
+| K<sub>3</sub> || 4,75 m || 1,50 × 2,70 ||
+|-
+| K<sub>4,9</sub> || 4,75 m || 1,40 × 1,80 ||
+|-
+| K<sub>5,8</sub> || 4,80 m || 1,40 × 1,50 ||
+|-
+| K<sub>6,7</sub> || 4,80 m || 1,40 × 1,80 ||
+|-
+| colspan="4" | Emporenfresken:
+|-
+| ED<sub>1,8</sub> || 4,00 m || || Durchmesser 1,50
+|-
+| ED<sub>2,9</sub> || 4,00 m || 1,60 × 2,30 ||
+|-
+| ED<sub>3,10</sub> || 4,00 m || 1,60 × 2,30 ||
+|-
+| ED<sub>4,11</sub> || 4,00 m || 1,40 × 1,80 ||
+|-
+| ED<sub>5,12</sub> || 4,00 m || 1,40 × 1,50 ||
+|-
+| ED<sub>6,13</sub> || 4,00 m || 1,40 × 1,80 ||
+|-
+| ED<sub>7,14</sub> || 4,00 m || 1,40 × 1,80 ||
+|-
+| colspan="4" | Emporenunterseite:
+|-
+| V (Vorhalle) || 4,50 m || 2,00 × 1,70 ||
+|-
+| EU<sub>1</sub> || 4,80 m || 3,30 × 3,25 ||
+|-
+| EU<sub>2</sub> || 4,80 m || 2,40 × 1,75 ||
+|-
+| EU<sub>3</sub> || 4,80 m || 2,40 × 1,75 ||
+|-
+| EU<sub>4</sub> || 4,80 m || 1,40 × 1,80 ||
+|-
+| EU<sub>5</sub> || 4,53 m || 1,40 × 1,80 ||
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1909 wurde eine Gesamtrestaurierung der Kirche durch die Werkstätten Josef Elsner und den Kunstmaler Anton Ranzinger vorbereitet; sie wurde zunächst im Altarraum durchgeführt. 1913 folgte das Langhaus: Freilegung der Stucktönungen und der Altarfassungen. Der Zustand der Mittelschiff-Fresken ist nie eigens erwähnt, dagegen »die durch eine frühere, äußerst rohe Übermalung verdorbenen Ton-in-Ton-Malereien auf den oberen und unteren Seitengewölben«.
+
+1968/69 Renovierung der Türme und des Dachstuhls. Am 7.8.1969 brach im südlichen Turm ein Brand aus, der den gesamten Dachstuhl und die vier Turmhauben zerstörte; die Laterne brach in die Kirche durch und riß einen Teil des Kuppelgewölbes (etwa 1,00 m Durchmesser) mit. Außerdem lösten sich Stuck- und Freskoteile (Bericht und Abbildungen des Brandschadens in: Zeitschrift der Bayer. Versicherungskammer, Bayer. Landesbrand). Durch die Löscharbeiten kam Schimmelpilz ins Kuppelfresko; das {{Abk|LHs}}-Gewölbe war auch durchfeuchtet und teilweise gelockert. Die Farben der Emporenfresken waren durch Sinterhaut zersetzt und verschleiert. Restaurierung ab 1971. Das Gewölbe wurde mit Beton von außen verschalt. Die Befunderstellung am Innenraum ergab zwei Kalkanstriche am Gewölbe, drei bis fünf an den Sockeln. Restaurierung der Raumschale 1973/78 durch Kirchenmaler Franz Nefzger, Surheim. Unter dem weiß gefaßten Stuck wurde eine hellgrüne Wand- und Gewölbefassung freigelegt; hellrote Pilastervorlagen, Grundfarbe des Emporenjochs Gelb. Die Holzfiguren im Gesimsbereich wurden in Weiß und Gold gefaßt, die Altäre durch Martin Zunhamer aus Altötting renoviert. Restaurierung der Fresken durch Georg Gschwendtner, Karlstein. Die Laterne wurde anhand photographischer Aufnahmen des Corpus der barocken Deckenmalerei neu gemalt (Kosten der Renovierung ca. DM 2 500 000.-; Renovierungsinschrift in einer Kartusche über dem Portalbogen: Nach dem Brand 1969 / Renov. 1973–1978).
+
+Die Fresken sind wiederhergestellt. Die Mittelschiff-Fresken A–G und die Begleitbilder A<sub>1–2</sub>-G<sub>1–2</sub> sind gut erhalten; an ihnen wurde offenbar kaum je etwas gemacht. Störend wirken nur stark nachgezogene, rote Konturierungen der Putten, die von der Restaurierung 1913 stammen. Die Emporenfresken waren vor dem Brand schon in sehr schlechtem Zustand. Die beiden östlichen, ED<sub>1</sub> Vermählung und ED<sub>8</sub> Fußwaschung sowie ED<sub>7</sub> Der zwölfjährige Jesus wurden von Gschwendtner so gut wie neugemalt. Die Emporenfresken und die Kapellenfresken sind ziemlich überarbeitet; sie waren technisch weniger haltbar als die großen {{Abk|LHs}}-Fresken. Unter dem leeren Feld K<sub>10</sub> haben sich keine Spuren von Malerei gefunden; es war zuletzt mit einem Sternenhimmel beklebt. Die Fresken unter der Empore in Vorhalle und Eingangsjoch V und EU<sub>1–3</sub> sind weniger überarbeitet. Fresko A zeigte vor der Restaurierung Wasserschäden und Abblätterungen. Problemfresko war von jeher das in der Chorkuppel (H): 1907, 1934, 1948, 1961 wurden Feuchtigkeit und Schimmelpilz beklagt und nach dem Brand von 1969 wiederum. Der Bereich um die Laterne ist erneuert; an der Kuppelbrüstung sind zwei Putten stark erneuert. Bei der letzten Restaurierung wurde die Freskofläche gleichmäßig übergangen; sie zeigt bei weitem nicht die Farbfrische der {{Abk|LHs}}-Fresken. Im nördlichen Kuppelbereich zeigen sich wieder Feuchtigkeitsschäden und Abblätterungen.
+
+[[File:Band08_chunk001_p017_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+=== Mittelschiff ===
+
+A-G, A<sub>1–2</sub>-G<sub>1–2</sub> Die Fresken rhythmisieren das Mittelschiffgewölbe in der Abfolge von Haupt- und Nebenfresken, wobei die Kartuschen nicht wie üblich in den angrenzenden Zwickeln, sondern versetzt in den Stichkappen liegen. Dominierend in der Dekoration ist der reiche Stuck, von Joch zu Joch variierend. Bildschauplatz in den Fresken ist fast durchwegs der Himmel mit vielen Engeln, vereinzelt ist auch ein irdischer Schauplatz durch ein architektonisches Versatzstück in hochbarocken Formen angedeutet, jedoch in weitgehender Unverbindlichkeit und ohne Hinweis auf einen größeren architektonischen Zusammenhang. Untersicht ist im figürlichen Bereich nur geringfügig, in den Architekturteilen dagegen konsequent durchgeführt.
+
+In den seitlichen Medaillons (B<sub>1–4</sub>-G<sub>1–2</sub>) werden die Hauptfresken in Sinnbildern erläutert. Es sind keine Embleme im eigentlichen Sinn, sondern paarweise auf das jeweilige Mittelbild bezogene symbolisch-allegorische Begleitbilder.
+
+Die Farben der Fresken sind überwiegend in vielen Abstufungen von hellem Gelb und Rot gehalten, was einen warmen Kontrast zu der grünen Raumfassung bildet und andererseits die hellrote Fassung der Pilaster aufgreift.
+
+{{Entität|A|rolle=Deckenbild|titel=Die Stifter des Klosters Au|bild=Band08_chunk001_p019_img001.jpg|id=u8jqvcow}} '''DIE STIFTER DES KLOSTERS AU''' Das Fresko über dem Raum hinter der Orgel, dem ehem. Psallierchor, ist durch das große Fassadenfenster belichtet und zeigt geringe Untersicht wegen des geringen Abstands zum Betrachter. Dargestellt ist Graf Kuno von Megling und seine Gemahlin Adelheid, Gräfin von Eppan. Eingerahmt von Säulen mit einer Vorhangdraperie steht sich das Stifterpaar gegenüber, Graf Kuno in Ritterrüstung und mit einer Fahne, die Gräfin in einem prächtigen historisierenden Gewand. Sie halten ein Modell der Kirche von Au, das den fertigen barocken Bau mit Rotunde und Treppentürmchen zeigt. Zwischen ihnen blickt man auf die Landschaft bei Au mit dem sog. Stampflschlößl der Meglinger, das auf einem Kegelberg gelegen ist und heute noch steht, ebenso wie das in der Niederung dargestellte Haus, die Klostertaverne nördlich vom Kloster.
+
+Nach der Gründungslegende waren die Reliquien der hl. Felicitas und des hl. Vitalis zunächst im Besitz von Altötting und wurden dann bei dem Grafen von Megling in Sicherheit vor den heranstürmenden Hunnen gebracht. Um ihnen eine würdige Stätte der Verehrung zu schaffen, gründete dieser mit seiner Gemahlin um 1120 Kloster Au.
+
+[[File:Band08_chunk001_p019_img001.jpg|thumb|A Die Stifter des Klosters Au]]
+
+{{Entität|A<sub>1–2</sub>|rolle=Deckenbild|titel=Stifterwappen|bild=Band08_chunk001_p019_img003.jpg|id=kbyhb5g0}} '''STIFTERWAPPEN'''
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Megling|bild=Band08_chunk001_p019_img003.jpg|id=pz6upoa6}} '''{{Inschrift|CHUNO COMES DE MEGDLING|sprache=la|typ=Beischrift}}''' Wappen des Grafen Kuno IV. von Megling (†1181): Zange auf rotem Grund.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Adelhaidis Com: De Eppan|bild=Band08_chunk001_p019_img004.jpg|id=r9e4bvwj}} '''{{Inschrift|ADELHAIDIS COM: DE EPPAN|sprache=la|typ=Beischrift}}''' Wappen der Gräfin Adelheid aus dem Geschlecht der Eppan in Südtirol: gespalten, auf blauem Grund Mondsichel und halber Stern.
+
+Die drei Fresken sind in räumlichen Bezug zu den Stiftergräbern angebracht. Das Grabmal war früher in der nördlichen Kapelle der Vorhalle; jetzt erinnert eine Gedenktafel beim Nordportal an Kuno und Adelheid. Ihre Wappen befinden sich auch an der Westwand unter der Empore neben dem Durchgang zur Vorhalle.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk001_p019_img003.jpg|A<sub>1–2</sub> Stifterwappen: A<sub>1</sub> Megling, A<sub>2</sub> Eppan
+File:Band08_chunk001_p019_img004.jpg|A<sub>2</sub>
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Wappen der Bauherren|bild=Band08_chunk001_p019_img002.jpg|id=v030bbuh}} '''WAPPEN DER BAUHERREN''' {{Inschrift|INCHOANTE HOC FINIENTE|sprache=la|typ=Bauinschrift}} (Vom einen begonnen, vom andern vollendet). Doppelwappen der Pröpste Franz Millauer (1690–1710) und Joachim Böheim (1715–48); beide Wappen tragen einen springenden Hirschen und sind nicht immer leicht auseinanderzuhalten (Millauers Hirsch hat häufig Ähren im Maul). Das Wappen wird bekrönt von der Mitra; zwei flankierende Putten tragen den Abtsstab. In der Bekrönung der Emporenbrüstung sind die Abtsinsignien unmittelbar darunter ein zweites Mal dargestellt. Das Wappen von Propst Joachim ist auch noch an der Kanzel angebracht. Das Fresko steht in Sinnverbindung mit den Grabsteinen, die in diesem Joch angebracht sind, u. a. von zwei weiteren an dem Bau beteiligten Pröpsten, Alexander Kaut (1651–89) und Augustin Ostermayer (1711–15).
+
+[[File:Band08_chunk001_p019_img002.jpg|thumb|B Wappen der Bauherren]]
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Emblemähnliche Darstellungen|id=lf7bfwsm}} '''EMBLEMÄHNLICHE DARSTELLUNGEN''' verweisen auf das Chorgebet, auf Taufe und Lehre. Bezug zum Psallierchor, auf dem sich die Chorherren zum Chorgebet versammelten. Taufe und Lehre stehen hier für die Seelsorge, die bei der Gründung der Chorherrenstifte ein besonderes Anliegen war (Abb. B<sub>3–4</sub> s. S. 39 oben).
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Per Singulos dies|bild=Band08_chunk001_p020_img001.jpg|id=mflf2dcq}} '''{{Inschrift|PER SINGULOS DIES|sprache=la|typ=Lemma}}''' Weihrauchgefäß
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Benedicimus te|bild=Band08_chunk001_p020_img002.jpg|id=digb2q9b}} '''{{Inschrift|BENEDICIMUS TE|sprache=la|typ=Lemma}}''' Weihrauchgefäß, ähnlich dem vorigen. Die Inschriften sind zusammenzulesen (Tag für Tag preisen wir dich. {{Abk|Ps}} 144,2).
+
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Baptizantes Eos. Matth. 28 C. V.19|bild=Band08_chunk001_p020_img003.jpg|id=qpre4gop}} '''{{Inschrift|BAPTIZANTES EOS. MATTH. 28 C. V.19|sprache=la|typ=Bibelzitat}}''' (Sie taufen sie). Eine Hand gießt Wasser in ein Taufbecken.
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Ipsi nos docuerunt|bild=Band08_chunk001_p020_img003.jpg|id=g5mujzrv}} '''{{Inschrift|IPSI NOS DOCUERUNT|sprache=la|typ=Lemma}}''' (Sie haben uns selbst gelehrt). Eine Hand hält die Gesetzestafeln des Moses; sie zeigt arabische Ziffern und hebräische Schriftzeichen.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk001_p020_img001.jpg|B<sub>1–2</sub> Chorgebet und Seelsorge: Weihrauchgefäße
+File:Band08_chunk001_p020_img002.jpg|B<sub>2</sub>
+</gallery>
+
+{{Entität|C|rolle=Deckenbild|titel=Die Bistumspatrone Rupert und Virgil|bild=Band08_chunk001_p020_img003.jpg|id=jpdwvc12}} '''DIE BISTUMSPATRONE RUPERT UND VIRGIL''' Eine Balustrade, in starker Schrägsicht gegeben, führt ins Bild ein, das im übrigen eine himmlische Szenerie zeigt. Auf Wolken thronen links Bischof Rupert von Salzburg und rechts Bischof Virgil, beide in Pontifikalkleidung mit Mitra. Sie sind von Putten begleitet, die jeweils den Bischofstab und das Attribut des Heiligen tragen, das Salzfaß des hl. Rupert und den Kirchenbau des hl. Virgil, der dem Barockbau des Salzburger Doms sehr ähnlich ist und an die Gründung des Doms durch Virgil erinnert. Rupert war erster, Virgil dritter Bischof des Erzbistums Salzburg, zu dem Kloster Au bis zur Säkularisation gehörte.
+
+{{Entität|C<sub>1–2</sub>|rolle=Deckenbild|titel=Emblemähnliche Darstellungen|id=pm5bbknk}} '''EMBLEMÄHNLICHE DARSTELLUNGEN''' zu den Attributen der Bistumspatrone, dem Salzfaß (Rupert) und dem Kirchenbau (Virgil).
+
+{{Entität|C<sub>1</sub>|rolle=Deckenbild|titel=Bonum est|id=fqgnkt5u}} '''{{Inschrift|BONUM EST. Marc. 9v. 49|sprache=la|typ=Bibelzitat}}.''' (Es ist gut). Ein Schaf leckt am Salzfaß; Schalmei und Hirtenstab sind Anspielungen auf das bischöfliche Hirtenamt. Das Lemma ist aus {{Abk|Mc}} 9,49: »Bonum est sal; quod si sal insulsum fuerit, in quo illud condietis?«.
+
+{{Entität|C<sub>2</sub>|rolle=Deckenbild|titel=Nil minuet|id=qoikmhwe}} '''{{Inschrift|NIL MINUET|sprache=la|typ=Lemma}}''' (Es wird nicht weniger werden). Eine Kirche im Bau mit Gerüst. Eine Hand greift in eine gefüllte Schale mit Münzen. Das Bild bezieht sich auf eine Legende des hl. Virgil um den Bau des Salzburger Doms. Im Vertrauen auf deren Ehrlichkeit händigte er den Bauarbeitern die Baukasse aus, ohne dadurch Verluste zu erleiden.
+
+[[File:Band08_chunk001_p020_img003.jpg|thumb|oben: C Bistumspatrone Rupert und Virgil, C<sub>1–2</sub> deren Attribute, obere Embleme: B<sub>3–4</sub> Taufe und Lehre]]
+
+{{Entität|D|rolle=Deckenbild|titel=Augustinus als Verfasser des Buches »De Trinitate«|bild=Band08_chunk001_p020_img004.jpg|id=lljwmgcy}} '''AUGUSTINUS ALS VERFASSER DES BUCHES »DE TRINITATE«''' Der Heilige sitzt an einem Tisch vor einer prachtvollen Tempelarchitektur. Putten tragen eine schwere Draperie um eine gewundene Säule, andere halten zu Füßen des Heiligen Mitra und Pedum. Augustinus hat die Linke auf die Brust gelegt, in der Rechten hält er die Feder. Er blickt zum Himmel auf, wo in einer Lichtglorie das Dreifaltigkeitssymbol erscheint, von Putten in Wolken angebetet.
+
+Das Bild zeigt große Ähnlichkeit mit Fresko E in Gars: Treppe und Brüstung, Betpult, Sockel, gedrehte Säulen mit Vorhangdraperie, das Puttenpärchen zu Füßen des Augustinus mit Inful und Mitra.
+
+{{Entität|D<sub>1–2</sub>|rolle=Deckenbild|titel=Herz des Augustinus|bild=Band08_chunk001_p020_img004.jpg|id=dtevp366}} '''EMBLEMÄHNLICHE DARSTELLUNGEN''' auf das Attribut des hl. Augustinus, das brennende Herz, das Symbol seiner Liebe zum dreifaltigen Gott ist. (Der Altar der linken Kapelle in diesem Joch ist der Dreifaltigkeit geweiht; der rechte war früher ein Monika-Altar.) Die Lemmata ergeben ein Zitat aus den »Confessiones«.
+
+{{Entität|D<sub>1</sub>|rolle=Deckenbild|titel=Quomodo Coarctor|bild=Band08_chunk001_p020_img004.jpg|id=mo0k4olt}} '''{{Inschrift|QUOMODO COARCTOR|sprache=la|typ=Lemma}}''' (Wenn ich auch eingeschlossen bin). Brennendes Herz, in dem drei Pfeile stecken, eingeschlossen in einem Schrein mit der Inschrift {{Inschrift|COR S: AUG|sprache=la|typ=Beischrift}}., darüber das Dreifaltigkeitssymbol. Das Herz im Schrein spielt auch auf das irdische Herz des Heiligen an, das in seinem Leichnam unversehrt aufgefunden wurde (dargestellt in K<sub>12</sub>).
+
+{{Entität|D<sub>2</sub>|rolle=Deckenbild|titel=Quocunque feror|bild=Band08_chunk001_p020_img004.jpg|id=zwbbil9v}} '''{{Inschrift|QUOCUNQUE FEROR|sprache=la|typ=Lemma}}''' (So werde ich doch überall hin getragen). Brennendes Herz mit Flügeln, das sich in die Lüfte erhebt; in einer Gloriole das Dreifaltigkeitssymbol.
+
+[[File:Band08_chunk001_p020_img004.jpg|thumb|unten: D Augustinus als Verfasser der Schrift »De Trinitate«, D<sub>1–2</sub> Herz des Augustinus]]
+
+{{Entität|E|rolle=Deckenbild|titel=Felicitas und ihre sieben Söhne|bild=Band08_chunk001_p021_img003.jpg|id=ii9ahjub}} '''FELICITAS UND IHRE SIEBEN SÖHNE''' In symmetrischer Anordnung schwebt in Wolken die hl. Felicitas, flankiert von ihren Söhnen. Diese tragen Soldatenkleidung und sind mit Lorbeerkranz und Palme als Martyrer bezeichnet. Jeder hält sein individuelles Marterattribut: Sternkeule (Morgenstern), Rute, Schwerter, Turm und Keule. Felicitas hält einen Palmzweig; zwei Putten krönen sie mit dem Martyrerkranz.
+
+Die hl. Felicitas, eine Martyrerin aus dem 2. Jahrhundert, mußte nach der Legende erst der Hinrichtung ihrer sieben Söhne zuschauen, bevor sie selbst den Martertod erlitt. Die Namen der Söhne sind Januarius, Felix, Philippus, Silvanus, Alexander, Vitalis und Martialis. Felicitas war ursprünglich Kirchenpatronin. Erst im 12. Jh. wurde sie Nebenpatronin nach Maria. – 1671 erwarb Kloster Gars die Gebeine eines hl. Felix, der vielleicht für einen ihrer Söhne gehalten wurde und zu dem sich im 17. und 18. Jh. eine blühende Wallfahrt entwickelte.
+
+[[File:Band08_chunk001_p021_img003.jpg|thumb|oben: E Felicitas und ihre sieben Söhne, D<sub>1–2</sub> Herz des Augustinus]]
+
+{{Entität|E<sub>1–2</sub>|rolle=Deckenbild|titel=Siebenzahl|bild=Band08_chunk001_p021_img004.jpg|id=zy6jtv1k}} '''EMBLEMÄHNLICHE DARSTELLUNGEN''' spielen in symbolischer Form auf die Siebenzahl der Söhne an, deren Martyrium den Glanz der mütterlichen Heiligkeit erhöht.
+
+{{Entität|E<sub>1</sub>|rolle=Deckenbild|titel=Numero Impare Gaudet|bild=Band08_chunk001_p021_img004.jpg|id=hp6pry9s}} '''{{Inschrift|NUMERO IMPARE GAUDET|sprache=la|typ=Lemma}}''' (Sie freut sich der ungeraden Zahl). Sieben erloschene Leuchter unter einem Kranz aus sieben Sternen. Eine Hand aus Wolken faßt an den Sternenkranz. Die erloschenen Kerzen weisen auf den Martyrertod hin, die Sterne, Symbole des ewigen Lebens, bilden einen Kranz, der Ehrenzeichen für die Mutter ist.
+
+{{Entität|E<sub>2</sub>|rolle=Deckenbild|titel=Corona mea|bild=Band08_chunk001_p021_img004.jpg|id=xsj28f5w}} '''{{Inschrift|CORONA MEA|sprache=la|typ=Lemma}}''' (Meine Krone). Kaiserkrone über sieben kleineren Kronen. Die Inschrift ist aus dem Philipperbrief, in dem Paulus seine Brüder als seine Krone bezeichnet (»gaudium meum et corona mea«, {{Abk|Phil}} 4,1); hier bilden die Symbole des siebenfachen Martyrerruhms das außerordentliche Ruhmeszeichen der Mutter.
+
+In Au kommt die Siebenzahl mehrfach vor: am Hochaltar sind nochmals sieben Medaillons mit den Söhnen der hl. Felicitas in einem Kreis angebracht. Die Chorrotunde besteht aus 7/10 eines Kreises. Das Langhaus hat sieben Joche. Außerdem gab es sieben Kapellen um das Kloster.
+
+{{Entität|F|rolle=Deckenbild|titel=Namen-Jesu-Bruderschaft|bild=Band08_chunk001_p021_img004.jpg|id=cssxsu8f}} '''NAMEN-JESU-BRUDERSCHAFT''' Ein offener Kirchenraum. Auf Stufen knien Personen verschiedener Stände und blicken betend zu den goldenen, flammenden Lettern {{Inschrift|IHS|typ=Monogramm}} des Jesusmonogramms. Auf dem Querbalken des H steht das Jesuskind im Lichtnimbus mit dem Kreuz und erhebt segnend die Rechte. Engel und Putten verehren den Namen Jesu; einer schwingt das Weihrauchfaß. Die Bruderschaftsmitglieder stoßen fast mit der Engelsgruppe zusammen, der verkleinerte Figurenmaßstab soll hier einen räumlichen Abstand bewirken. Die Gruppe wird angeführt vom Präses mit dem Bruderschaftszeichen {{Inschrift|IHS|typ=Monogramm}} an einem Stab, neben ihm ist der Präfekt in Allongeperücke dargestellt, dahinter ein Alter und rechts drei Bauersfrauen. Die Männer tragen die Bruderschaftskutten und -Stäbe, in den Händen oder am Gürtel haben sie Rosenkränze. Ähnliche Darstellungen finden sich in Fresko V, dem St.-Anna-Bruderschaftsbild, und im Bruderschaftsfresko D in Gars (S. 108 f.).
+
+Die durch Diego Victoria im 16. Jh. in Spanien ins Leben gerufene Bruderschaft vom heiligsten Namen Jesu wurde mit der schon bestehenden Bruderschaft vom heiligsten Namen Gottes vereinigt und mit reichen Ablässen ausgestattet. In Au wurde sie am 13.12.1626 eingeführt (Schmalzl, S.71). In Anknüpfung an das zweite Gebot war eines ihrer Ziele, das leichtsinnige Anrufen des Namens Jesu bzw. das Fluchen einzudämmen. In einer der dem Fresko entsprechenden Seitenkapellen steht der Bruderschaftsaltar.
+
+[[File:Band08_chunk001_p021_img004.jpg|thumb|unten: F Namen-Jesu-Bruderschaft, E<sub>1–2</sub> Siebenzahl]]
+
+{{Entität|F<sub>1–2</sub>|rolle=Deckenbild|titel=Name Jesu|bild=Band08_chunk001_p021_img001.jpg|id=p5tewjjj}} '''EMBLEMÄHNLICHE DARSTELLUNGEN''' weisen auf den Namen Jesu hin.
+
+{{Entität|F<sub>1</sub>|rolle=Deckenbild|titel=IHS|bild=Band08_chunk001_p021_img001.jpg|id=hjn43hjk}} '''{{Inschrift|OMNIA CONTINET|sprache=la|typ=Lemma}}''' (Er enthält alles). Aufgeschlagenes Buch mit dem {{Inschrift|IHS|typ=Monogramm}}. Auf dem Querbalken des H das Kreuz, darunter die drei Nägel, beides Hinweise auf die Passion und damit auf die Erlösung. Seitlich das Alpha und Omega, beides Christus-Symbole: »Ich bin das Alpha und das Omega, der Anfang und das Ende« ({{Abk|Apoc}} 1,8). Über dem Buch schwebt die Geisttaube.
+
+{{Entität|F<sub>2</sub>|rolle=Deckenbild|titel=Meruit Vocari|bild=Band08_chunk001_p021_img002.jpg|id=jua2gj9c}} '''{{Inschrift|MERUIT VOCARI|sprache=la|typ=Lemma}}''' (Er ist würdig, genannt zu werden). Zentrum des Bildes, auf das sich das Lemma bezieht, ist am Kreuz der Kreuztitulus {{Inschrift|INRI|sprache=la|typ=Beischrift}} (Jesus von Nazareth Rex Iudaeorum), von Strahlen umgeben. Seitlich die Arma Christi, Leiter, Stab mit Schwamm, Schweißtuch der Veronika, Geißelsäule, Geißel, Lanze, Hammer und Hahn. Auf einem Tisch liegen vor dem Kreuz Teller und Messer.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk001_p021_img001.jpg|F<sub>1–2</sub> Name Jesu: F<sub>1</sub> {{Inschrift|IHS|typ=Monogramm}}, F<sub>2</sub> INRI
+File:Band08_chunk001_p021_img002.jpg|F<sub>2</sub>
+</gallery>
+
+{{Entität|G|rolle=Deckenbild|titel=Krönung Mariens|bild=Band08_chunk001_p022_img003.jpg|id=cmdth8yp}} '''KRÖNUNG MARIENS''' Maria kniet auf Wolken, die Hände auf die Brust gelegt. Christus mit dem Kreuz beugt sich zu ihr, um sie zu krönen. Rechts thront Gottvater mit dem Zepter neben der Weltkugel. Von der Geisttaube in einer lichten Glorie fällt ein Strahl auf die Krönungsszene. Putten und Puttenköpfchen sind überall im Bild dargestellt, anbetend oder stützend in das Geschehen eingreifend. Der Typus der Marienfigur findet sich mehrfach bei Kendlbacher; z.B. in Gartlberg, {{Abk|NB}} und in Kallham, {{Abk|OÖ}}. Der Darstellung der Kirchenpatronin geht inhaltlich das Hochaltarbild mit der Himmelfahrt Mariens voraus.
+
+[[File:Band08_chunk001_p022_img003.jpg|thumb|G Krönung Mariens]]
+
+{{Entität|G<sub>1–2</sub>|rolle=Deckenbild|titel=Herz Mariä|bild=Band08_chunk001_p022_img001.jpg|id=s44uze1k}} '''EMBLEMÄHNLICHE DARSTELLUNGEN''' beziehen sich auf das Herz Mariä, dessen Verehrung zur Zeit der Ausmalung von Au ein verhältnismäßig neuer und rasch in Mode kommender Kult war (Lemmata nach {{Abk|1 Jo}} 4,16).
+
+{{Entität|G<sub>1</sub>|rolle=Deckenbild|titel=Herz in Dreieck|bild=Band08_chunk001_p022_img001.jpg|id=hrq51pll}} '''{{Inschrift|IN DEO MANET|sprache=la|typ=Lemma}}''' (Es bleibt in Gott). Im flammenden Trinitätsdreieck ist das Herz Mariens dargestellt, gekennzeichnet durch einen Kranz aus weißen Lilien, durch das Marienmonogramm MARIA (ligiert) und durch die Himmelskrone.
+
+{{Entität|G<sub>2</sub>|rolle=Deckenbild|titel=Et deus in eo|bild=Band08_chunk001_p022_img002.jpg|id=i3jmz9zd}} '''{{Inschrift|ET DEUS IN EO|sprache=la|typ=Lemma}}''' (Und Gott bleibt in ihm). Gegenstück zu G<sub>1</sub>. Das Dreieck als Trinitätssymbol, in dem der Jesusknabe mit dem Kreuz zu sehen ist, ist hier im flammenden Herz Mariä dargestellt. Das Herz ist von Strahlen umgeben, mit einer Krone ausgezeichnet und von einem Kranz aus Rosen umwunden.
+
+Ein mystischer Gedanke ist hier anschaulich gemacht. Das Dreieck im Herz bedeutet Maria gravida, die das Kind unter ihrem Herzen trägt, das Herz im Dreieck die in den Himmel aufgenommene Maria, geborgen in der Dreifaltigkeit, mit der Krone gekrönt zur Himmelskönigin.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk001_p022_img001.jpg|G<sub>1–2</sub> Herz Mariä: G<sub>1</sub> Herz in Dreieck, G<sub>2</sub> Dreieck in Herz
+File:Band08_chunk001_p022_img002.jpg|G<sub>2</sub>
+</gallery>
+
+=== Chor ===
+
+Der Chor ist ein eigenständiger Raum in Form einer Rotunde. Er mißt 7/10 eines Kreises (zur Siebenzahl s. E<sub>1–2</sub>), der durch ein ausschwingendes Kommuniongitter aus Marmor geschlossen wird. Der sehr helle Raum ist von je zwei Fensterpaaren, einem hochrechteckigen und einem querovalen – das westliche Paar sind Blindfenster –, und von der sechseckigen Laterne durchlichtet; dazwischen läuft ein stuckiertes Gesims. Eine Pilastergliederung setzt sich über dem Gesims fort; nimmt dort die Gesimsfiguren auf und mündet in den Sockeln einer umlaufenden stuckierten Balustrade, auf denen farbig gefaßte Blumenvasen stehen. Die Balustrade ist von der Freskomalerei hinterlegt; gemalte Engel erscheinen hinter der Balustrade, sie lehnen sich sogar teilweise an sie. In einer reizvollen Durchdringung von Architektur, Stuck und Malerei ist hier die Illusion eines himmlischen Raumes geschaffen, der in seinem hellen Licht im Kontrast zum {{Abk|LHs}} den Eindruck von Überirdischem vermittelt.
+
+Die Wirkung des Kuppelfreskos ist von einer anspruchslosen Heiterkeit und Leichtigkeit. Die architektonische Gliederung der Rotunde ordnet sich schon der dominierenden Wirkung von Licht und Farbe und der alle Flächen überziehenden Stuckdekoration unter, im Fresko löst sie sich spielerisch auf: Wie in einem Reigen durchwirken die Engel den Kuppelraum, in deren Mitte, in weiter Ferne, Gottvater schwebt. Die Farbigkeit des Freskos hält sich in gebrochenen Farbwerten von Rot und Gelb.
+
+{{Entität|H|rolle=Deckenbild|titel=Engel empfangen Maria im Himmel|bild=Band08_chunk001_p023_img001.jpg|id=lhtuf5b6}} '''ENGEL EMPFANGEN MARIA IM HIMMEL''' Dem Rand der Chorkuppel ist eine Balustrade vorgelegt, gleichsam als Verlängerung der Architektur nach oben; darüber setzt eine kassettierte Scheinkuppel an, die jedoch schon im Ansatz von den Wolkenmassen überschnitten wird, die die Bildfläche füllen. In der Kuppelmitte umgibt eine stuckierte Rosengirlande den Ansatz einer sechseckigen, durchfensterten Laterne. Auf der großen Kuppelfläche sind unzählige Engel dargestellt, in Erwartung Mariens, deren Himmelfahrt das Hochaltarblatt zeigt. Die Dreifaltigkeit als inhaltlicher Mittelpunkt der Himmelsszene erscheint auf dem Deckenbild der Laterne. Die Engelsscharen sind kreisförmig in den Wolken angeordnet. Der innerste, hellste Kreis wird von blumenstreuenden Putten gebildet, die am weitesten entrückt sind und sich farblich schon fast im rosagelben Licht auflösen. Den mittleren Kreis bevölkern die musizierenden Engel. Es sind plastisch modellierte Gestalten in bunten Gewändern, die kräftige Farbakzente setzen. Sie musizieren auf vielen verschiedenen Arten von Instrumenten. Hauptgruppe ist die Engelsgruppe um die Orgel in der Westansicht. In der Hauptansicht nach O flankieren zwei Engelpaare den ziemlich weit in die Kuppel hineinragenden Hochaltar. Sie sind anbetend und Weihrauchfässer schwingend dargestellt, während zwei Putten direkt über dem Auszug Weihrauchschiff und Löffelchen halten. Rechts und links von den Weihrauchengeln halten Engel Notenblätter mit den Inschriften {{Inschrift|QUAE EST ISTA?|sprache=la|typ=Bibelzitat}} (SO) {{Inschrift|QUAE ASCENDIT DE DESERTO?|sprache=la|typ=Bibelzitat}} (NO), die Maria als Braut des Hohenliedes ansprechen ({{Abk|Cant}} 8,5). Ein weitere Stelle aus dem Hohenlied auf einem Notenblatt lautet {{Inschrift|Veni /corona /beris|sprache=la|typ=Bibelzitat}} ({{Abk|Cant}} 4,8) und bezieht sich auf die bevorstehende Krönung Mariens (Fresko G). Zwei Putten unterhalb der Orgel halten ein Blatt mit der fast unleserlichen Inschrift {{Inschrift|Salve|sprache=la|typ=Beischrift}} (Regina), eine Anrufung der Himmelskönigin.
+
+Im äußersten Kreis nehmen die dargestellten Engel und Putten unmittelbaren Bezug auf zur Scheinbalustrade und zum Betrachter in der Kirche: An der Brüstung tummeln sich zwischen den Stuckvasen Puttenpärchen, werfen Rosen in den Raum – ein Putto steht sogar winkend an der Brüstung.
+
+[[File:Band08_chunk001_p023_img001.jpg|thumb|H Engel empfangen Maria im Himmel]]
+
+=== Kapellen ===
+
+{{Entität|K<sub>1–12</sub>|rolle=Deckenbild|titel=Augustinus-Zyklus|bild=Band08_chunk001_p024_img003.jpg|id=d76m4xw4}} '''AUGUSTINUS-ZYKLUS''' Die Kapellenreihen der Seitenschiffe zeigen das Leben des hl. Augustinus beginnend an der S-Seite von O nach W, dann an der N-Seite von O nach W. Die Fresken sind wegen der unregelmäßigen Jochbreite unterschiedlich breit. Es sind einfache Darstellungen, die Bildinhalte sind mit sparsamen Angaben kenntlich gemacht. Der Schauplatz ist meistens ein mit knappen Mitteln gekennzeichneter Innenraum. Nach dem Zyklus in Herrenchiemsee (Johann Eder, 1695) haben wir hier wieder einen ausführlichen Augustinus-Zyklus in unserem Bereich, dem die in Weyarn (1729), Rottenbuch und Indersdorf folgen sollten. Das Leben des Heiligen wird auf der Südseite als Weg der Bekehrung, als sein geistlicher Weg, auf der Nordseite eher als sein Seelenweg dargestellt. Die historischen Szenen basieren auf den Bekenntnissen des hl. Augustinus und der Augustinus-Vita des Possidius. ›Tolle, lege‹ und ›Das von der Gottesliebe verwundete Herz‹ sind quasi historische Szenen, mystische Erlebnisse, die Augustinus selbst überliefert hat; dazu ist auch ›Augustinus, inspiriert von der Dreifaltigkeit‹ (C) zu rechnen. Legendär sind die Szenen ›Fußwaschung an einem Pilger/Christus‹, ›Augustinus zwischen Christus und Maria‹ und ›Augustinus und das Kind am Meer‹, das in der Kapelle K<sub>10</sub> dargestellt gewesen sein muß. Die Übertragung des Herzens des hl. Augustinus ist eine kaum je dargestellte Legende.
+
+Die beiden Kapellen des dritten Jochs wurden 1737 und 1754 neu und reich ausgestattet. Schon vom Mittelschiff aus sichtbar sind die Arkadenbögen mit einem roten Vorhang drapiert und von einer Wappenkartusche bekrönt, Wände und Gewölbe sind reich dekoriert mit vergoldetem Stuck in Bandelwerk- und Rocailleformen. Die rechte Kapelle trägt ein Deckenbild (K<sub>3</sub>), das Feld der linken ist leer.
+
+Bei den engen Beziehungen von Au zu Weyarn (der Propst von Weyarn, Patritius Zwick, war verwandt mit dem Auer Propst gleichen Namens und 1728 zu Besuch in Au) ist eine Kenntnis des Weyarner Augustinus-Zyklus von Johann Baptist Zimmermann (1729, CDB Bd 2, S. 614) anzunehmen. Die Tolle-Lege-Darstellung Zimmermanns diente aber nur im weitesten Sinn als Vorbild.
+
+==== Südseite von O ====
+
+{{Entität|K<sub>1</sub>|rolle=Deckenbild|titel=Abreise nach Rom|bild=Band08_chunk001_p024_img001.jpg|id=dglpxxq4}} '''ABREISE NACH ROM – VERZWEIFLUNG DER MUTTER''' (Confessiones 5,8) Vor einem Tor am Hafen (Kapelle) steht die Mutter Monika und hält im Abschiedsschmerz ein Tuch an die Augen. Vor ihr steht ihr Sohn Augustinus, in eleganter Reisekleidung, Turban und Federgesteck auf dem Lockenhaar, einen Stock in der Hand. Er weist mit der Rechten auf das Meer und ein Schiff, an dem eben die Segel gesetzt werden. – Augustinus, um 354 in Tagaste in Nordafrika geboren, verließ nach dem Besuch der Rhetorikschule 383 heimlich seine Heimat, um sich in Italien fortzubilden. Seine Mutter täuschte er und ließ sie in der Kapelle des hl. Cyprian zurück.
+
+{{Entität|K<sub>2</sub>|rolle=Deckenbild|titel=Predigt des Ambrosius|bild=Band08_chunk001_p024_img004.jpg|id=s5jvui1j}} '''PREDIGT DES AMBROSIUS''' (Confessiones 6,4) Innenraum einer Kirche: Die Aufmerksamkeit der Kirchenbesucher ist auf Bischof Ambrosius gerichtet, der von der Kanzel spricht. Eine strahlenumgebene Taube an dessen Ohr ist Symbol göttlicher Inspiration. Im Vordergrund steht Augustinus, kenntlich an der Kleidung wie in K<sub>1</sub>, mit seinen Begleitern. 384 ging Augustinus, der inzwischen ein anerkannter Rhetoriklehrer war, von Rom nach Mailand, wo er von der Persönlichkeit und den Predigten des Bischofs Ambrosius tief beeindruckt und zu einer Auseinandersetzung mit dem Christentum veranlasst wurde.
+
+{{Entität|K<sub>3</sub>|rolle=Deckenbild|titel=Bekehrung des hl. Augustinus|bild=Band08_chunk001_p023_img002.jpg|id=jhj59lmy}} '''BEKEHRUNG''' (Confessiones 8,12) Dieses Fresko entstand um 1737 bei der Neuausstattung der Kapelle, mit Sicherheit anstelle einer dem alten Zyklus zugehörigen Darstellung gleichen Themas. Das lebhaft bunte Deckenbild zeigt den Garten einer römischen Villa. Unter einem Baum ruht der jugendliche Augustinus, dessen federgeschmückter Turban neben ihm liegt. Links wird die Szene begrenzt von einem Sockel mit einer Ziervase. Augustinus hält ein aufgeschlagenes Buch auf den Knien. Geblendet von der himmlischen Helligkeit legt er die Hand auf die Brust. Ihm erscheint in einer Vision das Kreuz, von dem ein breiter Strahl ausgeht, auf dem {{Inschrift|TOLLE LEGE|sprache=la|typ=Beischrift}} steht. – Seine Bekehrung schildert Augustinus selbst in seinen Bekenntnissen. Im Garten seines Freundes Alypius hörte er eine Stimme sagen: Nimm und lies. Er nahm die Bibel und sein Blick fiel auf eine Stelle aus dem Römerbrief von Paulus: »Laßt uns ehrbar wandeln wie am Tage, nicht in Fressen und Saufen, nicht in Wollust und Unzucht, nicht in Hader und Neid« (Röm 13,13).
+
+Die vier Nebenbilder (19. Jh.) zeigen allgemein christliche Symbole, ein Lamm in Dornen, nestbauende Tauben, einen Pelikan und einen Adler.
+
+[[File:Band08_chunk001_p023_img002.jpg|thumb|K<sub>3</sub> Bekehrung des hl. Augustinus (J. B. Rabensteiner 1737)]]
+
+{{Entität|K<sub>4</sub>|rolle=Deckenbild|titel=Taufe|bild=Band08_chunk001_p024_img002.jpg|id=jzfcf0ru}} '''TAUFE''' (Confessiones 9,6) In einer runden Taufkapelle steht Augustinus nackt über das Taufbecken gebeugt. Der Bischof gießt das Taufwasser auf sein Haupt. Freunde von Augustinus und Ministranten wohnen der Taufe bei. Augustinus wurde in Mailand zusammen mit seinem Freund Alypius und seinem unehelichen Sohn Adeodatus getauft.
+
+{{Entität|K<sub>5</sub>|rolle=Deckenbild|titel=Fußwaschung|bild=Band08_chunk001_p024_img005.jpg|id=fq94d7i2}} '''AUGUSTINUS WÄSCHT CHRISTUS ALS PILGER DIE FUSSE''' (Jordanus von Sachsen, Liber ... Vitae fratrum II,5) In einem Raum mit einem gedeckten Tisch werden die Speisen gerade aufgetragen. Auf einem Lehnsessel sitzt ein Mann in Pilgertracht. Augustinus kniet vor ihm und wäscht ihm die Füße. Der Pilger gibt sich als Christus zu erkennen. Diese legendäre Szene, deren erste Darstellung vom Ende des 15. Jh. stammt (Courcelle 3, S. 51 f.) und die auch Eder in Herrenchiemsee darstellte, fehlt in keinem der oberbayrischen Augustinus-Zyklen. Der Gedanke der gastlichen Aufnahme war dem Orden ein wichtiges Gebot.
+
+{{Entität|K<sub>6</sub>|rolle=Deckenbild|titel=Bischofsweihe|bild=Band08_chunk001_p024_img003.jpg|id=nyaw53j9}} '''BISCHOFSWEIHE''' (Possidius 8) In einem Kirchenraum kniet Augustinus auf dem Boden. Um ihn sind drei Bischöfe versammelt, zwei halten gemeinsam die Mitra über sein Haupt. Fünf Ministranten halten ein Pedum, Kerzen und Buch. An der Wand ist ein Marienbild zu sehen. Im Jahr 395/97 ernannte der greise Bischof Valerius von Hippo Augustinus zum Coadjutor, nach seinem Tod leitete Augustinus die Diözese Hippo bis zu seinem Tod. Daß bei den Darstellungen der Weihe mehrere Bischöfe dargestellt sind, ist Bildtradition (bei Bolswert sind es vier). Meist wird Valerius als weihender Bischof genannt, die Weihe vollzog aber Bischof Megalius (Courcelle Bd 1, S. 96).
+
+==== Nordseite von W ====
+
+{{Entität|K<sub>7</sub>|rolle=Deckenbild|titel=Regelübergabe|bild=Band08_chunk001_p024_img006.jpg|id=m5szw68q}} '''REGELÜBERGABE?''' (Possidius 5,3) Studierzimmer des hl. Augustinus. Der Heilige steht bei drei Männern und gibt dem Ältesten einen Brief. Ein vornehm gekleideter Jüngling kniet, ein weiterer Mann hat die Hände wohl in einem bittenden Gestus zusammengelegt. In einer Toröffnung sind viele Menschen zu sehen. Diese Szene ist nicht eindeutig. Die Regel, die übergeben wird, ist sonst nirgends als Brief dargestellt. Es gibt die Erzählung von einem Bürger Hippos, der der Kirche seine Güter vermachte. Später bereute er seine Schenkung und forderte sie mit Siegel und Brief zurück, was ihm Augustinus ohne Vorwurf gewährte. Diese Szene kommt allerdings in keinem der bekannten Augustinus-Zyklen vor, während die Regelübergabe ein oft dargestellter Bestandteil davon ist.
+
+{{Entität|K<sub>8</sub>|rolle=Deckenbild|titel=Herz des Augustinus|bild=Band08_chunk001_p024_img009.jpg|id=e7bo97fh}} '''DAS VON LIEBE VERWUNDETE HERZ''' Eine Landschaft mit einer Stadt im Hintergrund. Augustinus kniet und hält ein flammendes Herz empor, während er die Hand auf seine linke Brustseite legt. Ein Engel zielt mit Pfeil und Bogen auf das Herz. In Wolken schweben drei Engelchen, die ebenfalls ein flammendes Herz halten und ein Weihrauchfaß schwingen. Der Gedanke des aus Liebe zu Gott verwundeten Herzens wird in den Zyklen häufig, aber ganz verschieden dargestellt. Grundlage ist eine Stelle aus den Confessiones: »Sagittaveras tu cor nostrum caritate tua« (9,2). In Au ist das Thema durch mehrere allegorische Hinweise erläutert (vgl. die einfache Umsetzung des Gedankens bei Murillo: Jesus auf dem Arm Mariens verletzt mit einem Pfeil das Herz, das ihm Augustinus hinhält). Das brennende Herz in Händen der Engel oben ist das göttliche Herz, wie das Weihrauchfaß besagt, mit dem es verehrt wird; und ein Putto unten auf den Stufen, der ein Dreieck mit eingeschriebenem Herzen hält, zeigt damit, daß es das Herz des dreifaltigen Gottes ist. Der Engel, der auf das Herz von Augustinus schießt, drückt die Verwundung aus, die das menschliche Herz in dieser gegenseitigen mystischen Liebe erfährt.
+
+{{Entität|K<sub>9</sub>|rolle=Deckenbild|titel=Augustinus zwischen Blut Christi und Milch Mariens|bild=Band08_chunk001_p024_img007.jpg|id=pt2toxgm}} '''AUGUSTINUS ZWISCHEN DEM BLUT CHRISTI UND DER MILCH MARIENS''' In einem Kapellenraum kniet Augustinus in Chorherrentracht, vor ihm liegen Mitra und Stab. Die Linke hat er um den Stamm eines lebensgroßen Kruzifixus geschlungen, doch wendet er sich mit Blick und Geste zur anderen Seite, wo eine Marienstatue in einer Nische steht und sich ihm zuneigt. Dieses Bildthema, Ende des 16. Jh. entstanden, wurde im Barock ein sehr beliebter Bestandteil der Augustinus-Zyklen. Es ist eine (legendäre) Vision, in der Augustinus vom Blut aus der Seitenwunde Christi und von der Milch aus der Brust Mariens getränkt wird (s. Indersdorf {{Abk|CBD}}, Bd 5, S. 113 f.). Wie auch in Gars (S. 108 f.) ist in Au diese Szene im Lauf des 19. Jh. »purgiert« worden, Blut- und Milchstrahl sind entfernt.
+
+{{Entität|K<sub>10</sub>|rolle=Deckenbild|titel=-|bild=-|id=cpmrbsar}} Das Bildfeld der dritten nördlichen Kapelle, das in der Form dem gegenüberliegenden K<sub>3</sub> entspricht, ist leer. Ursprünglich war hier sicher auch ein Bild, das zum Augustinus-Zyklus von Mareis gehörte, wahrscheinlich die Vision des hl. Augustinus vom Kind am Meer. In dieser in Zyklen fast unverzichtbaren Szene begegnet Augustinus einem Kind, das Wasser aus dem Meer in ein Sandgrübchen löffelt und ihm auf seine Frage antwortet, ebenso aussichtslos wie dieses Tun sei seine Bemühung, die Dreifaltigkeit zu ergründen.
+
+Der 1754 geschaffene Altar in Form einer Guckkastenbühne zeigt in einer plastischen Szene von J. G. Kapfer eine Darstellung der Bekehrung. Fünf umgebende Medaillons (19. Jh.) zeigen Augustinus-Szenen: Gespräch mit der Mutter Monika – Tod Monikas – Augustinus lehrt – Kind am Meer – Tod.
+
+{{Entität|K<sub>11</sub>|rolle=Deckenbild|titel=Tod|bild=Band08_chunk001_p024_img010.jpg|id=tu35gzvh}} TOD (Possidius 31,10–29) In einem säulengeschmückten Raum liegt Augustinus auf dem Totenbett, er hat einen Kruzifixus an die Wange gedrückt. Trauernde Chorherren umringen ihn. Im Hintergrund sieht man vor einer Stadt ein Zeltlager und heranstürmende Krieger. Augustinus starb im Jahr 440 in Hippo, als während eines Vandaleneinfalls in Afrika die Stadt belagert wurde.
+
+{{Entität|K<sub>12</sub>|rolle=Deckenbild|titel=Das unversehrte Herz des Augustinus|bild=Band08_chunk001_p024_img011.jpg|id=pakslr7b}} '''DAS UNVERSEHRTE HERZ''' In einem von Vorhängen und einem Bettbaldachin unterteilten Zimmer lehnt ein Bischof am Studierpult; er ist eingeschlafen. Ein Engel steht auf einer Wolke in seinem Zimmer; er zeigt ihm eine Monstranz, in der ein Herz eingeschlossen ist. In den Acta Sanctorum wird zwar die Legende referiert, nach der das Herz des hl. Augustinus nach dessen Tod weitergelebt habe und von einem Engel aus seiner Brust genommen worden und im Jahr 951 dem hl. Sigebert, »episcopo Lurudunensi« gebracht worden sei. Aber es wird gleichzeitig gesagt, daß weder ein hl. Sigebert noch ein Ort Lurudunum bekannt sei ({{Abk|AASS}}, Augusti Tom. VI, S. 380).
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk001_p024_img001.jpg|K<sub>1</sub> Abreise nach Rom
+File:Band08_chunk001_p024_img004.jpg|K<sub>2</sub> Predigt des Ambrosius
+File:Band08_chunk001_p024_img002.jpg|K<sub>4</sub> Taufe
+File:Band08_chunk001_p024_img005.jpg|K<sub>5</sub> Fußwaschung
+File:Band08_chunk001_p024_img003.jpg|K<sub>6</sub> Bischofsweihe; Kapellen: K<sub>1–12</sub> Augustinus-Zyklus
+File:Band08_chunk001_p024_img006.jpg|K<sub>7</sub> Regelübergabe
+File:Band08_chunk001_p024_img009.jpg|K<sub>8</sub> Herz des Augustinus
+File:Band08_chunk001_p024_img007.jpg|K<sub>9</sub> Augustinus zwischen Blut Christi und Milch Mariens
+File:Band08_chunk001_p024_img010.jpg|K<sub>11</sub> Tod
+File:Band08_chunk001_p024_img011.jpg|K<sub>12</sub> Das unversehrte Herz des Augustinus
+</gallery>
+[[File:Band08_chunk001_p024_img008.jpg|thumb]]
+
+=== Emporen ===
+
+{{Entität|ED<sub>1–14</sub>|rolle=Deckenbild|titel=Leben Jesu|bild=Band08_chunk001_p025_img001.jpg|id=y01j9ru3}} '''LEBEN JESU''' Die Darstellungen sind wie die Kapellenfresken auf einen Betrachterstandpunkt vom Kirchenschiff aus angelegt. Die Figuren sind vom Bildraum deutlich abgesetzt und wirken wie Reliefbilder vor einem gemalten Panorama (vgl. die Stuckbilder Appianis von 1720 in der Klosterkirche Fürstenfeld, {{Abk|CBD}}, Bd 4, S. 105–09); auf diese Weise ist der Bildgegenstand auf die Entfernung leichter lesbar. An der Südseite ist im O beginnend die Kindheitsgeschichte Jesu dargestellt, an der N-Seite im O beginnend die Passion.
+
+{{Entität|ED<sub>1</sub>|rolle=Deckenbild|titel=Vermählung Mariens|bild=Band08_chunk001_p025_img001.jpg|id=zn998pdm}} '''VERMÄHLUNG MARIENS''' (Protoevangelium des Jakobus 8–9) (stark erneuert).
+
+{{Entität|ED<sub>2</sub>|rolle=Deckenbild|titel=Verkündigung|bild=Band08_chunk001_p025_img002.jpg|id=fd95a8px}} '''VERKÜNDIGUNG''' ({{Abk|Lc}} 1,26–38) Innenraum mit Himmelbett und Butzenscheibenfenster. Maria kniet frontal am Betpult, der Verkündigungsengel mit der Lilie kommt auf Wolken von rechts. In einem Lichtstrahl erscheint über Maria die Geisttaube.
+
+{{Entität|ED<sub>3</sub>|rolle=Deckenbild|titel=Heimsuchung|bild=Band08_chunk001_p025_img005.jpg|id=lmam6kyt}} '''HEIMSUCHUNG''' ({{Abk|Lc}} 1,39–45) Vor einem hohen Tor begrüßt Elisabeth ihre Base Maria, der eine Magd mit einem Packsack folgt.
+
+{{Entität|ED<sub>4</sub>|rolle=Deckenbild|titel=Anbetung der Hirten|bild=Band08_chunk001_p025_img003.jpg|id=pjhgfvjx}} '''GEBURT JESU – ANBETUNG DER HIRTEN''' ({{Abk|Lc}} 2,16f.) Maria und Joseph knien an der Krippe mit dem Kind, von rechts und links kommen Hirten. Der Engel über der Krippe hält ein Schriftband {{Inschrift|GLORIA IN EXCELSIS DEO|sprache=la|typ=Bibelzitat}}.
+
+{{Entität|ED<sub>5</sub>|rolle=Deckenbild|titel=Darstellung im Tempel|bild=Band08_chunk001_p025_img006.jpg|id=syxor86n}} '''DARSTELLUNG IM TEMPEL''' ({{Abk|Lc}} 2,22–24) Weiter Tempelraum, ein Hoherpriester hält das Kind, assistiert von zwei Jugendlichen mit Kerzen. Links Maria und Joseph.
+
+{{Entität|ED<sub>6</sub>|rolle=Deckenbild|titel=Anbetung der Könige|bild=Band08_chunk001_p025_img004.jpg|id=pafhhb21}} '''ANBETUNG DER KÖNIGE''' ({{Abk|Mt}} 2,11) Die drei Könige nahen dem Kind Jesus, das sich dem vordersten, dem greisen Balthasar zuneigt.
+
+{{Entität|ED<sub>7</sub>|rolle=Deckenbild|titel=Der 12jährige Jesus im Tempel|bild=Band08_chunk001_p025_img007.jpg|id=qbjfalow}} '''DER ZWÖLFJÄHRIGE JESUS IM TEMPEL''' ({{Abk|Lc}} 2,46–50) In der Mitte steht vor einer Nische der zwölfjährige Jesus und hat die Rechte lehrend erhoben. Im Vordergrund die Schriftgelehrten. Maria und Joseph werden links in der Toröffnung sichtbar.
+
+{{Entität|ED<sub>8</sub>|rolle=Deckenbild|titel=Fußwaschung|bild=Band08_chunk002_p001_img001.jpg|id=e0qt41yy}} '''FUSSWASCHUNG''' ({{Abk|Jo}} 13,2–15) (stark erneuert).
+
+{{Entität|ED<sub>9</sub>|rolle=Deckenbild|titel=Ölberg|bild=Band08_chunk002_p001_img004.jpg|id=xdc17k39}} '''ÖLBERG''' ({{Abk|Mt}} 26,39–44 u. {{Abk|Par.}}) Jesus kniet auf einem Hügelchen, vor ihm erscheint der Engel mit dem Leidenskelch. Die drei Jünger schlafen. Im Hintergrund ist Jerusalem zu sehen.
+
+{{Entität|ED<sub>10</sub>|rolle=Deckenbild|titel=Gefangennahme|bild=Band08_chunk002_p001_img002.jpg|id=c4k1fnox}} '''GEFANGENNAHME''' ({{Abk|Mt}} 26,49–51 u. {{Abk|Par.}}) Soldaten dringen auf Jesus ein, der von Judas umarmt wird. Links schlägt Petrus dem Malchus das Ohr ab. Rechts im Hintergrund Jerusalem.
+
+{{Entität|ED<sub>11</sub>|rolle=Deckenbild|titel=Geißelung|bild=Band08_chunk002_p001_img005.jpg|id=vymezogy}} '''GEISSELUNG''' ({{Abk|Mt}} 27,26 u. {{Abk|Par.}}) In einem Raum mit vergittertem Fenster schlagen vier Henkersknechte mit Ruten und Geißeln auf Jesus ein.
+
+{{Entität|ED<sub>12</sub>|rolle=Deckenbild|titel=Dornenkrönung|bild=Band08_chunk002_p001_img003.jpg|id=hbcez789}} '''DORNENKRÖNUNG''' ({{Abk|Mt}} 27,28–30 u. {{Abk|Par.}}) Jesus sitzt gebunden auf einem Steinblock. Drei Henkersknechte drücken ihm die Dornenkrone aufs Haupt, ein vierter reicht ihm das Schilfrohr.
+
+{{Entität|ED<sub>13</sub>|rolle=Deckenbild|titel=Jesus vor Pilatus|bild=Band08_chunk002_p001_img006.jpg|id=myq9quyu}} '''JESUS VOR PILATUS''' ({{Abk|Lc}} 23,13–23 u. {{Abk|Par.}}) Pilatus erscheint mit Jesus vor der Tür seines Palastes und streckt die Hände in einem beschwichtigenden Gestus aus, während drei Juden rechts Jesu Tod verlangen.
+
+{{Entität|ED<sub>14</sub>|rolle=Deckenbild|titel=Kreuztragung|bild=Band08_chunk002_p001_img007.jpg|id=q3wvycbn}} '''KREUZTRAGUNG''' ({{Abk|Jo}} 19,16f.) Jesus, an einem Strick vorwärtsgezerrt, bricht unter dem Kreuz zusammen. Ein Soldat schlägt auf ihn ein. Links weinende Frauen.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk001_p025_img001.jpg|ED<sub>1</sub> Vermählung; Emporenfresken: ED<sub>1–14</sub> Leben Jesu
+File:Band08_chunk001_p025_img002.jpg|ED<sub>2</sub> Verkündigung
+File:Band08_chunk001_p025_img005.jpg|ED<sub>3</sub> Heimsuchung
+File:Band08_chunk001_p025_img003.jpg|ED<sub>4</sub> Anbetung der Hirten
+File:Band08_chunk001_p025_img006.jpg|ED<sub>5</sub> Darstellung im Tempel
+File:Band08_chunk001_p025_img004.jpg|ED<sub>6</sub> Anbetung der Könige
+File:Band08_chunk001_p025_img007.jpg|ED<sub>7</sub> Der 12jährige Jesus im Tempel
+File:Band08_chunk002_p001_img001.jpg|ED<sub>8</sub> Fußwaschung
+File:Band08_chunk002_p001_img004.jpg|ED<sub>9</sub> Ölberg
+File:Band08_chunk002_p001_img002.jpg|ED<sub>10</sub> Gefangennahme
+File:Band08_chunk002_p001_img005.jpg|ED<sub>11</sub> Geißelung
+File:Band08_chunk002_p001_img003.jpg|ED<sub>12</sub> Dornenkrönung
+File:Band08_chunk002_p001_img006.jpg|ED<sub>13</sub> Jesus vor Pilatus
+File:Band08_chunk002_p001_img007.jpg|ED<sub>14</sub> Kreuztragung
+</gallery>
+
+=== Vorhalle, Emporenunterseite ===
+
+V, EU<sub>1–3</sub>, EU<sub>a–b</sub> '''ST.-ANNA-BRUDERSCHAFT''' Die Thematik aller Bilder der Vorhalle und der Emporenunterseite geht von der St.-Anna-Bruderschaft aus. Ehemals befand sich eine Darstellung der Anna Selbdritt auf dem Altar der nördlichen {{Abk|LHs}}-Kapelle unter der Empore (EU<sub>a</sub>). Propst Franz Millauer ließ dort einen Kircheneingang einrichten und für den Anna-Altar eine Kapelle unter dem südlichen Turm ausbauen und »mit Lobsprüchen ausmalen«. Diese Kapelle wurde zur Bruderschaftskapelle der am 3.5.1705 in Au feierlich eingeführten St.-Anna-Bruderschaft. Propst Franziskus Millauer und sein ganzer Konvent wurden Mitglieder, ebenso wie Propst Gelasius Ludwig von Gars und viele seiner Chorherren. Wie sehr Franz Millauer der St.-Anna-Bruderschaft verbunden war, zeigt das Bild auf seinem Epitaph (Georg Ferdinand Hartmann 1711) im Eingangsjoch, das im rechten Feld Millauers Wappen und im linken eine Anna-Selbdritt-Darstellung zeigt.
+
+Der Kult der hl. Anna, der Mutter Mariens und Großmutter des Jesuskindes, ist mit dem Kult der Heiligen Familie naturgemäß eng verbunden. Auch hier in Au ist in der Freskierung dieses Bereichs die Annen-Thematik ausgeweitet.
+
+Fresko V liegt über der Vorhalle zwischen den Türmen, in deren südlichem Turm-Untergeschoß sich die Bruderschaftskapelle befindet. EU<sub>1–3</sub> liegen an der Mitte der Emporenunterseite im Bereich des westlichen {{Abk|LHs}}-Jochs, EU<sub>a</sub> über der nördlichen {{Abk|LHs}}-Kapelle, wo heute der Eingang ist, EU<sub>b</sub> über der südlichen {{Abk|LHs}}-Kapelle.
+
+{{Entität|V|rolle=Deckenbild|titel=Bruderschaftsbild|bild=Band08_chunk002_p002_img006.jpg|id=qsp4dv1p}} '''BRUDERSCHAFTSBILD''' Das längsovale Fresko ist nach N gerichtet, also abgewandt von der Annakapelle im südlichen Turmjoch. Es zeigt Männer und Frauen der Bruderschaft unter dem ANNA-Monogramm im hellen Glorienschein. Die Bruderschaftsmitglieder tragen die Kutten und haben Rosenkränze mit dem Bruderschaftsabzeichen bei sich. Die Männer halten Bruderschaftsstäbe, die vom ANNA-Monogramm bekrönt sind. Inschrift in der Kartusche südlich vom Bild {{Inschrift|SUB TUUM PRAESIDIUM|sprache=la|typ=Beischrift}}.
+
+Die verschiedenen Mitglieder der Bruderschaft sind die gleichen Typen wie bei der Namen-Jesu-Bruderschaft in Fresko F, wobei in dem vornehmen Herrn vorn links der Präfekt als weltlicher Leiter der Bruderschaft zu sehen ist, neben ihm vermutlich der Präses als geistlicher Leiter, der im Fall Au wahrscheinlich der Propst war, auf jeden Fall aber ein Chorherr.
+
+[[File:Band08_chunk002_p002_img006.jpg|thumb|V Bruderschaftsbild]]
+
+{{Entität|EU<sub>1–3</sub>|rolle=Deckenbild|titel=Heilige Familie|bild=Band08_chunk002_p002_img001.jpg|id=rtpe621z}} '''HEILIGE FAMILIE''' Die drei nebeneinanderliegenden Darstellungen werden durch eine Inschrift in einer Kartusche vor EU<sub>1</sub> zusammengefaßt: {{Inschrift|FAMILIA/SACRA|sprache=la|typ=Beischrift}}.
+
+{{Entität|EU<sub>1</sub>|rolle=Deckenbild|titel=Anna Selbdritt|bild=Band08_chunk002_p002_img005.jpg|id=ianrjx3n}} '''ANNA SELBDRITT''' (Mitte) Anna und Maria sitzen auf Wolken und halten das Jesuskind. Rechts und links Puttenköpfchen, darüber die Geisttaube.
+
+{{Entität|EU<sub>2</sub>|rolle=Deckenbild|titel=Joachim und Maria|bild=Band08_chunk002_p002_img001.jpg|id=x0a90rv7}} '''JOACHIM UND MARIA''' (N) Joachim führt sein Kind Maria durch eine Landschaft mit Büschen. In der Linken hält er einen Ölzweig.
+
+{{Entität|EU<sub>3</sub>|rolle=Deckenbild|titel=Joseph und das Jesuskind|bild=Band08_chunk002_p002_img003.jpg|id=clj38aaj}} '''JOSEPH UND DAS JESUSKIND''' (S) Joseph hat den Jesusknaben auf dem Arm, in der linken Hand hält er den grünenden Zweig.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk002_p002_img005.jpg|EU<sub>1</sub> Anna Selbdritt
+File:Band08_chunk002_p002_img001.jpg|EU<sub>2</sub> Joachim und Maria; EU<sub>1–3</sub> Heilige Familie
+File:Band08_chunk002_p002_img003.jpg|EU<sub>3</sub> Joseph und das Jesuskind
+</gallery>
+
+{{Entität|EU<sub>a–b</sub>|rolle=Deckenbild|titel=Hl. Familie als Heilsinstrument|bild=Band08_chunk002_p002_img002.jpg|id=nbr6rox4}} '''DIE HEILIGE FAMILIE ALS HEILSINSTRUMENT''' Die beiden Grisaillen deuten in symbolischer Form das Wirken der hl. Anna wie auch der Heiligen Familie.
+
+{{Entität|EU<sub>a</sub>|rolle=Deckenbild|titel=Zugang zum Himmel|bild=Band08_chunk002_p002_img002.jpg|id=g63jr618}} '''ANNA ERLEICHTERT DEN ZUGANG ZUM HIMMEL''' (N) Vor einem verschlossenen Tor warten Männer und Frauen. Die hl. Anna beugt sich über den Portalbogen und läßt ihnen an einer Schnur den Schlüssel hinab.
+
+In diesem Joch befand sich ehemals der Anna-Altar, auf den die Darstellung motivisch bezug nimmt, bevor er beim Einbau des Eingangs verlegt wurde.
+
+{{Entität|EU<sub>b</sub>|rolle=Deckenbild|titel=Heilsbrunnen|bild=Band08_chunk002_p002_img004.jpg|id=pqj23aqj}} '''HEILSBRUNNEN''' Ein pilasterbesetztes Brunnenbecken, auf dessen Aufbau das Wasser aus einer Muschel in eine darunter liegende Muschel fließt. Brunnenfiguren sind die Mitglieder der Hl. Familie. Zuoberst steht Joachim mit der Hirtenschippe, in dieser Weise hervorgehoben, weil der Altar der Kapelle dem hl. Joachim geweiht ist (Namenspatron des Propstes Joachim Böheim, Altarbild von Franz Mareis 1717). Darunter steht der Jesusknabe mit Strahlennimbus und Maria mit Krone, Lilie und Sternenkranz; etwas tiefer Joseph mit Lilie und Anna mit dem Mädchen Maria.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk002_p002_img002.jpg|EU<sub>a–b</sub> Hl. Familie als Heilsinstrument: EU<sub>a</sub> Zugang zum Himmel
+File:Band08_chunk002_p002_img004.jpg|EU<sub>b</sub> Heilsbrunnen
+</gallery>
+
+== Ikonologie ==
+
+Das Bildprogramm der Augustiner-Chorherren-Stiftskirche Au ist in besonderer Weise an Stift Au und seine Bedeutung in historischer und heilsgeschichtlicher Sicht gebunden. Die Porträts der Stifter in Fresko A, die Stifterwappen in A<sub>1</sub> und A<sub>2</sub>, vor allem aber das Stiftergrab, das sich in der nördlichen Kapelle der Vorhalle befand, weisen auf die Entstehung des Klosters unter gnadenreichen Vorzeichen hin.
+
+Ebenso zur Geschichte gehört die Erinnerung an die Bauherren in ihren Wappen (B), wobei in den Nebenfresken B<sub>1–4</sub> an die Aufgaben der Chorherren – Chorgebet und Seelsorge – und damit an ihr segensreiches Wirken in Au erinnert wird. Es folgt im nächsten Joch mit der Darstellung der Diözesanpatrone Virgil und Rupert (C, C<sub>1–2</sub>) der Hinweis auf die kirchengeschichtliche Zugehörigkeit des Stifts zur Erzdiözese Salzburg, worauf, wie in einer Steigerung, in der Darstellung des hl. Augustinus (D, D<sub>1–2</sub>) die Zugehörigkeit zu der großen Ordensfamilie der Augustiner gefeiert wird. Im Augustinus-Zyklus K<sub>1–10</sub> ist besonderer Wert gelegt auf die mystischen Erlebnisse, durch die der Heilige ausgezeichnet wurde.
+
+Neben der Einordnung in größere Zusammenhänge wie Diözese und Orden ist dem jeweiligen Stift auch das Individuelle, Besondere und Unverwechselbare wichtig, das, was Kloster Au vor anderen voraus hat: es sind dies neben der Gründungsgeschichte die ursprünglichen Patrone, die hl. Felicitas und ihre sieben Söhne. Nach der Gründungslegende waren die Reliquien von Felicitas und ihrem Sohn Vitalis der Anlaß zur Gründung von Au (s. Fresko A, S. 38). Als Nebenpatrone wurden Felicitas und ihre sieben Söhne hoch verehrt, sie sind im nächsten Joch (E, E<sub>1–2</sub>) zu sehen, außerdem im Auszug des Hochaltars. Ihr Patronat wurde vom Stift als besonderer Schutz begriffen. Die Wallfahrt zu ihren Reliquien wurde vom Kloster gepflegt, besonderer Erfolg war ihr nicht beschieden.
+
+Eine blühende Bruderschaft stellte eine Kirche – mehr als wir uns das heute noch vorstellen können – in einen anderen, geistlichen Zusammenhang und ist wichtiger Teil der Seelsorge. Das Zuströmen des Volks zu den Bruderschaftsfesten steigerte das Ansehen der Kirche, das Spenden der Sakramente bei diesen Anlässen wurde als wichtiger Teil der Seelsorge begriffen. Der wirtschaftliche Aspekt dabei war auch wichtig. In Zusammenhang mit der Namen-Jesu-Bruderschaft ist wohl auch der Leben-Jesu-Zyklus auf den Emporen zu sehen (ED<sub>1–14</sub>). Zuletzt folgt in {{Abk|LHs}} und Chorrotunde das Hauptpatrozinium, Mariä Himmelfahrt, auf das sich F, F<sub>1–2</sub> und G beziehen. Im Hochaltar sind noch einmal mehrere Themen zusammengefaßt. Auf dem Altarblatt ist Mariä Himmelfahrt dargestellt, im Auszug die Nebenpatronin Felicitas, in den Medaillons die sieben Söhne. Die Gesimsfiguren rechts sind Virgil und Rupert, links Augustinus und Monika. Weiheinschrift am Chorbogen {{Inschrift|DEO UNI ET TRINO/B. V. MARIAE/S. FELICITATI CUM VII FILIIS|sprache=la|typ=Bauinschrift}}.
+
+[[File:Band08_chunk002_p003_img001.jpg|thumb|Musikinstrumente an der Emporenbrüstung]]
+[[File:Band08_chunk002_p003_img002.jpg|thumb]]
+
+Der Bereich unter der Empore vor dem Gitter wurde einem eher volkstümlichen Kult vorbehalten, dem der hl. Anna und der heiligen Familie, basierend auf der erst 1705 gegründeten St.-Anna-Bruderschaft. Dort waren die Bruderschaftskapelle, der Joachims-Altar und die Darstellungen der Hl. Familie.
+
+Mit dem Bildprogramm der unmittelbar zuvor entstandenen Ausmalung der Klosterkirche Gars lassen sich anhand der Tagebuchnotizen des Garser Dekans P. Lucas Faber große Übereinstimmungen bei den Mittelschiff-Fresken feststellen (die Kapellen- und Emporenräume sind in Gars ohne Bilderschmuck). Die Bildabfolge: Gründungsbild – Wappenbild der Auftraggeber – Bruderschaft – Ordenspatron – Nebenpatronin – Kirchenpatronin war ungefähr gleich. Die seitlichen Kartuschenbilder im Langhaus haben auch ganz ähnlichen Charakter.
+
+Aus den Garser Tagebüchern geht hervor, daß nicht nur die beiden nur eine Fußstunde voneinander entfernten Augustiner-Chorherrenklöster Gars und Au in enger Verbindung miteinander standen, sondern auch mit den etwas weiter entfernten Augustiner-Chorherrenklöstern Herrenchiemsee und Baumburg gute Kontakte unterhalten wurden. Es gab regelmäßige Besuche und Austausch nicht nur im Hinblick auf die ikonographischen Programme, sondern auch auf die ausführenden Künstler (Kendlbacher/Albrecht, Rabensteiner, Kapfer, Zöpf).
+
+== Literatur zu Augustinus ==
+
+* Possidius, Augustins Leben, eingeleitet und übersetzt von Adolf von Harnack, in: Abhandlungen der Preußischen Akademie der Wissenschaften, philosophisch-historische Klasse 1930, Nr. 1.
+
+* Courcelle, Jeanne et Pierre, Iconographie de Saint Augustin. Les Cycles du XVI<sup>e</sup> et du XVII<sup>e</sup> Siècle, Paris 1972.
+
+* –, Les Cycles du XVIII<sup>e</sup> Siècle. I. L'Allemagne, Paris 1980.
+
+* Quellen und Literatur s. S. 63.

@@ -29,4 +29,5 @@
 - RESTORED chunk003 p009: Rebuilt Quellen und Literatur from Transkribus and the scan. Restored the BHStA sub-entries (Hofzahlamt, Hofkammer …, »Fasc. 279 Nr. 4«), »Faßmann«, »OA 100, Bd 2, 1976, S. 306«, »S. 213«, »Tintelnot S. 24«, »von Busch 1973«, »Kat. Candid-Zeichnungen 1978« and »Dischinger … OA 112, 1988, S. 81–86«, and dropped the garbage line.
 - ENTITY: Marked the persons in Zum Bauwerk / Auftraggeber / Autor. The O<sub>na/nb</sub> sub-entries got Deckenbild templates by hand, titled with the modern place names. Set titel by hand for the Putten pairs (»Puttenpaar bei …«), W, VI, XIV, XVI and O<sub>34</sub>; 5, 15 and 16 have titel=-. The building template sits on »Festsaal« (finalize default).
 - INSCRIPTION: Marked »ABSOLVTVM ANNO MDC« as Bauinschrift 1600 and the 32 virtue mottoes I–XVI as la/Beischrift. Emblem lemmas quoted from emblem books in the Exkurs, and repeats in the Ikonologie, are not marked.
+- ENTITY: bild of fields re-picked by finalize.py (field's own photo now preferred over a general view »… mit X …« and a prefixed »oben:/unten:« caption)
 <!-- done: 2026-12-11T15:23:35+01:00 -->

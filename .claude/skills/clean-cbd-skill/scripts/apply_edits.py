@@ -129,7 +129,11 @@ def main() -> None:
         if m[1] == "GAL":
             return f"File:{name}|{m[3] or ''}".rstrip("|")
         if m[3] is not None:
-            return f"[[File:{name}|thumb|{m[3]}]]" if m[3].strip() else f"[[File:{name}|thumb]]"
+            # marked like a plain re-insert: a later @@IMG key@@ delete names
+            # only the SRC line, never this one (Kleine Aula: »…|@@« then a
+            # delete of the same image removed the re-inserted line)
+            line = f"[[File:{name}|thumb|{m[3]}]]" if m[3].strip() else f"[[File:{name}|thumb]]"
+            return line.replace("[[", "[[\x02", 1)
         if name not in file_lines:
             sys.exit(f"nothing written: @@IMG {m[2]}@@ has no [[File:…]] line in SRC "
                      "— give a caption: @@IMG key|caption@@")
@@ -203,7 +207,9 @@ def main() -> None:
                             "range ends mid-paragraph?")
     for i, (old, new) in enumerate(edits, 1):
         n = body.count(old)
-        if n == 0 and "\x02" in body and "\x02" not in old:
+        img_delete = not new.strip() and re.fullmatch(r"@@IMG \S+@@", raw[i - 1][0].strip())
+        if n == 0 and "\x02" in body and "\x02" not in old and not img_delete:
+            # (never for an image delete: it would take the re-inserted line)
             # a text edit that spans a re-inserted image line: drop the marks
             unmarked = body.replace("\x02", "")
             if unmarked.count(old) == 1:
@@ -257,6 +263,20 @@ def main() -> None:
     # that moved to another image
     caps = [c.strip() for c in re.findall(r"(?m)^\[\[(?:File|Datei):[^|\]]*\|thumb\|([^\]]+)\]\]", body)]
     caps += [c.strip() for c in re.findall(r"(?m)^(?:File|Datei):[^|\n]*\|(.+)$", body)]
+    # an image of SRC that no edit deleted by its token but that is gone: an
+    # @@L…@@ range or a text block took its [[File:…]] line along (Burghausen
+    # L30-38 lost p012_img001); a move out of the article is an @@IMG key@@ delete
+    src_imgs = {m.strip() for m in re.findall(r"(?m)^\[\[(?:File|Datei):([^|\]\n]+)", text[tpl_end:])}
+    src_imgs |= {m.strip() for m in re.findall(r"(?m)^(?:File|Datei):([^|\n]+)", text[tpl_end:])}
+    deleted = set()
+    for o, n in raw:
+        m = re.fullmatch(r"@@IMG ([^|@\s]+)@@", o.strip())
+        if m and not n.strip():
+            deleted.add(img_name(m[1]))
+    gone = sorted(n for n in src_imgs - deleted if n not in body)
+    if gone:
+        warnings.append("images dropped by a range or text edit: " + ", ".join(gone)
+                        + " — re-insert with @@IMG key@@, or delete explicitly with an @@IMG key@@ edit")
     dup = sorted({c for c in caps if c and caps.count(c) > 1})
     if dup:
         warnings.append("same caption on several images: " + "; ".join(f"»{c[:50]}«" for c in dup))

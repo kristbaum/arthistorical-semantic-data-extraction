@@ -87,7 +87,7 @@ File:Band08_chunk001_p016_img003.jpg|3 Aus der Geschichte von Annabrunn; 1–4 A
 File:Band08_chunk001_p016_img004.jpg|4 Annabrunnen; 1–4 Anna-Zyklus
 </gallery>
 
-W '''ST.-ANNA-HEILSBRUNNEN''' An der Rückwand der Kapelle ist ohne Rahmung ein Brunnenbecken mit zwei überfließenden Muschelschalen gemalt, auf dem als Bekrönung die Halbfigur der hl. Anna dargestellt ist. Unter dem Brunnen ist eine holzgeschnitzte Kartusche mit der Stifterinschrift angebracht (keine Abbildung).
+{{Entität|W|rolle=Deckenbild|titel=St.-Anna-Heilsbrunnen|id=xuvj52t7}} '''ST.-ANNA-HEILSBRUNNEN''' An der Rückwand der Kapelle ist ohne Rahmung ein Brunnenbecken mit zwei überfließenden Muschelschalen gemalt, auf dem als Bekrönung die Halbfigur der hl. Anna dargestellt ist. Unter dem Brunnen ist eine holzgeschnitzte Kartusche mit der Stifterinschrift angebracht (keine Abbildung).
 
 An der Außenwand des Chors befindet sich ebenfalls ein Fresko mit dem St.-Anna-Heilsbrunnen (1982).
 

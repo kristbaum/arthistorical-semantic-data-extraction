@@ -1,0 +1,121 @@
+{{Artikel
+|Band=8
+|Chunk=6
+|Chunkseite=24
+|Originalseitenvon=294
+|Originalseitenbis=298
+|Lemma=Wimpasing bei Ampfing, Sog. Schweppermannkapelle
+|Meta=
+|Typ=Sakral
+|Ort=Wimpasing bei Ampfing
+|davor=Weilkirchen, Filialkirche St. Georg
+|danach=Wimpasing bei Malseneck, Feldkapelle
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Sog. Schweppermannkapelle|rolle=Bauwerk|id=a0kwj7ag}}, Nebenkirche der Pfarrei Ampfing, Gemeinde Ampfing, Erzdiözese München und Freising; z. Z. der Ausmalung war die Pfarrei Ampfing dem Augustiner-Chorherrnstift Au inkorporiert, Erzdiözese Salzburg. Wimpasing lag in der Hofmark Aschau, die den Grafen Törring zu Jettenbach gehörte. Gericht Neumarkt
+
+'''Patrozinium:''' Johannes der Täufer
+
+'''Zum Bauwerk:''' Neubau um 1721/22 anstelle einer älteren Gedenkkapelle zur Erinnerung an die Schlacht bei Ampfing (1322), in der Kaiser {{Entität|Ludwig der Bayer|rolle=Person|id=bl547phl}} über {{Entität|Friedrich den Schönen von Österreich|rolle=Person|id=w1qo78w0}} siegte. Als Kurfürst {{Entität|Max Emanuel|rolle=Auftraggeber|id=apk9cgnq}} am 10.7.1720 anläßlich eines Besuchs in Schloß Zangberg die Kapelle in einem ganz schlechten Zustand sah, ordnete er an, sie zur 400-Jahr-Feier neu zu erbauen, weil sie »nit einmal einer Catholischen Kirche oder Kapelle sondern vielmehr des so uralten Gepäus willen einem Gözen Tempel gleichet« (StAL, Kirchenrechnungen). Neubau durch den Neumarkter Maurermeister {{Entität|Silvester Mayerhofer|rolle=Baumeister|id=erzud74r}} noch im gleichen Jahr (»Silvester Mayerhofer, Bürger und Maurermeister zu Neumarkt, hat mit 1 Gsöllen ermeltes Gottshaus sambt dem Turm auf den Grund abgebrochen und Visier und Überschlags gemäß vom Fundament neu auferpaut nit weniger die alte Freythofmauer abgetragen und eine neue aufgeführt. 33 Tag a 30x., Palier 117 Tag a 24x., den Gsöllen 648 Tag je 20x. und dem Mertlkocher 133 Tag a 14x. = 323 fl.«). Zimmermeister war {{Entität|Hans Heisleigner|rolle=Person|id=ixmt06vu}} aus Niederbergkirchen, Schreiner {{Entität|Veit Simmel|rolle=Kistler|id=x8yqxiit}} aus Weilkirchen, dem der Altaraufbau zuzuschreiben ist. Ausstattung 1721. Die Figurengruppe auf dem Altar, Taufe Jesu mit Johannes und einem Engel, der das Handtuch bereithält, kann dem Bildhauer {{Entität|Georg Ferdinand Hartmann|rolle=Person|id=cmyk33sv}} aus Wasserburg zugeschrieben werden (vgl. Wolfgangskapelle in St. Wolfgang bei Isen, 1720). Zwei überlebensgroße weibliche Heilige mit Palmzweig, die vor der Restaurierung in der Kirche standen, sind als früheste bekannte Werke {{Entität|Johann Georg Kapfers|rolle=Person|id=zr6vkmiy}}, der 1745/51 in Neumarkt wohnte, anzusehen.
+
+Überkuppelter achteckiger Zentralbau (Durchmesser 9 m), der heute frei in einer Wiese steht. Turm im W, dessen Erdgeschoß eine kleine Vorhalle bildet. Gliederung durch Pilaster, die sich über dem umlaufenden Kranzgesims als Gurte fortsetzen. Belichtung durch je drei hohe Rundbogenfenster im N und S, das südöstliche durch den Sakristeianbau halb verdeckt.
+
+'''Auftraggeber:''' Kurfürst Max Emanuel (1672–1726). Die Kapelle lag an der Straße nach Altötting, wohin der Kurfürst regelmäßig zu seinem Geburtstag am 11. Juli wallfahrte. Da der Auftrag zum Bau von ihm selbst kam, wurde auch die Ausmalung, die in der Regel durch Stiftungen aufgebracht werden mußte und daher in den Kirchenrechnungen nicht erscheint, über den Kurfürstlichen Geistlichen Rat abgerechnet.
+
+Für Kloster Au Propst {{Entität|Joachim Böheim|rolle=Person|id=epniqpdr}} (1715–48); Pfarrvikar in Ampfing war P. {{Entität|Januarius Gschwendtner|rolle=Person|id=dt7gaxlr}} (1719–26). Erst 1722, als Propst Joachim in Salzburg um die Erlaubnis zum Lesen der Messe nachsuchte, erfuhr das Salzburger Consistorium von dem Neubau und verwies dem Propst das eigenmächtige Vorgehen, was dieser mit der kurfürstlichen Anordnung entschuldigte.
+
+'''Autor und Entstehungszeit:''' Fresko A {{Entität|Joseph Anton Haas|rolle=Maler|id=io8va97w}} (*um 1684 Schärding †1742 Neumarkt) 1721.
+
+Fresken 1-8 {{Entität|Joseph Franz Högler|rolle=Maler|id=l5rbfs92}} (* unbekannt † unbekannt) 1721. Signatur in 8 {{Inschrift|1=Joseph / Franz Hög/=ler 1721|typ=Signatur|jahr=1721}}.
+
+»Joseph Anton Haasen, Bürger und Maler zu Neumarkt, hat den großen Knopf und das Kreuz auf dem Turm wie auch einen Knopf auf das Kirchentach mit guetem Bleigold und auf den Knopf einen Ritter vergoldt. Item in der Kirchen obenauf im Gewölb vorbemelte Schlacht in Fresco, dann neben dener mit Ölfarben angestrichenen Apostel Leuchter auch selbe Kränz an die Mauer gemalen, die Wandlung Leuchter blau und rott und entlichen die Kirchentüre zweimal silberfarb angestrichen ... 39 fl. 45 x.« (StAL).
+
+Haas hielt sich bei der Darstellung der Schlacht bei Ampfing an eine ältere Vorlage, die im Fürstensaal von Schloß Zangberg hängt. (Kupferschmied, S. 152, Anm. 111 und 119, datiert dieses Gemälde nach 1730 wegen der im Bild dargestellten barockisierten Kirche in Haigerloh; diese wurde den Kirchenrechnungen zufolge jedoch schon 1715 von Silvester Mayerhofer barockisiert.) Die Darstellung geht wiederum auf ein Gemälde von Hans Werle, früher im Münchner Herkulessaal, heute im Filialmuseum Burghausen, zurück. Als weitere Bildvorlage kann ein ähnliches Gemälde der Schlacht bei Ampfing gedient haben, heute im Heimatmuseum Mühldorf, das wahrscheinlich aus der Vorgängerkirche in Wimpasing stammt, Renovirt 1722 datiert und dabei durch die Vierzehn Nothelfer in Wolken ergänzt (Kupferschmied, S. 112), vielleicht von Joseph Anton Haas.
+
+Ein Maler Joseph Franz Högler ist bisher nicht bekannt geworden. Ein bürgerlicher Maler Johann Hörger ist 1709 in Salzburg nachweisbar (Volker Liedke, Bildhauer und Maler des 17. und 18. Jahrhunderts in den Bürgerbüchern von Salzburg, in: Ars Bavarica 9, 1978, S. 81).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Kuppel über Kranzgesims mit Gurtbogengliederung
+
+'''Rahmen:''' A Stuckprofil, 1–8 abwechselnd tropfen- und dreipaßförmige Stuckkartuschen mit Akanthus bzw. Palmetten.
+
+'''Technik:''' Fresko; A polychrom, 1, 4, 5, 8 monochrom blaugrau, 2 und 3 monochrom ocker, 6 und 7 monochrom karmin
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Stich !! Maße
+|-
+| A || 9,50 m || 3,50 || Ø 2,80
+|-
+| 1–8 || || || ca. 1,60 × 1,60
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Bei einem Antrag auf Restaurierung 1835 nannten der Kooperator Joseph Riemer und der Kirchenpfleger den Bau ein historisches Denkmal, von schlechter Qualität und am Zusammenstürzen, das Deckenbild »blaß, unscheinbar und sehr beschädigt«, für das Ausmaß der {{Entität|Kuppel|rolle=Raum|id=efxkpwtz}} viel zu klein und zudem »äußerst schlecht gepinselt«, wobei im besonderen die »bizarren Figuren« beanstandet wurden; gegen den Plan einer Neuausmalung trat aber der Pfarrer ein. Renovierung 1850 ({{Abk|Mayer-Westermayer}}), Baureparaturen 1918. Innenrestaurierung durch Fa. Ludwig Keilhacker 1947. Die Fresken befanden sich in schlechtem Zustand, besonders 1-8; sie wurden durch Kunstmaler Hermann Maillinger, Mühldorf, stark erneuert und wirken wie Fremdkörper neben dem Kuppelbild. Letzte Innenrestaurierungen 1969 und 2001 durch Karl Holzner, Ampfing. Das Kuppelfresko ist gut erhalten; die Zwickelfresken dagegen unterschiedlich: der Zustand von 1 und dem signierten Zwickel 8 ist noch am besten, 2 und 3 sind relativ wenig übermalt, 4 und 5 so gut wie neugemalt von Holzner, 6 und 7 sind stark übermalt von Maillinger.
+
+[[File:Band08_chunk006_p023_img001.jpg|thumb|1–8 Johannes der Täufer-Zyklus (J.F. Högler 1721)]]
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Schlacht bei Ampfing|bild=Band08_chunk006_p023_img002.jpg|id=ad8a7yn8}} '''SCHLACHT BEI AMPFING''' Dargestellt ist die Schlacht von 1322, bei der Herzog Ludwig von Bayern über Friedrich den Schönen von Österreich siegte. Der Maler bemühte sich durch Schrägstellen des Hintergrunds die einsichtige Vorlage Werls in das kreisrunde Bildfeld einzupassen. Von links prescht das bayrische Heer zu Pferd und zu Fuß heran, trägt weißblaue Rautenfahnen und eine Fahne mit den Löwen, ganz links zu Pferd ein Herold unter bayerischer Flagge. Von rechts stürmt das österreichische Heer, gefolgt von den Ungarn. In der Mitte, wo die Heere aufeinandertreffen, herrscht Kampfgetümmel. Drei kämpfende Paare zu Pferd beherrschen den Vordergrund. Links geht ein Reiter in goldener Rüstung, die weißblaue Rautenschärpe über der Brust, auf der Pferdedecke den goldenen Löwen als Wappentier (Ludwig der Bayer oder Heinrich von Niederbayern?), auf einen nicht näher bezeichneten Gegner los. In der Mitte streckt ein Ritter Pferd und Reiter nieder – ein blaues vierpaßförmiges Ornament auf der Pferdedecke ist nicht als Wappen zu identifizieren (König Johann von Böhmen?). Von rechts prescht der österreichische Heerführer mit dem österreichischen Bindenschild auf der Pferdedecke heran (Friedrich von Österreich?). Zwischen dieser Gruppe erblickt man einen Reiter in Rückenansicht, ein Wappen mit Rinderkopf auf dem Pferdehintern, der ihn als Albrecht von Rindsmaul ausweist. Mit dem linken Arm ergreift er seinen Gegner am Oberkörper. Dieser ist goldfarben gekleidet, das Wappen auf dem Pferdeleib ist nicht mehr lesbar (auf Werles Vorlage handelt es sich um den österreichischen Doppeladler; er könnte von daher Leopold von Österreich sein).
+
+Im Hintergrund ist die Landschaft von Ampfing dargestellt, hinter der Ebene eine bewaldete Anhöhe mit Kirche, in der Ferne die Berge.
+
+Nach dem Tod Kaiser Heinrichs VII. 1313 wählte die Mehrheit der deutschen Kurfürsten Herzog Ludwig von Bayern zum deutschen König, eine Minderheit Herzog Friedrich von Österreich. Die beiden, ehedem Jugendfreunde, da sie in Wien zusammen aufgewachsen waren, kämpften nun acht Jahre lang als Rivalen um die Königskrone bzw. um die Anwartschaft auf die Kaiserkrone, die vom Papst verliehen werden mußte. Ludwig dem Bayern gelang es am 28. 9. 1322, Friedrich in der Schlacht von Mühldorf und Ampfing zu besiegen. Sein Verbündeter war König Johann von Böhmen. Bürger von München, vor allem Bäckergesellen, sowie Nürnberger Bürger mit ihrem Burggrafen Friedrich und Albrecht von Rindsmaul als Heerführer standen Ludwig kämpfend zur Seite. Ihnen wird der Sieg zugeschrieben. Friedrich mußte sich ergeben und wurde auf die Burg Trausnitz in der Oberpfalz gebracht, Ludwig hielt die Rechtmäßigkeit seines Königstums für entschieden. Nach der Version des Geschichtsschreibers Aventin in der ›Bayerischen Chronik‹ von 1522 wurde der Sieg dem Eingreifen des Siegfried von Schweppermann verdankt. Schweppermann müßte an seinem Wappen – aufgereihte Hufeisen auf überkreuzten Bändern – zu erkennen sein. Historisch belegt ist Schweppermanns Teilnahme nur für die Schlacht bei Gammelsdorf 1313. Auf Werles Vorlage ist er auch nicht dargestellt. Unter den Dargestellten ist sicher nur eine Person, Albrecht von Rindsmaul, an seinem Wappen zu identifizieren; die Hauptbeteiligten Ludwig der Bayer, Herzog Heinrich von Niederbayern und Johann von Böhmen auf der bayerischen sowie Friedrich und sein Bruder Leopold auf der österreichischen Seite kann man in den Kämpfenden nur vermuten. Aventin zufolge hatte Ludwig sich in der Schlacht verkleidet im Hintergrund gehalten, um nicht erkannt bzw. um für tot gehalten zu werden. – Nach neueren Forschungen hat auch die Schlacht nicht bei Ampfing, sondern weiter östlich zwischen Mühldorf und Neuötting, in der Nähe der nicht mehr erhaltenen Burg Dornberg stattgefunden.
+
+[[File:Band08_chunk006_p023_img002.jpg|thumb|A Schlacht bei Ampfing (J. A. Haas 1721)]]
+
+[[File:Band08_chunk006_p024_img001.jpg|thumb|Schlacht bei Ampfing, Ausschnitt aus Fresko A]]
+
+{{Entität|1–8|rolle=Deckenbild|titel=Szenen aus dem Leben Johannes des Täufers|id=rrba14i1}} '''SZENEN AUS DEM LEBEN JOHANNES DES TÄUFERS''' Abfolge chronologisch – die Darstellungen sind stark erneuert.
+
+{{Entität|1|rolle=Deckenbild|titel=Verkündigung an Zacharias|bild=Band08_chunk006_p025_img001.jpg|id=rz48dibq}} '''VERKÜNDIGUNG AN ZACHARIAS''' ({{Abk|Lc}} 1,5–20) Der Hohepriester Zacharias kniet rechts in einem Innenraum und schwingt ein Weihrauchfaß. Auf Wolken ist ein großer Engel eingedrungen, nach Haltung und Gesten ein Verkündigungsengel. {{Inschrift|ELISABETH PARIET TIBI FILIVM|sprache=la|typ=Bibelzitat}} ({{Abk|Lc}} 1,13).
+
+{{Entität|2|rolle=Deckenbild|titel=Heimsuchung|bild=Band08_chunk006_p025_img002.jpg|id=z9mltms3}} '''HEIMSÜCHUNG''' ({{Abk|Lc}} 1,40–55) Maria, auf dem Haupt einen Nimbus, eilt auf ihre Base Elisabeth zu, die mit Johannes schwanger ist. Links Zacharias, rechts hinten Joseph. {{Inschrift|EXVLTAVIT SPIRITUS MEUS|sprache=la|typ=Bibelzitat}} ({{Abk|Lc}} 1,47).
+
+{{Entität|3|rolle=Deckenbild|titel=Geburt Johannes des Täufers|bild=Band08_chunk006_p025_img003.jpg|id=eiocspb8}} '''GEBURT JOHANNES DES TÄUFERS''' ({{Abk|Lc}} 1,57–58) Im Hintergrund liegt Elisabeth im Wochenbett, im Vordergrund machen sich eine Frau und zwei Männer am Korb des Neugeborenen zu schaffen. Von rechts kommt Zacharias. {{Inschrift|MVLTI IN NATIVITATE EIVS GAVD[E]BVNT|sprache=la|typ=Bibelzitat}} Luc. 1. V. 14.
+
+{{Entität|4|rolle=Deckenbild|titel=Johannes in der Wüste|bild=Band08_chunk006_p025_img004.jpg|id=e4xhgoiq}} '''JOHANNES IN DER WÜSTE''' Einsame, bergige Gegend. Johannes, nur mit einem Tuch um die Lenden bekleidet, sitzt auf einem Stein und hält ein kleines Kruzifix vor sich. Er blickt auf eine Schlange, die sich um einen Baum im Vordergrund windet. Darüber zwei Puttenköpfchen. {{Inschrift|VINVM ET SICERAM NON BIBET|sprache=la|typ=Bibelzitat}}.
+
+{{Entität|5|rolle=Deckenbild|titel=Predigt in der Wüste|bild=Band08_chunk006_p025_img005.jpg|id=vexn73l9}} '''PREDIGT IN DER WÜSTE''' ({{Abk|Lc}} 3,1–6) Johannes steht in bergiger Gegend und predigt mit der hocherhobenen Rechten. In der Linken hält er das {{Inschrift|AGNUS DEI|sprache=la|typ=Beischrift}}-Fähnlein. Links und rechts im Vordergrund Zuhörer. {{Inschrift|PRAEDICANS BAPTISMVM PAENITENTIAE|sprache=la|typ=Bibelzitat}} Luc. 3. V.3.
+
+{{Entität|6|rolle=Deckenbild|titel=Taufe Jesu|bild=Band08_chunk006_p025_img008.jpg|id=dfi4c3ex}} '''TAUFE JESU''' ({{Abk|Mt}} 3,13) Jesus kniet am Jordan, zwei kniende Engel hinter ihm halten seine Gewänder. Johannes mit dem Fähnchen gießt aus einer Muschelschale Wasser über Jesu Haupt. {{Inschrift|VT BAPTIZARETVR AB EO|sprache=la|typ=Bibelzitat}} Math. 3. V. 13.
+
+{{Entität|7|rolle=Deckenbild|titel=Johannes im Kerker|bild=Band08_chunk006_p025_img007.jpg|id=y6a0wvc2}} '''JOHANNES IM KERKER''' ({{Abk|Mc}} 6,17 u. {{Abk|Par.}}) Kerkerraum. Johannes sitzt rechts auf einem Stein, links kommen zwei Männer zur Kerkertür. {{Inschrift|INCLVSIT IOANNEM IN CARCERE|sprache=la|typ=Bibelzitat}} ({{Abk|Lc}} 3,20).
+
+{{Entität|8|rolle=Deckenbild|titel=Enthauptung Johannes des Täufers|bild=Band08_chunk006_p025_img006.jpg|id=yftlncte}} '''ENTHAUPTUNG DES TÄUFERS''' ({{Abk|Mc}} 6,27) Johannes ist enthauptet im Kerker zusammengesunken. Ein Henker mit Schwert steht neben ihm und weist das strahlenumgebene Haupt vor. {{Inschrift|ME AVTEM MINVI|sprache=la|typ=Bibelzitat}} Joan 3.V.30.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk006_p025_img001.jpg|1 Verkündigung an Zacharias
+File:Band08_chunk006_p025_img002.jpg|2 Heimsuchung
+File:Band08_chunk006_p025_img003.jpg|3 Geburt Johannes des Täufers
+File:Band08_chunk006_p025_img004.jpg|4 Johannes in der Wüste
+File:Band08_chunk006_p025_img005.jpg|5 Predigt in der Wüste
+File:Band08_chunk006_p025_img008.jpg|6 Taufe Jesu
+File:Band08_chunk006_p025_img007.jpg|7 Johannes im Kerker
+File:Band08_chunk006_p025_img006.jpg|8 Enthauptung Johannes des Täufers
+</gallery>
+
+Am Altar befindet sich eine plastische Gruppe der Taufe Jesu, seitlich die Wetterheiligen Johannes und Paulus.
+
+== Quellen und Literatur ==
+
+* StAL, Pfleggericht Neumarkt, Kirchenrechnung 1721.
+* StAM, LRA 51626: Reparaturen 1882/84; 51631: Reparaturen 1907.
+
+* AEM, Pfarrakten Ampfing, 113820 001: Filiale Wimpasing.
+* BLfD, Akt Wimpasing, Schweppermannskapelle.
+
+* Mayer-Westermayer, Bd 2, S. 85–87.
+* KDB I OB (3), S. 2293.
+
+* Historischer Atlas Bd 36, Mühldorf (Helmuth Stahleder), München 1976, S. 260.
+
+* Angermeier, Rudolf und Herbert Mateijka, Neue Funde zur Schlacht von Mühldorf, in: Das Mühlrad 27, 1985, S. 35–42.
+
+* Gerhard Schmolze, Zwei Eier für Seyfried Schweppermann, in: Unser Bayern, Heimatbeilage der Bayerischen Staatszeitung 36, 1987, S. 17–19.
+
+* Kupferschmied, Thomas Johannes, Die «Schweppermann-Kapelle» in Wimpasing und die Kaiserschlacht des Jahres 1322, in: Das Mühlrad 43, 2001, S. 99–154.
+* Dehio 1990, S. 1289.

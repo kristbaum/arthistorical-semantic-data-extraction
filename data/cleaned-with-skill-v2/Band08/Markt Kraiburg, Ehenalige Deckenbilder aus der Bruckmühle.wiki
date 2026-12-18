@@ -1,0 +1,81 @@
+{{Artikel
+|Band=8
+|Chunk=3
+|Chunkseite=22
+|Originalseitenvon=141
+|Originalseitenbis=144
+|Lemma=Markt Kraiburg, Ehenalige Deckenbilder aus der Bruckmühle
+|Meta=
+|Typ=Profan
+|Ort=Markt Kraiburg
+|davor=Markt Kraiburg, Aukapelle
+|danach=Mettenheim, Pfarrkirche St. Michael
+|AutorIn1=Böhm, Cordula
+}}
+
+Ehemalige Deckenbilder aus der {{Entität|Bruckmühle|rolle=Bauwerk|id=wfr7cft5}}; jetzt im Heimatmuseum Kraiburg
+
+'''Herkunft:''' Die Deckenbilder befanden sich bis 1990 in der sog. Bruckmühle, einem Vierseithof. Im 1767 datierten Hauptgebäude zeigten zwei übereinanderliegende Stuben in der NW-Ecke des Baus barocke Ausstattung: die Stube im Erdgeschoß ein fast raumgroßes Stuckmedaillon mit IHS und Dreinagelkreuz, die Stube im Obergeschoß Deckenmalerei mit Stuckdekoration.
+
+'''Auftraggeber:''' Die Bruckmühle war seit 1650 im Besitz der Familie Herbstmayr, Erbauer des Hauptgebäudes war {{Entität|Johann Herbstmayr|rolle=Auftraggeber|id=bpcnohxy}} (*1727 †1781), verheiratet seit 1750 mit {{Entität|Maria Anna Stadlmoser|rolle=Auftraggeber|id=i3espo7b}} (†1771). Eine Bautafel mit Widmungsinschrift des Bauherrenpaars und dem Datum 1767 befindet sich an der Außenmauer.
+
+'''Autor und Entstehungszeit:''' Zuschreibung an {{Entität|Martin Anton Seltenhorn|rolle=Maler|id=pvxam2g3}} (*1741 Kraiburg †1809 ebd.), um 1767
+
+Der Stil der Fresken weist eindeutig auf Martin Anton Seltenhorn, den Sohn des seit 1740 in Kraiburg ansässigen Malers {{Entität|Johann Anton Seltenhorn|rolle=Person|id=jl2qqmz4}}, der seinen Vater 1770 in der Malergerechtigkeit ablöste. Unverwechselbar sind die Köpfe mit vorgerecktem Kinn, die kugelförmigen Augen bzw. Augenlider, rot konturiert.
+
+Die Bruchstücke der Fresken sind das einzige erhaltene Werk der über Jahrzehnte in Kraiburg ansässigen Malerfamilie Seltenhorn an diesem Ort.
+
+Die umgebende Stuckdekoration zeigt Band- und Gitterwerkornamentik; es ist denkbar, daß der Raum schon früher ausgestattet wurde.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flachdecke mit Hohlkehle
+
+'''Rahmen:''' Stuckprofil
+
+'''Technik:''' Fresko; polychrom
+
+'''Erhaltungszustand und Restaurierungen:''' Das Deckenbild wurde durch ein Großfeuer am 11.11.1986, das während einer Totalrenovierung ausbrach, beschädigt und fiel zu großen Teilen herab. Die geretteten originalen Teile wurden ins Heimatmuseum verbracht. Die Überreste sind offenbar in ursprünglichem Zustand.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk003_p021_img002.jpg|Gerettete Bruchstücke der abgestürzten Deckenbilder, 3 Evangelist Johannes, A Taufe Jesu
+File:Band08_chunk003_p021_img003.jpg
+</gallery>
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Taufe Jesu|bild=Band08_chunk003_p023_img001.jpg|id=m77cs2ia}} '''TAUFE JESU''' Kleeblattförmiges Deckenbild, bruchstückhaft erhalten. Auf einer Aufnahme des {{Abk|BLfD}} von 1985 erkennt man eine weite Flußlandschaft, links begrenzt von einem Laubbaum, rechts von einer Palme. Ganz im Vordergrund stehen Johannes der Täufer im leuchtend roten Mantel, seine Attribute Kreuzstab mit Aufschrift {{Inschrift|ECCE ANG|sprache=la|typ=Beischrift|jahr=1767}}. in der Hand und das Lamm zu seinen Füßen, und Jesus, bis zu den Knien im Wasser. Zwischen ihnen wächst eine rote Sumpfblume aus dem Wasser, seitwärts tauchen zwei Enten im Schilf (spätere Zutaten). Am rechten Ufer rastet unter einer Palme eine Gruppe von Menschen, auf dem Ast eines kahlen Baums ist ein Eichhörnchen zu sehen. Von links drängt eine Volksmenge hinzu. Der Hintergrund ist Ton in Ton mit einer klassizistisch wirkenden Ruinenlandschaft ausgestaltet. In Wolken schwebt Gottvater mit der Weltkugel; er deutet auf die Geisttaube unterhalb von ihm.
+
+[[File:Band08_chunk003_p023_img001.jpg|thumb|A Taufe Jesu, vor der Zerstörung]]
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk003_p022_img005.jpg|A Taufe Jesu, Ausschnitt vor der Zerstörung
+File:Band08_chunk003_p022_img006.jpg|Zuschauer bei A Taufe Jesu, Ausschnitt
+</gallery>
+
+Das Thema wurde wohl gewählt, da Johannes der traditionelle Vorname in der Familie Herbstmayr war.
+
+{{Entität|1–4|rolle=Deckenbild|titel=Evangelisten|bild=Band08_chunk003_p022_img001.jpg|id=z8iquguq}} '''EVANGELISTEN''' (zwei erhalten) Die Zwickelbilder passten sich dem Kleeblattformat des Mittelbilds an. Die Stuckrahmen sind nur bruchstückhaft erhalten.
+
+{{Entität|1|rolle=Deckenbild|titel=Lukas|bild=Band08_chunk003_p022_img001.jpg|id=g3wc4fx0}} '''LUKAS''' Der Evangelist ist die Madonna malend wiedergegeben. Vor ihm kniet der Stier, sein Attribut, dem das Tintenfaß an eines seiner Hörner gehängt worden ist.
+
+{{Entität|2|rolle=Deckenbild|titel=Markus|bild=Band08_chunk003_p022_img003.jpg|id=ihnbc6cy}} '''MARKUS''' deutet auf das Evangelienbuch; der Löwe hält ein Tintenfaß im Maul (nicht erhalten)
+
+{{Entität|3|rolle=Deckenbild|titel=Johannes|bild=Band08_chunk003_p021_img002.jpg|id=e3tkn1ii}} '''JOHANNES''' Jugendliche Erscheinung, gekleidet in Grün und Rot. Auf seinem Knie der Adler, der im Schnabel ein Tintenfaß hält.
+
+{{Entität|4|rolle=Deckenbild|titel=Matthäus|bild=Band08_chunk003_p022_img004.jpg|id=qss9gnjy}} '''MATTHÄUS''' sitzt im Profil; der Engel hält ihm das Evangelienbuch (nicht erhalten).
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk003_p022_img001.jpg|Zwickel mit den Vier Evangelisten, vor der Zerstörung
+File:Band08_chunk003_p022_img003.jpg
+File:Band08_chunk003_p022_img002.jpg
+File:Band08_chunk003_p022_img004.jpg
+</gallery>
+
+== Quellen und Literatur ==
+
+* AEM, Pfarrei Kraiburg, Pfarrmatrikeln.
+
+* Pfarrarchiv Kraiburg, Familien- und Häuserbuch, S. 285.
+
+* Denkmäler in Bayern, Oberbayern, München 1986, S. 423.

@@ -1,0 +1,114 @@
+{{Artikel
+|Band=9
+|Chunk=1
+|Chunkseite=21
+|Originalseitenvon=38
+|Originalseitenbis=42
+|Lemma=Alzgern, ehem. Beinhaus
+|Meta=
+|Typ=Sakral
+|Ort=Alzgern
+|davor=Alzgern, Pfarrkirche Mariä Himmelfahrt
+|danach=Burghausen, ehem. Jesuitenkolleg
+|AutorIn1=Böhm, Cordula
+}}
+
+Aufbewahrungsort der Gebeine aus den aufgelassenen Gräbern, darunter ursprünglich viele bemalte Schädel; 1949/50 profaniert
+
+'''Zum Bauwerk:''' Der {{Entität|spätgotische Bau|rolle=Bauwerk|id=a9dkwf1l}} aus dem 15. Jh. wurde um 1780/90 baulich verändert und mit Fresken ausgestattet. 1949/50 Umbau zu einem Gemeinderaum: Auf der N-Seite, an der früher die Gebeine aufgeschichtet waren, wurden drei Fenster ausgebrochen und nach O eine Tür in einen neugebauten einjochigen Vorraum.
+
+Rechteckiger, dreijochiger Raum (6,44×4,70 m). Eingang von Südosten. Drei Fensterachsen. An der Südseite eine gemalte Sonnenuhr.
+
+'''Auftraggeber:''' Pfarrer {{Entität|Johann Baptist Adam Knodt|rolle=Auftraggeber|id=dy9cv8qi}} (1758–1794)
+
+'''Autor und Entstehungszeit:''' Zuschreibung an {{Entität|Franz Joseph Soll|rolle=Maler|id=gwc2wzk9}} (*1734 Friedingen/Donau, †1798 Trostberg; s. S. 244) um 1788/90
+
+Die Ausmalung des Beinhauses gilt von jeher als ein Werk Franz Joseph Solls, der 1788 die Fresken in der Pfarrkirche signiert hat. Sie zeigen eindeutig seinen Stil. Im Gegensatz zu den Fresken in der Pfarrkirche ist die Deckendekoration in reinem Zopfstil gehalten. Daraus läßt sich eine etwas spätere Datierung ableiten.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Tonne mit Stichkappen
+
+'''Rahmen:''' Gemalte Rahmung; A vergoldet, 1–4, a–b gemalte Stuckkartuschen
+
+'''Technik:''' Fresko; A, 1–4 polychrom, a–d monochrom graugrün
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 3,15 m || 2,20×2,00
+|-
+| 1–4 || 3,15 m || 1,10×1,00
+|-
+| a–d || 3,15 m || 0,60×0,55
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Signatur unterhalb von Fresko 3: {{Inschrift|Die Bilder ren. den 30. März 1875/1989|sprache=de|typ=Signatur|jahr=1875}}. Restaurator von 1989 war Fritz Riedel, Marktl/Inn. Bei dieser Restaurierung wurde die Brokatmalerei freigelegt. Die Malereien sind in ausgezeichnetem Zustand.
+
+[[File:Band09_chunk001_p020_img003.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Das Gewölbe der Kapelle ist vollkommen ausgemalt. Auf violetten Grund, der bis zu den Gewölbekonsolen herunterreicht, sind ein kreisrundes Mittelfresko (A) in goldenem Rahmen und zweimal vier imitierte Stuckkartuschen gesetzt: die vier inneren (1–4) in den Zwickeln, die vier äußeren kleineren (a–d) in den halben Zwickeln. Blickrichtung nach N. Das Programm beschäftigt sich mit Sünde und Tod, mit der Eitelkeit der Welt und der Sehnsucht nach dem Jenseits.
+
+{{Entität|A|rolle=Deckenbild|titel=Der Sündenfall|bild=Band09_chunk001_p020_img004.jpg|id=n195z1g2}} '''DER SÜNDENFALL''' {{Inschrift|An welchem Tag du von der Frucht des / Baumes eßen wirst, so mußt du des Todes sterben / Gene 12 Cap|sprache=de|typ=Bibelzitat}}. ({{Abk|Gen}} 1,17). Eine baumbestandene Landschaft stellt das Paradies dar. In der Mitte ragt der Baum der Erkenntnis auf, voll mit Früchten. Eva pflückt einen Apfel – Adam macht eine abwehrende Geste. Hinter einem Laubengang lugt ein Gerippe hervor, zu seinen Füßen eine Sense.
+
+[[File:Band09_chunk001_p020_img004.jpg|thumb|A Der Sündenfall (Franz Joseph Soll 1788/90)]]
+
+{{Entität|1–4|rolle=Deckenbild|titel=Die Eitelkeit des irdischen Lebens|id=wi3o20rw}} '''DIE EITELKEIT DES IRDISCHEN LEBENS''' Vier reich ornamentierte Kartuschen rahmen Bilder in Medaillons. Die Darstellungen haben erklärende Unterschriften.
+
+{{Entität|1|rolle=Deckenbild|titel=Tod über der Welt|bild=Band09_chunk001_p021_img001.jpg|id=xgrq92n1}} '''TOD ÜBER DER WELT''' {{Inschrift|Durch die Sünd ist der / Todt in die Welt ein/gegangen|sprache=de|typ=Bibelzitat}} (Textangabe unleserlich = Röm 5,12) Der Tod als Skelett steht auf der Weltkugel und zieht seine Sense über den Globus.
+
+{{Entität|2|rolle=Deckenbild|titel=Eitelkeit von Reichtum und Ehren|bild=Band09_chunk001_p021_img002.jpg|id=pxambh59}} '''EITELKEIT VON REICHTUM UND EHREN''' {{Inschrift|Reichthum, Weltliches und / Freiden, alles ist nur Eitelkeit. Ecclesiasticus|sprache=de|typ=Bibelzitat}} ({{Abk|Eccli}} 6,2?). Ein König wendet sich betend dem Himmel zu. Neben ihm steht ein Weihrauchfaß als Zeichen der Andacht. Auf einem Altar bringt er seine Herrschaftsinsignien dar. Am Boden liegen Pauke und Trompete und eine Laute, Hinweis auf weltliche Freuden, daneben steht eine gefüllte Geldtruhe. Ein Totenkopf erinnert daran, daß die irdischen Freuden vergänglich sind.
+
+{{Entität|3|rolle=Deckenbild|titel=Das Paradies|bild=Band09_chunk001_p021_img005.jpg|id=ugamb2m1}} '''DAS PARADIES''' {{Inschrift|Wir haben hier keine / bleibende Stätte, sondern wir / suchen die Zukünftige. / Paulus ad. Hebr. 13 C.14 V.|sprache=de|typ=Bibelzitat}} ({{Abk|Hebr}} 13,14). Eine im Strahlenkranz prangende Burgstadt stellt das Himmlische Jerusalem dar. Der Weg zu ihr geht steil bergauf. Das Falltor ist geöffnet und bereit, die Seele nach dem Tod in die ewige Heimat einzulassen.
+
+{{Entität|4|rolle=Deckenbild|titel=Das flüchtige Leben|bild=Band09_chunk001_p021_img006.jpg|id=zv66lp5q}} '''DAS FLÜCHTIGE LEBEN''' {{Inschrift|Was ist euer Leben? ein Dampf ist es der / bald verschwint. / Jacob 4 C 15 S|sprache=de|typ=Bibelzitat}} (= Jak 4,14). An einem Sockel steht ein Putto mit einer Schale vor sich. Durch ein Rohr bläst er Seifenblasen, Symbol für die Flüchtigkeit des Lebens. Der verwehende Rauch im Kohlebecken des Vordergrunds sagt dasselbe aus.
+
+<gallery mode="packed" heights="160">
+File:Band09_chunk001_p021_img001.jpg|1 Tod über der Welt
+File:Band09_chunk001_p021_img002.jpg|2 Eitelkeit von Reichtum und Ehren
+File:Band09_chunk001_p021_img005.jpg|3 Das Paradies
+File:Band09_chunk001_p021_img006.jpg|4 Das flüchtige Leben
+</gallery>
+
+{{Entität|a–d|rolle=Deckenbild|titel=Embleme|id=i788vqaa}} '''EMBLEME''' Vier reiche Ornamentkartuschen zeigen in runden Bildfeldern Embleme, Lemma jeweils unten auf der Kartusche. Die Embleme beschäftigen sich mit Tod, Auferstehung und der Sehnsucht nach dem ewigen Leben in Gott.
+
+{{Entität|a|rolle=Deckenbild|titel=Phönix im brennenden Nest|bild=Band09_chunk001_p021_img003.jpg|id=fuwux3fn}} '''{{Inschrift|POST FUNERA VIVIT|sprache=la|typ=Lemma}}''' (Nach dem Tod lebt er). Phönix im brennenden Nest. Der Phönix, der sich am Ende seines Lebens im Feuer erneuert und durch das Feuer neu geboren wird, ist Bild für die Auferstehung, hier der Menschen.
+
+{{Entität|b|rolle=Deckenbild|titel=Vogel an der Schnur|bild=Band09_chunk001_p021_img004.jpg|id=qph5rqd3}} '''{{Inschrift|CUPIO DISOLVI|sprache=la|typ=Lemma}}''' (Ich begehre losgelassen zu werden. {{Abk|Phil}} 1,23). Ein Vogel wird von einer Hand, die aus Wolken ragt, an einer Schnur festgehalten. Die ist ein Bild der Seele, die durch den irdischen Leib im Diesseits festgehalten wird, sich aber nach dem Jenseits sehnt.
+
+{{Entität|c|rolle=Deckenbild|titel=Hirsch eilt zur Wasserquelle|bild=Band09_chunk001_p021_img007.jpg|id=lh259z3m}} '''{{Inschrift|QUEM ADMODUM DESID/ERAT CERVUS AD / FONTES AQUARUM|sprache=la|typ=Lemma}}''' (Wie der Hirsch sich sehnt nach den Wasserquellen). Der Hirsch, der zu einem Wasserlauf eilt ist Bild für die Seele, die sich nach Gott sehnt.
+
+{{Entität|d|rolle=Deckenbild|titel=Sonnenblume wendet sich der Sonne zu|bild=Band09_chunk001_p021_img008.jpg|id=a6upliyh}} '''{{Inschrift|ITA DESSIDERUS / ANIMA MED / ET DOMINUM|sprache=la|typ=Lemma}}''' (Ita desiderium animae meae ad Dominum; So geht mein Verlangen nach Gott). Sonnenblume wendet sich der Sonne zu. Die Sonnenblume, die ihre Blüte stets der Sonne zuwendet, ist ein häufiges verwendetes Bild für die Liebe zu Gott. Die Inschriften von c und d sind ein Vers aus Psalm 41,2.
+
+<gallery mode="packed" heights="160">
+File:Band09_chunk001_p021_img003.jpg|a Phönix im brennenden Nest
+File:Band09_chunk001_p021_img004.jpg|b Vogel an der Schnur
+File:Band09_chunk001_p021_img007.jpg|c Hirsch eilt zur Wasserquelle
+File:Band09_chunk001_p021_img008.jpg|d Sonnenblume wendet sich der Sonne zu
+</gallery>
+
+An der O-Wand sind Reste eines Wandfreskos freigelegt worden, das aus dem 16. Jh. stammt. Es zeigt die Schutzmantelmadonna, die ihren Mantel ausbreitet, um die Menschen vor den Zornespfeilen Christi abzuschirmen.
+
+== Quellen und Literatur ==
+
+* BHStA, GL 3049 Nr. 55 Gerichtsregistraturen Neuötting – Geistl. Rat 1767–1804.
+
+* BHStA, GL 3050 Nr. 60 Gerichtsregistraturen Neuötting – Geistl. Rat 1794–99: Verlassenschaft Pfarrer Knodt von Alzgern.
+
+* StAM, »Kürchenrechnungen des Kf. Probsteygerichts Altenötting pro Anno 1787«.
+
+* Pfarrarchiv Altötting, »Kürchenrechnungen des Kf. Probsteygerichts Altenötting pro Anno 1788« (und verschiedene andere Jahrgänge).
+
+* KDB I OB (8), S. 2414–16.
+
+* Ferchl, Georg, Bayerische Behörden und Beamte, München 1908, S. 725.
+
+* Fellermeier, Max, Alzgern. Ein Beitrag zur Ortsgeschichte. In: Heimatland. Beilage zum Oettinger und Burghauser Anzeiger, hg. Von Max Fellermeier Jg. 6, 1955, S. 1–5, 9-16, 17-21.
+
+* Handbuch des Bistums Passau, hg. vom Bischöflichen Ordinariat Passau, 1981, S. 348.
+
+* Dehio 1990, S. 36 f.

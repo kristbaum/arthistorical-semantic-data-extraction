@@ -52,6 +52,9 @@ def subscript_identifiers(text: str) -> str:
     ident_re = re.compile(rf"(?<![\w<>/])(?<!\w-)({letters})(\d{{1,2}})(?:[-–](\d{{1,2}}))?(?![\w<])")
 
     def sub(m: re.Match) -> str:
+        # a verse in a printed Bible citation, not field V: »Gen. C. V8 (sic!)«
+        if m[1] == "V" and re.search(r"\bC(?:ap)?[.:]\s*(?:\d+[.,]?\s*)?$", m.string[:m.start()]):
+            return m.group(0)
         rng = f"{m[2]}–{m[3]}" if m[3] else m[2]
         return f"{m[1]}<sub>{rng}</sub>"
 

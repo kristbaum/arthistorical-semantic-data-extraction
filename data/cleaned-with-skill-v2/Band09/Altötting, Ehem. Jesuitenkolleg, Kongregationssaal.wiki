@@ -1,0 +1,60 @@
+{{Artikel
+|Band=9
+|Chunk=1
+|Chunkseite=12
+|Originalseitenvon=22
+|Originalseitenbis=23
+|Lemma=Altötting, Ehem. Jesuitenkolleg, Kongregationssaal
+|Meta=
+|Typ=Sakral
+|Ort=Altötting
+|davor=Altötting, Ehem. Jesuitenkolleg, Kirche St. Magdalena
+|danach=Altötting, Institut der Englischen Fräulein, Institutskirche Mariä Vermählung
+|AutorIn1=Böhm, Cordula
+}}
+
+Teilweise noch vorhandene Gemäldeausstattung aus der Barockzeit
+
+{{Entität|Kongregationssaal|rolle=Bauwerk|id=amzyz2gt}}, sog. Josephisaal
+
+'''Zum Bauwerk:''' Der Kongregationssaal grenzt im N an die Kirche. Er wurde unmittelbar vor dem Kirchenneubau 1696 erbaut. Er war ab 1615 Versammlungs- und Andachtsraum für die 1599 gegründete Marianische Kongregation, wurde aber auch zu Theateraufführungen und Festen benutzt. Der Saal (21×13 m, Höhe 7,30 m) von doppelter Stockwerkshöhe im zweiten und dritten Obergeschoß des dreistöckigen Gebäudes. Ursprünglich hatte er eine hölzerne Flachdecke. Die Wandfelder – oval und rechteckig – an der Nord- und Südseite zeigen Bilderzyklen.
+
+'''Auftraggeber:''' Der Rektor des Jesuitenkollegs, P. {{Entität|Jacobus Prugger|rolle=Auftraggeber|id=gw59le08}}, unter finanzieller Beteiligung von Mitgliedern der Kongregation, wie Wening bemerkt: »aus Gutthätigkeit etlicher Particular-Personen von Grund auf erbaut«.
+
+'''Autor und Entstehungszeit:''' Der Zyklus »Marianisches Vertrauen« ist ins erste Jahrzehnt des 18. Jh. zu datieren. Möglicherweise ist der 1705/21 in Altötting ansässige Maler {{Entität|Joseph Paur|rolle=Maler|id=bdjtbcf3}} sein Autor (vgl. Antependien in Feichten).
+
+Das ehemalige Altargemälde Mariä Verkündigung hängt jetzt im Stuckrahmen über der Sakristeitür; über der Eingangstür hängt ein Ölgemälde mit der Darstellung des hl. Joseph. Beide Gemälde sind {{Entität|Franz Joseph Lederer|rolle=Maler|id=kjztrqq6}} zuzuschreiben.
+
+== Befund ==
+
+'''Rahmen:''' Die Bilder sind in die Stuckdekoration eingelassen.
+
+'''Technik:''' Öl auf Leinwand, polychrom.
+
+'''Erhaltungszustand und Restaurierungen:''' Der Saal wurde 1869/71 auf Kosten der ehemaligen Jesuitenbibliothek um die Hohlkehle erhöht und erhielt ein Deckengemälde von {{Entität|Franz Xaver Zimmer|rolle=Maler|id=ifnsc389}} aus Wurmannsquick. 1917 wurden Hohlkehle und Decke von Vitzthum-Schlee, Altötting, zusätzlich mit Dekorationsmalerei geschmückt. 1863/64 brachte der Maler {{Entität|Dehm|rolle=Maler|id=lywtqtp9}} in den oberen ovalen Stuckmedaillons der Wände einen Josephszyklus in Ölmalerei an. Zu eventuell darunterliegenden Bildern gibt es keine Befunde. Bei der Restaurierung 1983/84 wurde in den rechteckigen Stuckfeldern unterhalb der Ovalbilder die ursprüngliche Reihe von Öl/ Leinwandgemälden wieder angebracht (Zyklus »Marianisches Vertrauen«). Bei dieser Gelegenheit wurde weiter unten an den Wänden ein barocker Freskenzyklus mit Putten aufgedeckt, bei dem aber die barocke Substanz weitgehend zerstört ist.
+
+== Rekonstruktion der Ausmalung ==
+
+Josephszyklus: In Wenings Beschreibung ist von einer Stuckdekoration, von Gemälden an Mauer und Wänden die Rede und von einem Josephszyklus: »Das schöne Gebäu stehet in zwey Gaden abgetheilet / und gibt / wegen der hipschen Ordnung dem Platz der heiligen Capellen nit ein geringe Zierd. Inwendig ist es allenthalben mit Gipswerck sauber ausgeziehrt, dessen Maur und Wendten die Sinnreiche bilder / so das Leben des H. Nähr-Vatters Christi zierlich vorstellen / und nit weniger zur Erweckung der Andacht christlicher Hertzen dienen.« Der Josephszyklus befand sich vermutlich in den querovalen Wandfeldern.
+
+Zyklus »Marianisches Vertrauen«: Erhalten hat sich ein Gemäldezyklus an den Wänden; Abfolge an der S-Seite von W nach O, an der N-Seite von O nach W.
+
+{{Entität|1|rolle=Deckenbild|titel=Marianische Arbeit|id=osws90yj}} {{Inschrift|Marianische Arbeit – P. Paschalis bey seiner Heerdt bettendt, wirdt öffters von MARIA besucht (P. Joann de S. Maria)|sprache=de|typ=Beischrift}}.
+
+{{Entität|2|rolle=Deckenbild|titel=Marianische Hoffnung|id=nenu86k6}} {{Inschrift|Marianische Hoffnung – JESUS MARIAE zu Lieb erbarmt sich eines Armen Soldaten alo De salo|sprache=de|typ=Beischrift}}.
+
+{{Entität|3|rolle=Deckenbild|titel=Marianische Hilff|id=f1i6nzdq}} {{Inschrift|Marianische Hilff. Dem dapfern Verfechter der Ehre MARIAE D. Joanni Damascenos wirdt ergaenzt die abgehackhte Handt. Ex Vita|sprache=de|typ=Beischrift}}.
+
+{{Entität|4|rolle=Deckenbild|titel=Marianische Lieb|id=i9bpsmo7}} {{Inschrift|Marianische Lieb. Maximmilian Hertzog in Bayrn schenckhet Sein Hertz MARIA zu Altenoettingen|sprache=de|typ=Beischrift}}. Beigefügt ist der sog. Blutweihebrief des Kurfürsten im Wortlaut.
+
+{{Entität|5|rolle=Deckenbild|titel=Marianischer Eüfer|id=mvjftv58}} {{Inschrift|Marianischer Eüfer – Casimir Königl. Prinz in Pollen liebet MARIA biß in daß Grab|sprache=de|typ=Beischrift}}.
+
+{{Entität|6|rolle=Deckenbild|titel=Marianischer Trost|id=bs4k2o6f}} {{Inschrift|Marianischer Trost – MARIA beschützt Henricum ab Heyden den ihren gewesten Sodalem vor den Dämonen bei seim Tod. 1587|sprache=de|typ=Beischrift|jahr=1587}}.
+
+{{Entität|7|rolle=Deckenbild|titel=Marianische Andacht|id=wq64zwv9}} {{Inschrift|Marianische Andacht – Claudius Bernardus Priester in Paris erlangt alles von MARIA durch sein Gebet. am III. Mar. P. Bari i 23. Maij|sprache=de|typ=Beischrift}}.
+
+{{Entität|8|rolle=Deckenbild|titel=Marianische Treue|id=kc2fez5f}} (Ergänzung von {{Entität|Sebastian Brandstetter|rolle=Maler|id=ofjmz1ls}} 1987) {{Inschrift|Marianische Treue. – Pater Rupert Mayer SJ von Papst Johannes Paul II. seliggesprochen 3. Mai 1987|sprache=de|typ=Beischrift|jahr=1987}}.
+
+== Quellen und Literatur ==
+
+* Marianische Lebenswerte. Bilderzyklus im Kongregationssaal Altötting, Broschüre (o.O., o.J.)

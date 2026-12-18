@@ -558,7 +558,7 @@ Im Osten und Westen sieht man noch je einen durch die späteren Einbauten angesc
 
 [[File:Band03-2_chunk002_p021_img004.jpg|thumb|I<sub>1</sub> Puttenpaar bei Fides (Zustand 1988)]]
 
-{{Entität|II<sub>1</sub>|rolle=Deckenbild|titel=Puttenpaar bei Spes|bild=Band03-2_chunk002_p021_img001.jpg|id=pi8xgcc7}} Zwei Putten, der linke mit Palmzweig, der rechte mit Blumen
+{{Entität|II<sub>1</sub>|rolle=Deckenbild|titel=Puttenpaar bei Spes|bild=Band03-2_chunk002_p021_img002.jpg|id=pi8xgcc7}} Zwei Putten, der linke mit Palmzweig, der rechte mit Blumen
 
 {{Entität|II<sub>2</sub>|rolle=Deckenbild|titel=Puttenpaar bei Spes|bild=Band03-2_chunk002_p021_img002.jpg|id=ezmle7ym}} Zwei Putten, der linke mit Blumen oder Zweigen, der rechte mit Palmzweig und Blumen (Spes)
 
@@ -567,7 +567,7 @@ File:Band03-2_chunk002_p021_img002.jpg|II<sub>1–2</sub> Puttenpaare bei Spes (
 File:Band03-2_chunk002_p021_img003.jpg
 </gallery>
 
-{{Entität|III<sub>1</sub>|rolle=Deckenbild|titel=Puttenpaar bei Caritas|bild=Band03-2_chunk002_p013_img006.jpg|id=v8xwqnkc}} Zwei Putten, links mit Blumenkranz, rechts mit Strauß und Palmzweig
+{{Entität|III<sub>1</sub>|rolle=Deckenbild|titel=Puttenpaar bei Caritas|bild=Band03-2_chunk002_p021_img005.jpg|id=v8xwqnkc}} Zwei Putten, links mit Blumenkranz, rechts mit Strauß und Palmzweig
 
 {{Entität|III<sub>2</sub>|rolle=Deckenbild|titel=Puttenpaar bei Caritas|bild=Band03-2_chunk002_p021_img005.jpg|id=mxo16sp3}} Zwei Putten, links mit Lorbeerkranz, rechts mit Blumen und Früchten in einem Tuch (Caritas)
 
@@ -585,7 +585,7 @@ File:Band03-2_chunk002_p021_img102.jpg|IV<sub>1–2</sub> Puttenpaare bei Pruden
 File:Band03-2_chunk002_p021_img007.jpg
 </gallery>
 
-{{Entität|V<sub>1</sub>|rolle=Deckenbild|titel=Puttenpaar bei Temperantia|bild=Band03-2_chunk002_p012_img003.jpg|id=pogr1kol}} Zwei Putten, der linke mit Blumenstrauß, der rechte mit einer großen Lilie und einem auseinanderfallenden Strauß
+{{Entität|V<sub>1</sub>|rolle=Deckenbild|titel=Puttenpaar bei Temperantia|bild=Band03-2_chunk002_p021_img008.jpg|id=pogr1kol}} Zwei Putten, der linke mit Blumenstrauß, der rechte mit einer großen Lilie und einem auseinanderfallenden Strauß
 
 {{Entität|V<sub>2</sub>|rolle=Deckenbild|titel=Puttenpaar bei Temperantia|bild=Band03-2_chunk002_p021_img008.jpg|id=z0xuwzqi}} Zwei Putten, zwischen sich ein Füllhorn haltend, der linke hebt einen Blumenstrauß hoch, der rechte umfaßt einen Strauß von Kornähren (Temperantia)
 

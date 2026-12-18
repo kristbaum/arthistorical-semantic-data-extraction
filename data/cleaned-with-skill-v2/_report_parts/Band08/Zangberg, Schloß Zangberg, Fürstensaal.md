@@ -1,0 +1,32 @@
+## Band08 / Zangberg, Schloß Zangberg, Fürstensaal
+<!-- started: 2026-12-18T16:29:40+01:00 -->
+- LEFTOVER p003: building list »Fürstensaal / Ahnensaal S. 316« — deleted (navigation).
+- ENTITY: no usable opening sentence for an automatic Bauwerk (the four address lines run together); Bauwerk marked by hand on »Ehem. Schloß der Freiherren von Neuhaus«, Raum on »Saal« in Zum Bauwerk.
+- RESTORED p004: room line »Fürstensaal im Hauptgeschoß, z.Z. Speisesaal« above Zum Bauwerk (Transkribus/scan), as bold paragraph — reviewer: decide whether it should be a room heading.
+- SLIP p004: Brenni contract »am 22.2.1684« → printed »22. 11. 1684« (scan).
+- OCR p004: »dem Peter Mahler Farban Aufdatz reiben« (Surya repeat) → »Farben reiben« (scan).
+- OCR p003: »in rechten Winkel«, »zahlreicher Wasserbecken«, »damal gerade«, »die Alper«, »auf der Garten geht« → im / zahlreichen / damals / Alpen / auf den (scan).
+- SCAN p005: Auftraggeber cross-reference »Ikonographie des Ahnensaals S. 221f. und 240f.« → printed »Ahnensaals, S. 331 f. und 340 f.).« (Transkribus, scan).
+- SCAN p006: »Bild XVI, das Porträt Karl Albrechts« and »eng gedrängt mit XVI, XII und XIII« → printed »XVIII« (both OCRs, scan).
+- SCAN p008: entry »XIV WILHELMVS DEVOTVS« → printed »XIIII« (both OCRs, scan; caption reads XIV). Painting template set by hand (bild=p007_img003) since no caption starts with XIIII.
+- SCAN p008: »6,80 m breit« → »6,80 breit«; »eine Achse des Kamins ein« → printed »der Kamin«; inventory quote »22 Gemälde … lauter Porträt« → printed »22 Gemähl … lautter Portrait« (both OCRs).
+- RESTORED/SCAN p007: the left edge of the left column is cut off on the scan (some letters to a word per line lost; Transkribus has a little more). Pass 1 had garbled it into fragments and an invented paraphrase of entry IV (»der Strengen … der Niederbayern regierte … die Hand am Schriftstück«). Rebuilt the paragraph »Zu den bildlichen Vorlagen …«, the list head »I–XVIII (in chronologischer Reihenfolge …)« and entries I–V from scan + Transkribus; conjectured letters/words are in [square brackets]: »See[lig; z]u«, »Hg. Hans […]entin u. a.«, »/ D: [BAV.]«, »[von F]riedrich Barbarossa«, »(1180–83)« (printed »…-83)«), »[…]ick ins Freie« (Blick/Ausblick?), »[sind] größer«, »[D: B]AV«, »[D: BA]V.«, »[auf de]m Tisch«, »[Er teilt]e«, »[der in] Niederbayern«, »an [einem] Schriftstück«, »teilten die Herrschaft in [Oberb]ayern«, »[Rudolf] in München«; certain completions written without brackets (Wittelsbacher, Rekonstruktionsvorschlag, Herzog von Bayern, Innenraum, Herrscher, Ludwig der Bayer, Ludwigs II.). Opening »(« before »Zu den« conjectured from the closing »)«. CHECK against another copy of the book.
+- LEFTOVER p007: duplicate truncated fragment of entry IV (»e, älterer Sohn Ottos II. …«) — deleted.
+- LAYOUT: Beschreibung title »GENIUS IMPERII ROMANI – TRIUMPH DES HEILIGEN ROMISCHEN REICHS« → RÖMISCHEN, bolded and joined to its text; no identifier printed (caption has »A«), painting template set by hand with bild=p005_img002.
+- LAYOUT: »RAHMENSTÜCKIERUNG« → printed »RAHMENSTUCKIERUNG«; caps titles RAHMENSTUCKIERUNG, I–XVIII HERRSCHER …, DIE SCHLACHT VON AMPFING, KAISERBÜSTEN, KAMIN bolded.
+- LAYOUT: »== Rekonstruktionsvorschlag (siehe Skizze S. 307) ==« → »=== … ===« (printed as a plain run-in line inside Beschreibung; at level 2 it split the section).
+- SLIP p007: »Ludwig II. der Strengen« → »Strenge«; »Albrecht IV der Weise« → »IV.«; »DQVICVS«/»UDOVICVS« → LVDOVICVS; »zusammer« → »zusammen«; split words »Ste phans«, »Bru der«, »Fried rich« joined.
+- CAPTION p005 img001: »Die Decke des Fürstensaals mit Rahmenstuck von G. B. Brenni 1686« (from the sheet); placed after the Rahmenstuckierung paragraphs.
+- CAPTION p006/p007: SRC captions were shifted or garbage (img002 »I Stephan II. mit der Hafte«, img008 »Albrecht III. der Fromme«, img012 »I VVIII Homoshaman …«, p007 img005 »VII Kurfürst Max Emanuel«, img008 »VII. Kurfürstin Maria Antonia«) — all replaced from the captions sheets.
+- GALLERY I–XVIII: 18 portraits (p006 img001–011, p007 img001–006, p008 img001) after entry XVIII.
+- GALLERY XVI<sub>a</sub>–XVIII<sub>a</sub>: p007 img007, img009, p008 img002 after their paragraph. The printed group labels »I–XVIII Herrscher aus dem Haus Wittelsbach« and »XVI<sub>a</sub>–XVIII<sub>a</sub> Porträts der Kurfürstinnen im Fürstenzimmer« are not used as captions.
+- BADCROP p006 img012: near-duplicate (inside img011, XI) — kept caption-less after the gallery, can be removed.
+- BADCROP p007 img008: near-duplicate (inside img007, XVI<sub>a</sub>) — kept caption-less after the gallery, can be removed.
+- RESTORED p007 img009: SRC line named »Band08_chunk007_p007_img009« without ».jpg« (BAD-FILENAME) — replaced by the real crop Band08_chunk007_p007_img009.jpg (XVII<sub>a</sub> Maria Antonia).
+- NOCAPTION p004 img001: the »Rekonstruktionsvorschlag einer Hängung« plan (label inside the drawing, no printed caption) — placed after the Rekonstruktionsvorschlag text.
+- MISSING p004: the second plan »Fürstensaal jetzige Hängung« (left page, p306) has no crop — a drawing, not re-cut (budget rule).
+- LAYOUT: Befund »Maße« → table (Höhe / Stich / Maße).
+- ENTITY: painter named only in the signature »P. Ayersch...« and in the archive quote »Maler Peter«; no Maler template set (both excluded by the rules). Kendlpacher (overpainted XVII), Franz Joseph Winter (XVIII), Joseph Anton Haas (Ampfing copy) are named outside the three person sections — not marked.
+- INSCRIPTION: 17 portrait name inscriptions (I–XVII) as Beischrift/la; signature »P. Ayersch... / Pinxit 1687« as Signatur 1687. The Thesenblatt motto in Zur Ikonologie (not painted here) left plain.
+- CHECK: portraits I–XVIII and XVI<sub>a</sub>–XVIII<sub>a</sub> are wall oil paintings but get rolle=Deckenbild automatically (per the W-field rule); VII titel is »Johann II« (finalize drops the final period of the caption).
+<!-- done: 2026-12-18T16:38:59+01:00 -->

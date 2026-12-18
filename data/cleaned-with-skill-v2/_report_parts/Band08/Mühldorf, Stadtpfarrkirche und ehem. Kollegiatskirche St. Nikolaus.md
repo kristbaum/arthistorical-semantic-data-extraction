@@ -1,0 +1,15 @@
+## Band08 / Mühldorf, Stadtpfarrkirche und ehem. Kollegiatskirche St. Nikolaus
+<!-- started: 2026-12-18T08:19:21+01:00 -->
+- CHECK: check_preservation FAIL »images lost: Band08_chunk004_p001.jpg« — a bad file name from pass 1 (names no crop); its caption belongs to p009_img001 (UNUSED-CROP, restored) — intended.
+- RESTORED p012–p015 (from Transkribus, checked against the scan): entries B<sub>1–4</sub> VIER KIRCHENVÄTER (B<sub>1</sub>–B<sub>4</sub>), C<sub>1–2</sub> EMBLEME (C<sub>1</sub>, C<sub>2</sub>), the D program quote »Anfang zum Mahlen …« (items 1–4), D<sub>1–2</sub> EMBLEME (D<sub>1</sub>, D<sub>2</sub>), D<sub>a–d</sub> PUTTEN (D<sub>a</sub>–D<sub>d</sub>), W<sub>1–2</sub>, W<sub>1</sub> ZWÖLF APOSTEL, W<sub>2</sub> VIERZEHN NOTHELFER — all missing in the source.
+- RESTORED p011: paragraph »Im 4. Buch, Kap. 6, wird das Ereignis geschildert … konnte nichts mehr ausrichten.« (inside the text crop p011_img003, read from the scan).
+- RESTORED p006/p007: end of the Auftraggeber paragraph »… am südlichen Wandpfeiler bei der Kanzel; Porträt im Heimatmuseum, Abb. in Mühldorf 1995, S. 233).«
+- OCR p007: pass 1 had added a modernised second copy of the program quote (»Unvorgreiffliche Gedanken zur Ausmalung … dessen heiligen …«, blockquote) — invented, removed; the printed version kept and its split words rejoined.
+- LEFTOVER: running headers »== MÜHLDORF ==«, »== MUHLDORF ==«, the next article's »== Filialkirche St. Katharina ==«, author initials »A. B./C.B./J. T.« removed; »== Quellen und Literatur ==« heading restored, bibliography split one per line (»D 11371« not printed, dropped).
+- LAYOUT: entry A and the scene titles of A, B, C were headings (»== A TAUFE … ==«, »== SEEWUNDER (W-Seite) ==«, »== Die Szene folgt dem schriftlichen Entwurf ==« …) — made run-in entry titles / text as printed; sentences split by images and page breaks rejoined; §3.8 list of the place's buildings made a list.
+- CAPTION: captions restored/fixed from the scan — p006_img001 floor plan (had »Der Kirchenraum«), p006_img002 »Der Kirchenraum«, p007_img001 A<sub>2</sub>, p010_img001 (had the Arius caption), p010_img002 (UNUSED-CROP, restored) Arius, p011 B<sub>1</sub>–B<sub>4</sub> (gallery), p012_img001/002 C<sub>1</sub>/C<sub>2</sub>, p012_img003 C, p013 »D<sub>a–d</sub> Putten«, p014 »Ausschnitt aus Fresko D« (was »Fresko I«), p015 W<sub>1</sub>/W<sub>2</sub>.
+- RECROPPED p007: A<sub>1</sub> Segelschiff im Sturm had no crop — cut as Band08_chunk004_p007_img101.
+- BADCROP p011_img003: crop holds text — kept caption-less.
+- OCR: A<sub>1</sub> AUFGEHENDE SONNE → A<sub>2</sub>; Befund D<sub>a-c</sub> → D<sub>a-d</sub>; »in Fresko I« → B; Patrozinium »St Nikolau«; NIKOLAUS' BROT → NIKOLAUS-BROT; Gran → Grau; Figuren stils, beige mischt, nach → noch; many split words in the program quotes (Stel lung, tra gend …) and OCR slips (Enge, Zeicher, Entsetzer, Requisiter, Edelgesteiner, »Gedanke)«, »(steht)«) fixed from Transkribus/scan.
+- CHECK: old-spelling slips in the quotes left as both OCRs read them (»drey Dinger«, »in Lifter«, »Chrisamheme«, »spiritun«).
+<!-- done: 2026-12-18T08:24:55+01:00 -->

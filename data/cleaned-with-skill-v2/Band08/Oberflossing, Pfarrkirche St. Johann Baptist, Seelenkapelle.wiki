@@ -1,0 +1,50 @@
+{{Artikel
+|Band=8
+|Chunk=5
+|Chunkseite=3
+|Originalseitenvon=203
+|Originalseitenbis=203
+|Lemma=Oberflossing, Pfarrkirche St. Johann Baptist, Seelenkapelle
+|Meta=
+|Typ=Sakral
+|Ort=Oberflossing
+|davor=Oberflossing, Pfarrkirche St. Johann Baptist
+|danach=Oberneukirchen, Pfarrkirche St. Margareta
+|AutorIn1=Böhm, Cordula
+}}
+
+'''Zum Bauwerk:''' Die {{Entität|Seelenkapelle|rolle=Bauwerk|id=zv25dajv}} wurde 1749 durch den Kraiburger Maurermeister {{Entität|Marx Weidinger|rolle=Baumeister|id=fnvplvcp}} im S an die westliche Vorhalle angebaut.
+
+Kleiner quadratischer Raum (3,70×3,70 m), Chor mit dreiseitigem Schluß (2,70×3,10 m), der durch zwei Fenster im O und W belichtet ist. Das Fresko befindet sich im {{Entität|Chor|rolle=Raum|id=vcm39la1}}.
+
+'''Auftraggeber:''' Die Ausstattung wurde zu einem Teil aus einem Legat von {{Entität|Maria Klara Schwankler|rolle=Auftraggeber|id=g8izzacp}} bezahlt, Schwester des verstorbenen Pfarrers {{Entität|Wolfgang Joseph Schmid|rolle=Person|id=ktw307bt}} (1720–36) aus Mühldorf und Nachfahrin des Stifters der Annabrunner Kirche (s. S. 27); zum andern Teil von Pfarrvikar {{Entität|Ignaz Erber|rolle=Auftraggeber|id=h2o52uww}}. »Ao 1749 ist der Armen Seelen Kerker oder Vorkapellen mit Kosten 160 fl. erbauet und geziehret worden, woezue die Viel Edele Frau Maria Clara Schwanckhlerin, derzeit hochfstl. Salzburg. OberJägerin, gewesten Pfarrherren zu Flossing Wolfgang Joseph Schmid Schwester, 100 fl., das übrige ich Pfarrer beygetragen ... « (Merkbuch von Pfarrer Erber).
+
+'''Autor und Entstehungszeit:''' Autor unbekannt, 1749
+
+In den Kirchenrechnungen des Gerichts Mörmoosen tritt im Zeitraum 1750/66 als einziger Maler {{Entität|Johann Michael Lechner|rolle=Person|id=xung93ow}} auf, bürgerlicher Maler in Neuötting (Antependien und Faßarbeiten in Flossing, Oberneukirchen und Grünbach, 1766 Fassung der Taufkuppel). Möglicherweise ist er der Autor der Ausmalung. Bis jetzt sind von ihm keine Gemälde bekannt.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Tonne mit Stichkappen
+
+'''Rahmen:''' Gemalte Rahmung
+
+'''Technik:''' Fresko, polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+| K || Höhe 4,15 m || 2,70 × 3,10
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Die Malereien in der Kapelle wurden während der Restaurierung 1910/16 durch die Firma Vitzthum und Schlee, Altötting, ausgebessert.
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|K|rolle=Deckenbild|titel=Johannes der Täufer als Patron in der Sterbestunde|bild=Band08_chunk005_p002_img002.jpg|id=n52e03fx}} '''JOHANNES DER TÄUFER ALS PATRON IN DER STERBESTUNDE''' Die Darstellung bezieht sich auf die am 28. Februar 1746 konfirmierte St.-Johannes-Baptist-Bruderschaft, deren Anliegen u.a. eine gute Sterbestunde ist. Johannes der Täufer, Beschützer der Armen Seelen, ist Patron für einen gnädigen Tod.
+
+Das Medaillon mit der Darstellung ist von einem perspektivisch verkürzten Rahmen umgeben, dessen Bemalung mit Ornamenten kaum original ist. Das Bild zeigt einen kranken Menschen auf dem Sterbebett. Das Gericht, das ihm droht, ist dargestellt durch einen überdimensionalen Höllenrachen, aus dessen feuerspeiendem Schlund Teufelchen mit Spießen herausklettern, und durch die Figur Christi in Wolken, der den Stab über den Kranken bricht. Der Sterbende hält in der Rechten Sterbekerze und Rosenkranz und klammert sich mit der Linken an den hl. Johannes den Täufer, der als Fürbitter übergroß in Schurz und rotem Tuch neben dem Bett steht. Zu seinen Füßen ruht das Lamm; im Hintergrund ist eine Landschaft zu erkennen.
+
+[[File:Band08_chunk005_p002_img002.jpg|thumb|K Johannes der Täufer als Patron in der Sterbestunde]]
+
+{{Entität|a–d|rolle=Deckenbild|titel=Arme Seelen|id=rypv4ka7}} '''ARME SEELEN''' In den vier Gewölbezwickeln sind in den Flammen des Fegfeuers vier Arme Seelen dargestellt: zwei Männer und zwei Frauen. Die beiden Darstellungen zuseiten des Altars zeigen sie mit Handschellen an Steinklötze gefesselt. Tränen quellen aus ihren Augen. Den beiden Seelen auf den gegenüberliegenden Zwickeln reicht jeweils eine Hand aus den Wolken links den Kreuzstab des Johannes, rechts einen Bruderschaftsstab mit der Taufe Jesu auf dem Schild, an den sie sich klammern: die Fesseln sind verschwunden.

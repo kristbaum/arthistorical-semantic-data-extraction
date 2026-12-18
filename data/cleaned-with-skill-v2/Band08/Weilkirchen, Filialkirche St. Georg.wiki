@@ -1,0 +1,141 @@
+{{Artikel
+|Band=8
+|Chunk=6
+|Chunkseite=21
+|Originalseitenvon=286
+|Originalseitenbis=293
+|Lemma=Weilkirchen, Filialkirche St. Georg
+|Meta=
+|Typ=Sakral
+|Ort=Weilkirchen
+|davor=Wang, Pfarrkirche St. Georg
+|danach=Wimpasing bei Ampfing, Sog. Schweppermannkapelle
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=ta9dthqg}}, Pfarrkuratie Zangberg (Pfarrverband Ampfing), Gemeinde Zangberg, Erzdiözese München und Freising; z. Z. der Ausmalung gehörte Weilkirchen zur Pfarrei Lohkirchen, Erzdiözese Salzburg. Weilkirchen war Herrensitz im Besitz der Grafen von der Wahl auf Zangberg. Salzburgisches Vogtgericht Mühldorf, Gericht Neumarkt.
+
+'''Patrozinium:''' St. Georg
+
+'''Zum Bauwerk:''' Der Bau besteht aus einem noch spätromanischen, außen durch Friese gegliederten Rechteckchor und einem gotischen {{Entität|{{Abk|LHs}}|rolle=Raum|id=mo7y37c0}} (Weihe 20.4. 1518). Der Glockenturm aus Backstein steht auf dem Hang, den das Hochufer der Isen bildet, etwa 100 Meter nördlich der Kirche. Es gibt nur spärliche Hinweise zu Umbau und Ausstattung der Filialkirche. Das Datum der Barockisierung ist unbekannt, sie könnte schon im späten 17. Jh. im Zusammenhang mit neuen Seitenaltären erfolgt sein, vielleicht auch 1765/66 unter der Bauleitung von {{Entität|Johann Georg Hechel|rolle=Baumeister|id=r7svlpjk}} (565 {{Abk|fl.}}). Damals übermalte der Neumarkter Maler {{Entität|Anton Zelcker|rolle=Person|id=k6zhfqp9}} die spätgotischen lebensgroßen Apostelfiguren (1906 wieder freigelegt) und freskierte ornamental gerahmte Apostelleuchter. Neuer Hochaltar 1789 (Altarblatt Nepomuk della Croce). Ausmalung 1796.
+
+Saal (13,80×7,80 m) zu vier Jochen, eingezogener zweijochiger {{Entität|{{Abk|AR}}|rolle=Raum|id=nxdkdsap}} (6,60×5,50 m) mit geradem Schluß, Pilastergliederung. Sakristei mit darüberliegendem Oratorium im westlichen {{Abk|AR}}-Joch auf der S-Seite. Belichtung durch Rundbogenfenster in {{Abk|LHs}} und {{Abk|AR}}; Rundfenster im Westen hinter der Orgel und im Osten hinter dem Altar.
+
+'''Auftraggeber:''' {{Entität|Maria Josepha Gräfin von der Wahl|rolle=Auftraggeber|id=yncmpkoh}}, geb. von Neuhaus, Hofmarksherrin von Zangberg (1759–1807). Pfarrer von Lohkirchen z. Z. der Ausmalung waren {{Entität|Joseph Johann Nepomuk Weiß|rolle=Person|id=uf38pyua}} (1777–95) und {{Entität|Georg Franz Schauer|rolle=Person|id=jg9yex29}} (1796–1816). Pfarrer Weiß hat sich mit seiner Gemeinde auf dem Altarblatt des Johann-Nepomuk-Altars (südlicher Seitenaltar) porträtieren lassen, das wie auch das nördliche Seitenaltarblatt mit dem hl. Sebastian als Werk {{Entität|Franz Xaver Hornöcks|rolle=Maler|id=s3nujaaw}} anzusehen und damit in die Zeit der Ausmalung zu datieren ist. Pfarrer Weiß hatte die Pfarrkirche Lohkirchen, die eine der reichsten im Gericht war, 1779/1790 im Stil des Rokoko umgestalten lassen (1869 regotisiert) und dazu die gleichen Künstler beauftragt: die Brüder {{Entität|Johann Philipp|rolle=Person|id=zt0e77dr}} und {{Entität|Johann Michael Wagner|rolle=Person|id=zcrowqq4}} für Stuck, Altäre, Kanzel und Tabernakel, {{Entität|Johann Nepomuk della Croce|rolle=Person|id=wjnft3hx}} für Altarbild und Franz Xaver Hornöck für Fresken.
+
+'''Autor und Entstehungszeit:''' Franz Xaver Hornöck (*1752 Schönau bei Eggenfelden †1822 Salzburg) Signatur in B: {{Inschrift|Xaver Hornök / Pinxit. 1796|sprache=la|typ=Signatur|jahr=1796}}.
+
+Franz Xaver Hornöck ist ein sehr später Vertreter der Deckenmalerei in Bayern. Er war 1777/96 fast ausschließlich im Bereich des Gerichtes Neumarkt bzw. der Klosterhofmark St. Veit als Faß-, Altarbild- und Freskomaler tätig. Die Ausmalung von Weilkirchen, die späteste Deckenmalerei im Landkreis, steht als einziges gut erhaltenes Werk Hornöcks vor uns. Einzelne Motive zeigen deutliche Anklänge an den Augsburger Rokokomaler Johann Wolfgang Baumgartner, dessen Werk in Stichen weitverbreitet war.
+
+[[File:Band08_chunk006_p019_img002.jpg|thumb|Der Kirchenraum]]
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} und {{Abk|AR}} Tonne mit tief herabgezogenen Stichkappen (verschliffenes gotisches Kreuzgewölbe)
+
+'''Rahmen:''' A, B, C, 1-6, C<sub>1–2</sub>, W<sub>1–4</sub> goldfarbene Stuckprofilrahmen, a–h gemalte Rocaillekartuschen in Stuckprofilfeldern, die die Stichkappen einfassen, EU Holzprofilleiste
+
+'''Technik:''' A–C, 1-6, C<sub>1–2</sub>, W<sub>1–4</sub> Fresko; polychrom; a–h, C<sub>1–2</sub> Fresko; abwechselnd monochrom gelb (a, c, f, h) bzw. grün (b, d, e, g, C<sub>1–2</sub>); EU Öl auf Leinwand; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße !! Bemerkung
+|-
+| A || 7,20 m || 4,40 × 3,10 ||
+|-
+| B || 7,20 m || 5,60 × 3,20 ||
+|-
+| C || 6,70 m || 4,80 × 2,55 ||
+|-
+| 1–6 || || 1,90 × 1,90 ||
+|-
+| a–h || || ca. 0,40 × 0,40 ||
+|-
+| EU || || 1,70 × 1,50 ||
+|-
+| W<sub>1–4</sub> || || 0,50 || Durchmesser
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1893/94 Entfeuchtungsmaßnahmen; ein Gotisierungsprojekt kam nicht zur Durchführung. Bei der Innenrestaurierung 1904 durch Firma Josef Elsner, München, wurden durch den Münchner Kunstmaler Max Vogt spätgotische Wandmalereien freigelegt: Zehn Apostel, und über der Eingangstür an der N-Seite die Darstellung des Falls Jesu unter dem Kreuz. C<sub>1–2</sub> und a–h, die Malereien in den Zwickeln des ARs und in den Stichkappen, sind neubarocke Gemälde, die von Elsner entworfen und von den Kunstmalern Anton Ranzinger und Christian Lessig ausgeführt wurden. Die vom {{Abk|BLfD}} damals als Vorbedingung für deren Ausführung angeordnete Suche nach originalen barocken Malereien verlief offenbar ergebnislos; bzw. es ist nicht bekannt, inwieweit die neubarocke Ausführung auf aufgefundenen Vorlagen beruht ({{Abk|BLfD}}, Akten Weilkirchen). 1948 Innenrestaurierung durch Ludwig Keilhacker, 1976 durch Karl Holzner, Ampfing.
+
+Die originalen Deckenbilder A–C und 1–6 sind gut erhalten und technisch in gutem Zustand. Geringfügige Übermalungen; Scheitelriß und kleinere Wasserschäden in C bei der Henkergruppe und in W<sub>4</sub> am Stier des Lukas. Die Evangelisten W<sub>1–4</sub> sind teilweise beschädigt und übermalt.
+
+[[File:Band08_chunk006_p019_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+GEORGS-ZYKLUS Die Dekoration des spätesten 18. Jh. verzichtete völlig auf Stuck oder ornamentale Malerei. Die Haupt- und Nebenfresken bilden einen umfangreichen Zyklus aus dem Leben des hl. Georg. Alle Bilder sind nach einem einheitlichen Schema komponiert: Die bildparallelen Handlungsbühnen sind mit wenigen architektonischen Versatzstücken charakterisiert, die vom hellen und ruhigen Himmelsgrund klar abgesetzt sind. Auf der vorderen Ebene agieren die Personen mit theatralischen Gebärden, sie sind postiert wie ausgeschnittene Figurinen. Die gekonnte Licht- und Schattenführung verstärkt den Rampenlicht-Effekt. Die Farbgebung der Fresken ist geradezu delikat, mit wirkungsvoll eingesetzten Buntfarben vor den farblich fein differenzierten Hintergründen. Gelb ist sparsam verwendet, nur zum Changieren der Draperien und als Beleuchtungseffekt. Weiß hat Farbcharakter, es wird vereinzelt ungebrochen eingesetzt wie z.B. in einer Fahne oder einem Engelsflügel, was brillante Wirkungen erzielt, in größeren Partien (Inkarnat, Mauerwerk) rosafarben oder graugrün gebrochen, wodurch der Gesamteindruck der Fresken ein sehr heller ist.
+
+Auffallend ist die Darstellung des hl. Georg, der mit Ausnahme von drei Marterszenen als hübscher junger Mann gezeigt ist, wie ein barocker Bühnenheld aufgeputzt, mit hellblauem Obergewand und ebensolchen kurzen Höschen, als Reminiszenz der Rüstung ein kurzes rotgoldenes rockähnliches Gebilde um die Hüften. Auch der Helm ist hellblau, mit weißen Federn, die weißen Strümpfe und Schuhe sind mit hellblauen Schleifen versehen.
+
+Der Zyklus schildert die wichtigsten Stationen seines Martyriums, folgend am ehesten {{Abk|Surius-Via}} (deutsche Ausgabe München 1574–80, Bd 2, S. 515–20), aus dem im Folgenden zitiert wird. Georg lebte um 300 unter der Regierung Diokletians und seines Beraters Magnentius. Er war im Heer zum Rang eines Feldobristen aufgestiegen, als er vom Kaiser zu einem Reichsrat miteinberufen wurde, auf dem über das Schicksal der Christen entschieden werden sollte. Einstimmig wurde deren Vernichtung beschlossen, als Georg hervortrat, sich zu Christus bekannte und mit dem Kaiser und seinem Berater einen Disput eröffnete (Fresko A). Der erzürnte Kaiser ließ ihn mit Prügeln schlagen (2) und anschließend ins Gefängnis werfen (3). Dort wurde er mit einer großen Steinplatte beschwert (4) und sprach: »Ich sage dir danck mein Gott, das ich gewirdiget, solche Bürden zu empfangen, die mir auff meine Brust gelegt: welche meiner Bekantnussen Bestendigkeit bevestigen sol« (S. 517). Tags darauf ließ Diokletian ein Rad zimmern, das mit Messern besteckt und auf einer mit Messern gespickten Platte befestigt war (5). Georg wurde auf das Rad geflochten und zerstückelt, in der Abwesenheit Diokletians aber von einem Engel befreit und geheilt. Nun forderten Diokletian und Magnentius Georg zu einem Gottesbeweis auf: er sollte einen Toten erwecken. »Da erhebt sich gehelich ein Erdbeben am selben Ort, der Deckel vom Grabe fellt abe auff die Erden, und einer aus den Todten, die darinnen gelegen, ist hinaus gangen«, trat zu Georg und bekannte sich zu dessen Gott (6), dem Heidentum, unter dem er vor Christi Geburt gelebt hatte, abschwörend (S. 518). Die Kaiserin Alexandra, schon längst durch die Wunder an Georg bekehrt, trat vor ihren Mann und verkündete öffentlich ihren Glauben, worauf Diokletian beide zum Tod durch Enthauptung verurteilte. Auf dem Weg zur Richtstätte brach Alexandria zusammen und starb (B). Georg aber pries Christus und empfing am Karfreitag (23.4.) den Todesstreich (C).
+
+{{Entität|A|rolle=Deckenbild|titel=Georg tritt vor Diokletian und Maxentius für die Christen ein|bild=Band08_chunk006_p020_img001.jpg|id=r08r5j25}} '''GEORG TRITT VOR DIOKLETIAN UND DESSEN BERATER MAGNENTIUS FÜR DIE CHRISTEN EIN''' Blickrichtung nach W. Ein über teppichbelegte Stufen erhöhter scharlachroter Baldachinthron links und eine karminrot drapierte Säule rechts bilden zusammen mit einer offenen Palastarchitektur im Hintergrund die Handlungsbühne. Die drei Hauptfiguren diskutieren mit theatralischen Gesten. Kaiser Diokletian, ein alter bärtiger Mann auf dem Thron, ballt die Fäuste, Maxentius im glänzenden Harnisch mit rotem Umhang und goldenem Kopfputz bezichtigt Georg höhnisch des Christentums; dieser aber steht im Zentrum und bekennt mit ausgebreiteten Armen seinen Glauben. Um den Thron stehen einige Staffagefiguren, Soldaten und Zuschauer.
+
+[[File:Band08_chunk006_p020_img001.jpg|thumb|A Georg tritt vor Diokletian und Maxentius für die Christen ein]]
+
+{{Entität|B|rolle=Deckenbild|titel=Georg wird zur Richtstätte geführt – Tod der Kaiserin Alexandra|bild=Band08_chunk006_p020_img002.jpg|id=yx6bwk4x}} '''GEORG WIRD ZUR RICHTSTÄTTE GEFÜHRT – TOD ALEXANDRAS''' Die Szene verläuft in drei Diagonalzügen von links nach rechts: Im Vordergrund, auf einer Erdscholle mit antikem Gebälkstück, liegt Kaiserin Alexandra im Sterben. Von einer Frau und einem Mann wird sie an einer Balustrade gebettet und von einer Mutter mit Kind betrauert. Nach links schreitet eine Gruppe mit dem hl. Georg hügelan. Der Schauplatz fällt nach rückwärts so jäh ab, daß die Zuschauerfiguren, die vor einer hohen Pyramide aufgereiht sind, nur mit Köpfen bzw. Oberkörper sichtbar und fast in Helligkeit aufgelöst sind. Der hl. Georg geht entschlossen seinem Ziel, dem Richtplatz zu und seinen Schergen voran, obwohl er Handschellen trägt und von ihnen an einem Seil gezerrt wird. Die Verklammerung der beiden gegenläufigen Figuren-Züge wird durch das balustradenförmige Versatzstück übernommen, das in blendendem Weiß erstrahlt und hinter dem Figuren auftauchen, die im Licht, das die Szene von links her erhellt, fast weiß erscheinen. Dahinter ragt eine Palme auf. Den dritten Diagonalzug, zu dem kompositionell der Obelisk, als ein Pendant zur Palme, überleitet, bilden Engel auf Wolken, die dem Heiligen den Palmzweig als himmlischen Martyrerlohn entgegenhalten.
+
+[[File:Band08_chunk006_p020_img002.jpg|thumb|B Georg wird zur Richtstätte geführt – Tod der Kaiserin Alexandra]]
+
+{{Entität|C|rolle=Deckenbild|titel=Enthauptung des hl. Georg|bild=Band08_chunk006_p021_img001.jpg|id=l26g643n}} '''ENTHAUPTUNG DES HL. GEORG''' Der Schauplatz ist mit ähnlichen Mitteln wie in Fresko B gestaltet; zwei hohe antike Versatzstücke, eine Pyramide und eine Säule mit der Statue Jupiters, die durch die Diagonalstellung noch an Höhenwirkung gewinnen, bilden einen spitzen Winkel, der in einem Puttenpärchen mit Siegeslorbeer und Palmzweig gipfelt. Der Richtplatz ist von einer Arkadenwand palastartig umschlossen, breite Stufen führen zur Richtstätte hinauf, wo Georg in königlicher Gelassenheit thront. Ein Henkersknecht hält ihn am Seil, ein zweiter hält eine große Fahne, während der dritte das Richtschwert schwingt. Drei fromme Christen wohnen der Szene betend und trauernd bei. Ein Soldat sitzt als dunkle Repoussoirfigur im Vordergrund. Auffallend ist die Dreieckskomposition dieser Figurengruppe, überhöht von der steilen Pyramide und der weißleuchtenden Fahne, die Folie für das Haupt Georgs und den Henker mit dem Schwert ist. Der Aufbau der Szene entspricht den Bildmotiven nach der Palastszene in Fresko A und assoziiert den Vergleich irdische Krone/himmlische Krone. In Fresko A beherrschen die pompösen Draperien und üppigen Gewänder die Szene, während in Fresko C die monumentale Architektur und das Inkarnat der halbnackten Figuren im gleißenden Licht fast transparent wird und in den himmlischen Bereich eintaucht.
+
+[[File:Band08_chunk006_p021_img001.jpg|thumb|C Enthauptung des hl. Georg, C<sub>1–2</sub> Putten (Elsner 1904)]]
+
+{{Entität|1–6|rolle=Deckenbild|titel=Georg-Szenen|id=b8vk7sou}} '''GEORG-SZENEN''' Die begleitenden Zwickelbilder zeigen (abgesehen von 1) Szenen aus dem Martyrium des hl. Georg, die der Enthauptung vorausgehen und somit chronologisch den Bogen von Fresko A zu Fresko B spannen. Es sind plakativ komponierte Darstellungen vor einem in hellen Ockertönen gehaltenen, fast monochromen Hintergrund.
+
+{{Entität|1|rolle=Deckenbild|titel=Georg kämpft mit dem Drachen|bild=Band08_chunk006_p022_img005.jpg|id=nyfsrzsq}} '''GEORGS KAMPF MIT DEM DRACHEN''' Die legendäre Szene, die in den zeitgenössischen Heiligenviten schon der kritischen Revision zum Opfer gefallen ist, nimmt hier nur noch den Stellenwert einer Jugendepisode ein.
+
+{{Entität|2|rolle=Deckenbild|titel=Georg wird geschlagen|bild=Band08_chunk006_p022_img006.jpg|id=fozivwwh}} '''GEORG WIRD GESCHLAGEN''' Georg, halbnackt an eine Geißelsäule gekettet, wird von einem Schergen mit einem Prügel geschlagen.
+
+{{Entität|3|rolle=Deckenbild|titel=Georg wird eingekerkert|bild=Band08_chunk006_p022_img007.jpg|id=jrua92b5}} '''GEORG WIRD EINGEKERKERT''' Geißelschwingend packt ein Scherge den schön gekleideten Georg an der Schulter und schiebt ihn durch einen offenen Rundbogen in einen Quaderbau.
+
+{{Entität|4|rolle=Deckenbild|titel=Georg wird vom Stein beschwert|bild=Band08_chunk006_p022_img008.jpg|id=gjcmdvob}} '''GEORG WIRD VOM STEINBLOCK BESCHWERT''' Georg liegt im Kerker, an Händen und Füßen gefesselt, einen schweren Steinblock auf die Brust gewälzt.
+
+{{Entität|5|rolle=Deckenbild|titel=Georg wird gerädert|bild=Band08_chunk006_p022_img009.jpg|id=r6bgxq22}} '''GEORG WIRD GERÄDERT''' Vor einer karminroten Draperie ist das mit Messern bestückte Rad aufgestellt, an den der blutüberströmte Körper Georgs gebunden ist; ein Scherge bedient die Kurbel.
+
+{{Entität|6|rolle=Deckenbild|titel=Georg erweckt einen Toten|bild=Band08_chunk006_p022_img010.jpg|id=mc856tft}} '''GEORG ERWECKT EINEN TOTEN''' Am Friedhofstor steht Georg, zu einem Wiedererweckten sprechend, der sich, in Leichentücher gehüllt, aus dem Grab erhebt; zwei schwere Steinplatten lehnen an der Mauer.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk006_p022_img005.jpg|1 Georg kämpft mit dem Drachen
+File:Band08_chunk006_p022_img006.jpg|2 Georg wird geschlagen
+File:Band08_chunk006_p022_img007.jpg|3 Georg wird eingekerkert
+File:Band08_chunk006_p022_img008.jpg|4 Georg wird vom Stein beschwert
+File:Band08_chunk006_p022_img009.jpg|5 Georg wird gerädert
+File:Band08_chunk006_p022_img010.jpg|6 Georg erweckt einen Toten
+</gallery>
+
+{{Entität|W<sub>1–4</sub>|rolle=Deckenbild|titel=Evangelisten|id=ida77a6y}} '''EVANGELISTEN''' Bunte Medaillons in den Schildbögen des {{Abk|AR}}. {{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band08_chunk006_p022_img001.jpg|id=zvotacwm}} Matthäus, {{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Markus|bild=Band08_chunk006_p022_img003.jpg|id=qp2c0twt}} Markus, {{Entität|W<sub>3</sub>|rolle=Deckenbild|titel=Johannes|bild=Band08_chunk006_p022_img004.jpg|id=p4yzqjnh}} Johannes, {{Entität|W<sub>4</sub>|rolle=Deckenbild|titel=Lukas|bild=Band08_chunk006_p022_img002.jpg|id=e6ezgo2d}} Lukas.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk006_p022_img001.jpg|W<sub>1</sub> Matthäus
+File:Band08_chunk006_p022_img003.jpg|W<sub>2</sub> Markus
+File:Band08_chunk006_p022_img004.jpg|W<sub>3</sub> Johannes
+File:Band08_chunk006_p022_img002.jpg|W<sub>4</sub> Lukas
+</gallery>
+
+C<sub>1–2</sub>, a–h Die Malereien in den Stichkappen von {{Abk|LHs}} und {{Abk|AR}} und die {{Abk|AR}}-Zwickel sind neubarocke Ergänzungen. Die Mariensymbole a–h kommen in ähnlicher Zusammenstellung in Frauenornau, in Mößling und in Wald vor.
+
+{{Entität|C<sub>1–2</sub>|rolle=Deckenbild|titel=Putten|bild=Band08_chunk006_p021_img001.jpg|id=q806y1ia}} '''PUTTEN''' Je drei Puttenköpfchen auf Wolken an den Zwickeln zu seiten des Chorfreskos C, Grisaillen auf hellgrünem Grund.
+
+{{Entität|a–h|rolle=Deckenbild|titel=Mariensymbole|id=waj2l0dc}} Mariensymbole in gemalten Rocaillekartuschen. a Weihrauchfaß, b Arche, c Haus, d Wachtturm, e elfenbeinerner Turm mit zwei Elefantenköpfen, f Himmelspforte, g Rose, h Kelch, von Geisttaube bekrönt.
+
+{{Entität|EU|rolle=Deckenbild|titel=Dreifaltigkeit|id=yln5xy1n}} '''DREIFALTIGKEIT''' Das Ölgemälde an der Emporenunterseite ist dem Augenschein nach ein adaptiertes Auszugsmedaillon, das Johann Nepomuk della Croce zuzuschreiben ist (Dieter Goerge). Es war möglicherweise für den Hochaltar vorgesehen, an dem jetzt eine plastische Bekrönung mit den Symbolen der Heiligsten Dreifaltigkeit von den Brüdern Wagner angebracht ist (Zepter, Weltkugel mit Kreuz, Geisttaube), paßte dann vielleicht stilistisch nicht zu della Croces Hochaltarbild, das Georg mit dem Drachen und Marterattributen zeigt (signiert und datiert 1789).
+
+== Quellen und Literatur ==
+
+* StAL, Pfleggericht Neumarkt, Kirchenrechnungen (bis 1793).
+* AEM, Pfarrakten Lohkirchen, Pfarrbeschreibung.
+* BLfD, Akt Weilkirchen, Kirche St. Georg.
+
+* Mayer-Westermayer, Bd 2, S. 568–72.
+* KDB I OB (3), S. 2292.
+
+* Krausen, Edgar, Franz Xaver Hornöck (1752–1822), in: Markmiller 1982, S. 125–34, 263 (mit weiteren Literaturangaben zu Hornöck).
+
+* Historischer Atlas Bd 36, Mühldorf (Helmuth Stahleder), München 1976, S. 200, 203, 232.
+
+* Dehio 1990, S. 1267f.
+
+* Goerge, Dieter, Johann Nepomuk della Croce 1736–1819. Leben und Werk (= Burghauser Geschichtsblätter 50), 1998, S. 160 und 269.

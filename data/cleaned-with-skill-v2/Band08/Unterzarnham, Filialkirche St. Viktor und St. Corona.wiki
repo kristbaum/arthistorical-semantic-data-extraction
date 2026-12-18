@@ -1,0 +1,60 @@
+{{Artikel
+|Band=8
+|Chunk=6
+|Chunkseite=13
+|Originalseitenvon=273
+|Originalseitenbis=273
+|Lemma=Unterzarnham, Filialkirche St. Viktor und St. Corona
+|Meta=
+|Typ=Sakral
+|Ort=Unterzarnham
+|davor=Thambach, Filialkirche St. Georg
+|danach=Walkersaich, Kuratiekirche Mriä Himmelfahrt
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=mxi6vlqi}}, Pfarrei Wang (Pfarrverband Gars), Gemeinde Unterreit, Erzdiözese München und Freising; z.Z. der Ausmalung Pfarrei Mittergars, die dem Kloster Au am Inn inkorporiert war, Erzbistum Salzburg. Gericht Kling
+
+'''Patrozinium:''' St. Viktor und St. Corona
+
+'''Zum Bauwerk:''' Der kleine Bau stammt aus der zweiten Hälfte des 15. Jh. und wurde 1755 barockisiert durch die Gerichtsmaurermeister von Kling, {{Entität|Matthias Cronast|rolle=Baumeister|id=i1pcyhls}} und {{Entität|Johann Bliemelsrieder|rolle=Baumeister|id=ygrpx0zy}}. Ersetzen der verfaulten Holzdecke im {{Abk|LHs}} durch ein Lattengewölbe, Abnehmen der Rippen im Chor und Verschleifen des Gewölbes. Einfache Stuckierung durch die Maurer. Sie ist dem im Eingangsraum der Wallfahrtskirche Fißlkling vergleichbar. 1787 wurden »zu Mittergars und Zarnheim ...die Baufälligkeiten abgethan und selbige Gotteshäuser auch ziemlich verschönert durch Aloysium Sedlmayr, Vicarium ibidem« (Chronik des P. {{Entität|Alois Sedlmayr|rolle=Person|id=g1f28gy1}} von Au, seit 1787 Pfarrvikar), was sie 1788 vor dem Abbruch bewahrte (Klosterarchiv Gars, Chronik von Au, Az. 6001.01.03).
+
+{{Entität|Saalbau|rolle=Raum|id=ef7gav7b}} mit Tonnengewölbe, eingezogener {{Entität|Chor|rolle=Raum|id=oqzsnpaj}} zu zwei Jochen, dreiseitig geschlossen. Die Fresken befinden sich im Altarraum.
+
+'''Auftraggeber:''' Propst {{Entität|Patritius Zwick|rolle=Auftraggeber|id=pej75525}} von Au (1748–61). In seiner Amtszeit wurden alle zu Au gehörigen Kirchen ausgestattet.
+
+'''Autor und Entstehungszeit:''' Autor unbekannt, 1755. Chronogramm am Chorbogen: {{Inschrift|Renoviert 1755|sprache=de|typ=Bauinschrift|jahr=1755}}.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Stichkappentonne
+
+'''Rahmen:''' Gemalte Rahmung, Rocaillestuck
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße des ARs:''' Höhe 3,50 m; 6,40 × 3,50
+
+'''Erhaltungszustand und Restaurierungen:''' Die Fresken wurden 1978 freigelegt.
+
+== Beschreibung und Ikonographie ==
+
+Der kleine Altarraum zeigt eine einfache Stuckierung in Rankenornamentik, mit Rosen bemalte Kapitelle, gemalte Apostelkränze. An der nördlichen Chorbogenwand, dem ehemaligen Platz der Kanzel, ist ein gemalter grüner Vorhang mit goldenen Borten um die Gesetzestafeln des Moses.
+
+Zwei emblemähnliche Darstellungen an der Decke flankieren ein stuckiertes Christusmonogramm. Sie beziehen sich auf die Titelheiligen Viktor und Corona, deren Namen den Sieg (1) und die Krone (2) bedeuten.
+
+{{Entität|1|rolle=Deckenbild|titel=Krone in Wolkenkranz über Landschaft|bild=Band08_chunk006_p012_img001.jpg|id=qsssygnq}} Krone in Wolkenkranz über Landschaft {{Inschrift|So schenstens geziehret / Ewig triumphieret|sprache=de|typ=Lemma}}.
+
+{{Entität|2|rolle=Deckenbild|titel=Zwei Hände aus Wolken halten eine Krone|bild=Band08_chunk006_p012_img001.jpg|id=jj81055a}} Zwei Hände aus Wolken halten eine Krone, darin zwei gekreuzte Palmzweige {{Inschrift|Wer yberWindtet / die Kronen findtet|sprache=de|typ=Lemma}}.
+
+[[File:Band08_chunk006_p012_img001.jpg|thumb|Chorgewölbe mit 1 und 2]]
+
+== Quellen und Literatur ==
+
+* StAM, Gericht Kling, Kirchenrechnungen.
+
+* AEM, Kunsttopographie der Erzdiözese, Dekanat 32/Waldkraiburg (Georg Brenninger).
+
+* BLfD, Akt Unterzarnham, Kirche St. Viktor.
+
+* Kemp, S. 308.

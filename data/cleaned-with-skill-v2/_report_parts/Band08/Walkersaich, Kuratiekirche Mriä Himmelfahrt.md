@@ -1,0 +1,32 @@
+## Band08 / Walkersaich, Kuratiekirche Mriä Himmelfahrt
+<!-- started: 2026-12-18T16:17:08+01:00 -->
+- LAYOUT p015–p017: Surya failed on these pages; entries E, 1–8, a–s rebuilt in reading order from Transkribus, printed captions (»3 Anna lehr«, »'''s''' Bienenschwärme«, »== 1 Sonne im Zenit ==«, »== 1 Sonne unter Mond ==« …) removed from the text, running header »== WALKERSAICH ==« removed, duplicated fragment »nelli, Lib. II, Nr. 621 …« removed.
+- RESTORED p017: emblems n »(Inschrift zerstört) Baum mit Vögeln …«, o »OPTIMA QUAEQUE LATENT …«, q »SIMUL ET SEMPER …«, r »NIL DEMITUR LUCIS …«, s »DUCUNT EXAMINA / REGES …« — dropped by Surya, from Transkribus (checked on the overview).
+- OCR p015–p017: emblem heads misread as digits restored from the floor plan and scan: »6« → g, »9« → q, »1« → l (twice), »h, 9, s« → »h, q, s«; »pliegen« → »p liegen«; m paragraph fixed from Transkribus (»dröhnt«, »Berg.«, »zucken«, »Unwetter«, »umbilicum«, »hostium«, »inquam,«, »diesem«; »SUPER-/IORA« → »SUPERIORA«).
+- SCAN p017: K entries are K<sub>1</sub> SCHEINKUPPEL and K<sub>2</sub> GOTTVATER (article »K,« twice; floor plan and crop confirm K<sub>2</sub>).
+- SCAN p017: »FORTVINA TONAT …« is printed so (the photo shows FORTVNA) — left as printed.
+- SLIP p015: »Pileum« → printed »Pedum« (entries 2 and 7).
+- SLIP p015: »mit dem ein Mönch« → printed »mit der ein Mönch« (crop), although »der Trank« would need »dem».
+- CHECK p015: »einen federgeschmücktem Helm«, »ein brennenden Haus« — printed so (Transkribus and overview); pass 1 had corrected them; restored as printed.
+- SLIP p015: »Paradisvogel« → »Paradiesvogel«; word order »auf den Menschen bezogen, dessen Seele …« restored; »Zisterzienser vor Fürstenfeld« → »von«; »dass«/»lässt« → »daß«/»läßt«.
+- SLIP p016: »defixi sunt« → printed »sunto« (Transkribus, overview).
+- SCAN p013: »Franz de Paula Giss« → »Gissi«; signature »f. Anno 1750« → printed »f. Ao 1750« (crop).
+- SLIP p017: archival title »Einnahmen und Ausgaben« → printed »Einnamb und Ausgab«.
+- LAYOUT p013: Befund labels Rahmen/Technik split off, OCR garbage »N/I // A TT ·· 1 // 1 TO« removed, Maße table built.
+- LAYOUT p017: »K Südliche Seitenkapelle« (room group line, printed in plain type) became the entry head K '''Südliche Seitenkapelle''' by check_headings.py; K is a field in Befund (Technik, Maße), so it stays a painting template — check whether it should be a room heading instead.
+- CAPTION p013 img001/img002: »Der Kirchenraum« moved from the floor plan (img001) to the photo img002; floor plan moved to the end of Befund.
+- NOCAPTION p013 img001: floor plan, no caption printed.
+- CAPTION p014 img001–img003: captions shifted by one — img001 »D Musizierende Engel«, img002 »E Krönung Mariens«, img003 »Langhausfresken: A Heimsuchung, … 7 Hl. Wolfgang« (was »Langhaustresken«, on img002).
+- CAPTION p015 img001–img006 and p016/p017: all captions set from the sheet (most were missing or shifted).
+- GALLERY 1, 3, 4, 5, 6, 8 (Heilige; 2 and 7 are only on the Langhaus overview p014 img003, placed after entry 7).
+- GALLERY a–s (emblems; d and e share crop p017 img002, caption »d Springbrunnen; e Aufgehende Sonne«).
+- ADDED p015 img101: »6 Hl. Rupert« — cut from the scan (R3), in the Heilige gallery.
+- ADDED p016 img101: »m Olymp« — cut from the scan (R10), in the emblem gallery.
+- RECROPPED p016 img009: crop cut across g and m — re-cut to g Pyramide (R7).
+- RECROPPED p016 img002: crop held half of a and half of b — re-cut to b Landschaft im Regen (R1).
+- BADCROP p015 img004: near-duplicate of img003 (3 Anna lehrt Maria) — kept caption-less after the Heilige gallery, can be removed.
+- BADCROP p017 img005: crop cuts across o (Perlmuschel) and p (Schaf) — p has no own crop (R5 on the overview); kept caption-less after the emblem gallery. Re-cut budget used up.
+- BADCROP p016 img001: »a Paradiesvogel« crop slightly clipped (overlaps b's frame) — usable, check.
+- ENTITY: n–s and the group head a–s marked by hand (entities.py only knows lower-case fields a–m); 2 given bild of the Langhaus overview like 7.
+- CHECK p013: Maße »K … 4,00×3.20« — the scan seems to print »3.20«; table keeps »3,20«.
+<!-- done: 2026-12-18T16:22:48+01:00 -->

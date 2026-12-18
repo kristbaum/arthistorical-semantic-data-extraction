@@ -1,0 +1,37 @@
+## Band08 / Zangberg, Schloß Zangberg, Ahnensaal
+<!-- started: 2026-12-18T16:17:09+01:00 -->
+- LEFTOVER: first line »== Ahnensaal, jetzt Fest- und Musiksaal ==« (the article's own title as a heading) — removed; Bauwerk marked by hand on »Saal« in the first sentence.
+- RESTORED p013: »Eberhards Regierungszeit fiel in das päpstliche Schisma … ist nicht bekannt.« (~225 words on the Judenverfolgung) — dropped by pass 1, from Surya/Transkribus.
+- RESTORED p013: »auf den berühmtesten Ver[treter des Geschlechtes der Neuhaus abgestimmt: Erzbischof] Eberhard III.« — from Transkribus.
+- RESTORED p014: »… auch angesichts der [umfangreichen geneaologischen Recherchen – denkbar.]« and »Bild- und Schriftmaterial [der Emblemliteratur … Kontext gesetzt wurde.]« — from Transkribus.
+- RESTORED p014: the four entries of »Südliche Stirnseite« (S<sub>a</sub>, S<sub>1</sub>, S<sub>b</sub>, S<sub>2</sub>) — dropped by pass 1, from Transkribus/overview.
+- RESTORED p014 img003, img004: crops dropped by pass 1 (S<sub>b</sub> Schloß Adlstein, S<sub>2</sub> Muggenthalische Ahnentafeln), added to the Südliche-Stirnseite gallery.
+- RESTORED p022: »… als geschlossenes [Gebilde begriffen werden kann. Der Ahnensaal ist ein beeindruckendes Monument, … seinen] gesellschaftlichen Status …« — from Transkribus.
+- RESTORED p022: Literatur entry »Ferchl, Georg, Bayerische Behörden und Beamte 1550–1804,« (its second line »in: OA 53 …« was orphaned).
+- SLIP p017: W<sub>IV</sub> »resignierte. 1699 eintauschte er die Pflege in Traunstein gegen …« (pass-1 rewrite) → printed »resignierte (siehe W<sub>1</sub>). Von 1682–99 verwaltete er die Pflege in Traunstein, die er 1699 in gegen … eintauschte.« (»in gegen« as printed).
+- SLIP p017: W<sub>VI</sub> cartouche put in caps by pass 1 — restored printed mixed case (»Josef Maria Freyherr von Neuhauß …«).
+- SLIP p015: N<sub>I</sub> »HofRath und Cammerpräsident. Mort A 1683« → printed »Cammer-PRAESIDENT. mort. A 1683«.
+- SLIP p011: »Hochformat, wie wiederholt sich« → »Hochformat, wiederholt sich« (Transkribus).
+- SLIP p015/p019: cartouche spellings normalised by pass 1 restored from both OCRs: »der Erst«, »JOH WOLFGANG«, »Neymarckh«, »Khürchberg«, »Neuhauß«, »Hern Ferd: Freyherr von Neuhaus Sohn« (W<sub>5</sub>, dropped), »QVACVNQVE«; »LKr.« for »LKreis«; »daß« for »dass«.
+- LAYOUT p015: »S<sub>I</sub> Erzbischof Eberhard III. von Salzburg« was the caption of p015 img001 read into the text — moved to the caption.
+- LAYOUT: »Südliche/Nördliche Stirnseite«, »Ahnenporträts an den Stirnseiten«, »Ahnenporträts an den Langseiten (siehe Stammbaum S. 341)« made === subheadings of »Gemälde an den Wänden«; »Ergänzungen zur Ikonographie« (bare line) made a == heading as in the book.
+- LAYOUT p021: »== STAMMBAUM DER NEUHAUS ==« and »S<sub>I</sub> Eberhard, Erzbischof v. Salzburg + 1427« are the title and top line of the family-tree diagram (p021 img001) — removed from the text, title used as the image caption.
+- LAYOUT: entries run together split (E<sub>1–2</sub>/E<sub>1</sub>, E<sub>7–8</sub>/E<sub>7</sub>, W<sub>4</sub> head/text, W<sub>5</sub> head/text); W<sub>1</sub> cartouche rejoined across the image block; sentences split by images rejoined (p009 »kleinteilig und objektgebunden«, p016 »Freiin von Gumppenberg«).
+- OCR: identifiers read as »W,«, »O,«, »E,«, »W.« fixed from the captions sheet (W<sub>2</sub>, W<sub>5</sub>, O<sub>3</sub>, O<sub>5</sub>, E<sub>1/3/5/7/8</sub>); W<sub>I</sub>→W<sub>1</sub> (Wolf Egon); »(W<sub>y</sub>, O<sub>y</sub>)« → W<sub>VI</sub>, O<sub>VI</sub> and W<sub>V</sub>, O<sub>V</sub>; »(N2)« → N<sub>1</sub> (O<sub>III</sub>); »M<sub>I</sub>« → M<sub>VI</sub> (O<sub>VI</sub>); »A<sub>1-b</sub>, B<sub>1-b</sub>, C<sub>1-b</sub>« → a–b; <math> markup at O<sub>I</sub> removed.
+- SCAN p015: »Rokokoporträt (M)« — scan prints »(M<sub>5</sub>)« (the book means W<sub>5</sub>); restored as printed. The book also writes M<sub>VI</sub>/F<sub>VI</sub> and M<sub>I–V</sub>/F<sub>I–V</sub> for W/O — left as printed.
+- SCAN p011: inscription A »PROVINICIALEM … METROPOLIS PRO:« → »PROVINCIALEM … METROPOLIS / PRO:«; »SALIS-BVRG=«, »INSTI-TVIT«, »INI- VRIIS«, »EX- PVLSI« rejoined.
+- SCAN p021: E<sub>3</sub> »in den neuen Haus« → »in dem neuen Haus«; »Kärntenneuer« → »Kärnten – neuer«; »RECTITUDO« → »RECTITVDO«; »In Grunde«/»drei Schlüsse« → »Im Grunde«/»drei Schlüssel« (both OCRs truncated at the line end).
+- SCAN p022: Literatur garbage »viay ci - w cotci …« → »KDB I OB (3), S. 2294 f.«; »Dominic« → »Dominik«; »Mühlrad 5 1055.« → »5, 1955,«; »S. 13001« → »S. 1300 f.«; Surya garbage »Walls Dates …«, »Sighart Joachim … Cl«, »0 1 /« removed; signature »C. B./A. B.« removed.
+- UNSURE p011: »Das Porträt über der westlichen Saaltüre (W,)« — subscript on the scan is ambiguous between I and 1; set W<sub>1</sub> as Transkribus reads.
+- CAPTION p010 img002/img003: caption of img002 sat on img003 → img002 »Stuckkartuschen … Langseiten …«, img003 »Stuckkartuschen … Stirnseiten mit dem Wappen Erzbischof Eberhard III. (doppelt)«.
+- CAPTION p011–p020: all portrait, emblem and Stirnseiten captions restored from the sheets (A<sub>a</sub>/A<sub>b</sub> in the A caption, B<sub>a</sub>/B<sub>b</sub>, C/C<sub>a</sub>/C<sub>b</sub>, S/N, W<sub>I</sub>–W<sub>VI</sub>, O<sub>I</sub>–O<sub>VI</sub>, W<sub>1</sub>–W<sub>6</sub>, O<sub>1</sub>–O<sub>6</sub>, E<sub>1</sub>–E<sub>8</sub>); wrong ones fixed (p015 img001 had N<sub>I</sub>, p016 img002/img004 had W<sub>III</sub>/W<sub>v</sub>, p018 img008 »V<sub>6</sub>«, p017 img002 belonged to its neighbour).
+- CAPTION p021 img001: no caption printed; used the diagram's printed title »Stammbaum der Neuhaus«.
+- NOCAPTION p010 img001: floor plan, no caption — placed at the end of Befund.
+- GALLERY B<sub>a–b</sub>, C<sub>a–b</sub>, S<sub>a</sub>/S<sub>1</sub>/S<sub>b</sub>/S<sub>2</sub>, N<sub>a</sub>/N<sub>1</sub>/N<sub>b</sub>/N<sub>2</sub>, E<sub>1–8</sub>; portraits kept as thumbs after their (long) entries.
+- RECROPPED p012 img001: crop cut off the left part of B<sub>a</sub> — re-cut (R0).
+- RECROPPED p016 img002: crop straddled W<sub>I</sub> and W<sub>II</sub> — re-cut to W<sub>II</sub> alone (R1).
+- BADCROP p021 img001: family-tree diagram crop misses the title, the top entry (S<sub>I</sub> Eberhard) and the left edge (»Ferdinand Maria, Bauherr«, »Anna Dorothea …«); two re-cuts snapped inward — undone, needs a manual box (about x 2990–5300, y 360–3350 px of the spread).
+- CHECK p017: W<sub>IV</sub> »die er 1699 in gegen das lukrativere Landrichteramt … eintauschte« — »in gegen« printed (Transkribus), probably a typo in the book; left.
+- INSCRIPTION: all portrait cartouches (S<sub>I</sub>, N<sub>I</sub>, W/O), the Stirnseiten labels and the in-text cartouches (Lerchenfeld 1734, Lamberg 1729, »M. Speer Pinxit Ao 1756«) wrapped as Beischrift/Signatur; their caps names were unbolded (no painting titles). »INNIXA UBERIOR« (Munich Residenz emblem) left plain.
+- ENTITY: Riva and Dominikus Glasl marked Baumeister, Peter Franz Appiani Stuckateur.
+<!-- done: 2026-12-18T16:29:34+01:00 -->

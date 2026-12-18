@@ -89,10 +89,11 @@ ROOM_RE = re.compile(
     r"garderobe|bibliothek|oratorium|loggia|grotte|antiquarium)\w{0,2}\b", re.I)
 # subscripts are numbers or letters: A<sub>1–4</sub>, W<sub>a–b</sub>, also
 # Roman numerals (Vilgertshofen ED<sub>I</sub>)
-_SUBS = r"(?:\d+|[a-m]|[IVX]{1,4})(?:–(?:\d+|[a-m]|[IVX]{1,4}))?"
+_SUBS = r"(?:\d+|[a-ik-z]|[IVX]{1,4})(?:–(?:\d+|[a-ik-z]|[IVX]{1,4}))?"
 _HEAD_IDENT = rf"(?:{_CAP}(?:<sub>{_SUBS}</sub>)?|\d{{1,2}})"
-# lower-case fields: cartouche grids run a … k (Winkl: a–h, i, k; »j« is skipped in print)
-_LC = r"[a-m]"
+# lower-case fields: cartouche grids run a … k (Winkl: a–h, i, k), emblem series up to s
+# (Walkersaich: a–s); »j« is skipped in print
+_LC = r"[a-ik-z]"
 # every identifier a painting template of this script can carry — also lower-case
 # fields and ranges (»a«, »c<sub>1</sub>«, »a–h«, »1–4«): a template on one of these
 # is rebuilt, or kept as hand-made only when the automatic pass would not make it
@@ -109,7 +110,7 @@ _COMPASS = {"N", "S", "O", "W", "NO", "SO", "SW", "NW"}
 _CAPS_WORDS = {"ET", "IN", "AD", "EX", "DE", "UT", "SI", "NE", "AB", "OB", "EI", "ME", "TE",
                "SE", "MI", "TU", "NO", "IM", "AM", "AN", "UM", "ZU", "DA", "SO", "ES", "ER",
                "DU", "WO", "JA", "IO", "VT", "QU"}
-_SUB_RE = re.compile(r"(?<![\w:|=])(" + _CAP + r"<sub>(?:\d+|[a-m]|[IVX]{1,4})</sub>)(?![\w–-])")
+_SUB_RE = re.compile(r"(?<![\w:|=])(" + _CAP + r"<sub>(?:\d+|[a-ik-z]|[IVX]{1,4})</sub>)(?![\w–-])")
 _LINK_OR_TPL_RE = re.compile(r"\[\[[^\]]*\]\]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}")
 _DETAIL_RE = re.compile(r"\b(?:Ausschnitt|Detail|Teilansicht|aus gesehen)\b")
 # a caption that only names the viewpoint is no title (Wies: »ED<sub>2</sub> vom Altarraum aus gesehen«)
@@ -119,7 +120,10 @@ _GALLERY_OPEN_RE = re.compile(r"<gallery\b[^>]*>")
 _TITLE_HEAD_RE = re.compile(r"^'''([A-ZÄÖÜ0-9][^'a-zäöüß]{2,})'''(?=\s)")
 _BOLD_AFTER_HEAD_RE = re.compile(r"^\s*(?:\(keine Abbildung\)\s*)?'''([^']+)'''")
 # »… und B<sub>1</sub> …«, »… mit C<sub>1–4</sub> Evangelisten«, »…; B …«
-_NEXT_FIELD_RE = re.compile(r"\s*(?:\bund\b|\bmit\b|;)\s*(?=" + _CAP + r"(?:<sub>|\s))")
+# »und dem Chorfresko B …« (Reichertsheim): an article and one noun may stand
+# between »und«/»mit« and the next field
+_UND_ART = r"(?:\s+(?:dem|den|der|die|das)\s+[A-ZÄÖÜ][a-zäöüß]+)?"
+_NEXT_FIELD_RE = re.compile(r"\s*(?:\bund\b" + _UND_ART + r"|\bmit\b" + _UND_ART + r"|;)\s*(?=" + _CAP + r"(?:<sub>|\s))")
 _ABK_RE = re.compile(r"\{\{Abk\|([^|}]*)(?:\|([^|}]*))?[^}]*\}\}")
 _NOT_PAINTINGS_RE = re.compile(
     r"^(?:Befund|Quellen|Literatur|Spezialliteratur|Nachrichten in den Quellen|"
@@ -249,7 +253,7 @@ def _captioned_files(body: str):
 
 
 _CAPTION_SPLIT_RE = re.compile(
-    rf"(?:;|\s+und|\s+mit)\s+(?={_HEAD_IDENT}(?:\s|;|$))|;\s+(?={_LC}(?:\s|;|$))"
+    rf"(?:;|\s+und{_UND_ART}|\s+mit{_UND_ART})\s+(?={_HEAD_IDENT}(?:\s|;|$))|;\s+(?={_LC}(?:\s|;|$))"
     # »C Schlacht bei Sipont, D Weihe …«; »E Enthauptung Pauli E<sub>1–2</sub> Paulus-Szenen«
     rf"|,\s+(?={_CAP}(?:<sub>{_SUBS}</sub>)?\s+[A-ZÄÖÜ])|\s+(?={_CAP}<sub>{_SUBS}</sub>\s+[A-ZÄÖÜ])"
     # a numbered field or range after a comma: »A St. Leonhard, …, 1–4 Arma Christi«
@@ -292,7 +296,7 @@ def image_map(body: str, heads: frozenset | None = None) -> dict[str, tuple[str,
             out[ident] = (fname, own, rank)
         # a range »A<sub>1–4</sub>« also stands for its members A<sub>1</sub> … A<sub>4</sub>
         # (shared crop, no title of their own)
-        r = re.fullmatch(rf"({_CAP})<sub>(\d+|[a-m])–(\d+|[a-m])</sub>", ident)
+        r = re.fullmatch(rf"({_CAP})<sub>(\d+|[a-ik-z])–(\d+|[a-ik-z])</sub>", ident)
         if r and r[2].isdigit() == r[3].isdigit():
             lo, hi = (int(r[2]), int(r[3])) if r[2].isdigit() else (ord(r[2]), ord(r[3]))
             for i in range(lo, hi + 1) if hi - lo < 30 else ():
@@ -307,11 +311,17 @@ def image_map(body: str, heads: frozenset | None = None) -> dict[str, tuple[str,
         # also »C Marienkrönung mit C<sub>1</sub> Mariä Tod«, »… und B<sub>1</sub> …«
         # and lower-case fields after »;« (Unterigling: »B Predigt …; a Taufe Jesu; b …«)
         parts = _split_caption(full, heads)
-        for caption in parts:
+        # a general view »Das südliche Emporengewölbe mit ED<sub>1</sub> Vermählung«: its
+        # lead names no field, so the field's own photo wins over it (Au am Inn)
+        lead_view = len(parts) > 1 and not re.match(
+            rf"\s*(?:[A-ZÄÖÜa-zäöü][\w.\- ]{{2,40}}:\s+)?(?:{_HEAD_IDENT}|{_LC})(?:\s|$|[,;])", parts[0])
+        for i, caption in enumerate(parts):
             # a room prefix before the field: »Kapitelsaal: A<sub>1</sub> Oboedientia«,
             # »Sommersakristei: B Abels und Kains Opfer« (Ettal)
             caption = caption.lstrip("∇▽△▲▼↑ ")  # orientation mark before the field (Hofolding C)
             caption = re.sub(rf"^[A-ZÄÖÜ][\w.\- ]{{2,40}}:\s+(?=(?:{_HEAD_IDENT}|{_LC})(?:\s|$))", "", caption)
+            # a position prefix on a crop showing two frescoes: »oben: C …«, »unten: D …« (Au am Inn)
+            caption = re.sub(rf"^(?:oben|unten|links|rechts|Mitte):\s+(?=(?:{_HEAD_IDENT}|{_LC})(?:\s|$))", "", caption)
             # lower-case fields too: »a Porträt«
             # (»1; 1–8 Brunnen-Zyklus«: the field 1, then the group's caption)
             m = re.match(rf"((?:{_HEAD_IDENT}|{_LC})(?:[\s,]+{_HEAD_IDENT}(?=[\s,;]|$))*)(?:\s+|$|(?=;))", caption)
@@ -320,12 +330,15 @@ def image_map(body: str, heads: frozenset | None = None) -> dict[str, tuple[str,
             # »B B<sub>1</sub> B<sub>2</sub> Nikolaus-Szenen«: several fields, one title
             idents = re.findall(rf"{_HEAD_IDENT}|{_LC}", m.group(1))
             shared = len(parts) > 1 or len(idents) > 1
-            detail = (bool(_DETAIL_RE.search(caption)), shared, False)
+            detail = (bool(_DETAIL_RE.search(caption)) or (lead_view and i > 0), shared, False)
             # "Kreuzabnahme und A<sub>1–4</sub> Szenen …" -> "Kreuzabnahme"
             own = _NEXT_FIELD_RE.split(caption[m.end():], 1)[0].strip()
             # a second printed caption without identifier on the same crop:
             # »A Patron St. Valentin; Hofmarkswappen« -> »Patron St. Valentin«
             own = re.split(r";\s+", own, maxsplit=1)[0].strip()
+            # a further field without »und«/comma: »A Glorie des hl. Franziskus B Schlacht
+            # bei Clavigo C …« (München, St. Jakob) -> »Glorie des hl. Franziskus«
+            own = re.split(rf"\s+(?={_CAP}(?:<sub>{_SUBS}</sub>)?\s+[A-ZÄÖÜ][a-zäöü])", own, maxsplit=1)[0].strip()
             if re.fullmatch(rf"[\s,;]*(?:{_HEAD_IDENT}(?:[\s,;]+|$))*", own):
                 # »B<sub>2</sub> B<sub>4</sub>«: identifiers only, no title
                 idents += re.findall(_HEAD_IDENT, own)
@@ -340,8 +353,10 @@ def _sd(text: str, rolle: str, titel: str | None = None, bild: str | None = None
     first = f"1={text}" if "=" in _plain(text) else text
     titel = _plain(titel).strip().rstrip(":").strip() if titel else None
     # drop a sentence period, not an abbreviation's (»Johannes Ev.«, »hl.«)
+    # nor a regnal number's after a name (Zangberg: »Johann II.«, »Otto I.«)
     if titel and titel.endswith(".") and not re.search(
-            r"(?:^|\s)(?:Ev|hl|hll|St|Ä|J|Jh|sen|jun|Bd|Nr|Abb|[A-ZÄÖÜ])\.$", titel):
+            r"(?:^|\s)(?:Ev|hl|hll|St|Ä|J|Jh|sen|jun|Bd|Nr|Abb|[A-ZÄÖÜ])\.$"
+            r"|[a-zäöüß]\s+[IVX]{1,5}\.$", titel):
         titel = titel.rstrip(".").strip()
     if titel and titel[0].islower():
         titel = titel[0].upper() + titel[1:]
@@ -484,13 +499,20 @@ def _tidy_titel(titel: str) -> str:
     """An automatic titel without the printed line breaks of an inscription
     (»In / prin/cipio / erat« → »In principio erat«) and without a photo note
     (»… (photographische Aufnahme vor der Restaurierung)«)."""
-    t = re.sub(r"(?<=[^\W\d])/(?=[^\W\d])", "", titel)
+    # a credit or date line at the end of a caption: »… (N. Miller 1737)«,
+    # »… (J.P. Kurz? 1759)«, »… (1895/97 erneuert)«
+    t = re.sub(r"\s*\([^()]*\b1[5-9]\d\d\b[^()]*\)\s*$", "", titel)
+    # the line break of a list entry: »D<sub>a</sub> Putten mit …<br>«
+    t = re.sub(r"\s*<br\s*/?>\s*$", "", t)
+    # a word split by a line break (»prin/cipio«, »VIDE/RUNT«), not two words
+    # joined by a slash (»Zikade/Glühwurm«: lower case, then a capital)
+    t = re.sub(r"(?<=[^\W\d])(?<![a-zäöüß])/(?=[^\W\d])|(?<=[a-zäöüß])/(?=[a-zäöüß])", "", t)
     t = re.sub(r"\s+/\s+|(?<=[^\W\d])/\s+|\s+/(?=[^\W\d])", " ", t)
     t = re.sub(r"\s*\([^()]*(?:Aufnahme|Foto|Photo|photograph|Zustand vor)[^()]*\)", "", t,
                flags=re.IGNORECASE)
     # a state or location note at the end: »… (verschollen)«, »… (Kriegsverlust; …)«,
     # »…, BSGS« (Residenz: the painting's present collection)
-    t = re.sub(r"\s*\([^()]*\b(?:verschollen|Kriegsverlust|nicht erhalten|zerstört|vor der Zerstörung|BSGS)\b[^()]*\)\s*$",
+    t = re.sub(r"\s*\([^()]*\b(?:verschollen|Kriegsverlust|nicht erhalten|zerstört|vor der Zerstörung|modern|BSGS)\b[^()]*\)\s*$",
                "", t)
     t = re.sub(r",\s*(?:BSGS|BSV)\b[^,;()]*$", "", t)
     # a state note after a comma: »…, Zustand vor der Restaurierung von 1968/75«,
@@ -541,8 +563,10 @@ def _head_members(line: str, images) -> list[tuple[str, int, int]]:
     APOSTEL«, »1–4, W<sub>1–2</sub> …«); [] if the line is no entry head."""
     m = _HEAD_RE.match(line)
     # compass points heading a list (Badenburg: »NO Sternzeichen
-    # Widder …«) are no field identifiers unless a caption uses them
-    if not m or (m[1] in _COMPASS and m[1] not in images):
+    # Widder …«) are no field identifiers unless a caption uses them or a
+    # bold caps title follows (Polling: »W '''KREUZIGUNG''' An der …«)
+    if not m or (m[1] in _COMPASS and m[1] not in images
+                 and not line[m.end(1):].lstrip().startswith("'''")):
         return []
     if m[1] in _CAPS_WORDS and m[1] not in images and re.match(
             r"\s+[A-ZÄÖÜ]{2,}\b", line[m.end(1):]):
@@ -704,12 +728,29 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
     bare = sorted((k for k in images if re.fullmatch(_CAP, k)), key=len, reverse=True)
     bare_re = re.compile(rf"(?<![\w<>/'’.\-–])({'|'.join(bare)})(?![\w<'’\-])") if bare else None
     has_ident_heads = False
+    # a second run of numbered entries in one section is a picture cycle's
+    # scenes, not ceiling paintings (Sankt Erasmus: Kirchenväter 1–4, then the
+    # wall painting W with scenes »1 Hl. Eraßme …« … »12 …«): from a number
+    # that opens an entry a second time up to the next lettered entry
+    num_seen, num_section, cycle = set(), None, False
     for li, line in enumerate(lines):
         skip, paint = info[li]
         if skip:
             continue
         if paint:
             members = _head_members(line, images)
+            if sections[li] != num_section:
+                num_seen, num_section, cycle = set(), sections[li], False
+            if members and all(k.isdigit() for k, _s, _e in members):
+                if cycle or (len(members) == 1 and members[0][0] in num_seen):
+                    cycle = True
+                    members = []
+                elif len(members) == 1:
+                    # only single entries count: a group head »4, 6 und 8« is
+                    # followed by the entries 4, 6, 8 (Residenz, Vier Schäften)
+                    num_seen.add(members[0][0])
+            elif members:
+                cycle = False
             if members:
                 has_ident_heads = True
                 # a list head (»A, A<sub>1–4</sub>, E<sub>1–4</sub> THEATRUM MUNDI«) ranks
@@ -810,7 +851,13 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
     for li, line in enumerate(lines):
         if "rolle=Bauwerk" in body:
             break  # already marked (by an earlier run or by hand): keep it
-        if info[li][0] or line.startswith(("{{", "<")):
+        if info[li][0] or line.startswith(("{{", "<", "* ")):
+            # »* Felixkapelle S. 112«: the place's list of buildings (§3.8)
+            # above the lead, not the building itself
+            continue
+        if re.match(r"(?:Erz)?(?:[Bb]istum|[Dd]iözese)\b", line):
+            # the diocese line of a place intro (Burghausen: »Bistum Passau
+            # z.Z. der Ausmalung Erzbistum Salzburg«), not the building
             continue
         if line.startswith("'''"):
             break  # labels before any plain line: the article has no lead
@@ -821,6 +868,9 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
         m = re.match(r"^([^,;:(]{3,160}?)(?=\s*[,;:(]|\s*$)", line)
         if m:
             name = m.group(1).rstrip()
+            # »Filialkirche der Stadtpfarrei St. Nikolaus, …« -> »Filialkirche«
+            # (the parish it belongs to, not the building's name)
+            name = re.split(r"\s+(?:der|zur)\s+(?:Stadt)?[Pp]farrei\b", name)[0]
             wraps.setdefault(li, []).append(
                 (0, len(name), _sd(name, "Bauwerk", qid=qid("Bauwerk", name), ref=ref("Bauwerk", name))))
         break

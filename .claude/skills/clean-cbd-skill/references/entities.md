@@ -43,6 +43,9 @@ room, person and painting in the article.
 - **Building**: the part of the article's first sentence that names it, up to
   the first comma or semicolon: `{{Entität|Pfarrkirche|rolle=Bauwerk}}, Pfarrei …`,
   `{{Entität|Kapelle im Holz Maria Eich|rolle=Bauwerk}}, Gemeinde Weil …`.
+  A §3.8 list of the place's buildings above it (`* Felixkapelle S. 112`) is
+  skipped. A parish named after the building type is cut off:
+  `Filialkirche der Stadtpfarrei St. Nikolaus, …` → `Filialkirche`.
 - **Paintings with identifiers**, in every section that describes paintings
   — *Beschreibung*, *Beschreibung und Ikonographie*, *Bildabfolge (und
   Inschriften)*, *Darstellung*, *Rekonstruierende …*, *Erste Ausstattung*,
@@ -80,10 +83,13 @@ room, person and painting in the article.
   A field letter the article never uses itself (no entry head, caption or
   Befund mention) is another building's field (»Fresko S<sub>3</sub> von 1744
   in Rottenbuch«) and is not marked. A room prefix in a caption
-  (»Kapitelsaal: A<sub>1</sub> Oboedientia«) is read past. An automatic
+  (»Kapitelsaal: A<sub>1</sub> Oboedientia«) is read past. So is a position prefix (»oben: C …«, »unten: D …«), and a general view whose caption opens without a field (»Das südliche Emporengewölbe mit ED<sub>1</sub> …«) loses to the field's own photo. An automatic
   `titel` drops a trailing Bible reference (`… generatio! Sap 4 v 1` →
   `… generatio!`), the printed line breaks of an inscription
-  (`In / prin/cipio` → `In principio`) and a photo note in parentheses.
+  (`In / prin/cipio` → `In principio`), a photo note in parentheses and a
+  closing credit or date in parentheses (`Isidor von Madrid (N. Miller 1737)`
+  → `Isidor von Madrid`). A hand-set `titel` is kept, so existing articles
+  are not changed.
   A caps title is re-cased for `titel` (`VERHERRLICHUNG MARIENS` →
   `Verherrlichung Mariens`): each word as the article spells it elsewhere,
   function words lower, the rest capitalised.
@@ -103,7 +109,12 @@ room, person and painting in the article.
   (`bild=` from the caption naming that room). Several rooms with the same
   title each get their own template; later runs keep them. Compass points
   heading a list (`NO Sternzeichen Widder …`) are not field identifiers and
-  are not marked, unless an image is captioned with them.
+  are not marked, unless an image is captioned with them or a bold caps
+  title follows (a wall painting `W '''KREUZIGUNG''' An der …` is marked).
+  A second run of numbered entries in one section (Sankt Erasmus: Kirchenväter
+  1–4, then the scenes `1 Hl. Eraßme …` … `12 …` of the wall painting W) is a
+  picture cycle, not ceiling paintings: from the repeated number up to the next
+  lettered entry nothing is marked.
 
 Check the automatic `titel` values in the dry run
 (`entities.py FILE.wiki`). A missing or wrong `titel` (a description

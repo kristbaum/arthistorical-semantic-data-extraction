@@ -59,6 +59,7 @@ def locked(path: Path):
             fcntl.flock(fh, fcntl.LOCK_UN)
 _FILE_RE = re.compile(r"(?:\[\[|^[ \t]*)(?:File|Datei):([^|\]\n]+)", re.M)
 _WORD_RE = re.compile(r"[^\W\d_]{3,}")
+_WORD_DIGIT_RE = re.compile(r"[^\W\d_]{3,}|\d+")
 
 
 def key_of(src: Path) -> str:
@@ -88,8 +89,9 @@ def _plain(text: str) -> str:
     return _strip_markup(text)
 
 
-def words_of(text: str) -> list[str]:
-    return [w.lower() for w in _WORD_RE.findall(_plain(text))]
+def words_of(text: str, digits: bool = False) -> list[str]:
+    rx = _WORD_DIGIT_RE if digits else _WORD_RE
+    return [w.lower() for w in rx.findall(_plain(text))]
 
 
 def _grams(words: list[str], n: int = 4) -> set[tuple]:
@@ -103,18 +105,22 @@ def _image_only(block: str) -> bool:
         r"(?m)^\s*\[\[(?:File|Datei):[^\n]*\]\]\s*$", "", block).strip()
 
 
-def contains(body: str, block: str) -> float:
+def contains(body: str, block: str, digits: bool = False) -> float:
     """Share of the block found in body: images all present, and the share of
-    the block's word 4-grams that occur in the body (1.0 for an image-only block)."""
+    the block's word 4-grams that occur in the body (1.0 for an image-only block).
+    `digits` counts numbers as words too: the removal check, so an article that
+    cites the same book itself (München-Lehel St. Anna: Bushart/Rupprecht 1986,
+    S. 295–98 beside the moved 1987, S. 299) does not keep the move pending."""
     if any(f not in files_of(body) for f in files_of(block)):
         return 0.0
     if _image_only(block):
         return 1.0
-    bw = words_of(block)
+    bw = words_of(block, digits)
     if len(bw) < 4:
-        return 1.0 if not bw or all(w in words_of(body) for w in bw) else 0.0
+        return 1.0 if not bw or all(w in words_of(body, digits) for w in bw) else 0.0
     g = _grams(bw)
-    return len(g & _grams(words_of(body))) / len(g)
+    return len(g & _grams(words_of(body, digits))) / len(g)
+
 
 
 def bag_contains(body: str, block: str) -> float:
@@ -140,7 +146,7 @@ def update(target: Path, moves: list[dict]) -> list[dict]:
     for m in moves:
         src, dst = cleaned(target, m["from"]), cleaned(target, m["to"])
         if src.exists():
-            m["removed"] = contains(src.read_text(encoding="utf-8"), m["block"]) < 0.5
+            m["removed"] = contains(src.read_text(encoding="utf-8"), m["block"], digits=True) < 0.8
         if dst.exists():
             body = dst.read_text(encoding="utf-8")
             m["placed"] = (contains(body, m["block"]) >= 0.8

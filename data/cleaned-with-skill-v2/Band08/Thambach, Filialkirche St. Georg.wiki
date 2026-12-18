@@ -1,0 +1,106 @@
+{{Artikel
+|Band=8
+|Chunk=6
+|Chunkseite=10
+|Originalseitenvon=267
+|Originalseitenbis=272
+|Lemma=Thambach, Filialkirche St. Georg
+|Meta=
+|Typ=Sakral
+|Ort=Thambach
+|davor=Sankt Erasmus, Filialkirche St. Erasmus
+|danach=Unterzarnham, Filialkirche St. Viktor und St. Corona
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=m1h89rar}}, Pfarrei Reichertsheim (Pfarrverband Kirchdorf bei Haag), Gemeinde Reichertsheim, Erzdiözese München und Freising. Z. Z. der Ausmalung war die Pfarrei Reichertsheim dem Augustiner-Chorherrnstift Au am Inn inkorporiert, Erzbistum Salzburg. Die Kirche Thambach gehörte zum Herrensitz Kirchthambach, der 1736/1835 im Besitz der Grafen von Fugger zu Kirchberg war. Gericht Neumarkt
+
+'''Patrozinium:''' St. Georg
+
+'''Zum Bauwerk:''' Die Kirche steht frei neben dem Herrensitz Thambach und war ursprünglich wohl eine Schloßkapelle. Erbaut 1486 (Datum im Chor und an der O-Seite außen), Weihe 1518. Kanzel 1736 (Schreiner {{Entität|Johann Caspar Baldauf|rolle=Kistler|id=csv4p6ir}}, Maler {{Entität|Johann Franz Huber|rolle=Person|id=ei6adtow}} aus Gars). Baureparatur 1768 durch den Neumarkter Gerichtsmaurermeister {{Entität|Johann Georg Hechel|rolle=Baumeister|id=gz2ikzon}}, darauf folgend die Barockisierung 1770 mit Innenausstattung. Die Art der Barockisierung mit geschweiften Pilastern und Gurtbögen ist ähnlich wie in Reichertsheim, Oberornau und Riedbach, die 1765/68 ebenfalls von Johann Georg Hechel umgebaut wurden. Die sparsame Stuckdekoration ist der in Oberornau sehr ähnlich und ist wie dort wohl Hechel zuzuschreiben. Die Seitenaltäre sind {{Entität|Johann Philipp Wagner|rolle=Person|id=vheya8js}} zuzuweisen. Hochaltarblatt mit der Darstellung des Hl. Georg, signiert A. A. 1782 (= {{Entität|Augustin Aiglstorffer|rolle=Person|id=uki77pqn}} aus Gars). Kleiner {{Entität|Saalbau|rolle=Raum|id=229o1891}} (8,90×5,50m) zu drei Jochen mit Wandvorlagen, gleichbreiter {{Entität|{{Abk|AR}}|rolle=Raum|id=am8wxk0i}} (6,20×5,50m) zu zwei Jochen, dreiseitig geschlossen. Geschweifte marmorierte Pilaster mit Gesims. Im W {{Entität|Empore|rolle=Raum|id=1fe0mbeb}}. Belichtung durch vier Fenster von S und zwei von N.
+
+[[File:Band08_chunk006_p009_img002.jpg|thumb]]
+
+'''Auftraggeber:''' Als Stifter der Ausmalung und der Einrichtung ist die Schloßherrschaft anzunehmen, {{Entität|Johann Ludwig Graf von Fugger zu Kirchberg und Weißenhorn|rolle=Auftraggeber|id=ftkchuwz}} (†1779), dessen Frau {{Entität|Maria Anna Euphrosina von Elsenheim|rolle=Person|id=zk8oejc9}} (†1770) den Sitz Thambach erbte. Ihr Sohn, {{Entität|Joseph Franz Xaver von Fugger|rolle=Person|id=3eva0lo5}} stattete die Wallfahrtskirche Frauenornau aus (s. S. 94–98). Propst von Au, dem die Pfarrei Reichertsheim inkorporiert war, war {{Entität|Franz III. Berchtold|rolle=Person|id=ku6u62oj}} (1761–85), Pfarrvikare von Reichertsheim waren P. {{Entität|Albert Penner|rolle=Person|id=zdri7qsd}} (1763–68, s. S. 222), der die Barockisierung vermutlich noch begonnen hat, und P. {{Entität|Georg Traubmayr|rolle=Person|id=0ep7dh9u}} (1761 und 1768–81), der später Vikar in Pürten wurde.
+
+'''Autor und Entstehungszeit:''' Zuschreibung an {{Entität|Martin Anton Seltenhorn|rolle=Maler|id=ax3j9aus}} (*1740 Kraiburg †1809 Kraiburg) 1770. Chronogramm am Chorbogen {{Inschrift|GLORIOSISSIME SANCTE GEORGI CVSTODI SERVOS TVOS|sprache=la|typ=Chronogramm|jahr=1770}} (= 1770).
+
+Der stilistische Befund weist eindeutig auf Martin Anton Seltenhorn, den Sohn {{Entität|Johann Antons|rolle=Person|id=7o9hf7mv}}, der 1770 durch Heirat in Kraiburg die väterliche Werkstatt übernahm. Schon bei den Fresken von Frauendorf 1766, die noch unter väterlicher Regie standen, zeichnet sich sein persönlicher Stil ab, der in St. Erasmus 1771/72 und in Gars 1777 voll ausgeprägt ist: drastisch bewegte, oft in ganz verrenkten Haltungen gezeichnete Figuren, breite Gesichter mit schrägen, weitgeschnittenen Froschaugen, die oft nicht in einer Achse liegen, Putten mit überquellenden Formen. Übereinstimmend ist ein pastoser Pinselauftrag mit vielen Weißhöhungen.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} und {{Abk|AR}} Stichkappentonne
+
+'''Rahmen:''' A und B Stuckprofil, A<sub>1–4</sub> Stuckrocaillekartuschen, B<sub>1–4</sub> gemalte Rocaillekartuschen
+
+'''Technik:''' Fresko; A und B polychrom, A<sub>1–4</sub>, B<sub>1–4</sub> dreifarbig ocker und karmin mit vereinzelt auftretenden Buntfarben
+
+'''Maße:'''
+{| class="wikitable"
+| A || Höhe 5,75 m || 4,55 × 2,20
+|-
+| B || Höhe 5,78 m || 2,75 × 2,30
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Die Fresken waren übertüncht und wurden um 1938 von Paul Kronwitter aufgedeckt. 1985 fand eine Restaurierung durch Kirchenmaler Klaus Heißler, Dorfen, statt, bei der der Raumeindruck von 1938 erhalten wurde. Die Fresken wurden gereinigt, die Vordergründe z. T. neu- bzw. übermalt; die Brokatmuster in den Stichkappen wurden teilweise ergänzt. Die Stuckaturen wurden ocker, grau und rosa nach der originalen Tönung gefaßt. Inschrift am Chorbogen innen: {{Inschrift|Renoviert 1938 / 1985|sprache=de|typ=Bauinschrift|jahr=1938}}. Die Fresken sind relativ gut erhalten. Verkittete Scheitelrisse in A und B. Die gemalten Kartuschenrahmungen B<sub>1–4</sub> sind ergänzt oder neugemalt ebenso wie die Malerei an der Emporenbrüstung; sie unterscheiden sich deutlich von der gemalten Rocailledekoration Martin Anton Seltenhorns.
+
+== Beschreibung und Ikonographie ==
+
+Das in seinem gotischen Charakter erhaltene Kirchengewölbe ist durch das sparsam stuckierte Rahmensystem gegliedert, ergänzt durch gemalte Kartuschen im {{Abk|AR}}, die in den Zwickeln figürliche Darstellungen zeigen, in den Stichkappen Brokatmalerei. Die Gesamtfarbigkeit der Decke wird beherrscht von Ocker, Grau und einem Rotmarmorton. Auch die Farbigkeit der Fresken ist von diesem Grundakkord geprägt, der in vielen Abstufungen von Braunrot (Treppe in {{Entität|A|rolle=Deckenbild|titel=Enthauptung des hl. Georg|bild=Band08_chunk006_p011_img001.jpg|id=htrhhs9n}}) bis zu zartem Rosa (Wände) die Bildschauplätze bestimmt. In den fast monochromen Kartuschen sind nur vereinzelt Buntfarben verwendet (Fresko 8, Georgs blauer Panzer). Die beiden Hauptfresken A und {{Entität|B|rolle=Deckenbild|titel=Glorie des hl. Georg|bild=Band08_chunk006_p011_img002.jpg|id=b0gs0o06}} enthalten zusätzlich als Lokalfarben changierendes Blau mit Weiß in der Bekleidung Georgs und des Engelchens und Grün mit Gelb in der des Kaisers und des Henkers sowie beim Drachen in Fresko B.
+
+[[File:Band08_chunk006_p010_img001.jpg|thumb|Der Kirchenraum]]
+
+'''A ENTHAUPTUNG DES HL. GEORG''' Das Deckenbild erstreckt sich über die beiden östlichen {{Abk|LHs}}-Joche. Die lebhaft bewegte, mehrfach verkröpfte Rahmenform korrespondiert mit der bewegten Szenerie. Der Schauplatz ist das Innere eines Palasts, gebildet durch einen bühnenartigen Stufenaufbau, der rückwärts begrenzt ist von einer aufragenden Innenarchitektur: eine Sockelzone mit Balustrade, darüber zwei Obergeschosse, die von Pilastern in Kolossalordnung und von einem Gesims gegliedert sind. Auf der obersten Treppe agieren die Personen der Handlung. Der Kaiser sitzt breitbeinig auf dem Thron und streckt gebieterisch das Zepter aus, das den jungen Georg auffordert, dem Götzenbild zu opfern bzw. den Henker, sein Amt zu vollstrecken. Das Pendant zum Thronaufbau am rechten Bildrand bildet auf der linken Seite die Statue der Diana mit Mondsichel im Haar und dem Jagdbogen in der Rechten. Vor ihr ist ein Opferaltärchen aufgestellt, bei dem eine Sphinx lagert. Der hl. Georg trägt Rüstung und einen weiten Umhang, der effektvoll über die oberste Stufe drapiert ist. Er verweigert den Götzendienst, woraufhin der Henker zum tödlichen Streich ausholt. Diese drei Figuren sind als Gruppe eng zusammengeschlossen und durch ihre temperamentvollen ausfahrenden Gebärden auch inhaltlich in Beziehung gesetzt. Aus der linken äußeren Ecke bricht himmlisches Licht herein: ein Putto bringt Palmzweig und Lorbeerkranz als himmlischen Lohn für den Martyrer.
+
+[[File:Band08_chunk006_p011_img001.jpg|thumb|Langhausfresken: A Enthauptung des hl. Georg; 3 Georg unter dem Mühlstein; 6 Georg auf glühenden Eisenschuhen]]
+
+'''B GLORIE DES HL. GEORG''' Annähernd vierpaßförmige Bildform, in die die Komposition diagonal eingepaßt ist. Der Heilige schwebt auf Wolken. Er trägt Ritterrüstung und Schild; sein Helm ist am linken Bildrand abgelegt und mit dem Martyrerkranz vertauscht, sein Schwert mit dem Palmzweig. Zwei Putten in der Begleitung Georgs markieren die Endpunkte der Diagonalen. Der obere hält das Schwert und eine Krone, der untere bekämpft mit dem Spieß den Drachen, der sich zu Füßen Georgs windet. Wie in Fresko A wird der Mantel Georgs effektvoll als Kompositionselement eingesetzt: der obere Putto breitet ihn wie eine Schleppe aus, und der Saum ist zu beiden Seiten über die Wolken drapiert. In der Achse erscheint das Trinitätssymbol im Strahlenkranz.
+
+[[File:Band08_chunk006_p011_img002.jpg|thumb|Altarraumfresken: B Glorie des hl. Georg; 1 Georg im Kerker, 2 Georg am Zerrgerüst, 7 Georg im Kessel aus siedendem Blei, 8 Georg von Christus gekrönt]]
+
+'''1–8 MARTERSZENEN''' Acht begleitende Kartuschen, je vier in {{Abk|LHs}} und {{Abk|AR}}, zeigen die legendären Stufen des Georgs-Martyriums. Bildschauplatz ist bei allen ein Kerker, nur in 6 ist der Schauplatz in Rauch gehüllt und nicht näher gekennzeichnet. Die chronologische – in den verschiedenen Viten nicht einheitliche – Abfolge beginnt mit der Gefangennahme Georgs und der Erscheinung Christi nordöstlich am Altar und endet mit der Bleimarter auf der Südseite östlich. Inhaltlich sind die Ereignisse dem Tod und der Glorie Georgs in den Hauptfresken voranzustellen.
+
+Die Bildunterschriften auf gemalten Spruchbändern unterhalb der Kartuschen beziehen sich teils direkt auf den Bildinhalt, teils haben sie Lemma-Form; auch eine Stelle aus der Bibel kommt vor (7). Sie interpretieren jede Marter als himmlische Wohltat und als Möglichkeit, sich mit Christus noch inniger zu verbinden. Ähnlich lauten die Lobpreisungen, die Georg unter den jeweiligen Martern der Legende nach an Christus richtete.
+
+Die Georgsvita, die im wesentlichen auf die 496 durch Papst Gelasius Ludwig festgelegte Fassung zurückgeht, erfuhr als nicht historisch beweisbare Vita unterschiedliche Bearbeitungen und Kürzungen. Die folgenden Szenen finden sich teilweise in der Legenda Aurea ({{Abk|LA-Benz}}) S. 304–06, hauptsächlich aber bei {{Abk|Surius-Via}}, 1574–80, Bd 2, S. 515–18; vgl. {{Abk|LCI}} Bd 6, Sp. 372; BiblSS Bd 7, Sp. 512–31. Zur Georgs-Ikonographie s. auch Weilkirchen, S. 288–91).
+
+{{Entität|1|rolle=Deckenbild|titel=Georg im Kerker|bild=Band08_chunk006_p011_img002.jpg|id=kpcmhxgw}} '''GEORG IM KERKER''' {{Inschrift|VINCTVS IN DOMINO|sprache=la|typ=Bibelzitat}} (Gefesselt an den Herrn; Ephaser 4,1) Eine vergitterte Kerkerhöhle, Georg ist mit hochgereckten Armen an das Gitter gekettet.
+
+{{Entität|2|rolle=Deckenbild|titel=Georg am Zerrgerüst|bild=Band08_chunk006_p011_img002.jpg|id=wwihna3v}} '''GEORG AM ZERRGERÜST''' {{Inschrift|TRACHE ME POST TE|sprache=la|typ=Bibelzitat}} (Ziehe mich zu dir; {{Abk|Cant}} 1,3) Georg ist auf ein Foltergerüst gespannt. An den Füßen hängen schwere Steine, die an der Decke gefesselten Arme werden über eine Winde nach oben gezogen (diese Marter wird selten dargestellt).
+
+{{Entität|3|rolle=Deckenbild|titel=Georg unter dem Mühlstein|bild=Band08_chunk006_p011_img001.jpg|id=ncd0vuca}} '''GEORG UNTER DEM MÜHLSTEIN''' {{Inschrift|VNVM EX HIS NON CONTERETUR|sprache=la|typ=Bibelzitat}} (Dieser eine wird nicht zermalmt; {{Abk|Ps}} 33, 21) Ein riesiges Mühlrad liegt auf dem Leib Georgs, dieser stützt sich an Händen und Füßen unter dem Gewicht auf.
+
+{{Entität|4|rolle=Deckenbild|titel=Georg an der Geißelsäule|bild=Band08_chunk006_p010_img002.jpg|id=sxv01txi}} '''GEORG AN DER GEISSELSÄULE''' {{Inschrift|CANDIDVS ET RVBICVNDVS|sprache=la|typ=Bibelzitat}} (Weiß und Rot; Cant.5,10) Georg, nur mit Helm und Lendentuch bekleidet, ist an eine Säule gefesselt; der Leib ist mit blutenden Wunden bedeckt. Peitsche, Ruten und Haken auf einem Sockel und am Boden weisen auf seine Folter hin.
+
+{{Entität|5|rolle=Deckenbild|titel=Georg auf das Rad geflochten|bild=Band08_chunk006_p010_img003.jpg|id=rx44hkyl}} '''GEORG AUF DAS RAD GEFLOCHTEN''' {{Inschrift|IN MEDIO ROTARVM|sprache=la|typ=Bibelzitat}} (In der Mitte der Räder; {{Abk|Ez}} 10,2) Georg ist, den Leib über und über mit Wunden bedeckt, an das mit eisernen Zähnen besetzte Folterrad gebunden.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk006_p010_img002.jpg|4 Georg an der Geißelsäule
+File:Band08_chunk006_p010_img003.jpg|5 Georg auf das Rad geflochten
+</gallery>
+
+{{Entität|6|rolle=Deckenbild|titel=Georg auf glühenden Eisenschuhen|bild=Band08_chunk006_p011_img001.jpg|id=j7uhahhl}} '''GEORG AUF GLÜHENDEN EISENSCHUHEN''' {{Inschrift|CVRRO VT COMPREHENDAM|sprache=la|typ=Bibelzitat}} (Ich laufe, um [den Kranz] zu erringen; nach {{Abk|1 Cor}} 9,24: Currite ut comprehendatis) Pflugscharen, die wie spitze Eisenschuhe aussehen, werden in einem Kohlebecken glühend gemacht und ausgelegt. Leichtfüßig läuft Georg darüber.
+
+{{Entität|7|rolle=Deckenbild|titel=Georg im Kessel aus siedendem Blei|bild=Band08_chunk006_p011_img002.jpg|id=eaoiyiga}} '''GEORG IN EINEM KESSEL MIT SIEDENDEM BLEI''' {{Inschrift|TANQVAM AVRVM IN FORNACE|sprache=la|typ=Bibelzitat}} (Gleichwie das Gold im Ofen; {{Abk|Prov}} 27,21) An einer Feuerstelle sitzt Georg in einem Bottich; das siedende Blei schäumt und sprudelt bis zum Hals. Diese Marter wird als eine der letzten nur in der Legenda Aurea berichtet, eine ähnliche, bekanntere Marter ist die Grube mit ungelöschtem Kalk.
+
+{{Entität|8|rolle=Deckenbild|titel=Georg von Christus gekrönt|bild=Band08_chunk006_p011_img002.jpg|id=hq62iju5}} '''GEORG, VON CHRISTUS GEKRÖNT''' {{Inschrift|VENI CORONABERIS|sprache=la|typ=Bibelzitat}} (Komm, du wirst gekrönt werden; {{Abk|Cant}} 4,8) Georg kniet im Kerker, in einem Strahlennimbus erscheint ihm Christus, nur von einem Mantel bekleidet und den nackten Körper mit Wunden bedeckt. Er setzt ihm eine Krone auf. Georg wurde während seines Martyriums mehrfach gestärkt durch Erscheinungen Christi.
+
+== Quellen und Literatur ==
+
+* StAL, Pfleggericht Neumarkt, Kirchenrechnungen.
+
+* BLfD, Akt Thambach, Kirche St. Georg.
+
+* Mayer-Westermayer, Bd 2, S. 171–73.
+
+* KDB I OB (2), S. 2062.
+
+* Stadt- und Landkreis Wasserburg, Heimatbuch (Hg. Sigfrid Hofmann), Wasserburg 1962, S. 156f.
+
+* Historischer Atlas Bd 36, Mühldorf (Helmuth Stahleder), München 1976, S. 244, 283, 291.
+
+* Denkmäler in Bayern, Oberbayern, München 1986, S. 450.
+
+* 788–1988, 1200 Jahre Reichertsheim, Festschrift und Chronik der Gemeinde Reichertsheim, 1989, S. 44, 73.
+
+* Dehio 1990, S. 1163.

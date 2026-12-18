@@ -1,0 +1,88 @@
+{{Artikel
+|Band=8
+|Chunk=4
+|Chunkseite=22
+|Originalseitenvon=190
+|Originalseitenbis=192
+|Lemma=Neumarkt St. Veit, ehem. Benediktinerkloster St. Veit, Gruftkapelle
+|Meta=
+|Typ=Sakral
+|Ort=Neumarkt St. Veit
+|davor=Neufahrn, Filialkirche St. Rupert
+|danach=Neumarkt St. Veit, ehem. Benediktinerkloster St. Veit, Seelenkapelle
+|AutorIn1=Böhm, Cordula
+}}
+
+Ehem. Benediktinerkloster St. Veit heute Altenheim des St.-Vinzentius-Vereins Stadt Neumarkt-St. Veit, Pfarrverband Neumarkt-St. Veit, Erzdiözese München und Freising. Ehem. Erzbistum Salzburg Gericht Neumarkt
+
+* Gruftkapelle an der Josephskapelle
+* Seelenkapelle S. 193
+
+'''Zur Geschichte:''' Gründung in Elsenbach 1121 als Filialkloster von St. Peter in Salzburg, 1171 Verlegung des Klosters auf den Veitsberg. 1269 Verlegung von Markt und Zollstätte in Elsenbach nach dem unterhalb von St. Veit gelegenen Wolfsberg nunmehr > Neumarkt <. Klosterhofmark. Inkorporierte Pfarreien Waren Hörbering, Feichten, Elsenbach und Vilsbiburg. Unter Abt Bernhard Hinterhueber (1687–95) Neubau des Konventtrakts; unter Abt Marian Wieser ab 1695 Erneuerung von Kirche und Kloster mithilfe des Baumeisters Dominikus Glasl, und nach einem verheerenden Brand 1708, Wiederaufbau des Klosters. Selbstauflösung 1802.
+
+== Gruftkapelle bei der Josephskapelle ==
+
+'''Zum Bauwerk:''' 1688/71 errichtete der Baumeister {{Entität|Domenico Cristoforo Zuccalli|rolle=Baumeister|id=m19wzdxg}} unter Abt Bernhard Hinterhueber (1687–95) südöstlich der Klosterkirche das neue Dormitorium, in dem die 1617/20 durch den Weilheimer Baumeister {{Entität|Hans Guggemoos|rolle=Baumeister|id=a1135afx}} errichtete Annakapelle und die 1639 als Zwischenglied erbauten Sakristeiräume aufgingen. Dieser sog. Zuccalli-Trakt grenzt südlich an den Chor der ehem. Klosterkirche und erstreckt sich nach O bis zur Gartenmauer. Statt der Anna-Kapelle wurde die rechteckige, zweischiffige Josephskapelle errichtet (heute profaniert). Der Zugang zu ihr befand sich ursprünglich auf der Nordseite vom Friedhof aus (vgl. Ansicht bei Wening, Tafel 118), heute ist sie von der Kirche bzw. vom Kreuzgang aus über die zwei Sakristeiräume zu erreichen. In ihrem Mitteljoch schließen nach N und S Kapellen an, unter Abt Marian Wieser erbaut, an der Nordseite die {{Entität|Gruftkapelle|rolle=Bauwerk|id=u3aluzb2}}, auch Leidens- oder Kreuzkapelle genannt, wo sich der Abstieg in die Gruft befindet. Für den Raum kann als Baumeister {{Entität|Silvester Mayerhofer|rolle=Baumeister|id=gtp34xbk}} vermutet werden, der am 30.4.1715 in Neumarkt heiratete. Der Stuck kann {{Entität|Joseph Zins|rolle=Stuckateur|id=jcjs53ni}}, dem bürgerlichen Bildhauer in Neumarkt, zugeschrieben werden. 1718 wurde er für einen neuen Josephsaltar in der Josephskapelle in Kloster St. Veit und für Kartusche und Wappen bezahlt. Seine Stuckaturen zeigen gleichmäßig geschwungene Ranken und Blüten, akzentuiert durch Puttoköpfchen, auf der Stilstufe des 1./2. Jahrzehnts des 18. Jh.
+
+Quadratischer Raum (3,30×3,30m), gerade geschlossen, genordet. Fenster nach O und W. Umlaufendes Gesims. In den abgeschrägten Ecken der S-Seite Figurennischen.
+
+[[File:Band08_chunk004_p021_img002.jpg|thumb]]
+
+'''Auftraggeber:''' Abt {{Entität|Marian Wieser|rolle=Auftraggeber|id=vrnbrimg}} von St. Veit (1695–1720), dessen Wappen sich am Eingang befindet. Inschrift auf einer Ziegelplatte im Raum unter der Gruftkapelle »{{Inschrift|Haec crypta et capellae superaedificatae in honorem Christi in cruce mortui et ab ea in sepulchrum depositi necnon animarum in purgatorio detentarum solatium et refrigerium a Rdmo dno in Chro patre Mariano Wiser huius viti monasterii abbate XLV. contae et exstructae sunt anno Christi MDCCXV|sprache=la|typ=Bauinschrift|jahr=1715}}.«
+
+'''Autor und Entstehungszeit:''' Zuschreibung an {{Entität|Joseph Anton Haas|rolle=Maler|id=otglinr6}} (*um 1684 Schärding †1742 Neumarkt) 1715. Das Datum 1715 ist an der Decke zwischen A und A<sub>5</sub> stuckiert. In der fraglichen Zeit war in Neumarkt als Maler Joseph Anton Haas tätig, der 1707 Anna Maria Ferzman, Gerberswitwe aus Neumarkt, heiratete und sich dort niederließ. Für Joseph Anton Haas gesichert ist das Kuppelfresko in Wimpasing (s. S. 295), das Ähnlichkeiten mit den Malereien in St. Veit zeigt. Vergleichbar sind die helle Farbigkeit mit der Bevorzugung von Rotwerten und die etwas gestelzt gegebenen Posen.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Tonnengewölbe mit Stichkappen, nach S (zum Eingang) abgemuldet
+
+'''Rahmen:''' Stuckprofil
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+| A || Höhe 5,07 m || 1,30 × 1,00
+|-
+| A<sub>5</sub> || Höhe 5,07 m || 1,20 × 1,45
+|-
+| A<sub>1–2</sub> || || 0,90 × 0,60
+|-
+| A<sub>3–4</sub> || || 0,50 × 0,80
+|-
+| Wappen || || 0,90 × 1,00
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' Im Zusammenhang mit der Ausschmückung der Josephskapelle 1912 nach Plänen Architekt Schotts, München, wurden 1913 auch die Fresken in der Gruftkapelle durch Max Vogt, München, restauriert (LRA). Reinigung 1995 durch Karl Holzner, Ampfing. Die Deckenbilder wirken original erhalten, das Rot ist stellenweise verdorben. Übermalungen sind sichtbar in W<sub>I</sub> Geißelung und in dem Wappen über dem Eingangsbogen.
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|A|rolle=Deckenbild|titel=Auferstehung|bild=Band08_chunk004_p021_img003.jpg|id=cpegkpfy}} '''AUFERSTEHUNG''' Vor einem steilen Felsen steht Christus auf dem Sarkophag, eine weiße Draperie um die Hüften, von einem weiten Mantel umweht. Er zeigt seine Wundmale und hält das Fähnchen des Auferstandenen in der Rechten. Von oben dringen Wolken ein, in denen drei Puttenköpfchen zu sehen sind.
+
+[[File:Band08_chunk004_p021_img003.jpg|thumb|A Auferstehung]]
+
+{{Entität|A<sub>1–5</sub>|rolle=Deckenbild|titel=Passion-Szenen|id=n37dh7qw}} '''PASSION-SZENEN''' Die fünf übrigen Bildfelder, ein dreipaßförmiges Deckenbild sowie zwei querovale und zwei hochformatige Wandbilder bringen einen kleinen Passionszyklus, der dem Schmerzhaften Rosenkranz entspricht. Abfolge chronologisch.
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Ölberg|bild=Band08_chunk004_p022_img001.jpg|id=ra2r8xcg}} '''ÖLBERG''' Jesus kniet am Ölberg, vor ihm erscheint in Wolken der Engel mit dem Leidenskelch. Im Vordergrund sind die drei Apostel schlafend zu sehen. Petrus hält das Schwert, mit dem er Malchus das Ohr abschlagen wird. Im Hintergrund kommen am Gartentor zwei Gestalten an, Judas und seine Verschwörer.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Geißelung|bild=Band08_chunk004_p022_img003.jpg|id=wlzhqkvp}} '''GEISSELUNG''' Innenraum. Jesus steht an die Geißelsäule gebunden, zwei Schergen schlagen auf ihn ein.
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Dornenkrönung|bild=Band08_chunk004_p022_img002.jpg|id=xtrnmdfr}} '''DORNENKRÖNUNG''' Jesus kniet am Boden, blutüberströmt, die Dornenkrone auf dem Haupt, den Mantel um die Schultern gelegt und das Schilfrohr in der Hand. Er ist umringt von Soldaten, Henkersknechten und einem Schriftgelehrten (?), die ihn verhöhnen.
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Kreuzweg|bild=Band08_chunk004_p022_img004.jpg|id=se31wp33}} '''KREUZWEG''' Jesus ist unter dem Kreuz zusammengebrochen, ein Henkersknecht schlägt auf ihn ein. Veronika (?) kniet vor ihm, ein Gebundener (Simon von Cyrene?) wird herangestoßen.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk004_p022_img001.jpg|A<sub>1</sub> Ölberg
+File:Band08_chunk004_p022_img003.jpg|A<sub>2</sub> Geißelung
+File:Band08_chunk004_p022_img002.jpg|A<sub>3</sub> Dornenkrönung
+File:Band08_chunk004_p022_img004.jpg|A<sub>4</sub> Kreuzweg
+</gallery>
+
+{{Entität|A<sub>5</sub>|rolle=Deckenbild|titel=Kreuzannagelung|bild=Band08_chunk004_p021_img004.jpg|id=iulbhxo1}} '''KREUZANNAGELUNG''' Jesus liegt auf dem Kreuz am Boden, drei Henkersknechte nageln ihn an.
+
+[[File:Band08_chunk004_p021_img004.jpg|thumb|A<sub>5</sub> Kreuzannagelung]]
+
+Über dem Eingang zur Gruftkapelle bereitet eine Stuckkartusche auf den Passionszyklus vor: Putten halten Passionswerkzeuge, in der Bekrönung Herz Jesu mit {{Inschrift|IHS|sprache=la|typ=Monogramm}} (ligiert) und Herz Mariens {{Inschrift|MARIA|sprache=la|typ=Monogramm}} (ligiert).
+
+[[File:Band08_chunk004_p021_img001.jpg|thumb|Stuckkartusche über dem Eingang zur Gruftkapelle]]

@@ -1,0 +1,29 @@
+## Band09 / Burghausen, ehem. Jesuitenkolleg, Große Aula
+<!-- started: 2026-12-18T16:41:41+01:00 -->
+- TODO: template |Originalseitenbis=61, but the article runs on to printed S. 62 (Band09_chunk002 p007, left half: rest of O<sub>8</sub>–W<sub>8</sub> and the closing sections) — should be 62. The OCR checks were run on a scratch copy with 62 to cover that page.
+- LAYOUT p001: the list »Die Bilder hängen heute in folgender Ordnung« (two columns O-Seite / W-Seite) was read line-interleaved — rebuilt as a wikitable from the scan.
+- LAYOUT p002: the list of the original hanging (group label + O/W pair per row) was OCR garbage (»2 C 1 11 D.: 1«, »ICSUILEIL«, »wilneim«, captions mixed in) — rebuilt from the scan as a wikitable, group label in the first column.
+- LAYOUT p024–p004: five painting entries came out as headings (Theophilus, W<sub>4</sub>, O<sub>5</sub>–W<sub>5</sub>, O<sub>5</sub>, W<sub>5</sub>) — made entry paragraphs; pair titles (O<sub>n</sub>–W<sub>n</sub> … und …) bolded by hand.
+- SLIP p004: the Theophilus entry was headed »O<sub>1</sub>« — it is O<sub>4</sub> (scan, caption, list).
+- LAYOUT p023: »== Wandbilder: Autor unbekannt, 1720 ==« was a heading — made a plain paragraph inside Autor und Entstehungszeit (as »Deckenbilder: …«); label »Autor und Entstehungszeit« joined with its line.
+- LAYOUT: paragraphs split by images/page breaks rejoined (»sech-/zehn«, »Heili-/gen (auf Abb. …«, »des Königs in / Pohlen«, »besuchend, vor dem Altar«, »die seligste / Jungfrau«, »daß sie / schon in ihrer Kindheit«); »** « markdown debris removed before »1758 beschädigte«.
+- RESTORED p003: Bonitus quote »… Geisteren unter Auffwartung der heiligen Englen die Meß gehalten, darauf ihme Maria ein sehr köstliches Kleid …« — dropped by Surya (caption interleaved), from Transkribus.
+- RESTORED p004/p005: »denn in Kasimirs Vita ist von einer Braut nicht die Rede (Ribadeneira-Hornig, Bd 3, 4. 3., S. 145–153.)« — page-break text lost by pass 1 (scan checked).
+- RESTORED p006: Wilhelm quote »… Schlägen und Streichen zugerichet worden … mit einer köstlichen Salben bestrichen, und …« and »S. 387, beide als Wilhelm von Aquitanien, mit dem Wilhelm von Maleval im Barock verschmolzen wurde)« — dropped by Surya, from Transkribus.
+- RESTORED p005 img001, img002: crops dropped by pass 1 (O<sub>6</sub> Franz von Borgia, W<sub>6</sub> Stanislaus Kostka) — added with their printed captions after their entries.
+- CAPTION p002–p006: all saint paintings captioned as printed (sheet), incl. the group prefixes (»Verbreiter des Christentums: O<sub>2</sub> Sebald von Dänemark«, »Heilige Verwalter: O<sub>4</sub> …«, »Heilige Prinzen: …«, »Heilige Jesuiten: …«, »Heilige Büßer-Eremiten: …«, »Jugendliche Heilige und Selige: …«); wrong captions »V. Stephan von Ungarn« (p002 img002), »W, Johannes von Damaskus« (p003 img002), »V. Emerich von Ungarn« (p004 img001), »W. Alovsius von Gonzaga« (p006 img002) replaced; 8 missing ones added; every image moved after its own entry.
+- NOCAPTION p023 img001: floor plan; its caption »O<sub>1–8</sub>, W<sub>1–8</sub> Heilige Marienverehrer (Rekonstruktion einer Zuordnung)« is printed inside the drawing (part of the crop) — no thumb caption (with it, finalize gave the plan as bild to every O field); placed at the end of Befund.
+- GALLERY a, b, c: the three medallions (p024 img001–003, printed in a row) after entry c; only img001 carries the printed shared caption »a–c Medaillons zu den Fresken A–C«, img002/003 get the identifier.
+- SCAN p023: »Melchior Österl« (both OCRs: Osterl).
+- SCAN p003: »Junckfrawen Mariae Schutz«, »unter dem Schutz Mariae« (Transkribus right, Surya »Maria«, »den«).
+- SCAN p004: »in Bild O<sub>5</sub> sprechen … in W<sub>5</sub> spricht« (OCRs »O,« / »W,«); consensus.py still lists these and O<sub>2</sub>/O<sub>5</sub> entry heads (OCRs »O«) — subscripts confirmed.
+- OCR p022: lead fixes »de Kollegs«, »Kongrega tion«, »Lange« → »des Kollegs«, »Kongregation«, »Länge«.
+- OCR: about 60 single-word fixes from Transkribus (»aufschreven/Fran« → »aufschreyen: O Frau,«, »LANI« → »LAND«, »Al wortete« → »Alsdann antwortete«, »Carolun«, »Leber«, »danr«, »Schätzer«, »meister«, »Hornis«, »empfin«, »ei Gott«, »bev«, »Getäf fer«, »JOHAN- NES«, »KEUSCH- HEIT«, »OR- DENSREGEL«, punctuation and references like »Bd 2, 1.10., S. 373«, »Bd 2, 17.7., S. 56«, »Fest 15. 1.«).
+- SLIP p023/p007: pass-1 changes reverted: »Stuckarbeiter« → »Stuckarbeiten«, »so dass« → »so daß«, »davon … hingerschickt« → »darvon … hingeschickt«, »Monatsheilige … einer Heiligen« → »Monatsheiligen … einen Heiligen«, »Statt Schärdingen« → »Statt Shärdingen« (both OCRs and scan overview).
+- CHECK p025: title »… DES RENTAMTS BURHAUSEN« — both OCRs read BURHAUSEN (caption: Burghausen); kept as printed, not checked on a crop.
+- CHECK p007: »ein Buch des Kaspar Loarte SJ über der Rosenkranz« — both OCRs read »der«; restored as printed (probably a printing error), not checked on a crop.
+- CHECK p002: page_images.py still lists UNPLACED »O4 Theophilus«, »O3 Franz von Borgia«, »O7 Wilhelm v. Maleval« — these are rows of the hanging list, not captions.
+- ENTITY: no automatic Bauwerk (lead starts with the room name) — »Große Aula« marked as Bauwerk; medallions a–c marked by hand (titel = their banderole text); O<sub>1</sub>, O<sub>3</sub> (verschollen) have no image; persons in Zum Bauwerk / Auftraggeber / Autor marked (Freyberg as Auftraggeber for the Kongregation, candidate painters of the Wandbilder as Person).
+- INSCRIPTION p001: the twelve names on the white bands of fresco C (»Marckh Crainburg« … »Marckh Tann«) wrapped as Beischrift; medallion banderoles a–c too.
+- CHECK: the article has no Quellen und Literatur section of its own — the book prints one bibliography for both Aulas at the end of »Kleine Aula«.
+<!-- done: 2026-12-18T16:51:06+01:00 -->

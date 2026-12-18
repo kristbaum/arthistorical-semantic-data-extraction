@@ -76,6 +76,10 @@ def main() -> None:
         body, lost = rewrap(body, inscriptions)
         for gone in lost:
             print(f"  [WARN] {{{{Inschrift}}}} lost, wrap it again: »{gone}«")
+        if "rolle=Bauwerk" not in body:
+            # the first sentence names no building (place intro »Stadt seit
+            # 1898 …«, a heading first): §3.13 wants one marked by hand
+            print("  [WARN] NO-BAUWERK: no building template — mark the building by hand (§3.13)")
         new = template_block.rstrip("\n") + "\n\n" + body.strip("\n") + "\n"
         if new != text:
             path.write_text(new, encoding="utf-8")

@@ -152,8 +152,9 @@ _BUILDING_RE = re.compile(
     re.IGNORECASE,
 )
 _MONOGRAM_RE = re.compile(r"^(?:IHS|JHS|IHC|XPS|MRA|MARIA)\.?$")
-# »… GREGI (= 1759« — the year the book gives for a chronogram right after it
-_PRINTED_YEAR_RE = re.compile(r"^[\s»«.,;:/–-]*\(\s*=\s*(1[0-9]\d\d)\b")
+# »… GREGI (= 1759« — the year the book gives for a chronogram right after it;
+# a gloss the book marks as uncertain »(= 1879?)« is no year
+_PRINTED_YEAR_RE = re.compile(r"^[\s»«.,;:/–-]*\(\s*=\s*(1[0-9]\d\d)\b(?!\s?\?)")
 # a Bible reference right after the text: »Sap 4 v 1«, »psal: 67. V. 33«, »(Lc 1,26)«
 _BIBLE_AFTER_RE = re.compile(
     r"^[\s»«.,;:(–-]*(?:[1-4]\s?)?[A-Za-z]{2,6}\.?:?\s?\d{1,3}\s?(?:[,.:]|v\b|V\.)"
@@ -335,6 +336,12 @@ def _caps_runs(mline: str, bold_spans: list[tuple[int, int]]):
             run.append((s, e, "s"))  # a gloss standing alone »Ü (=II)«
             continue
         tok = gloss
+        # the book's completion inside a word »GAVD[E]BVNT«, »DE[O]« is part of it
+        tok = re.sub(
+            r"(?<=[A-ZÄÖÜ])\[[A-ZÄÖÜ]{1,4}\]|\[[A-ZÄÖÜ]{1,4}\](?=[A-ZÄÖÜ])",
+            lambda g: "X" * len(g[0]),
+            tok,
+        )
         if (
             MASK in tok
             or "''" in tok
@@ -467,6 +474,14 @@ def _chrono_before(text: str) -> str:
             tok != "/"
             and not re.search(r"[IVXLCDM]", re.sub(r"^[A-ZÄÖÜ]", "", tok))
             and not re.fullmatch(r"[IVXLCDM][a-z]*\W*", tok)
+        ):
+            break
+        # an all-caps chronogram is not continued by a capitalised prose word
+        # (»am Chorbogen OMNIPOTENTI …«); mixed-case ones (»Deo«) still are
+        if (
+            re.fullmatch(r"[IVXLCDM][a-zäöüß]+\W*", tok)
+            and out
+            and all(t.isupper() for t in out if t != "/")
         ):
             break
         out.append(tok)

@@ -1,0 +1,105 @@
+{{Artikel
+|Band=8
+|Chunk=6
+|Chunkseite=5
+|Originalseitenvon=257
+|Originalseitenbis=260
+|Lemma=Salmanskirchen, Filialkirche St. Johannes Evangelist und St. Johannes Baptist
+|Meta=
+|Typ=Sakral
+|Ort=Salmanskirchen
+|davor=Riedbach, Filialkirche St. Rupert
+|danach=Sankt Erasmus, Filialkirche St. Erasmus
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Filialkirche|rolle=Bauwerk|id=hre4u463}}, Pfarrei und Gemeinde Ampfing, Erzdiözese München und Freising; z. Z. der Ausmalung Filiale der Pfarrei Lohkirchen, Erzbistum Salzburg, Archidiakonat Gars. An der Kirche bestand ein Benefizium, 1397 gegründet. Bedeutende Reliquienschenkung um 1500, Schenkung einer Madonna aus Brüssel um 1515, beides von Degenhart Pfäffinger. Zu den Reliquien und zu dem Marienbild bestand eine Wallfahrt von lokaler Bedeutung, auf dem Weg zwischen den Wallfahrtsorten Altötting und Dorfen. Salmanskirchen war Hofmark, bis 1519 im Besitz der Pfäffinger, 1710 von Ferdinand von Neuhaus auf Zangberg erworben. Gericht Neumarkt
+
+'''Patrozinium:''' St. Johannes Evangelist und St. Johannes Baptist
+
+'''Zum Bauwerk:''' Bau einer kleinen Kirche im 14. Jh. durch den Hofmarksherrn {{Entität|Andreas Pfäffinger|rolle=Person|id=39asowwe}}; Abbruch 1501 und größerer Neubau unter {{Entität|Gentiflor Pfäffinger|rolle=Person|id=youabn1n}} (†1503) und dessen Nachfolger {{Entität|Degenhart Pfäffinger|rolle=Person|id=ua9nz4dz}} (†1519); Weihe 1505 (Glasfenster aus der Erbauungszeit erhalten). Degenhart Pfäffinger war Kämmerer und Vertrauter Kurfürst {{Entität|Friedrichs des Weisen|rolle=Person|id=38245sk5}} von Sachsen; mit ihm war er 1493 ins Heilige Land gereist und hatte von dort einen reichen Schatz an Reliquien mitgebracht. Diese wurden in Salmanskirchen in einem Altar aufbewahrt, den Pfäffinger 1515 gestiftet hatte (Heiltumsbuch im Heimatmuseum Mühldorf).
+
+1713 Erweiterung der Kirche nach O um ein Joch, Neuwölbung und Neubau des Chors durch den Maurermeister {{Entität|Dominikus Glasl|rolle=Baumeister|id=rfyfj5a2}} von Zangberg. Neuer Hochaltar (nicht erhalten), Neufassung und Neuaufstellung der Reliquien. 1726 Neubau einer Totenkapelle durch den Maurermeister {{Entität|Martin Pöllner|rolle=Baumeister|id=bcc87pu7}} von Kraiburg (Antependium mit Darstellung der Armen Seelen von {{Entität|Paul Kurz|rolle=Person|id=so8awxv6}} aus Mühldorf). 1733 Neubau des Kirchturms durch Maurermeister {{Entität|Silvester Mayerhofer|rolle=Baumeister|id=i9tdt8va}} aus Neumarkt (Vergolden des Turmknopfs von {{Entität|Johann Baptist Rabensteiner|rolle=Person|id=qefby7ww}}).
+
+{{Entität|Saalbau|rolle=Raum|id=z7fhif3f}} (11,20×8,00m) zu drei Jochen, Gliederung durch Pilasterpfeiler auf hohen Sockeln, {{Entität|Empore|rolle=Raum|id=7z6v1awy}} im W. Leicht eingezogener {{Entität|{{Abk|AR}}|rolle=Raum|id=lmgmofac}} (7,80×7,20m) zu zwei Jochen mit dreiseitigem Schluß, {{Entität|Oratorium|rolle=Raum|id=t2rler09}} auf der N-Seite, Gliederung durch Wandpfeiler, im Altarbereich abgefast. Belichtung jochweise durch hohe Rundbogenfenster mit Ausnahme des westlichen {{Abk|AR}}-Jochs.
+
+[[File:Band08_chunk006_p004_img002.jpg|thumb]]
+
+'''Auftraggeber:''' Hofmarksherrin z. Z. der Ausmalung war {{Entität|Maria Josepha Gräfin von der Wahl, geb. von Neuhaus|rolle=Auftraggeber|id=kckmdyb2}} (1759–1807), die auf Schloß Zangberg lebte. Benefiziat war {{Entität|Bartholomäus Lechner|rolle=Person|id=b2c1y4me}} (1742–74).
+
+'''Autor und Entstehungszeit:''' Zuschreibung an {{Entität|Jakob Fürstenbräu|rolle=Maler|id=0dn9xvkv}} (*Höchstätt bei Dillingen, tätig in Neumarkt 1758/61, †1761 nicht in Neumarkt) um 1760
+
+Der Maler der Deckenbilder ist nicht nachgewiesen. Aus historischen und stilistischen Gründen bietet sich der Maler Jakob Fürstenbräu aus Neumarkt an. 1760 wurde er für gemalte Wandleuchter in der Filialkirche Lamprechten mit 8 {{Abk|fl.}} bezahlt. Diese auffallend fein gestalteten Apostelkreuze in einem Rocaillemedaillon, von Rosenranken eingefaßt, lassen sofort an die gemalte Deckenbemalung in Salmanskirchen denken. Sie machen im Vergleich zu den schwerfälligen einheimischen Dekorationen einen höfischen und kunstvollen Eindruck. Die goldfarbenen, faserigen, fast federartigen Schnörkel imitieren nicht Stuck, sondern sind mit vielen schwungvollen Pinselstrichen parallel aneinandergefügt und in der Art einer Brokattapete von farbigen Blumenranken und Rosensträußen durchflochten.
+
+Die Spuren von figürlicher Malerei, die in Salmanskirchen bei der Freilegung der Deckendekoration gerettet werden konnten, deuten auf {{Entität|Johann Martin Seltenhorn|rolle=Maler|id=yhqs66be}} aus Kraiburg. Es ist möglich, daß Fürstenbräu auch die Ausmalung in Salmanskirchen unvollendet hinterließ und diese von Seltenhorn fertiggestellt wurde, der in St. Erasmus und Gars ähnliche Rocaillemalereien, aber doch von robusterer Art, hinterlassen hat.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} Tonne mit Stichkappen, {{Abk|AR}} Tonne ohne Stichkappen; das Gewölbe sitzt auf den Pilastergesimsen auf und wird von den Fensterbögen ausgeschnitten
+
+'''Rahmen:''' Gemalte goldfarbene Stuckprofilrahmen mit Brokatmuster; die ornamentale Dekoration ist gemalt
+
+'''Technik:''' Fresko; A–C, C<sub>1–2</sub> polychrom; 1–2 monochrom graugrün
+
+'''Maße:'''
+{| class="wikitable"
+| A || Höhe 8,60 m || 2,00 × 2,80
+|-
+| B || Höhe 8,60 m || 4,40 × 3,00
+|-
+| C || Höhe 8,40 m || 4,00 × 3,50
+|-
+| C<sub>1–2</sub> || || 1,10 × 2,20
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1869–76 fand aufgrund von Gewölbeschäden eine Restaurierung im neuromanischen Stil statt, bei der die barocke Ausmalung übertüncht wurde. Auch die beiden barocken Kapellenanbauten wurden in diesem Zusammenhang entfernt. 1928/30 Restaurierung durch die Firma Keilhacker. 1964 wurde die Ausmalung des 19. Jh. entfernt und durch eine Raumtönung mit gemalter Jochgliederung ersetzt. Bei der letzten Restaurierung 1982/83 durch Karl Holzner, Ampfing, wurde eine reiche dekorative Rokokoausmalung an den Gewölben festgestellt, freigelegt, restauriert und ergänzt. Von den bildlichen Darstellungen wurden im {{Abk|LHs}} nur die Rahmen, im {{Abk|AR}} das Mittelbild C und Fragmente eines Nebenfreskos aufgefunden. Kirchenverwaltung und {{Abk|BLfD}} entschieden sich für eine Ergänzung der leeren Bildflächen mit Darstellungen, die der Altöttinger Maler Sebastian Brandstetter ausführte. Das {{Abk|AR}}-Fresko C wurde renoviert, die beiden Nebenfresken C<sub>1–2</sub> wurden mit zwei Darstellungen ›Anbetung der Hirten‹ und ›Anbetung der Könige‹, weil sich das Fragment eines Königs auf dem einen erhalten hatte, ergänzt (Signaturen in C<sub>1</sub> {{Inschrift|19 WB 83|sprache=de|typ=Signatur|jahr=1983}}, in C<sub>2</sub> {{Inschrift|WB|sprache=de|typ=Signatur}}). Die Fresken A und B wurden neu erfunden, B unter Zuhilfenahme einer Vorlage aus dem Wallfahrtsbuch Templum Salomonis, die das barocke Gnadenbild zeigt (Signatur in B {{Inschrift|Wastl Brandstetter 83|sprache=de|typ=Signatur|jahr=1983}}). Neugemalt wurden auch zwei Chronogramme, die dem Werk Templum Salomonis entnommen sind und die die Daten 1734 und 1735 ergeben: Am Chorbogen {{Inschrift|VIRGO DEI GENITRIX IN SALMONSKIRCHEN GRATIIS PLENA EXISTENS|sprache=la|typ=Chronogramm|jahr=1734}}. Am Gewölbe über der Orgel {{Inschrift|ALLES ZV LOB IESV MARIAE VND GEGENVVERTIGER h. RELIQVIEN|sprache=de|typ=Chronogramm|jahr=1735}}.
+
+== Bildabfolge der ergänzten Ausmalung ==
+
+{{Entität|A|rolle=Deckenbild|titel=Engel mit Weihrauchgefäßen|bild=Band08_chunk006_p005_img001.jpg|id=jf7dq0u4}} Engel mit Weihrauchgefäßen (Brandstetter 1983).
+
+{{Entität|B|rolle=Deckenbild|titel=Verehrung des Mariengnadenbildes von Salmanskirchen|bild=Band08_chunk006_p005_img001.jpg|id=agb5en0q}} Verehrung des Mariengnadenbildes von Salmanskirchen (Brandstetter 1983). Das Gnadenbild befindet sich heute am linken Abschluß des {{Abk|LHs}}. Vorbild für die Darstellung war ein Stich in »Templum Salomonis«, der es in barockem Schmuck zeigt. Heilige verehren es: es wurden gewählt Leonhard, ehemaliger Seitenaltarpatron, die Diözesanpatrone Rupert von Salzburg (ehemalige Bistumszugehörigkeit), Korbinian von Freising (jetzige Bistumszugehörigkeit) und Wolfgang von Regensburg (angrenzendes Bistum) sowie Margareta von Antiochien (Patronin der Pfarrei Ampfing, zu der Salmanskirchen seit 1976 gehört). Unten sind nach barocker Tradition die Kirche und ein Wallfahrerzug dargestellt.
+
+[[File:Band08_chunk006_p005_img001.jpg|thumb|Langhausfresken (S. Brandstetter 1983) mit der barocken Dekorationsmalerei]]
+
+{{Entität|1–2|rolle=Deckenbild|titel=Symbole aus der Lauretanischen Litanei|id=qrkauquv}} Symbole aus der Lauretanischen Litanei
+
+{{Entität|1|rolle=Deckenbild|titel=Stella maris|id=i9smn3xj}} Stella maris
+
+{{Entität|2|rolle=Deckenbild|titel=Porta coeli|id=j8ef6tm0}} Porta coeli
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk006_p006_img001.jpg|1–2 Symbole aus der Lauretanischen Litanei (S. Brandstetter 1983)
+File:Band08_chunk006_p006_img002.jpg
+</gallery>
+
+{{Entität|C|rolle=Deckenbild|titel=Glorie der hll. Johann Baptist und Johann Evangelist|bild=Band08_chunk006_p005_img002.jpg|id=u0szht7i}} '''GLORIE DER HLL. JOHANN BAPTIST UND JOHANN EVANGELIST''' Wolkenszenerie mit zahlreichen Figuren. Gottvater mit dem Zepter thront über der Weltkugel, über ihm schwebt die Geisttaube vor dem Dreifaltigkeitssymbol. Ein großer Engel trägt das Kreuz Christi, Christus selbst breitet die Arme aus, um die Kirchenpatrone im Himmel zu empfangen. Johannes der Täufer im Fellkleid kniet mit gebeugtem Haupt, den Kreuzstab in der Hand, das Lamm zu seinen Füßen. Ein Putto hält einen Kranz über ihn als Lohn des Martyriums. Johannes der Evangelist sitzt etwas tiefer auf Wolken, in der Linken den Giftbecher mit der Schlange, den er wie auf einer Wolke abgestellt hat. Links hält ein Engel die Schüssel mit dem Johannes-Haupt, ein zweiter das Schwert, beides Attribute des Täufers.
+
+[[File:Band08_chunk006_p005_img002.jpg|thumb|C Glorie der hll. Johann Baptist und Johann Evangelist; C<sub>1</sub> Anbetung der Hirten (S. Brandstetter 1983), C<sub>2</sub> Anbetung der Könige]]
+
+{{Entität|C<sub>1</sub>|rolle=Deckenbild|titel=Anbetung der Hirten|bild=Band08_chunk006_p005_img002.jpg|id=lw7w10fv}} Anbetung der Hirten (Brandstetter 1983)
+
+{{Entität|C<sub>2</sub>|rolle=Deckenbild|titel=Anbetung der Könige|bild=Band08_chunk006_p005_img002.jpg|id=e3l4q2fl}} Anbetung der Könige (1983 ergänzt bis auf die erhaltene Figur des mittleren Königs).
+
+Die Zuordnung der beiden Szenen zum Hauptbild ist thematisch nicht sinnvoll, bei der Königsfigur hat es sich ursprünglich wohl eher um König Herodes gehandelt, in einer Szene aus der Vita Johannes des Täufers; möglicherweise auch um König Salomon. Templum Salomonis oder Salomons-Kirchen war die barocke Bezeichnung der Kirche.
+
+== Quellen und Literatur ==
+
+* AEM, Pfarrakten Lohkirchen, Filiale Salmanskirchen. BLfD, Akt Salmanskirchen, Filialkirche St. Johannes.
+
+* Templum Salomonis ... oder Salomons=Kirchen Widerumben hergestellt in dem Gnadenbild der lieblichen Mutter und vornemben Reliquien der Heiligen Gottes ..., Freising 1735.
+
+* Mayer-Westermayer, Bd 2, S. 568–73.
+
+* KDB I OB (3), S. 2250–58.
+
+* Krausen, Edgar, Salmanskirchen im 18. Jahrhundert, in: Das Mühlrad 9, 1959, S. 19f.
+
+* Historischer Atlas Bd 36, Mühldorf (Helmuth Stahleder), München 1976, S. 183–85, 263.
+
+* Liedke, Volker, Die Landshuter Maler- und Bildhauerwerkstätten von der Mitte des 16. bis zum Ende des 18. Jahrhunderts, in: Ars Bavarica 27/28, 1982, S. 31f. (dort die Eheschließung Jakob Fürstenbräus in Landshut als zweite Ehe des Bruders Joseph Fürstenbräu gedeutet).
+
+* Huber, Johann, Kirchenführer der Filialkirche Salmanskirchen, Pfarrei Ampfing (Typoskript) 1983.
+* o.V., Kirche erglänzt im herrlichen Kleid des Barocks, in: Mühldorfer Anzeiger vom 24. 12. 1983.
+
+* Dehio 1990, S. 1047f.

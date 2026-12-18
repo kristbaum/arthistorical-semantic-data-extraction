@@ -1,0 +1,85 @@
+{{Artikel
+|Band=8
+|Chunk=4
+|Chunkseite=23
+|Originalseitenvon=193
+|Originalseitenbis=194
+|Lemma=Neumarkt St. Veit, ehem. Benediktinerkloster St. Veit, Seelenkapelle
+|Meta=
+|Typ=Sakral
+|Ort=Neumarkt St. Veit
+|davor=Neumarkt St. Veit, ehem. Benediktinerkloster St. Veit, Gruftkapelle
+|danach=Oberflossing, Pfarrkirche St. Johann Baptist
+|AutorIn1=Böhm, Cordula
+}}
+
+'''Zum Bauwerk:''' An die Gruftkapelle schließt nach N die {{Entität|Seelenkapelle|rolle=Bauwerk|id=e93vop0p}} an, die heute nur noch vom Friedhof aus zugänglich ist. Sie entstand 1715 gemeinsam mit der Gruftkapelle. Heute ist sie als Kriegergedächtniskapelle eingerichtet.
+
+Etwa quadratischer kreuzgewölbter Raum (3,40×3,26 m). Belichtung durch ein breites Fenster von N, Zugang von W; geostet.
+
+'''Auftraggeber:''' Abt {{Entität|Marian Wieser|rolle=Auftraggeber|id=q6j24kfc}} von St. Veit (1695–1720).
+
+'''Autor und Entstehungszeit:''' Zuschreibung an {{Entität|Joseph Anton Haas|rolle=Maler|id=be24rbqn}} (*um 1684 Schärding †1742 Neumarkt) 1715 (s. oben).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Verschliffenes Kreuzgewölbe
+
+'''Rahmen:''' Stuckprofil
+
+'''Technik:''' Fresko; B, B<sub>1–2</sub>, W monochrom karmin, B<sub>3–4</sub> monochrom ocker
+
+'''Maße:''' Höhe 4,25 m; B, B<sub>1–4</sub>, W je ca. 0,70 × 0,70
+
+'''Erhaltungszustand und Restaurierungen:''' Die Deckenbilder wurden 1995 durch Karl Holzner, Ampfing, gereinigt. Übermalungen, der Zustand ist nicht so original wie der der Gruftkapelle.
+
+== Beschreibung und Ikonographie ==
+
+Die Darstellungen befinden sich in einem zentralen Mittelmedaillon sowie in den vier Stichkappen, alle mit Inschriften. Während im Mittelmedaillon darauf hingewiesen wird, daß der Mensch durch sein Handeln selbst entscheidet, welches Los ihn nach dem Tod erwartet, wird in den vier Nebenbildern das Schicksal nach dem Tod gezeigt, nicht in der üblichen Zusammenstellung der Vier letzten Dinge: Tod, Gericht, Himmel und Hölle, sondern etwas abgewandelt.
+
+{{Entität|B|rolle=Deckenbild|titel=Ewigkeit|bild=Band08_chunk004_p022_img005.jpg|id=nputq3vb}} '''EWIGKEIT''' Schlange, die sich in den Schwanz beißt, durchkreuzt von Palmzweig und Flammenschwert. {{Inschrift|O Ewigkeit / Todt oder Leben / dir selbst kanst geben|sprache=de|typ=Beischrift}}.
+
+[[File:Band08_chunk004_p022_img005.jpg|thumb|B Ewigkeit]]
+
+{{Entität|B<sub>1–4</sub>|rolle=Deckenbild|titel=Vier Letzte Dinge|id=rdevudtt}} '''VIER LETZTE DINGE'''
+
+{{Entität|B<sub>1</sub>|rolle=Deckenbild|titel=Gericht|bild=Band08_chunk004_p023_img001.jpg|id=v7ecn1tu}} '''GERICHT''' Christus thront im Himmel auf dem Regenbogen als Weltenrichter. Maria kniet unter ihm als Fürbitterin, auf Wolken Scharen von ganz kleinen Seligen. Die Seele steht als mit einem Tuch bekleideter Mensch auf einer kleinen Wolke, die Hände bittend erhoben. {{Inschrift|Gib Rechenschafft|sprache=de|typ=Beischrift}}.
+
+{{Entität|B<sub>2</sub>|rolle=Deckenbild|titel=Fegfeuer|bild=Band08_chunk004_p023_img003.jpg|id=b4frwt3x}} '''FEGFEUER''' Arme Seele, mit Ketten gebunden, in den Flammen des Fegfeuers. Sie hält die Hände gefaltet. In der Inschrift Hinweis darauf, daß für die Sünden gebüßt werden muß, bis alle Schuld getilgt ist. {{Inschrift|Biß auf den lezten Haller|sprache=de|typ=Beischrift}}.
+
+{{Entität|B<sub>3</sub>|rolle=Deckenbild|titel=Himmel|bild=Band08_chunk004_p023_img002.jpg|id=lat5vzsd}} '''HIMMEL''' Seele, die verklärt nach oben blickt. {{Inschrift|O Gott mein ewige Freudt|sprache=de|typ=Beischrift}}.
+
+{{Entität|B<sub>4</sub>|rolle=Deckenbild|titel=Hölle|bild=Band08_chunk004_p023_img004.jpg|id=rcs55jiq}} '''HÖLLE''' Verzweifelte Seele im Höllenfeuer, von Schlangen gemartert. {{Inschrift|O Höll mein ewiges Leydt|sprache=de|typ=Beischrift}}.
+
+<gallery mode="packed" heights="160">
+File:Band08_chunk004_p023_img001.jpg|B<sub>1</sub> Gericht
+File:Band08_chunk004_p023_img003.jpg|B<sub>2</sub> Fegfeuer
+File:Band08_chunk004_p023_img002.jpg|B<sub>3</sub> Himmel
+File:Band08_chunk004_p023_img004.jpg|B<sub>4</sub> Hölle
+</gallery>
+
+{{Entität|W|rolle=Deckenbild|titel=Tod|bild=Band08_chunk004_p022_img006.jpg|id=qqp9ndwc}} Gemalte Kartusche an der Wand über dem Eingang: Der Tod sitzt auf einer Mauerbank, in ein Leichentuch gehüllt, auf die Sense gestützt, und hält eine Sanduhr in der Hand {{Inschrift|Der Todt ist gwiß / die Todtesstundt ungwiß|sprache=de|typ=Beischrift}}.
+
+[[File:Band08_chunk004_p022_img006.jpg|thumb|W Tod]]
+
+In Oberbergkirchen und in Schönberg befinden sich auch Seelenkapellen mit ähnlichen Darstellungen, die aber so übermalt sind, daß sie nicht mehr als barock bezeichnet werden können.
+
+== Quellen und Literatur ==
+
+* StAM, LRA 52106: Restaurierung der Gruftkapelle 1913.
+
+* AEM, Pfarrmatrikel Neumarkt-St. Veit.
+
+* KDB I OB (3), S. 2261 (Klosterplan), S. 2273 f.
+
+* Hartig, Michael, Die oberbayerischen Stifte, Bd 1, München 1935, S. 64–68
+
+* Hubensteiner, Benno, Die Heimat und ihre Geschichte: Neumarkt, in: Das Mühlrad 6, 1956, S. 18.38.
+
+* –, Silvester Mayerhofer, der Maurermeister von Neumarkt, in: Das Mühlrad 7, 1957, S. 47–50.
+
+* Markmiller, Fritz, Barockmaler in Niederbayern, Die Meister der Städte, Märkte und Hofmarken, Regensburg 1982, S. 262 f.
+
+* Lechner, Gregor Martin, Neumarkt St. Veit (KKF Nr. 948), <sup>2</sup>1989.
+
+* Dehio 1990, S. 873.
