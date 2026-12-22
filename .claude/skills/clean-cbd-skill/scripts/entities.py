@@ -90,7 +90,7 @@ ROOM_RE = re.compile(
 # subscripts are numbers or letters: A<sub>1–4</sub>, W<sub>a–b</sub>, also
 # Roman numerals (Vilgertshofen ED<sub>I</sub>)
 _SUBS = r"(?:\d+|[a-ik-z]|[IVX]{1,4})(?:–(?:\d+|[a-ik-z]|[IVX]{1,4}))?"
-_HEAD_IDENT = rf"(?:{_CAP}(?:<sub>{_SUBS}</sub>)?|\d{{1,2}})"
+_HEAD_IDENT = rf"(?:{_CAP}(?:<sub>{_SUBS}</sub>)?|\d{{1,2}}(?:<sub>[a-z]</sub>)?)"
 # lower-case fields: cartouche grids run a … k (Winkl: a–h, i, k), emblem series up to s
 # (Walkersaich: a–s); »j« is skipped in print
 _LC = r"[a-ik-z]"
@@ -838,6 +838,12 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
                     # (Prälatenkapelle main fresco), not a group or altar title
                     # (Ursulinenkloster »DER RATSCHLUSS DER ERLÖSUNG«)
                     continue
+                if (has_ident_heads and bild and ("Deckenbild", m[1]) not in kept
+                        and re.search(r"<gallery\b(?:(?!</gallery>).)*" + re.escape(bild), body, re.S)):
+                    # a scene title inside an entry whose caption is that of
+                    # a gallery of model engravings (Raitenhaslach St. Georg:
+                    # »WEIHNACHTSVISION« / Baudeloo series), not a painting
+                    continue
                 # a bold-title painting's image is a guess (no identifier in
                 # any caption): a bild set earlier (by hand) wins while its
                 # file is still in the article
@@ -865,7 +871,8 @@ def mark_body(body: str, _keep: frozenset = frozenset()) -> str:
             break  # first paragraph is already inside a section: no lead
         # up to the first , ; or ( : »Törringkapelle (auch Jäger-, …)« -> »Törringkapelle«
         # (a colon too: »Kapelle: Gemeinde Ammerhöfe«, St. Leonhard)
-        m = re.match(r"^([^,;:(]{3,160}?)(?=\s*[,;:(]|\s*$)", line)
+        # and before » – « or »«: »Lusthäuschen im Abtsgarten – »Aula minor«« -> the room
+        m = re.match(r"^([^,;:(»]{3,160}?)(?=\s*[,;:(»]|\s+–\s|\s*$)", line)
         if m:
             name = m.group(1).rstrip()
             # »Filialkirche der Stadtpfarrei St. Nikolaus, …« -> »Filialkirche«

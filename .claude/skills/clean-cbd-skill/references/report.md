@@ -4,7 +4,8 @@ Every article has its own report part
 `{target}/_report_parts/{Band}/{Lemma}.md`, only for things a human must look
 at. `report.py start` writes the heading and the start stamp; append the
 entries below it (with `cat >> "$PART" <<'EOF'`), and `report.py done` adds
-the done stamp last:
+the done stamp last. `pNNN` is the **PDF page** (as in the image names), not
+the printed page; in an article that spans chunks write `chunkNNN_pNNN`:
 
 ```markdown
 ## Band01 / Andechs, Ehem. Benediktinerabtei, Ehem. Klosterapotheke

@@ -40,7 +40,7 @@ _ENTRY_RE = re.compile(
 
 # spans that are never tagged
 _PROTECTED_RE = re.compile(
-    r"^==+[^\n=]*(?:Quellen|[Ll]iteratur)[^\n]*\n.*?(?=^==[^=]|\Z)"  # bibliography sections (also »Spezialliteratur zum Gang«)
+    r"^==+(?![^\n=]*Nachrichten)[^\n=]*(?:Quellen|[Ll]iteratur)[^\n]*\n.*?(?=^==[^=]|\Z)"  # bibliography sections (also »Spezialliteratur zum Gang«)
     r"|\{\{(?!Entität\|)[^{}]*\}\}"  # templates, incl. existing {{Abk|…}}
     r"|\{\{Entität\|"   # popover opener — its shown text stays taggable
     r"|\|\s*(?:rolle|titel|bild|qid|id)\s*=[^|{}]*"  # … but not its named parameters

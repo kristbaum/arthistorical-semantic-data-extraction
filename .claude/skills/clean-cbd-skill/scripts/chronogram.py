@@ -113,7 +113,7 @@ def main() -> None:
             r"\{\{Inschrift\|([^|{}]*)\|[^{}]*typ=Chronogramm[^{}]*\}\}", raw)]
         # »… (= 1779)« and the prose form »DeXtra … VInDex IgnaVos ergibt die
         # Jahreszahl 1735« (chronogram right before the verb)
-        for m in re.finditer(r"(?:\(|(?<=«) )\s*=\s*(1[0-8]\d\d)\s*[),]"
+        for m in re.finditer(r"(?:\(|(?<=«) )\s*=\s*(1[0-8]\d\d)\s*[),;]"
                              r"|«?\s+ergibt(?: ebenfalls)? die Jahreszahl (1[0-8]\d\d)\b", body):
             year = int(m[1] or m[2])
             # the short run (back to a dash or a word without numerals) or the

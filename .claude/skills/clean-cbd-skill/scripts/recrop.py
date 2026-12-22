@@ -167,10 +167,27 @@ def _cut_locked(a, scan, chunk: str, box) -> int:
                     "uploaded": False})
     save(entries)
     print(f"[{mode.upper()}] {name}  box {box}  {crop.size[0]}×{crop.size[1]} px")
+    # an earlier (interrupted) run may already have cut this picture
+    for e in old:
+        if e["file"] != name and e["chunk"] == chunk and e["page"] == a.page:
+            ov = _overlap(box, tuple(e["box"]))
+            if ov > 0.8:
+                print(f"  [WARN] overlaps {e['file']} ({ov:.0%}, {e['article']}) — "
+                      f"reuse it and `recrop.py undo {name}`?")
     print(f"  preview: {ppath}")
     if mode == "new":
         print(f"  insert into the article: [[File:{name}|thumb|<caption from the sheet>]]")
     return 0
+
+
+def _overlap(a, b) -> float:
+    """Intersection over the smaller box."""
+    w = min(a[2], b[2]) - max(a[0], b[0])
+    h = min(a[3], b[3]) - max(a[1], b[1])
+    if w <= 0 or h <= 0:
+        return 0.0
+    small = min((a[2] - a[0]) * (a[3] - a[1]), (b[2] - b[0]) * (b[3] - b[1]))
+    return w * h / small
 
 
 def cmd_undo(name: str) -> int:

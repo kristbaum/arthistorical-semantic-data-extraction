@@ -1,0 +1,255 @@
+{{Artikel
+|Band=9
+|Chunk=3
+|Chunkseite=4
+|Originalseitenvon=105
+|Originalseitenbis=118
+|Lemma=Kirchweidach, Pfarr- und Wallfahrtskirche St. Vitus
+|Meta=
+|Typ=Sakral
+|Ort=Kirchweidach
+|davor=Heiligenstatt, Wallfahrtskirche Unschuldige Kinder
+|danach=Margarethenberg, Pfarr- und Wallfahrtskirche Mariä Himmelfahrt
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Pfarr- und Wallfahrtskirche|rolle=Bauwerk|id=kuwj0tjj}}, Verwaltungsgemeinschaft Kirchweidach, Diözese Passau; z. Z. der Ausmalung Filialkirche der Pfarrei Feichten, die bis 1814 zum Erzbistum Salzburg gehörte, Archidiakonat Baumburg. Seit 1896 ist Kirchweidach Pfarrei. Schon im Spätmittelalter bestand eine blühende Wallfahrt zum hl. Leonhard, durch die die Kirche sehr vermögend wurde. Herrschaftsgericht Wald
+
+'''Patrozinium:''' St. Vitus
+
+'''Zum Bauwerk:''' Wegen Baufälligkeit der spätgotischen Kirchengewölbe (die Kirche war 1476 teilweise neu erbaut worden) Neubau 1771–74 nach Plänen des Trostberger Gerichtsmaurermeisters {{Entität|Franz Alois Mayr|rolle=Baumeister|id=iopya55b}}, der sich auch als Gerichtsmaurermeister der Herrschaft Wald bezeichnete (Entwurfszeichnung {{Abk|StAM}}). Nach Mayrs Tod am 28.10. 1771 wurde der Bau durch dessen Schwiegersohn und Nachfolger {{Entität|Joseph Lindtmayr|rolle=Baumeister|id=h3jihl3n}} fertiggestellt. Der spätgotische {{Entität|Chor|rolle=Raum|id=dsvquotf}} wurde nur barockisiert, auch Turm und Sakristei wurden zunächst beibehalten. Zu den Gesamtkosten von 34 492 {{Abk|fl.}} wurden 18 800 {{Abk|fl.}} von den Nachbarkirchen Feichten, Wald und Garching geliehen ({{Abk|StAM}}, Geistl. Rat Herrschaft Wald). Sparsamer Stuck nur an den Rahmen und Kartuschen über den Stuckrahmen, ornamentale Ausmalung der Gewölbeflächen. Einsturz der Turmkuppel 1775 und Turmreparatur 1777.
+
+1785/86 bekam die Kirche Hochaltar, Kanzel und Oratorien durch die Trostberger Meister {{Entität|Joseph Dersch|rolle=Kistler|id=qs26lqgz}} (Schreiner), {{Entität|Johann Georg Kapfer|rolle=Person|id=lueiezt3}} (Bildhauer) und {{Entität|Franz Joseph Soll|rolle=Maler|id=t04fmnn2}} (Maler). Feierliche Weihe am 9.3.1787 durch {{Entität|Franz Xaver Graf von Brenner|rolle=Person|id=e2icjhq9}}, Bischof von Chiemsee. Erst 1796/97 wurde die Kircheneinrichtung fertiggestellt mit neuen Seitenaltären und Beichtstühlen durch die Trostberger Meister {{Entität|Franz Paul Flescher|rolle=Kistler|id=wcipcsxe}} (Schreiner), {{Entität|Benedikt Kapfer|rolle=Person|id=ubzzidqh}} (Bildhauer) und Franz Joseph Soll, sowie dem Abschlußgitter.
+
+Das Längsrechteck des barocken Baus zeigt im Innern einen kreuzförmigen {{Entität|Zentralraum|rolle=Raum|id=tqfkda4m}} (15×12m) mit überkuppeltem Mittelquadrat und tonnengewölbten Kreuzarmen; Gliederung durch marmorierte Pilaster, darüber umlaufendes verkröpftes Gebälk. In den Eckräumen Oratorien, Sakristei und Treppenaufgänge; Doppelempore im westlichen Kreuzarm. Belichtung durch hohe Rundbogenfenster. Der {{Abk|AR}} ist niedriger und stark eingezogen.
+
+'''Auftraggeber:''' {{Entität|Johann Joseph Kaspar Kolberer|rolle=Auftraggeber|id=v7cbewda}}, Pfarrer von Feichten (1767–82). Kolberer entwarf selbst das Bildprogramm. Alle Darstellungen sind in Inschriften erklärt, wobei Kolberer diese in Form von Chronogrammen entwarf. Ein Jahr zuvor hatte Pfarrer Kolberer noch ein viel umfangreicheres Programm vorgesehen, s. die zwei von seiner Hand erhaltenen Programmentwürfe ({{Abk|StAM}}, Pfleggericht Wald, A 30). Einer der Entwürfe nennt nur die Bildthemen, der zweite mit genauen Bildbeschreibungen war als Anweisung für den Maler gedacht, an den sich Kolberer direkt wandte: »7. Da mahlens wie Christus in einen Schiflein sizet ...«. Offenbar war dieser Entwurf als Verhandlungsgrundlage vorgesehen, denn der Pfarrer schloß »Bitte zurück zu schicken, will's sauberer abschreiben«. Soll hat sich vermutlich gegen die Überfrachtung des Programms gewehrt. Im Ergebnis wurde das Programm von acht auf sechs Vitus-Szenen reduziert; die typologischen Bezüge zu Christus wurden gestrichen. Alle Chronogramme wurden neu entworfen und auf das Datum 1775 berechnet (Programm des Pfarrers Kolberer s. S. 115 ff.). 1773 hatte Pfarrer Johann Joseph Kaspar Kolberer den Titel eines Geistlichen Rats beantragt, den seine Vorgänger auch hatten, und legte dazu Führungszeugnisse des Erzdiakons von Baumburg und des Pflegsverwesers in Wald vor (BHSTA, {{Abk|GL}} 4347 Nr. 23).
+
+'''Autor und Entstehungszeit:''' Franz Joseph Soll (*1734 Friedingen an der Donau †1798 Trostberg, s. S. 244) 1774/75
+
+Die Ausmalung ist nicht signiert. Datierung durch mehrere Chronogramme – am Chorbogen und vier in den Kartuschen am Kuppelring und im Kuppelfresko –, die sämtlich 1775 ergeben. In den Kirchenrechnungen von 1777 wird nur die Gesamtsumme abgerechnet und auf die »sonderbar verfaßte Baurechnung« verwiesen. Zuschreibung an Soll in den KDB, fußend auf Klämpfl 1854, seither unumstritten. In den Rechnungen wird Soll 1784 für ein neues Hochaltarblatt, »welches sehr gut ausgefallen« (180 {{Abk|fl.}}), und 1797 für die Fassung und die Altarbilder der Seitenaltäre genannt (1280 {{Abk|fl.}}). Die Ausmalung von Kirchweidach ist Solls umfangreichstes Werk, zudem die erste Kuppelfreskierung seit seiner Niederlassung in Trostberg 1761. Deutlich ist hier Solls künstlerischer Anschluß an {{Entität|Martin Heigl|rolle=Person|id=ch73ihq7}} zu erkennen, mit dem er in Raitenhaslach zusammengearbeitet hatte. Die von Heigl freskierten Kuppeln in Marienberg und in Mühldorf waren für die Kuppel in Kirchweidach vorbildlich, was Komposition, Farbigkeit und Requisiten betrifft. Man kann von Kirchweidach aus sogar schließen, daß Soll in Marienberg an der Ausführung des landschaftlichen Rahmens beteiligt war, denn die Art, das Blattwerk in fingerförmigen Blättern auszuführen, ist in Kirchweidach exakt die gleiche. Auch der Engeltypus ist in Körperhaltung und Gesichtsbildung – z. B. die asymmetrische Stirnlocke – eng verwandt. Was Solls Fresken von denen Heigls unterscheidet, ist die deutlichere und lebhaftere, oft drastische Schilderung. Die Poesie und die Stimmung, die Heigl in der Nachfolge {{Entität|Johann Baptist Zimmermanns|rolle=Person|id=cqublxqm}} fähig war, in seinen Fresken auszudrücken, der Schmelz in den Gesichtern, das entsprach nicht Solls künstlerischem Stil. Solls Figuren sind von derber Natur, die Kinder und die Putten werden drall und pausbackig und mit großen Kugelaugen dargestellt. Die Soldaten gestikulieren wild, die Edelleute posieren in prächtiger Kostümierung.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, A<sub>1–4</sub>, C, C<sub>a–b</sub>) Kuppel auf Pendentifs und Tonne über dem westlichen Vorjoch; {{Abk|AR}} (B, B<sub>a–b</sub>) Tonne ohne Stichkappen
+
+'''Rahmen:''' A kräftiges, goldornamentiertes Stuckprofil, in den Achsen übergriffen von vergoldeten Stuckkartuschen; B, C und EU vergoldeter, ornamentierter Stuckrahmen; A<sub>1–4</sub>, B<sub>a–b</sub>, C<sub>a–b</sub> gemalte Rocaille-Kartuschen
+
+'''Technik:''' Fresko; A, B, C, W<sub>1–2</sub>, polychrom; A<sub>1–4</sub> Grisaillen auf Brokatgrund; B<sub>a–b</sub>, C<sub>a–b</sub>, EU<sub>a–b</sub> violett monochrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Stich !! Maße
+|-
+| A || 15,50 m || 3,20 || Durchmesser 10,00
+|-
+| B || 10,20 m || || 3,50 × 7,20
+|-
+| C || 10,20 m || || 3,50 × 7,30
+|-
+| EU || 6,30 m || || 3,50 × 6,30
+|}
+
+'''Erhaltungszustand und Renovierungen:''' Erneuern der Fassungen aller Austattungsstücke 1848–50 durch Karl Clemens della Croce und Ignaz Soll; Baureparaturen 1868/69 und 1893, 1893 mit Weißtünchen des Innenraums. Entstaubung 1932. Außenrenovierung 1973, Malerarbeiten von Martin Zunhamer und Joseph Soll, Malermeister in Trostberg. Erste Innenrestaurierung seit 1932 in den Jahren 1978/79. Die Raumfassung wurde nach Originalbefund erneuert, die Fresken wurden durch Martin Zunhamer, Altötting, restauriert: Reinigung, Reparaturen und Einstimmen von Fehlstellen. Die Deckenbilder wirken teilweise überarbeitet.
+
+[[File:Band09_chunk003_p003_img004.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Das Programm der Deckenbilder von Kirchweidach beschäftigt sich mit dem hl. Vitus, dem Kirchenpatron (ausgenommen die Bilder an der Emporenunterseite und die Wandbilder). Die Szenen aus seinem Leben beginnen in der Kuppel A auf der Nordseite, es folgt die Südansicht, die Westansicht und endlich die Hauptansicht nach O. Die Folge setzt sich im Chorfresko B fort und endet mit Fresko C über der Orgelempore. Zählung und Abfolge der Beschreibungen chronologisch. Alle Darstellungen sind durch Schriftkartuschen oder Schriftbänder im Text erläutert; die Fresken B und C außerdem durch Sinnbilder in Emblemform erweitert. Das Hochaltarblatt zeigt die Marter des hl. Vitus im Ölkessel (datiert 1784). Es stimmt in mancher Hinsicht mit dem 1783 entstandenen Hochaltarbild von Johann Nepomuk della Croce in der Klosterkirche St. Veit bei Neumarkt überein.
+
+Vitus wurde von seiner Amme Crescentia und seinem Lehrer Modestus christlich aufgezogen und erhielt die Taufe als Knabe ohne Wissen der Eltern. Er erscheint in Kirchweidach fast immer im hermelingeschmückten Fürstenmantel. Von einer fürstlichen Herkunft ist in den Viten aber nicht die Rede, nur von vornehmer. Der Hermelin leitet sich von seinem Patronat über das sächsische Kaiserhaus und die böhmischen Könige her. Obwohl das Alter des heiligen Vitus bei den Martern in den Viten mit sieben bis zwölf Jahre angegeben wird, wird er meist als Jüngling dargestellt. Soll aber zeigt ihn in Kirchweidach immer als Kind.
+
+[[File:Band09_chunk003_p004_img001.jpg|thumb|Der Kirchenraum]]
+
+{{Entität|A|rolle=Deckenbild|titel=Leben und Glorie des hl. Vitus|bild=Band09_chunk003_p005_img005.jpg|id=c2kyhbtj}} '''LEBEN UND GLORIE DES HL. VITUS''' Kreisrunde Komposition mit umlaufendem Panorama. An drei Seiten der Kuppel ragen Portikus-Bauten auf, verbunden auf der Ostseite durch Arkadenbauten, aufgelockert mit Bäumen und Büschen, die den Eindruck einer Gartenlandschaft vermitteln. Die Westseite stellt eine Küstenlandschaft dar.
+
+'''TAUFE''' (N-Seite) Schauplatz ist ein halbrunder offener Kuppelraum in einer weiten Gartenlandschaft. Über dem Kuppelansatz spannt sich eine schwere grüne Draperie. Vom Himmel dringen Engel auf Wolken ein. Auf den Stufen vor dieser Apsis steht ein großes Taufbecken aus Porphyr, vor dem Vitus kniet, ein Knabe in reicher Gewandung mit einem weiten roten Mantel, der einen Hermelinkragen hat. Ein Priester mit Chorrock und Stola (»Thalar Chorrock und weiße Stöhln«) beugt sich über ihn und tauft ihn. Hinter dem Priester sind Ministrant und ein Mesner zu sehen, beide, wie im Programm verlangt, mit Chorrock, der Ministrant trägt eine Kerze. In der Frau links, die mit gekreuzten Händen wohlgefallig auf den Knaben blickt, ist wohl seine Amme Crescentia zu sehen, in dem Herrn mit grünem, goldgezierten Gewand, weitem roten Mantel und Barett vielleicht sein Lehrer Modestus. Rechts wohnen der Taufe noch drei vornehme Herren in phantastischen, historisierenden Kostümen bei, nach dem Programm »ein und anderer ansehliche Person«. In den himmlischen Wolken schwebt ein Putto, der einen Rosenkranz für Vitus bringt, darüber erscheint ein großer Engel mit zwei Putten, die gemeinsam ein langes Schriftband halten, dessen Inschrift in goldenen Lettern bereits auf die Glorie des Heiligen hinweist: {{Inschrift|Ita qVI LegItIMe De(o) CertaVerInt CoronabVntVr|sprache=la|typ=Chronogramm|jahr=1775}} (= 1775; So werden die gekrönt werden, die nach dem Gesetz für Gott gekämpft haben). Das Chronogramm in der Kartusche am Rahmen unterhalb der Szene dagegen bezieht sich auf die Taufe: {{Inschrift|VItVs De saLVtarI aCCIpIt fonte VItaM|sprache=la|typ=Chronogramm|jahr=1775}} (= 1775; Vitus empfängt das Leben aus der Heilsquelle).
+
+'''GEISSELUNG''' (S-Seite) In schöner Gartenlandschaft steht eine aufwendige, säulengeschmückte Portalarchitektur mit offener Gartenhalle. Rote Marmorstufen führen zum Thron des Richters Valerianus, vor dem ein vornehmer Herr steht, Hylas, der Vater von Vitus; sie sind in erregter Auseinandersetzung gezeigt. Links stehen zwei heidnische Priester bei einer kleinen Apollostatue. Zwei Wächter flankieren und bewachen den Palast. Die Geißelszene auf den Stufen rechts ist in derber Drastik geschildert: Zwei Henkersknechte schlagen unter Anweisung eines dritten brutal auf das halbnackte, schon aus vielen Wunden blutende Kind Vitus ein. Über der Architektur schweben in Wolken ein Engel und zwei Putten, die sich mit Händeringen und Blicken auf die Szene beziehen. Als der Richter Valerianus in Erfahrung gebracht hatte, daß Vitus getauft war, forderte er ihn und seinen Vater Hylas zur Rechenschaft auf. Das Kind bekannte seinen Glauben. Vater und Landpfleger versuchten zunächst mit Schmeicheln und mit Versprechungen, ihn von Christus abzubringen. Aber Vitus verschmähte alle weltlichen Freuden – zu seinen Füßen sind im Bild Geld, Laute, Würfel, Karten, Maske und Pfauenfeder zu sehen – und nahm die Züchtigung auf sich, um sich im Glauben zu festigen. Das Chronogramm in der Kartusche darunter lautet: {{Inschrift|VItI Vera fIDes In fLageLLI InfIrMItate perfICItVr|sprache=la|typ=Chronogramm|jahr=1775}} (= 1775; Der wahre Glaube des Vitus wird in der körperlichen Schwächung durch die Geißelung bekräftigt).
+
+'''FLUCHT UND PREDIGT''' (W-Seite) Weit spannt sich an der Westseite eine Landschaft, deren Öde und Einsamkeit sich allmählich aus den Gartenlandschaften der seitlichen Mansionen entwickeln. Hier sind Felsen getürmt, hier ist ein kleiner Wiesenplan von Wald umgeben; auf bewegtem Wasser ist ein kleines Schiff zu sehen. In der Mitte der Szene steht Vitus, der wieder seinen roten Mantel mit dem Hermelinkragen trägt. Er hat die Arme ausgebreitet, die Händchen machen belehrende Gesten. Die Amme Crescentia und der Lehrer Modestus sind neben ihm dargestellt, einfach gekleidet, eher als Flüchtige und Pilger. Crescentia schaut staunend auf Vitus, während Modestus auf ein halbnacktes Paar blickt, das seinerseits auf Vitus hin agiert. Rechts drängen unter Felsen und Bäumen fünf weitere Personen heran, Arme und Reiche. In einem Ausblick auf das Meer sieht man in dem von einem Engel gesteuerten Nachen Vitus, Modestus und Crescentia sitzen (sehr ähnlich dem Nachen mit den Seelen im Kuppelfresko von Marienberg).
+
+Der eigene Vater und sein Zorn wurde für das Kind Vitus eine solche Bedrohung, daß ein Engel Modestus und Crescentia aufforderte, mit dem Knaben zu fliehen. Am Meer lag ein Schiff bereit, das die drei Heiligen, von einem Engel gesteuert, nach Campanien brachte. Hier am Flusse Siler predigte Vitus, wirkte Wunder und hatte einen großen Zulauf. Chronogramm in der Rahmenkartusche darunter: {{Inschrift|patrIae CVM patre ConserVa VIte pIe pLebes DeVotas tIbI|sprache=la|typ=Chronogramm|jahr=1775}} (= 1775; Treuer Vitus bewahre dir das fromme Volk des Vaterlandes mit dem Landesvater!).
+
+'''HEILUNG DES BESESSENEN''' (O-Seite) Die Mansion in der Hauptansicht zeigt den Palast des Kaisers Diokletian, ein prachtvolles Bauwerk mit flankierenden Gartenarkaden, die auch in die Mansionen der Seitenansichten eingebunden sind. Ein hohes Portal mit seitlichen säulengetragenen Anräumen führt in einen weiten Kuppelsaal. Der Kaiser, mit Rüstung, Krone und hermelingefüttertem Mantel, ist von seinem Thron aufgesprungen; mit Gesten der Abwehr und des Entsetzens blickt er auf seinen Sohn, der sich, gehalten von zwei Soldaten, zu Füßen der Treppe am Boden windet. Der Knabe Vitus beugt sich über ihn und legt ihm beide Hände auf die Stirne, worauf ein kleiner schwarzer Teufel in weißem Rauch dem Mund des Prinzen entweicht. Unter den drei Figuren links daneben an den Säulen erkennt man am roten Gewand und blauen Mantel sowie am Gesichtstyp den Lehrer Modestus. Die übrigen bunt und phantasievoll gekleideten Assistenzfiguren, Pagen, Höflinge und Soldaten, beobachten die Szene teils mit Staunen, teils mit Entsetzen.
+
+Nach der Legende war der Sohn des Kaisers Diokletian von Teufel besessen und der Böse sprach aus ihm, er werde nicht weichen, ehe nicht Vitus geholt werde. Da forschte man nach ihm und holte ihn an den Hof des Kaisers, wo er dem Besessenen die Hand auflegte und ihn im Namen Christi heilte.
+
+Die Rahmenkartusche an dieser Seite ist zugleich die Chorbogenkartusche. Die Inschrift bezieht sich auf die Glorie des Heiligen, die in der Kuppelmitte dargestellt ist: {{Inschrift|posVIt sVper CapVt VItI CoronaM e LapIDe pretIoso|sprache=la|typ=Chronogramm|jahr=1775}} (= 1775; er setzte auf Vitus’ Haupt eine Krone aus kostbarem Stein).
+
+'''GLORIE''' Im Zentrum der Kuppel erscheint vor einer Lichtglorie die Dreifaltigkeit mit der Weltkugel. Gottvater hält das Zepter über sie. Ein großer Engel hält das Kreuz Christi. Von der Taube des Geistes gehen goldene Strahlen nach allen Seiten aus. Unter der Dreifaltigkeit fliegt Michael, in Rüstung und mit flatterndem goldfarbenen Mantel. Auf dem Haupt trägt er einen goldenen Kopfputz mit Kreuz (nach Pfarrer Kolberer »mit aufgesetzten Käschget, auf welchen ein Kreuzlein«), ein Putto neben ihm hält sein Attribut, die Waage. Michael bringt, von der Dreifaltigkeit ausgesandt, eine goldene Krone (auf die in der Inschrift angespielt wird) zu Vitus, der auf Wolken nach oben getragen wird. Vitus trägt ein goldfarbenes Kleid und den roten Mantel mit Hermelinkragen. Sein Haupt ist von einem Heiligenschein hinterfangen, er blickt zum Himmel, die Rechte auf das Herz gelegt und die Linke weit ausgebreitet. Neben ihm ist der Ölkessel zu sehen. Drei Putten begleiten ihn, einer hält seinen Mantel und die beiden andern Lorbeerzweig und Rose. Schräg über Vitus bringt ein Putto den Lorbeerkranz und ein Engel den Palmzweig, die Siegeszeichen für das erlittene Martyrium.
+
+[[File:Band09_chunk003_p005_img005.jpg|thumb|A Leben und Glorie des hl. Vitus (Franz Joseph Soll 1774/75)]]
+
+[[File:Band09_chunk003_p006_img001.jpg|thumb|Glorie des hl. Vitus, Ausschnitt aus dem Kuppelfresko A]]
+
+{{Entität|A<sub>1–4</sub>|rolle=Deckenbild|titel=Vier Evangelisten|id=kfyx8jaq}} '''VIER EVANGELISTEN''' Die Zwickel der Kuppel sind mit großzügig gemalten goldfarbenen Rocaillekartuschen ausgeziert, die mit gleichfarbigen Blumengirlanden durchflochten sind. Hier sind die Evangelisten in ganzer Figur auf Brokatgrund zu sehen. Alle vier halten Buch und Feder in Händen, weitere Bücher liegen neben ihnen. Alle Evangelisten thronen auf Wolken, die den gemalten Rahmen übergreifen.
+
+{{Entität|A<sub>1</sub>|rolle=Deckenbild|titel=Matthäus|bild=Band09_chunk003_p005_img001.jpg|id=zktohgbw}} Matthäus Der Engel hält ihm das Buch; rechts steht auf den Wolken ein Tintenfaß.
+
+{{Entität|A<sub>2</sub>|rolle=Deckenbild|titel=Markus|bild=Band09_chunk003_p005_img003.jpg|id=b2a8pgrf}} Markus Zu Füßen des Evangelisten sitzt ein Löwe mit dem Tintenfaß im Maul; mit der Klaue hält er eine Schriftrolle mit der Textstelle {{Inschrift|Evangeli Marc 6 V.47|sprache=la|typ=Beischrift}}. (Die Stelle {{Abk|Mc}} 6,47 handelt vom Wandel über den See. Vielleicht ist die Stelle bei einer Restaurierung irrtümlich von 6,17 in 6,47 verändert worden. {{Abk|Mc}} 6,17 lautet: »Herodes nämlich hatte selber den Johannes festnehmen und ihn im Gefängnis fesseln lassen... « und würde thematisch eher passen.)
+
+{{Entität|A<sub>3</sub>|rolle=Deckenbild|titel=Lukas|bild=Band09_chunk003_p005_img002.jpg|id=eb5aa53v}} Lukas Hinter Lukas steht die Staffelei mit dem Madonnenbild, davor kauert der geflügelte Stier.
+
+{{Entität|A<sub>4</sub>|rolle=Deckenbild|titel=Johannes|bild=Band09_chunk003_p005_img004.jpg|id=r62pnwda}} Johannes Der Adler neben dem Evangelisten hält das Tintenfaß im Schnabel.
+
+<gallery mode="packed" heights="160">
+File:Band09_chunk003_p005_img001.jpg|A<sub>1</sub> Matthäus
+File:Band09_chunk003_p005_img003.jpg|A<sub>2</sub> Markus
+File:Band09_chunk003_p005_img002.jpg|A<sub>3</sub> Lukas
+File:Band09_chunk003_p005_img004.jpg|A<sub>4</sub> Johannes
+</gallery>
+
+{{Entität|B|rolle=Deckenbild|titel=Vitus im Kerker|bild=Band09_chunk003_p007_img001.jpg|id=xc8uy283}} '''VITUS IM KERKER''' Der Kerkerbau – ein palastähnlicher Barockbau – erhebt sich vor einer geschwungenen Gartenmauer mit Balustradenabschluß. Dahinter sind Bäume und in der Ferne das Gebirge zu sehen. Durch eine große vergitterte Rundbogenöffnung sieht man ins Innere, einen säulenbesetzten Kuppelraum. Vitus, Crescentia und Modestus, an Händen und Füßen gefesselt, sitzen auf Stufen um einen Sockel, auf dem ein Rauchfaß steht. Mit den Rauchschwaden steigt der Hilferuf der Gefangenen nach oben: {{Inschrift|Deus in adiutorum meum intende|sprache=la|typ=Bibelzitat}} (Gott eile mir zu Hilfe) und wird beantwortet mit himmlischen Strahlen, die aus der Kuppelöffnung hereindringen. Das Gefängnis wird bewacht von fünf buntgekleideten Soldaten sowie einem Hund mit eisernem Halsband.
+
+Die Gefangensetzung war die Antwort Diokletians auf die Weigerung des jungen Vitus, als Belohnung für die Heilung des Prinzen Ehren und Gnaden, ja sogar das Angebot einer Adoption anzunehmen. Vitus, Crescentia und Modestus wurden im Kerker durch himmlisches Licht, durch Wohlgerüche und Stimmen getröstet.
+
+[[File:Band09_chunk003_p007_img001.jpg|thumb|B Vitus im Kerker]]
+
+{{Entität|B<sub>a–b</sub>|rolle=Deckenbild|titel=Embleme|id=isoj6lxg}} '''EMBLEME''' Die Embleme, die das Hauptbild flankieren, beziehen sich auf die himmlische Erquickung im Kerker. {{Entität|B<sub>a</sub>|rolle=Deckenbild|titel=Nachthimmel|bild=Band09_chunk003_p008_img001.jpg|id=wgtfyuxh}} {{Inschrift|Refrigerat cunctos|sprache=la|typ=Lemma}} (Erfrischt alle). Bestirnter Nachthimmel mit der Milchstraße über felsiger Landschaft. Eigentliches Ikon des Emblems ist aber nicht die Nacht oder die Milchstraße, sondern der nächtliche Tau, der von oben kommend die Erde erfrischt.
+
+{{Entität|B<sub>b</sub>|rolle=Deckenbild|titel=Taghimmel|bild=Band09_chunk003_p008_img003.jpg|id=kczaqlnj}} {{Inschrift|Illuminat omnes|sprache=la|typ=Lemma}} (Beleuchtet alle). Von der Sonne beschienene Landschaft. Die Sonnenstrahlen sind Sinnbild für die Gnadenstrahlen, welche die Heiligen im Kerker trösteten.
+
+<gallery mode="packed" heights="160">
+File:Band09_chunk003_p008_img001.jpg|B<sub>a</sub> Nachthimmel
+File:Band09_chunk003_p008_img003.jpg|B<sub>b</sub> Taghimmel
+</gallery>
+
+{{Entität|C|rolle=Deckenbild|titel=Vitus wird einem Löwen vorgeworfen|bild=Band09_chunk003_p007_img002.jpg|id=cuvsfjq0}} '''VITUS WIRD EINEM LÖWEN VORGEWORFEN''' Ansicht nach W. Der Schauplatz ist ein Wiesengrund, rechts von steilem Felsgebirge und Bäumen begrenzt, links von einer zweistöckigen Terrassenarchitektur. Der Hintergrund ist bewaldet. Auf dieser Handlungsbühne spielt eine lebhaft bewegte, figurenreiche Szene. In der Mitte wird der Knabe Vitus, der einen roten, hermelinbesetzten Mantel trägt, von einem römischen Soldaten mit der Lanze nach vorn gestoßen, dem Löwen entgegen, der, anstatt den Knaben anzugreifen und zu verschlingen, ihm die Füße leckt. Hinter dem Soldaten drängen weitere heran, auch auf der rechten Seite sind Soldaten zu sehen, in Rüstung und Helm, mit Lanzen und dem Feldzeichen {{Inschrift|SPQR|sprache=la|typ=Beischrift}}; unter den Soldaten finden sich rechts zwei Köpfe, die mit Sicherheit Porträts irgendwelcher Mitarbeiter oder Dorfbewohner sind. Auch auf der Terrasse drängen sich die Figuren: zuvorderst sitzt der Kaiser an der Balustrade, über die eine goldbestickte Draperie geworfen ist, unter einem goldenen Sonnenschirm und hält den Feldherrnstab gegen Vitus gesenkt. Hinter dem Kaiser drängen sich Soldaten sowie Höflinge mit phantasievollen turbanähnlichen Kopfbedeckungen. Im unteren Geschoß der Tribüne sind Männer, Frauen und Kinder dargestellt, die wie alle anderen das Geschehen beobachten. Die Szene von Vitus und dem Löwen ist durch einen kleinen Hügel zum Hintergrund hin abgeschlossen. Hier stehen eine große Palme und andere Bäume, zwischen denen aus dem Hintergrund Frauen und Männer zuschauen, voll andächtigen Staunens und mit gefalteten Händen. Auch auf den hohen Felsen finden sich Zuschauer. Rechts hinter einem hoch aufgerichteten Kreuz mit Kreuztitulus {{Inschrift|INRI|sprache=la|typ=Beischrift}} haben sich die Christen versammelt. Sie sind im Gegensatz zu den Heiden, die in farbigen Kostümen stecken, in einfarbige Tücher gehüllt: Sie werfen die Arme hoch und danken Gott für die Rettung. Ganz vorn rechts steht bei seiner Mutter ein Knabe in weißem Kleid. Er schaut auf den Betrachter und hat porträthafte Züge; er könnte einen der zwischen 1762 und 1766 geborenen Söhne Franz Joseph Solls darstellen. In der Mitte des Freskos ist ein von einem bemalten Deckel geschlossenes Loch.
+
+[[File:Band09_chunk003_p007_img002.jpg|thumb|C Vitus wird einem Löwen vorgeworfen]]
+
+{{Entität|C<sub>a–b</sub>|rolle=Deckenbild|titel=Embleme|id=f43ldha4}} '''EMBLEME''' Die Kartuschen bringen in Emblemform eher Sinnbilder als Embleme. Sie beziehen sich auf das Mittelbild.
+
+{{Entität|C<sub>a</sub>|rolle=Deckenbild|titel=Sanfter als ein Lamm|bild=Band09_chunk003_p009_img002.jpg|id=kpxwnnxa}} (N) {{Inschrift|Mitior agno|sprache=la|typ=Lemma}} (Sanfter als ein Lamm). Ein Löwe läßt sich von einem Knaben am Halsband führen. Sinnbild des Löwen, der den Knaben Vitus verschonte.
+
+{{Entität|C<sub>b</sub>|rolle=Deckenbild|titel=Stärker als ein Löwe|bild=Band09_chunk003_p009_img004.jpg|id=v6a42uoo}} (S) {{Inschrift|Leone fortior|sprache=la|typ=Lemma}} (Stärker als ein Löwe). Lamm, das an eine Geißelsäule gekettet ist und geduldig ein Kreuz trägt. Sinnbild für den jungen Christen Vitus, der mit dem Kreuz das Martyrium auf sich nimmt und in dem dadurch die göttliche Stärke wirksam wird.
+
+<gallery mode="packed" heights="160">
+File:Band09_chunk003_p009_img002.jpg|C<sub>a</sub> Sanfter als ein Lamm
+File:Band09_chunk003_p009_img004.jpg|C<sub>b</sub> Stärker als ein Löwe
+</gallery>
+
+{{Entität|EU|rolle=Deckenbild|titel=Vertreibung der Händler aus dem Tempel|bild=Band09_chunk003_p009_img005.jpg|id=hghtjn36}} '''VERTREIBUNG DER HÄNDLER AUS DEM TEMPEL''' ({{Abk|Mt}} 21,12 f.) Ansicht nach W. Das breitgestreckte Fresko füllt die Unterseite der Empore und ist wegen der Breite bei geringer Höhe mit einem Blick nicht zu erfassen. Schauplatz ist die Vorhalle des Tempels, die als ein Kuppelbau mit Bogenöffnungen gestaltet ist. Am rechten Rand sieht man unter einem gerafften rot-blau changierenden Vorhang den Altar mit der Bundeslade und den Gesetzestafeln. Vor dem fast weißen Architekturgrund heben sich fünf Händler in ganz bunten Gewändern – blau, grün, rot, gelb und türkis – und mit Schlapphüten auf dem Kopf in gestikulierenden Posen ab. Jesus verfolgt sie in großen Schritten mit hoch erhobenen Armen und holt mit der Peitsche gegen sie aus. Die Händler scheinen durch die Luft zu wirbeln. Tische, Hocker und ein Geldsack sind kopfüber gestürzt, und jeder der Händler versucht noch, seinen Korb, Vogelkäfig oder ein Taubenpaar zu retten (Abb. S. 117).
+
+[[File:Band09_chunk003_p009_img005.jpg|thumb|EU Vertreibung der Händler aus dem Tempel]]
+
+{{Entität|EU<sub>1–2</sub>|rolle=Deckenbild|titel=Emblemähnliche Darstellungen|id=m8lr67hv}} '''EMBLEMÄHNLICHE DARSTELLUNGEN''' Die Bilder in den begleitenden Kartuschen illustrieren zwei Textstellen aus dem Matthäusevangelium. Durch die Lemma-ähnliche Inschrift sind sie wie Embleme gestaltet. Sie beziehen sich auf das Hauptbild, wobei das tertium comparationis die Verdammung des Schlechten ist. Die Szenen spielen in weitläufigen und hübsch gestalteten Landschaften.
+
+{{Entität|EU<sub>a</sub>|rolle=Deckenbild|titel=Unkraut verbrennen|bild=Band09_chunk003_p008_img004.jpg|id=rvvt4u5h}} (N) {{Inschrift|Zizania ad comburendum|sprache=la|typ=Lemma}} (Das Unkraut muß verbrannt werden; {{Abk|Mt}} 13,30). Zwei Jünglinge arbeiten auf dem Feld. Sie trennen das Unkraut vom Weizen – der Weizen wird zu Garben gebündelt, das Unkraut ins Feuer geworfen.
+
+{{Entität|EU<sub>b</sub>|rolle=Deckenbild|titel=Fischfang aussortieren|bild=Band09_chunk003_p008_img005.jpg|id=trayhkwg}} (S) {{Inschrift|Malos Miserunt Foras|sprache=la|typ=Lemma}} (Die schlechten werfen sie weg: {{Abk|Mt}} 13,48). Zwei Buben an einem Fluß sortieren ihren Fischfang. Der eine mit dem Netz wirft einen schlechten Fisch zurück ins Wasser, der andere tut den guten in einen Bottich.
+
+<gallery mode="packed" heights="160">
+File:Band09_chunk003_p008_img004.jpg|EU<sub>a</sub> Unkraut verbrennen
+File:Band09_chunk003_p008_img005.jpg|EU<sub>b</sub> Fischfang aussortieren
+</gallery>
+
+[[File:Band09_chunk003_p008_img002.jpg|thumb]]
+
+{{Entität|W<sub>1–2</sub>|rolle=Deckenbild|titel=Die Patrone Salzburgs und Bayerns|id=l5iuy09u}} '''DIE PATRONE SALZBURGS UND BAYERNS''' Wie so oft in diesem Grenzgebiet von Bayern und Salzburg sind auch hier die Patrone Bayerns und Salzburgs dargestellt um an die weltliche und geistliche Macht zu erinnern. Die beiden Wandbilder an den Schildwänden der seitlichen Wandarme ähneln einander in der Komposition: Ein aus Treppenanlage und Säulenarchitektur kombinierter Schauplatz ohne Tiefenwirkung ist belebt von einer bunten Gruppe höfischer und geistlicher Personen.
+
+{{Entität|W<sub>1</sub>|rolle=Deckenbild|titel=Verleihung Salzburgs an den hl. Rupert|bild=Band09_chunk003_p009_img001.jpg|id=y6gghcl9}} '''VERLEIHUNG SALZBURGS AN DEN HEILIGEN RUPERT''' Herzog Theodo steht im Bildzentrum an einer Treppe, den Herzogshut auf dem Haupt, den Feldherrnstab in der Linken, mit der Rechten rafft er den roten hermelingefütterten Mantel in der Hüfte. Er weist auf eine Landkarte, die ein blau gekleideter kleiner Page auf den Stufen ausrollt: Sie zeigt das Land Salzburg – die Salzach und die Festung Salzburg sind zu erkennen – und oben neben dem salzburgischen Wappen die Inschrift {{Inschrift|SALIS/BURGENSIS|sprache=la|typ=Beischrift}}. Dieses Land gibt Herzog Theodo dem Bischof Rupert zum Geschenk. Rupert, in goldener bischöflicher Kleidung, mit Mitra und Stab, Bischofsring und Bischofskreuz, ist an seinem Attribut zu erkennen, dem Salzfaß, das hier die Aufschrift {{Inschrift|Vos estis Sal terrae|sprache=la|typ=Bibelzitat}} (Ihr seid das Salz der Erde) trägt. In den Wolken, die in den Raum eindringen, thront Divina Providentia über der Szene, mit ihrem Zepter und Füllhorn.
+
+Hinter den beiden historischen Gestalten Theodo und Rupert sind zwei weltliche und zwei geistliche Herren zu erkennen. Die Geistlichen sind als zeitgenössische Porträts wiedergegeben. Der vordere stellt sicher Johann Kaspar Kolberer, den Pfarrer von Feichten, der hintere mit dem Altöttinger Gnadenbild wohl den Kooperator in Kirchweidach (1778 Franz Xaver Raml. Mit dem Kooperator wallfahrte die Gemeinde alljährlich nach Altötting.) Auch in dem vorderen der beiden weltlichen Herren dürfte ein Wohltäter der Kirche, vielleicht der Pflegsverwalter von Wald, Joseph Martin Miller (1768–1803), porträtiert sein.
+
+Auf der linken Seite nimmt ein bürgerliches Paar Bezug auf den Betrachter: hier hat sich der Maler Franz Joseph Soll mit seiner Ehefrau dargestellt. In diesem Porträt haben wir das einzige erhaltene Bildnis seiner ersten Frau Maria Juliana Schwarz, die er 1761 in Trostberg heiratete und die 1778 starb. Mit der zweiten Frau, Rosalia Späth, hat sich Soll mit drei Doppelbildnissen, im Museum in Trostberg und in den Fresken in Alzgern und St. Johann bei Obereschlbach der Nachwelt überliefert.
+
+Nach der Legende stammte Rupert von Salzburg aus Franken, war Bischof in Worms und wurde um 580 von Herzog Theodo II. berufen, um Bayern zu christianisieren. Rupert taufte den Herzog und seine Familie und missionierte hauptsächlich im östlichen Bayern, zunächst vom Wallersee, dann von der alten Stadt Juvavia aus, die er zum Bischofssitz wählte, neu erbaute und ihr den Namen Salzburg gab. Der Herzog schenkte ihm das Gebiet und das umliegende Land. Bis zu Ruperts Tod am 27.3.623 blieben die Herzöge von Bayern seine treuen Beschützer (Jocham, Bavaria Sancta Bd 1, S. 108–16). Rupert, der das Gebiet um Feichten und Kirchweidach christianisierte, gilt auch als Gründer von Altötting. Nach dem heutigen Geschichtsverständnis lebte der hl. Rupert im frühen 8. Jh. Er war Gründer und erster Bischof von Salzburg und Förderer des Salzbergbaus. Für eine Wirksamkeit im übrigen Bayern spricht nur die spätere Überlieferung. Die Taufe Theodos und die Christianisierung Bayerns gelten heute als frommer Wunsch des barocken Salzburg. Der hl. Rupert wird in Bayern im Gebiet zwischen Inn und Salzach (sog. Rupertiwinkel) sehr verehrt.
+
+{{Entität|W<sub>2</sub>|rolle=Deckenbild|titel=Benno von Meißen wird zum Patron Bayerns erklärt|bild=Band09_chunk003_p009_img003.jpg|id=ex8ojlkm}} '''BENNO VON MEISSEN WIRD ZUM PATRON BAYERNS ERKLÄRT''' Links ragt ein Altar auf: vom Aufbau ist eine gedrehte, blau gefaßte und mit goldenem Blattornament verzierte Säule zu sehen. In der Altarnische steht unter einem goldenen Baldachin eine Statue Bennos von Meißen, auf dem Haupt die Mitra, das Pedum in der Hand. Auf dem Schoß hält er ein offenes Buch und darauf den Fisch. Unter dieser Heiligenstatue ist eine verglaste Nische mit Reliquien (Schädel und Knochen) des Heiligen, in Gold, Perlen und Steine gefaßt. Auf einer kleinen golden gerahmten Kartusche steht {{Inschrift|S. BENO|sprache=la|typ=Beischrift}}. Vor dem Altar brennt in einer Ampel das ewige Licht.
+
+Auf den Stufen des Altars kniet ein kindlicher Page mit den Wappen Bayerns, vom Herzogshut gekrönt. Vor dem Altar ist Herzog Albrecht V. (1550–1579) auf einem rotsamtenen Kissen kniend dargestellt; neben ihm liegt der Herzogshut. Er trägt einen weiten roten Mantel, der mit Hermelin gefüttert ist und den ein kleiner Page hinter ihm hält. Hinter Albrecht kniet seine Gemahlin Anna von Österreich. In ihrem Gefolge sind ein Priester, ein Edelmann und zwei Hellebardenträger. Über der Szene hält ein Engel ein Füllhorn, aus dem die Worte {{Inschrift|Benedictio illis sicut fluvius|sprache=la|typ=Beischrift}} (Der Segen ergießt sich ihnen wie ein Fluß) fallen.
+
+Der hl. Benno (*1010 †1106) stammte aus Sachsen, wurde bei Bischof Bernward in Hildesheim erzogen, wurde dort Abt und später Bischof von Meißen. Kaiser Heinrich IV., der sich im Investiturstreit gegen die Kirche stellte, entließ Benno aus seinem Amt. Benno ging nach Rom und erwirkte bei Papst Gregor VII. den Bann über Heinrich IV. Vor seiner Abreise hatte er die Kirche verschlossen und den Kirchenschlüssel in die Elbe geworfen, wo er nach seiner Rückkehr von Fischern im Bauch eines Fisches wieder aufgefunden wurde. Daher hat Benno als Attribut einen Fisch mit einem Schlüssel im Maul. 1520 wurde Benno von Meißen heilig gesprochen. Während der Reformation verwahrloste sein Grab im Dom von Meißen. Herzog Albrecht V. von Bayern brachte 1576 die Überreste der Gebeine nach München, wo sie vier Jahre in der Residenz aufbewahrt wurden. 1580 wurden sie in die Frauenkirche überbracht und der hl. Benno wurde zum Patron des Herzogtums Bayern erklärt (Jocham, Bavaria Sancta Bd 2, S. 12).
+
+<gallery mode="packed" heights="160">
+File:Band09_chunk003_p009_img001.jpg|W<sub>1</sub> Verleihung Salzburgs an den hl. Rupert
+File:Band09_chunk003_p009_img003.jpg|W<sub>2</sub> Benno von Meißen wird zum Patron Bayerns erklärt
+</gallery>
+
+== Joseph Kaspar Kolberers Programm für die Ausmalung ==
+
+Die Programmentwürfe können durch Handschriftenvergleich für Pfarrer Kolberer gesichert werden. Die beiden Programme sind viel ausführlicher als die endgültige Fassung. Der Grundgedanke war, jeweils eine Szene aus dem Leben Jesu einer Szene aus dem Leben des hl. Vitus gegenüberzustellen, also ein typologisches Konzept. Die Typologie wurde aufgegeben – zwei mal acht, also sechzehn Szenen wären rein kompositorisch auf dem gegebenen Platz nicht durchzuführen gewesen. Von den Veit-Szenen, die Kolberer beschreibt, wurden die meisten ausgeführt. Kolberer entwarf dazu viele Chronogramme, die einmal 1773 und acht mal 1774 ergeben, das Jahr, in dem Kolberer mit der Fertigstellung der Ausmalung rechnete.
+
+»Skripturistische Entwerfung des Lebens des hl. Veits, Blutzeugens Xti und großen Vorbitters bey Gott im Himmel.
+
+1. Es werde gemahlen rechterseits, wie Christus in dem Fluß Jordan von Joanne – linkerseits, wie St. Veit getaufet werden. ChrIstVs In IorDane Iste nesCIIs oMnIno pLane parentIbVs baptIzatVr. Matth. C.3, Marci 1. Luc 3.
+
+2. Es werde gemahlen rechterseits wie Christus – anderseits, wie Vitus Teufl austreibet: Vt ChrIstVs aeqVe hIC a DaeMonIbVs LIberat. Lucae C.11.
+
+3. Es werde gemahlen einerseits wie Christus Pilato – anderseits, wie Vitus Valeriano zur Zichtigung oder Verantwortung übergeben wird, oder erscheinet. IesVs hIC praesIDI Iste aLIIs CastIganDVs tradDItVr.
+
+4. Es werde gemahlen einerseits, wie Christus – anderseits Vitus würklich gegeißlet wird. ChrIstVs pro hoMIne VItVs pro fIDe, (vel: DeI honore:) fLageLLatVr. Matth. 27.
+
+5. Es werde gemahlen einerseits wie Christus – anderseits wie Vitus unterschiedliche Krankheiten heylet. ChrIstVs et VItVs MorbI DoLores CVrant. Matt: 4 et Marc 1.
+
+6. Es werde gemahlen rechterseits die Verklärung Christi auf den Berg Thabor mit aus den Himmel ausgehenden Worten: hic est Filius dilectus – anderseits wie Veit von seinem Herrn Vatter vor Valeriano verachtet wird, oder welches vielleicht bösser: Wie Christus Jesus ihme erscheint mit einem unaussprechlichen Glanz sprechend: mein lieber Vite stehe auf, seye gestärket, und empfange die Krafft: ich bin und bleibe bey dir alezeit. NB: Dieses lestere soll genommen werden, und nicht das erstere. ChrIstVs a Deo Patre honoratVr: Iste a Patre VaLDe DespICItVr. Matth: 17. ChrIstVs a Deo Patre honoratVr: et ChrIsto VItVM LIbet honorare. Matth: 17. Dieses soll genommen werden.
+
+7. Es werde gemahlen einerseits, wie Christus – anderseits wie Vitus viele in den Glauben unterweisen. ChrIstVs et hIC MVLtos fIDe InstrVVnt. Matth: C. 11 et 12. Luc 5 C.
+
+8. Es werde gemahlen einerseits Christus mit geneigtem Haupt und Seitenwunden an dem Hlgen Creuz, sterbend – anderseits Vitus mit der rechten Hand das Kreuz machend in den Hafen (Ölkessel) sizender. ChrIstVs In CrVCe hIC IsthaC se sIgnans praeCLare, InsIgnIter et sanCte MorItVr. Matt: C. 27.
+
+9. NB: In die Mitte der Kuppl wird gemahlen entweders Gott Vatter, zur rechter Seiten Gott Sohn, zuoberst der Hl: Geist. Zwischen Vatter und Sohn die Welt-Kugl. Oder: NB: der göttliche Sohn sizet zur rechten Seiten auf einen prächtigen Thron oder auf einer Wolken umgeben mit Glorii, in der linken Hand haltend einen Scepter, mit der Rechten deutet er auf den Hlgen Veit. Christus hat auf eine prächtige Cron. Unterhalb Christi des Herrn schwebt der hlge Erzengl Michael mit aufgesetzten Käschget, auf welchen ein Kreuzlein, zur linken Seiten ein nackend kleiner Engel, welcher die Waag haltet; unten her der hlge Vitus mit einen Fus kniend und halb stehend mit geneigten Haupt, mit einer Hand auf der Brust, mit der anderen ausströckend, wie er einen Diemuths vollen Affect zu Gott macht.
+
+Der hlge Erz-Engl Michael: von welchen die hlg. Vaetter sprechen: Er führe die Gerechte zur himmlischer Glory und welcher den Aman als ersten Hofherrn bey Assuero vorbildet: aber nur mit der rechten Hand dem hlgen Vito einen Kranz oder Kron schuchhoch ober dessen Haupt, oder noch höher aufsözen. Allenthalben Engl herum und rücklings Heilige und Heiliginnen nach Belieben. Oder es kan gemacht werden Gott Sohn auf der rechten der himmlische Vatter zur linken Seiten, wie beyde den Scepter führen, der hlge Geist oberhalb des Scepters, Gott Sohn mit der rechten Hand deutend auf St. Veit. Auf einer Seiten des Hlgen Michaels mit gar großen Buchstaben hoC honore DIgnVs est, qVeM Ipse prInCeps VoLVerIt honorare. Esther C:6 V:11.«
+
+Beigefügt ist eine Anweisung des Pfarrers an den Maler, wie die einzelnen Szenen im Detail ins Bild zu setzen seien. Die Veit-Szenen, die hier beschrieben sind, wurden in dieser Weise von Soll ausgeführt, die Christus-Szenen entfielen.
+
+»Scripturistische Entwerfung
+
+1. Es wird ein angenemme Grüne mit Bäumen gemacht, wie Christus im Flus Jordan von Johanne mit dem Haupt ins Wasser gesencket oder getaufet wird. NB: Bey St. Veit wird ein Templ oder Saal vorgestöhlt, wo Vitus von einem Priester getaufet wird, der Priester hat einen Thalar Chorrock und weiße Stöhln. Hierbey ein Mesner im Khorrock, ein Ministrant im Khorrock, ein und anderer ansehliche Person.
+
+2. Es wird gemahlen bey Christo ein Mänge Volcks, und wie ein Mensch in der Onmacht sinkend von 2 Männern gehalten wird, Christus stehend den Teufl austreibet. Bey St. Veit wird gemahlen ein prächtiger Saal, in welchen der Keyser Diocletianus sich befindet, des Keysers sein Sohn, welcher vom Teufl besessen war, und von Männern gehalten wird. Es war auch zugegen der Lehrmeister Viti, ein alter Mann. Dann mues gemahlen werden wie der Hl. Veit seine beyde Händ dem keyserlichen Prinzen auf das Haupt leget, und also den Teufl austreibet.
+
+3. Es wird bey Christo gemahlen, wie Pilatus zue Gericht sizet auf einem Thron nebst Soldaten, und Christum verhört. Bey St. Veit wird gemahlen ein Zimmer in welchem der Landrichter oder Pfleger der römische auf einen Sessel sizet, es ware zugegen Veit im Alter zwischen 7 und 12 Jahren, und dessen Vatter, ein hochadelicher Mann, etwan ein und anderer Soldat. Vitus wird befragt von Landpfleger wegen des Glaubens und mit Peinigung betrohet.
+
+4. Christus wird gegeißlet an einer Saulen angebunden mit Ruthen, Strücken in einen Kercker oder Vorhof. Der hl. Vitus wird in dem Zimmer gegeißlet in Gegenwart des Land-Pflegers.
+
+5. Bey Christo wird gemahlen eine Statt, und wie mann Christo allerley Bresthaffte beybringe, welche Christus gesund gemacht. Bey Vito wird gemahlen ein Fluß und eine angenommene Gegend, wo Vitus sich aufgehalten, etwas über 12 Jahr, dorthin sind viele Krancke kommen, sein alter Lehrmeister war auch bey ihme, Vitus machte alle gesund.
+
+6. Die Verklärung Christi ist bekannt. Bey Vito wird gemahlen ein Gfängnis, in welcher Modestus, sein alter Lehrmeister, et Crescentia, dann Vitus sich befunden haben, ist zu machen, wie Christus, bey Vito erscheinet, mit ihme redet, und mit himmlischen Glanz Vitus umgeben wird. Von außen her sind Wächter.
+
+7. Da mahlens wie Christus in einen Schiflein sizet, auf den Gestad vieles Volck, welchen Xtus vom Schiflein prediget. Im Schiflein mues auch Simon der Apostl oder Fischer bey Jesu seyn. Vitus hat gelehrt auf freyen Land, sein alter Lehrmeister mues hiezu gemahlen werden.
+
+8. Mit Christo nach Belieben in seiner Creuzigung. Bey Veit wird gemahlen ein Schaublaz, da mues gemahlen werden ein Köstl oder Hafen, unter welchen Feuer zu allen Seiten hinausschlaget. In Mitt sizet Vitus, welcher ein Creuz in der Hand hat, oder das H. Creuz macht. Der Keyser Diocletianus mues nachend (= nahe) bey dem Köstl seyn, viele Soldaten herum und noch mehrers Volck
+
+NB: bitte zurück zu schicken, wills sauberer abschreiben.«
+
+== Quellen und Literatur ==
+
+* BHSTA, GL 4347 Nr. 23: Pfarrei Feichten.
+
+* StAM, Pfleggericht Wald, A 30: Programme des Pfarrers Kolberer.
+
+* StAM, Geistl. Rat Kirchenrechnungen Rentamt Burghausen, Gericht Wald 921:1775, 923: Endabrechnung und Finanzierung des Kirchenbaus 1777.
+
+* StAM, Plansammlung Nr. 969 (Plan Mayrs, Grundriß und Aufriss).
+
+* StAM, LRA 63696: Baureparaturen 1868/69; 63699: Baureparation und Ausweißen 1893.
+
+* BlfD, Akt Kirchweidach, St. Vitus.
+
+* Wening 1721, S. 27/4.
+
+* Klämpfl, Joseph, Topographisch-historische Beschreibung der Pfarrei Feichten, in: OAVG 14, 1854, S. 238–44.
+
+* KDB I OB (2), S. 2540f.
+
+* Abele, Eugen, Franz Josef Soll 1734–1798, in: Jahrbuch des Vereins für christliche Kunst 1925, S. 5 f.
+
+* Handbuch des Bistums Passau 1958, S. 201–03.
+
+* Riedmatter, Paul, Kirchweidach (= KKF Nr. 176) München <sup>1</sup>1936.
+
+* Kreilinger 1976, S. 118–20.
+
+* Kreilinger, Kilian, Kirchweidach (= KKF Nr. 176) München <sup>2</sup>1983.
+
+* Handbuch des Bistums Passau 1981, S. 160–62.
+
+* Brenninger, Georg, Künstlernachweise aus dem 18. Jahrhundert für die Kirchen in Feichten an der Alz, Kirchweidach, Wald a.d. Alz und Garching a.d. Alz. In: Oettinger Land 4, 1984, S. 118–20.
+
+* Dehio 1990, S. 537 f.

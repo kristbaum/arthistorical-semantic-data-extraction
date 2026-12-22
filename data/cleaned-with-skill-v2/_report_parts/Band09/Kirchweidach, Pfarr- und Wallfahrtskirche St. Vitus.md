@@ -1,0 +1,31 @@
+## Band09 / Kirchweidach, Pfarr- und Wallfahrtskirche St. Vitus
+<!-- started: 2026-12-22T10:21:34+01:00 -->
+- RESTORED p008/p009: Kolberer's first programme, items »1. Es werde gemahlen rechterseits …« to »9. NB: In die Mitte der Kuppl … auf welchen ein Kreuzlein,« (~600 words dropped by Surya/pass 1), from Transkribus; all chronograms read on scan crops (Transkribus has l for I) and checked with chronogram.py (one 1773, eight 1774, as the book says).
+- RESTORED p009: second programme »Scripturistische Entwerfung« line, rest of item 1 (»…strant im Khorrock, ein und anderer ansehliche Person.«) and items 2.–6. (»… sein alter Lehrmeister,«), from Transkribus, checked on the scan.
+- RESTORED p008: entry »EU<sub>1–2</sub> EMBLEMÄHNLICHE DARSTELLUNGEN …« (dropped; its text sat only inside the bad crop img002), from Transkribus/scan.
+- RESTORED p008: W<sub>1</sub> »Dieses Land gibt Herzog Theodo dem Bischof Rupert zum Geschenk. Rupert, in goldener bischöflicher Kleidung, mit Mitra und Stab, Bischofsring« — line dropped by Surya.
+- CHECK p008: the group entry is printed »EU<sub>1–2</sub>« although its members are EU<sub>a</sub>/EU<sub>b</sub> — left as printed.
+- SLIP p005/p006: Taufe chronogram had been normalised by pass 1 (»Ita quod Legitime De(o) Certaverint / Coronab Vnt Vr«) — restored to printed »Ita qVI LegItIMe De(o) CertaVerInt CoronabVntVr« (scan; sums to 1775).
+- SLIP p009: programme chronogram normalised to lower case (»hoc honore dignus est, quem ipse princeps voluerit honorare«) — restored »hoC honore DIgnVs est, qVeM Ipse prInCeps VoLVerIt honorare« (scan, = 1774).
+- OCR p006: »posVIt sVpe CapVt« → »sVper« (scan, = 1775).
+- SLIP p009: »Erz-Engel«, »über dessen Haupt«, »Engel herum«, »Fuß«, »bei Assuero«, »in Wasser«, »Prieste« → printed »Erz-Engl«, »ober«, »Engl«, »Fus«, »bey«, »ins«, »Priester« (scan).
+- SLIP p004: »(BHSTA, GI 4247 Nr 22)« → »(BHSTA, GL 4347 Nr. 23).« (Transkribus, scan; matches the Literatur entry).
+- SLIP p004: label »Erhaltungszustand und Restaurierungen« → printed »Erhaltungszustand und Renovierungen« (both OCRs, scan).
+- OCR p004: Technik line »B<sub>7b</sub>, C<sub>2b</sub>, EU<sub>2</sub>« → »B<sub>a–b</sub>, C<sub>a–b</sub>, EU<sub>a–b</sub>« (scan).
+- OCR p003: »bezeichnet« → »bezeichnete«, »über der Stuckrahmen« → »über den«, »34492 fl wurden« → »34 492 fl. wurden« (Transkribus, scan).
+- OCR p010: Literatur »Kolperer« → »Kolberer«; edition numbers »München <sup>1</sup>1936«, »<sup>2</sup>1983« (scan).
+- LAYOUT p005–p006: scene titles TAUFE, GEISSELUNG, FLUCHT UND PREDIGT, HEILUNG DES BESESSENEN, GLORIE came out as »== … ==« headings — printed run-in inside entry A, made bold run-in titles; A and A<sub>1–4</sub> headings made entry paragraphs.
+- LAYOUT p007: caption »C Vitus wird einem Löwen vorgeworfen« read into the C text — removed, sentence »gestoßen, dem Löwen entgegen« rejoined.
+- LEFTOVER p004: running header »KIRCHWEIDACH« removed.
+- CAPTION p005 img004/img005: »A Leben und Glorie …« sat on img004 (A<sub>4</sub>) and »A. Marku« on img005 — img005 gets »A Leben und Glorie des hl. Vitus (Franz Joseph Soll 1774/75)«, img001–004 get A<sub>1</sub> Matthäus, A<sub>3</sub> Lukas, A<sub>2</sub> Markus, A<sub>4</sub> Johannes (sheet).
+- CAPTION p007 img001: »C Vitus wird einem Löwen vorgeworfen« → »B Vitus im Kerker« (sheet).
+- RESTORED p007 img002: crop dropped by pass 1, added as »C Vitus wird einem Löwen vorgeworfen« after entry C.
+- CAPTION p008 img001/003/004/005, p009 img001–004: captions added from the sheet (B<sub>a</sub> Nachthimmel, B<sub>b</sub> Taghimmel, EU<sub>a</sub> Unkraut verbrennen, EU<sub>b</sub> Fischfang aussortieren, W<sub>1</sub>, W<sub>2</sub>, C<sub>a</sub>, C<sub>b</sub>); p009 img004 »Ch Stärker …« corrected.
+- GALLERY A<sub>1</sub>–A<sub>4</sub>
+- GALLERY B<sub>a</sub>, B<sub>b</sub>
+- GALLERY C<sub>a</sub>, C<sub>b</sub>
+- GALLERY EU<sub>a</sub>, EU<sub>b</sub>
+- GALLERY W<sub>1</sub>, W<sub>2</sub>
+- NOCAPTION p003 img004: floor plan, no caption — placed at end of Befund.
+- BADCROP p008 img002: crop holds only text (the EU<sub>1–2</sub> paragraph), no picture — kept without caption after the EU gallery; should be removed.
+<!-- done: 2026-12-22T10:28:53+01:00 -->

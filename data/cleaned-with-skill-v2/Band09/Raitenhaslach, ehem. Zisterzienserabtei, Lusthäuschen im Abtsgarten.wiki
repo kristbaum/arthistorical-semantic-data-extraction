@@ -1,0 +1,34 @@
+{{Artikel
+|Band=9
+|Chunk=5
+|Chunkseite=9
+|Originalseitenvon=214
+|Originalseitenbis=216
+|Lemma=Raitenhaslach, ehem. Zisterzienserabtei, Lusthäuschen im Abtsgarten
+|Meta=
+|Typ=Sakral
+|Ort=Raitenhaslach
+|davor=Raitenhaslach, ehem. Zisterzienserabtei, Neuer Bibliothekstrakt mit Bibliothek
+|danach=St. Johann bei Obereschlbach, Kapelle St. Johann Baptist
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Lusthäuschen im Abtsgarten|rolle=Bauwerk|id=wmwughtj}} – »Aula minor«
+
+'''Zum Bauwerk:''' Zwischen dem Festsaaltrakt und dem sog. Gartenstöckl lag zur Salzach hin geschützt nach Südosten der Garten des Abtes. Die Chronik Abt {{Entität|Robert Pendtners|rolle=Person|id=g9vi3x8p}} berichtet, dieser habe den Garten in eleganter Form wieder herstellen lassen, mit reich fließenden Wassern, Malereien und italienischen Bäumchen geschmückt: »Insuper...hortulum Salzam respicientem eleganti formae restituit, aquis jugiter manantibus, nec non picturis, ac arbusculis Italicis ad delicias usque locupletavit« ({{Abk|BSB}}, Clm 1429, {{Abk|fol.}} 196).
+
+In diesem Abtsgarten war ein Gartenhaus, ein freistehender Rundbau mit flankierenden Räumen, der auf {{Entität|Glonners|rolle=Person|id=wq8rv27d}} Bauaufnahme von 1803 an der Südseite des Abtsgartens zu sehen ist (P 1240). Auf der Ansicht des Klosters aus der Vogelschau (P 429, siehe S. 177) sieht man in der Querachse des geometrischen Gartenbeets direkt über dem Hochufer ein zweistöckiges Lusthaus. Der Brunnen ist in der Mitte des Gartens eingezeichnet, wo heute noch ein Brunnen besteht.
+
+'''Auftraggeber:''' Abt {{Entität|Emanuel II. Mayr|rolle=Auftraggeber|id=hc5q6t4o}} von Raitenhaslach (1759–80)
+
+'''Autor und Entstehungszeit:''' {{Entität|Martin Heigl|rolle=Maler|id=o22nzn3v}} (*unbekannt †1774 München) und {{Entität|Franz Joseph Soll|rolle=Maler|id=nxwq1muq}} (*1735 Friedingen †1780 Trostberg) um 1765
+
+Das Datum für die Ausmalung ist aus den Annalen zu rekonstruieren. Der große Festsaal (Aula maior) wird im Zusammenhang mit dem Lusthäuschen (Aula minor) beschrieben und beide vor dem Erdrutsch im August 1766.
+
+Die Chronik Abt Emanuels nennt die Zusammenarbeit von Heigl und Soll und beschreibt das Lusthaus, den Garten mit einem Springbrunnen, den süßen Duft der Orangenbäume, die Terrasse am Gartenhaus, und dieses selbst, innen und außen aufs anmutigste geschmückt durch den kunstreichen Pinsel Heigls und Solls: »...coronidem tandem elegantiarum imponit vicinum abbatiale viretum Salzam et meridiem versus declinans, quod aquae frigidae e fontana in altum prosiliente... admodum altitudinem protrudit:/ quosque advocat: Trahit et florum fragrantia, et suavissimo pomi aurantii odore, ac aulae minoris terrae contiguae cum evagante solario, otio industrio utiliter deservientis, intus et foris artificiosissimo quum Heigeliano, tum Sollensi penicillo excultae amoenitatibus compellit« ({{Abk|BSB}}, Clm 12536, {{Abk|fol.}} 62 v).
+
+Hauntinger nennt nur Heigl als Autor: »Von diesem (großen) Saal führte man uns in ein kleines, aber sehr nidliches Gärtlein, worin das Lusthäuschen von dem eben besagten Haygel sehr gut und kunstreich gemalt ist. Hier kann man auf einen Balkon hinaustreten, von wo die Aussicht auf die ganz nahe, wild vorbeirauschende Salzach sehr entzückend ist«.
+
+'''Quellen und Literatur:'''
+* {{Abk|BSB}}, Clm 12536, {{Abk|fol.}} 62 v – 63 {{Abk|r.}}
+* Hauntinger, 1800.

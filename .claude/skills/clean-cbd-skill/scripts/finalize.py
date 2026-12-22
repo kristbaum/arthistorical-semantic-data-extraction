@@ -54,7 +54,9 @@ def bullet_bibliography(body: str) -> str:
               and not _LABEL_LINE_RE.match(s)
               # a Befund/lead label with its text (a sub-article printed after
               # the bibliography, Ettal Refektoriumsgang) is no entry
-              and not re.match(r"'''[^'\n]{3,60}:'''\s*\S", s)):
+              and not re.match(r"'''[^'\n]{3,60}:'''\s*\S", s)
+              # a bold sub-label with a note: »'''Quellen''' (Bei der Übersetzung …)«
+              and not re.match(r"'''[^'\n]{3,60}'''\s*\(", s)):
             for part in _SPLIT_BEFORE_RE.split(s.lstrip("* ")):
                 out.append("* " + part)
             continue

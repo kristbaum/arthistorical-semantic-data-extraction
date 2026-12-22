@@ -7,5 +7,6 @@
 - OCR p018: »Sohr« → »Sohn« (Transkribus/scan).
 - LAYOUT p017: label »Maße:« run into the Technik line — split off.
 - LAYOUT p017–018: the four scene titles of fresco C (ABRAHAM GRÜSST DIE ENGEL … ABRAHAM BITTET FÜR SODOM) bolded as caps titles; not marked as separate paintings.
-- CHECK p017: floor plan (p182, shared with Kleines Tafelzimmer) has no crop — not cut (drawing).
+- MOVED p017 img001: floor plan (p182, shared with Kleines Tafelzimmer) — moved in from »Raum in der Abtswohnung« by move.py, placed without caption at the end of Befund.
+- MOVED ← Raitenhaslach, ehem. Zisterzienserabtei, Raum in der Abtswohnung: 1 image(s) + 8 words »|C Die Gastfreundschaft Abrahams, Deckenbild im Treppenhaus …« — floor plan of the Treppenhaus im Gäste- bzw. Küchentrakt (p182, C Die Gastfreundschaft Abrahams), with the caption of the main photo img003 wrongly attached — placed caption-less at the end of Befund
 <!-- done: 2026-12-18T16:58:08+01:00 -->

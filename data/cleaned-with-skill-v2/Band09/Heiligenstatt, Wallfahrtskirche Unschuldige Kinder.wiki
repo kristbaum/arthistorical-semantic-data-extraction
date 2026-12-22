@@ -1,0 +1,159 @@
+{{Artikel
+|Band=9
+|Chunk=3
+|Chunkseite=1
+|Originalseitenvon=98
+|Originalseitenbis=104
+|Lemma=Heiligenstatt, Wallfahrtskirche Unschuldige Kinder
+|Meta=
+|Typ=Sakral
+|Ort=Heiligenstatt
+|davor=Haiming, Pfarrkirche St. Stephan, ehem. Beinhaus
+|danach=Kirchweidach, Pfarr- und Wallfahrtskirche St. Vitus
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Wallfahrtskirche|rolle=Bauwerk|id=k84o1ffy}}, Pfarrei Burgkirchen am Wald, Markt Tüßling, Bistum Passau; z. Z. der Ausmalung war die Pfarrei Burgkirchen dem Kollegiatstift Altötting inkorporiert, Erzdiözese Salzburg, Archidiakonat Gars. Heiligenstatt, das bis ins 18. Jh »auf der Osterwiese« hieß, gehörte zur Hofmark Tüßling, die im Besitz der Grafen Wartenberg war. Die Wallfahrt zur wundertätigen Hostie, die bis ins 14. Jh. zurückgeht, ist heute fast erloschen. Die Kirche war im Besitz einer Reliquie der Unschuldigen Kinder. Sie hatte einen eigenen Benefiziaten. Gericht Neuötting
+
+'''Patrozinium:''' Unschuldige Kinder; bis zum 18./19. Jh. Fronleichnam
+
+'''Zum Bauwerk:''' Eine wunderbare Begebenheit (s. Fresken A und B) führte zur Wallfahrt und zum Bau einer Kapelle 1373: diese ist im Chor noch erhalten. Erweiterung durch das {{Entität|{{Abk|LHs}}|rolle=Raum|id=fjlwshdp}} vor 1451. Förderer der Wallfahrt waren die Grafen von Törring, die damaligen Herren von Tüßling. 1629 und 1702 Um- oder Anbauten sowie Turmbau. 1724 niedriger Anbau an der S-Seite, der im dritten Joch durch einen Eingangsraum zur Kirche, nach O zur Sakristei und nach W zu einem dreijochigen Gang führt, der Kreuzgang genannt wird. Vom 10.3. bis 24. 12. 1734 Barockisierung der Kirche. Bauarbeiten durch den Maurermeister {{Entität|Sebastian Hollmayer|rolle=Baumeister|id=n8d283tb}} aus Teising mit Abschlagen der Rippen, Verschleifen der Gewölbe und Einziehen eines Gesimses. Die Empore wurde niedriger gesetzt, um darüber einen Musikchor anbringen zu können. Wand- und Deckenstuck, Stuckvorhang am Chorbogen und Stuckierung der südlichen Eingangshalle durch {{Entität|Georg Braun|rolle=Stuckateur|id=xf8hhbxv}} aus Wessobrunn (418 {{Abk|fl.}}; Georg Braun oder Praun, *vermutlich Forst bei Wessobrunn, stuckierte auch die nahegelegene Pfarrkirche in Helpfau, {{Abk|OÖ}}, 1732/36). Neue Altäre (nicht erhalten), die erhaltenen Figuren Katharina und Barbara können {{Entität|Joseph Dietrich|rolle=Person|id=p2t90eb9}} aus Neuötting zugeschrieben werden (Gesamtkosten der Barockisierung 2230 {{Abk|fl.}}). Umgestaltung im neoromanischen Stil mit neuen Altären und Kanzel zur 500-Jahr-Feier 1873. Umgestaltung im Sinn des zweiten Vatikanums und Modernisierung 1962–69.
+
+Gotischer Tuffsteinquaderbau mit Streben; Turm im W, der im Erdgeschoß die Vorhalle bildet. Saalbau zu vier Jochen, Empore im W, Gliederung durch Pfeiler mit Pilastervorlagen; Belichtung auf der N-Seite durch hohe Rundbogenfenster, im Emporenjoch nur Oberlicht; auf der S-Seite, bedingt durch den Anbau, nur halbhohe Fenster in der oberen {{Abk|LHs}}-Wand. {{Entität|{{Abk|AR}}|rolle=Raum|id=jrskhk0w}} zu drei Jochen mit dreiseitigem Schluß, Pilastergliederung, Belichtung im östlichen Joch von N, im S Oratorium über der Sakristei.
+
+'''Auftraggeber:''' {{Entität|Maria Johanna Baptista Gräfin von Wartenberg|rolle=Auftraggeber|id=ucozhlns}}, geborene Prinzessin de Melun d’Epinois, Hofmarksherrin in Tüßling und Witwe des {{Entität|Ferdinand Marquard Grafen von Wartenberg|rolle=Person|id=gw5jv4cq}} (1659–1730). Sie machte 1734 eine Stiftung zugunsten des »S. Salvatori Gottshaus zu Heiligenstatt und zu nötigen Ausgaben bei obhabenter großen Kirchenreparation« und anderem ({{Abk|StAM}}, Briefprotokolle). Nach dem Tod ihres Mannes und ihres frühverstorbenen Sohnes {{Entität|Max Emanuel|rolle=Person|id=balr7u7p}} (†1736), dem letzten seines Geschlechts, zog sie sich auf ihre Besitzung in Pfaffstätt/{{Abk|OÖ}} zurück. Heiligenstatt war auch Grablege der Herren auf Tüßling. Die Wappenkartusche am Chorbogen, die heute ein {{Inschrift|IHS|typ=Monogramm}} zeigt, trug vermutlich das Wartenbergische Wappen (vgl. das Doppelwappen in Tüßling S. 225). 1719 wurden am Gewölbe über dem Hochaltar sechs Törringer Wappen neu gemacht (Blümelhuber, S. 27).
+
+[[File:Band09_chunk002_p025_img002.jpg|thumb|Der Kirchenraum]]
+
+Pfarrvikar von Burgkirchen war z. Z. der Ausmalung {{Entität|Joseph Puttinger|rolle=Person|id=ssyf3ztu}} (1709–37), Benefiziat in Heiligenstatt {{Entität|Andreas Seelmayr|rolle=Person|id=k86848ma}} (1711–40).
+
+'''Autor und Entstehungszeit:''' {{Entität|Johann Nikolaus Miller|rolle=Maler|id=dp3pmcgi}} (*um 1708 unbekannt †1781 Erding) 1734. Im Zwickelfresko 1 beim Evangelisten Lukas ist zwischen unleserlichem Gekrakel auf einer Schriftrolle die Signatur versteckt: {{Inschrift|Nicola Miller Maller / in Crayburg mit dem / 20. Juli 1734|sprache=de|typ=Signatur|jahr=1734}}. Miller faßte auch die neuen Altäre.
+
+Die Gemälde an der Brüstung der Orgelempore, Ölgemälde auf Leinwand, sind ins 17. Jh. zu datieren.
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' {{Abk|LHs}} (A, B, 1–4) und {{Abk|AR}} (C, C<sub>1–2</sub>, C<sub>a–d</sub>) Stichkappentonne, im {{Abk|AR}} im O abgemuldet
+
+'''Rahmen:''' A und B Stuckprofil, C ornamentiertes Stuckprofil
+
+'''Technik:''' Fresko; polychrom
+
+'''Maße:'''
+{| class="wikitable"
+|-
+! Bereich !! Höhe !! Maße
+|-
+| A || 8,50 m (ab Empore 5,20) || 6,10 × 3,50
+|-
+| B || 8,50 m || 6,10 × 3,50
+|-
+| C || 7,85 m || 4,10 × 2,70
+|-
+| 1–4 || || 1,50 × 1,20
+|}
+
+'''Erhaltungszustand und Restaurierungen:''' 1865/73 wurde der Raum im neoromanischen Stil umgestaltet: »Nach Anordnung des Malers Xaver Schigl von Burghausen wurden die Freskogemälde ausgebessert und erneuert, die Wände mit angemessenen Farbtönen übertüncht, die schadhaften Gesimse, die schönen Stukkaturarbeiten usw. completirt«. Kirchenmalerarbeiten durch den Maler Balthasar Mang aus Tüßling. Die Fresken wurden von Xaver Schigl in Seccotechnik restauriert (nach Blümelhuber 1873, S. 11 lagen den Temperamalereien echte Fresken zugrunde). Reparatur des Gewölbes 1888/89; Tünchen des Innenraums 1903 durch Maler Heinrich Weinast, Tüßling. 1961 wurden die neoromanischen Altäre durch moderne ersetzt.
+
+Die Deckenbilder sind teilweise in grellen Farben übermalt. 2002 Beginn einer umfangreichen Restaurierung der Kirche.
+
+[[File:Band09_chunk002_p025_img001.jpg|thumb]]
+
+== Beschreibung und Ikonographie ==
+
+Das Gewölbe ist in phantasievollen Ornamentformen stuckiert; die Dekoration verwendet die Rocaille noch nicht, bereitet sie aber vor. Flacher Stuck in Band- und Gitterwerk wechselt mit plastischem, auf den Achsen der Bildfelder sitzen kräftige Agraffen, von denen aus sich Blütengirlanden über Stichkappen und Gewölbezwickel ranken. Im Vergleich zu dem 1736/37 entstandenen Stuck in der Institutskirche der Englischen Fräulein in Altötting ist die Dekoration in Heiligenstatt wesentlich entwickelter.
+
+Die chronologische Abfolge beginnt am Chorbogen mit Fresko A.
+
+{{Entität|A|rolle=Deckenbild|titel=Fall der Hostie bei Heiligenstatt|bild=Band09_chunk003_p001_img001.jpg|id=sabx32vw}} '''FALL DER HOSTIE BEI HEILIGENSTATT''' Ansicht nach W. Eine topographisch getreue Darstellung der Umgebung von Heiligenstatt bildet den Schauplatz. Links auf einem Hügel steht die gotische Pfarrkirche Burgkirchen am Wald mit dem Pfarrhaus; in der Ebene liegt Schloß Tüßling mit den charakteristischen vier zwiebelüberkuppelten Ecktürmen und dem Uhrentürmchen, davor der Markt Tüßling mit der Marktkirche. In der Ferne erblickt man auf einem Hügel Schloß Mörmoosen (nicht erhalten, Ansicht bei Wening 1721, {{Abk|fol.}} 18). Dieser Sitz des kleinen Gerichts Mörmoosen lag unfern von Tüßling auf einem steilen Berg. Es brannte 1750 ab; das Gericht Mörmoosen wurde 1754 mit dem Gericht Kraiburg vereinigt. 1764 wurde die Kapelle von Mörmoosen wiederaufgebaut. In der Ferne sieht man eine weitere Ansiedlung, vielleicht ist damit die Stadt Mühldorf gemeint.
+
+Im Vordergrund liegt in sumpfigem Wiesengrund, wo Kühe und Schafe weiden, eine Hostie am Boden. Davor kniet eine Frau mit gefalteten Händen. Sie trägt einen roten Mantel über einem blauen Kleid und hat den Kopf in einen weißen Schleier gehüllt. Ein Hirte kommt hinzu; er zieht den Hut ab. Von den Tieren, die er weidet, knien zwei Lämmchen vor der Hostie nieder. Auf dem Berg, der von Burgkirchen herunter führt, sieht man einen Mann und eine Frau. Im himmlischen Bereich sind drei Putten, einer von ihnen mit Notenblatt.
+
+Nach der bei Blümelhuber ausführlich geschilderten Überlieferung waren im 14. Jh. die Juden aus Mühldorf vertrieben worden und hatten sich in Teising niedergelassen. Sie überredeten eine verschuldete Frau in Teising dazu, ihnen gegen Bezahlung eine Hostie zu bringen. Die Frau empfing in der Hl. Messe in Burgkirchen die hl. Kommunion, nahm die Hostie mit einem Tüchlein aus ihrem Mund und eilte dann über die damals als Viehweide benutzte Osterwiese nach Teising. Als sie einen Engel an ihrer Seite gewahrte, der den Leib Christi begleitete, erschrak sie zutiefst und die Hostie fiel zu Boden. Die vor und hinter der Frau gehenden Kirchgänger nahmen die Hostie ebenso wahr wie die weidenden Tiere, sie umringten sie und knieten vor ihr nieder.
+
+[[File:Band09_chunk003_p001_img001.jpg|thumb|A Fall der Hostie bei Heiligenstatt, 2 Matthäus, 3 Markus (Nikolaus Miller 1734)]]
+
+{{Entität|B|rolle=Deckenbild|titel=Erhebung der Hostie|bild=Band09_chunk003_p001_img002.jpg|id=lphum35v}} '''ERHEBUNG DER HOSTIE''' Ansicht nach W. Der Schauplatz ist der gleiche wie in Fresko A; doch an Bauwerken ist nur die Kirche von Burgkirchen gezeigt. Die Hostie liegt am Boden auf der Wiese. In feierlichem Aufzug ist der Klerus erschienen, um sie zu bergen. Im goldenen Ornat sieht man links den Abt von Raitenhaslach knien, das Abtskreuz auf der Brust. Er beugt sich nieder, um die Hostie auf eine Patene zu legen. Er wird von zwei Patres im Diakonsgewand begleitet, die Mitra und Pedum tragen. Gegenüber von ihm kniet ein Geistlicher im Chorrock, der eine Monstranz bereithält; es ist der Pfarrer von Burgkirchen, gefolgt von einem Kreuzträger mit einer roten Kirchenfahne. Unter weiteren Anwesenden sind zwei Männer mit brennenden Kerzen. Im Hintergrund ist die Frau zu erkennen, der in Bild A die Hostie entfallen ist. Sie betet den Rosenkranz.
+
+Wolken im Himmel formen eine gelbliche von Putten und Puttenköpfchen gesäumte Glorie. Drei Putten singen wie in A von einem Notenblatt.
+
+Als in Burgkirchen bekannt wurde, daß im Wiesengrund der Osterwiese eine Hostie liege, eilten Geistliche herbei und brachten sie in einer Monstranz zurück nach Burgkirchen. Am nächsten Tag aber fand sie sich, umringt von Vieh, wieder auf der Wiese. Da machte sich der Abt von Raitenhaslach auf, um die Hostie zu bergen, brachte sie in feierlicher Prozession zurück nach Burgkirchen und verschloß sie im Tabernakel der Kirche. Doch wurde aus dem Wunder der abermals aufgefundenen Hostie geschlossen, daß es Gottes Wille sei, an dieser geheiligten Stätte eine Kirche zu bauen. Man errichtete eine Kapelle, die am 20.4.1373 geweiht wurde. Der Fundort lag hinter dem Hochaltar. Die Erde dort galt als geheiligt und wundertätig. Die Wallfahrer pflegten sich etwas davon mitzunehmen. Eine entsprechende Gedenktafel befand sich an der Rückseite des ehemaligen Altars (Blümelhuber, S. 12).
+
+Thematische Vorlage für die Fresken waren vier Ölgemälde, deren letztes Ao 1650 datiert ist und die mit ausführlichen Erklärungen versehen sind. Sie befinden sich an der Fensterwand des sog. Kreuzgangs. Die Fresken beziehen sich inhaltlich ausdrücklich auf diese Ölbilder, wohl um die historische Authentizität des wunderbaren Geschehens zu betonen. Die Gemälde zeigen im Typus einer Bildergeschichte viermal den gleichen Schauplatz der ›Heiligen Stätte‹ mit der Pfarrkirche Burgkirchen am Wald, dem Schloß Tüßling und einer Kirche rechts, der Kirche von Tüßling oder Teising. Die Frau aus Teising ist in der gleichen Bekleidung wie in den Fresken dargestellt, in blauem Kleid, rotem Umhang und weißem, altertümlich gefalteten Kopftuch.
+
+1. Gemälde: Drei Frauen und zwei Männer sind auf dem Heimweg vom Kirchgang. Über der vordersten Frau, die die Hände unter ihrem Umhang versteckt hat, schwebt ein Engelchen. {{Inschrift|In diser Tafel ist zu sehen als ein Weib von Teising zu Purkkhirchen das Hochwürdigiste SACRAMENT des Altars Empfangen aber nit genosen sondern mit ihr haimb nacher Teising tragen und bringen wölln das ob ihr ein Engl in einer Wolkhen schwebendt ersehen und dar durch die Hochheiligiste HOSTIA bedeittet worden|sprache=de|typ=Beischrift}}.
+
+2. Gemälde: Der Frau entfällt die Hostie, Schaf und Zicklein fallen davor auf die Knie. {{Inschrift|Hie ist dem Weib die Hoch Heiligiste HOSTIA entfallen, welliche nit allein sie mit gebognen Khnien alsobalden angebettet sondern auch das unvernümpftige Vich seinen Gott und Herrn zugeg erkhennet hatt|sprache=de|typ=Beischrift}}.
+
+3. Gemälde: Eine Prozession mit Geistlichen und Gläubigen ist zu der heiligen Stätte gekommen, um die Hostie zu bergen. {{Inschrift|Hie würdet die Hochheiligiste HOSTIA von der Clerisey in beysein des Engls erhöbt und in einer Monstrantzen mit grosser SOLENNITET und Ehrerbiettung aufgenummen|sprache=de|typ=Beischrift}}. (Zusatz: {{Inschrift|Renov. 600Jahrfeier 1973|sprache=de|typ=Bauinschrift|jahr=1973}}).
+
+4. Gemälde: Maurer bauen am Chor der Wallfahrtskirche. {{Inschrift|In diser Tafel sicht man den Ursprung dises würdigen Gottshaus Zur H:Statt, das es nemblich so wunderbarlich Miraculs halber aufgericht und gestellet worden|sprache=de|typ=Beischrift}}. Datum 1. 6. 5. 0. und Renovierungsinschrift {{Inschrift|RENOVIERT dann im 500jährigen Jubiläumsjahr 1873|sprache=de|typ=Bauinschrift|jahr=1873}}.
+
+[[File:Band09_chunk003_p001_img002.jpg|thumb|B Erhebung der Hostie, 1 Lukas, 4 Johannes]]
+
+{{Entität|1–4|rolle=Deckenbild|titel=Vier Evangelisten|id=wglq9702}} '''VIER EVANGELISTEN''' Vier Kartuschen an den Gewölbezwickeln des {{Abk|LHs}} zeigen die Evangelisten in Dreiviertelfiguren.
+
+{{Entität|1|rolle=Deckenbild|titel=Lukas|bild=Band09_chunk003_p001_img002.jpg|id=vitur6k3}} Lukas, den Stier neben sich, malt am Bild der Madonna, das auf einer Staffelei vor ihm steht. Er hat ein Schriftblatt mit der Signatur Millers bei sich (s.o.).
+
+{{Entität|2|rolle=Deckenbild|titel=Matthäus|bild=Band09_chunk003_p001_img001.jpg|id=rjnekigq}} Matthäus sitzt auf einem Stuhl, er hält Buch und Feder. Er blickt auf den Engel neben ihm, der nach oben weist.
+
+{{Entität|3|rolle=Deckenbild|titel=Markus|bild=Band09_chunk003_p001_img001.jpg|id=t142d9p4}} Markus steht zu Füßen einer Säule, er hat ein Schriftblatt und die Feder in der Hand. Er blickt zu dem Löwen an seiner Seite (die Schrift auf dem Pergamentbogen ist Gekrakel).
+
+{{Entität|4|rolle=Deckenbild|titel=Johannes|bild=Band09_chunk003_p001_img002.jpg|id=frgqtk88}} Johannes hat den Adler und den Kelch mit der Schlange bei sich. In der linken oberen Ecke Herzsymbol mit {{Inschrift|IHS|typ=Monogramm}}. Auf dem Schriftblatt steht: {{Inschrift|CHA/RITAS EST / ET QUI MA/NET ETC: / 1. Joann. C.4. / V:16|sprache=la|typ=Bibelzitat}} ({{Abk|1 Io}} 4,16: Gott ist die Liebe, und wer in der Liebe bleibt, der bleibt in Gott, und Gott bleibt in ihm).
+
+{{Entität|C|rolle=Deckenbild|titel=Anbetung der Hostie|bild=Band09_chunk003_p002_img001.jpg|id=irlq9euh}} '''ANBETUNG DER HOSTIE''' Das Bildfeld im Chor zeigt eine Himmelszenerie. Die Wolken verdichten sich rosig und ockerfarben um die helle Strahlenglorie, in der die Hostie erscheint. Sie ist in einer kostbaren Monstranz gefaßt, die derjenigen gleicht, in der in Fresko B die Hostie geborgen wird. Auch hier umrahmt die Sichel, in die die Hostie eingesetzt wird, ein weißer Baldachin; sie ist außerdem von einem goldenen Strahlenkranz umgeben. Vermutlich handelt es sich in B und C um Abbildungen der historischen Monstranz in Heiligenstatt, in der das Heiltum auch den Wallfahrern gezeigt wurde.
+
+Am Rand der Glorie schweben anbetende Putten und Puttenköpfchen. Im Vordergrund ein großer Engel in Rückenansicht, der ein Weihrauchfaß schwingt.
+
+[[File:Band09_chunk003_p002_img001.jpg|thumb|C Anbetung der Hostie, C<sub>1</sub> Herz Jesu, C<sub>2</sub> Herz Mariens, C<sub>a–d</sub> Stuckkartuschen mit Paramenten]]
+
+{{Entität|C<sub>1–2</sub>|rolle=Deckenbild|titel=Herz Jesu und Herz Mariens|id=vlsjb81d}} '''HERZ JESU UND HERZ MARIENS''' In kleinen Medaillons der seitlichen Stichkappen im Chor sind das dornengekrönte Herz Jesu vom Kreuz durchbohrt (N) und das lilienbekränzte vom Schwert durchbohrte Herz Mariens (S) dargestellt.
+
+{{Entität|C<sub>a–d</sub>|rolle=Deckenbild|titel=Stuckkartuschen mit Paramenten|bild=Band09_chunk003_p002_img001.jpg|id=g4gcoz8v}} '''HEILIGE GERÄTE''' In den Kartuschen der Zwickel im Chor sind stuckierte Paramente zu sehen.
+
+{{Entität|C<sub>a</sub>|rolle=Deckenbild|titel=Kreuz und Buch|bild=Band09_chunk003_p002_img001.jpg|id=f35oqkb3}} Kreuz und Buch
+
+{{Entität|C<sub>b</sub>|rolle=Deckenbild|titel=Patene mit Wasser- und Weinkännchen|bild=Band09_chunk003_p002_img001.jpg|id=fp1c9aax}} Patene mit Wasser- und Weinkännchen
+
+{{Entität|C<sub>c</sub>|rolle=Deckenbild|titel=Kreuz und Kelch|bild=Band09_chunk003_p002_img001.jpg|id=xhttygm4}} Kreuz und Kelch
+
+{{Entität|C<sub>d</sub>|rolle=Deckenbild|titel=Patene, Velum und Meßglöckchen|bild=Band09_chunk003_p002_img001.jpg|id=uuh6etsm}} Patene, Velum und Meßglöckchen.
+
+{{Entität|EB<sub>1–3</sub>|rolle=Deckenbild|titel=Jesus, Brot des Lebens und Wunderheilungen|id=c0kbmkhi}} '''JESUS, BROT DES LEBENS UND WUNDERHEILUNGEN''' In die stuckierte Emporenbrüstung sind querformatige Ölbilder eingelassen, die ins 17. Jh. zu datieren sind und wohl an der alten Chorbrüstung angebracht waren, die 1734 tiefer gesetzt und stuckiert wurde. Die Thematik ist auf Heiligenstatt als Wallfahrtsort bezogen: Im Mittelpunkt steht die Aussage Jesu, daß er das Brot des Lebens sei. Damit wird durch die Heilige Schrift bestätigt, daß er selbst in der Hostie gegenwärtig ist. Deshalb kann er die Wunder, die er in seinem Erdenleben gewirkt hat, auch in Heiligenstatt bewirken.
+
+{{Entität|EB<sub>1</sub>|rolle=Deckenbild|titel=Rede in Kapharnaum|bild=Band09_chunk003_p003_img002.jpg|id=gzv73jqx}} '''REDE IN KAPHARNAUM''' (Mitte) Eine weite Landschaft breitet sich um den See Genesareth, mit der Stadt Kapharnaum am Ufer, mit Bergen und Bäumen. Jesus steht in der Mitte, die Arme ausgebreitet. Links wenden sich Menschen in Gruppen ab und gehen. Jesus wendet sich an die zwölf Apostel auf der rechten Seite. Die Handlung folgt inhaltlich auf das Geschehen am See Genesareth mit der Brotvermehrung und dem Wandel auf dem See ({{Abk|Io}} 6,1–71).
+
+Jesus sprach von sich als dem Himmelsbrot: »Ich bin das Brot des Lebens. Eure Väter haben in der Wüste das Manna gegessen und sind gestorben... Ich bin das lebendige Brot, das vom Himmel herabgekommen ist. Wer von diesem Brot ißt, wird in Ewigkeit leben. Das Brot aber, das ich geben werde, ist mein Fleisch für das Leben der Welt« ({{Abk|Io}} 6,47–51). Diese Worte und ähnliche Worte, die Jesus anschließend in der Synagoge von Kapharnaum sagte, verwirrten die Jünger Jesu, und viele wandten sich von ihm ab, worauf Jesus die Apostel fragte: »Wollt auch ihr weggehen?« Petrus antwortete: »Herr, wohin sollen wir gehen? Du hast Worte des ewigen Lebens« ({{Abk|Io}} 6,67 f.).
+
+{{Entität|EB<sub>2</sub>|rolle=Deckenbild|titel=Blindenheilung in Jericho|bild=Band09_chunk003_p003_img001.jpg|id=o9gkspz6}} '''BLINDENHEILUNG IN JERICHO''' ({{Abk|Mc}} 10,46–52) Das südliche Bild zeigt eine weite, bergige Landschaft mit einer Stadt am linken Bildrand – Jericho. Hier sah Jesus, der von vielen Jüngern und Volk begleitet war, einen Blinden am Weg sitzen, der schrie: »Jesus, Sohn Davids, erbarme dich meiner«. Die Jünger wollten ihn abwehren, aber Jesus rief ihn zu sich und fragte: »Was willst du, daß ich dir tun soll?«, worauf der Blinde antwortete, »daß ich wieder sehen kann«. Jesus heilte ihn mit den Worten: »Geh, dein Glaube hat dir Heilung gebracht.«
+
+{{Entität|EB<sub>3</sub>|rolle=Deckenbild|titel=Heilung des Besessenen|bild=Band09_chunk003_p003_img003.jpg|id=htkge44i}} '''HEILUNG DES BESESSENEN''' ({{Abk|Mc}} 5,1–20) In einem hügeligen Gelände halten sich links viele Menschen auf Männer, Frauen und Kinder, die teils zum Himmel und teils auf das Wunder deuten, das Jesus rechts bewirkt. Jesus hat mit seinen Jüngern offenbar gerade die Boote verlassen, die am Land liegen, und sich einem Besessenen zugewendet. Dieser wird von zwei Männern vor dem Umfallen bewahrt, während ein kleiner Dämon seinem Mund entweicht.
+
+<gallery mode="packed" heights="160">
+File:Band09_chunk003_p003_img002.jpg|EB<sub>1</sub> Rede in Kapharnaum
+File:Band09_chunk003_p003_img001.jpg|EB<sub>2</sub> Blindenheilung in Jericho
+File:Band09_chunk003_p003_img003.jpg|EB<sub>3</sub> Heilung des Besessenen
+</gallery>
+
+Legende und Kult in Heiligenstatt zeigen viele Übereinstimmungen mit dem Kult in Heiligblut bei Erding ({{Abk|CBD}}, Bd 7 S. 134–145). Auch in Heiligenstatt gab es einen Brunnenkult mit einer achteckigen Brunnenkapelle (Schwarzbrunn- oder Rastkapelle). Das heilkräftige Wasser wurde durch eine 575 m lange Wasserleitung zur Kapelle geführt. 1737 wurde eine Christusfigur in der Kapelle aufgestellt, durch deren Brust das Wasser floß. – Heiligenstatt ist von München aus gesehen die letzte Station vor dem Gnadenort Altötting. Es ist durch einen Pilgerweg mit vierzehn Kreuzwegstationen mit Altötting verbunden.
+
+== Quellen und Literatur ==
+
+* BHStA, GL 3051 Nr. 67: Heiligenstatt 1784–94.
+* StAM, Briefprotokolle 1317–1322: Hofmark Tüßling 1720–42.
+* StAM, LRA 63689: Kirchenreparatur 1869/73; LRA 63690: Kirchenreparatur 1888/1903.
+
+* BLfD, Akt Heiligenstatt, Wallfahrtskirche Unschuldige Kinder.
+
+* Wening 1721, S. 34: Heiligenstatt (auf der Osterwiesen).
+* Blümelhuber, Franz Paul (Kooperator in Burgkirchen), Die Wallfahrtskirche Heiligenstatt bei Altötting. Zur Feier des 500jährigen Jubiläums vom 19.–27. April 1873, Altötting 1873 (mit Auswertung der Quellen). Neu bearbeitet von Johann Urzinger, Mühldorf 1930.
+
+* KDB I OB (3), S. 2526–29.
+
+* Bauerreiß, Romuald, OSB, Pie Jesu. München 1931, S. 30, 39, 81, 91, 105f. (zur Gründungslegende).
+
+* Dehio 1990, S. 414f.
+
+* Denkmäler in Bayern, S. 56.
+
+* Striegl, Wolfram, Die Wallfahrtskirche Heiligenstatt, in: Oettinger Land 18, 1998, S. 185–205.

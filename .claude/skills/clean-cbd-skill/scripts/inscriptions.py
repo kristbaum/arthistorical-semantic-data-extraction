@@ -30,7 +30,7 @@ code (`de`), a typ or its prefix (`Bei` = Beischrift), a year (`1754`), or
 `--text` wraps the first unwrapped whole-word occurrence of an exact string
 the list missed (repeatable), overrides after `|`. Add `|all` to wrap every
 occurrence (a repeated »Gestiftet / von Maria Mair / 1912«) or `|#2` for the
-second one only. Already wrapped text, and text inside a span wrapped in the
+second one only (#N counts only the occurrences not yet wrapped). Already wrapped text, and text inside a span wrapped in the
 same run (a shorter string inside a longer one), is never wrapped twice.
 
 finalize.py calls `unwrap_all()` / `rewrap()` so that re-running it after
@@ -295,6 +295,9 @@ def _trim(text: str, start: int, end: int) -> tuple[int, int]:
     while start < end and text[start] in " /":
         start += 1
     while end > start and text[end - 1] in " ,;:–/":
+        # the colon of an initial stays, like its period: »H: F:«
+        if text[end - 1] == ":" and re.search(r"(?:^|[\s.:])[A-ZÄÖÜ]:$", text[start:end]):
+            break
         end -= 1
     if end > start and text[end - 1] == "." and re.search(r"\w{2}\.$", text[start:end]):
         end -= 1
@@ -654,7 +657,7 @@ def main() -> None:
         action="append",
         default=[],
         help="exact string to wrap, overrides after | : »Süß allein|de|Lemma«; "
-        "add |all for every occurrence or |#2 for the second (repeatable)",
+        "add |all for every occurrence or |#2 for the second not yet wrapped one (repeatable)",
     )
     args = ap.parse_args()
 

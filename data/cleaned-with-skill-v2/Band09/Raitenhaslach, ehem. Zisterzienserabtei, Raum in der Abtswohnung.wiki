@@ -1,0 +1,65 @@
+{{Artikel
+|Band=9
+|Chunk=4
+|Chunkseite=17
+|Originalseitenvon=180
+|Originalseitenbis=181
+|Lemma=Raitenhaslach, ehem. Zisterzienserabtei, Raum in der Abtswohnung
+|Meta=
+|Typ=Sakral
+|Ort=Raitenhaslach
+|davor=Raitenhaslach, ehem. Zisterzienserabtei, Ehem. Abtskapelle
+|danach=Raitenhaslach, ehem. Zisterzienserabtei, Gästewohnung Treppenhaus
+|AutorIn1=Böhm, Cordula
+}}
+
+{{Entität|Kleiner Raum in der ehemaligen Abtswohnung|rolle=Bauwerk|id=vbj2xwg8}}
+
+'''Zum Bauwerk:''' An der S-Seite der Kapelle ist ein vergittertes Fenster und zwei Türen (heute geschlossen) zum angrenzenden Raum. Dieser Nebenraum (heute Gastzimmer) ist ohne Deckenbild; ein zweiter, nach S angrenzender kleiner Raum hat ein Deckenbild. Aller Wahrscheinlichkeit nach war der erste Raum das Schlafzimmer des Abtes (wie häufig neben der Kapelle gelegen und durch ein Fenster mit ihr verbunden). Der zweite Raum dürfte der Alkoven gewesen sein, in dem das Bett des Abtes stand. In den Annalen ist der Raum nicht erwähnt.
+
+Kleiner einachsiger Raum (3,60×4,50m), direkt über dem Torbogen zum Konventbau gelegen. Fenster nach Westen.
+
+'''Auftraggeber:''' Abt {{Entität|Robert Pendtner|rolle=Auftraggeber|id=tnx6xiqt}} von Raitenhaslach (1734–56).
+
+'''Autor und Entstehungszeit:''' Zuweisung an einen Schüler {{Entität|Johann Baptist Zimmermanns|rolle=Person|id=hypadm99}}, um 1752/54
+
+Naheliegend wäre eine Ausstattung im Zusammenhang mit der benachbart liegenden Abtskapelle und damit eine Zuweisung an {{Entität|Martin Heigl|rolle=Person|id=ym4yyr5w}}, doch zeigt das Fresko nichts vom persönlichen Stil Martin Heigls, wie er in der Prälatenkapelle ausgeprägt ist. Möglich wäre auch, daß das Fresko im Schlafzimmer später angebracht wurde (Kupferschmied schreibt es Heigl zu und datiert es um 1769/70). Überzeugender ist jedoch eine Datierung in die erste Bauzeit des Prälatenstocks 1752, bevor dieser wegen der Krankheit von Abt Robert Pendtner ins Stocken kam. Die Stuckdekoration ist der in Margarethenberg (1753 durch den Zimmermann-Mitarbeiter {{Entität|Johann Georg Funk|rolle=Person|id=c4pjzopg}}) sehr verwandt. Die Dreifaltigkeitsdarstellung zeigt große Ähnlichkeit mit der im Chorfresko C in Margarethenberg (Johann Baptist Zimmermann 1754, s. S. 122); noch größer ist die Ähnlichkeit mit der Dreifaltigkeit in der Prälatenkapelle in Andechs (Zimmermann 1755, {{Abk|CBD}} Bd 1, S. 307).
+
+== Befund ==
+
+'''Träger der Deckenmalerei:''' Flachdecke mit Hohlkehle
+
+'''Rahmen:''' Rocaillestuck
+
+'''Technik:''' B Fresko; polychrom; B<sub>a–d</sub> vergoldete Stuckreliefs
+
+'''Maße:''' B Höhe 4,00 m; Durchmesser ca. 2,50
+
+'''Erhaltungszustand und Restaurierungen:''' Keine Restaurierungen bekannt. Übermalungen z. B. bei den Putten. Sonst guter Zustand.
+
+== Beschreibung und Ikonographie ==
+
+{{Entität|B|rolle=Deckenbild|titel=Dreifaltigkeit|bild=Band09_chunk004_p016_img001.jpg|id=lpjp3kkg}} '''HEILIGSTE DREIFALTIGKEIT''' Das Deckenbild ist in ungewöhnlicher Weise verbunden mit terrakottafarbenen Stuckkartuschen, die über den ovalen Stuckrahmen greifen und deren Ranken und Rocaillen das Fresko überspielen. Gottvater mit Zepter und Christus mit Kreuz und Weltkugel erwarten mit der sternenbekränzten Krone Maria, um sie als Himmelskönigin zu krönen. Maria ist im Fresko nicht dargestellt, die Darstellung ihrer Himmelfahrt befand sich vermutlich unter dem Deckenbild auf einem kleinen Privataltar o. Ä. Die Kleidung Gottvaters ist nicht, wie ikonographisch üblich, Violett und Gelb, sondern Rot und Blau.
+
+[[File:Band09_chunk004_p016_img001.jpg|thumb|B Dreifaltigkeit, B<sub>a–d</sub> Emblemähnliche Darstellungen (Schüler Johann Baptist Zimmermanns 1752/54)]]
+
+{{Entität|B<sub>a–d</sub>|rolle=Deckenbild|titel=Emblemähnliche Darstellungen|bild=Band09_chunk004_p016_img001.jpg|id=sd2grv9m}} '''EMBLEMÄHNLICHE DARSTELLUNGEN''', vergoldete Stuckreliefs (die Darstellungen und die dazugehörigen Inschriften sind auf dem Foto nur lückenhaft zu entziffern)
+
+{{Entität|B<sub>a</sub>|rolle=Deckenbild|titel=Arche Noah|bild=Band09_chunk004_p016_img001.jpg|id=djq3de6r}} Arche Noah. {{Inschrift|communt… disert…|sprache=la|typ=Lemma}}
+
+{{Entität|B<sub>b</sub>|rolle=Deckenbild|titel=Landschaft mit Kirche|bild=Band09_chunk004_p016_img001.jpg|id=l50td2wv}} Landschaft mit Kirche. {{Inschrift|In splendo… ri…|sprache=la|typ=Lemma}}
+
+{{Entität|B<sub>c</sub>|rolle=Deckenbild|titel=Landschaft mit Sonne und Menschen|bild=Band09_chunk004_p016_img001.jpg|id=y4hkzqfe}} Landschaft mit Sonne und Menschen… {{Inschrift|puratur|sprache=la|typ=Lemma}}
+
+{{Entität|B<sub>d</sub>|rolle=Deckenbild|titel=Palme im Gewitter|bild=Band09_chunk004_p016_img001.jpg|id=l119jfh1}} Palme im Gewitter. {{Inschrift|Intacta triumphat|sprache=la|typ=Lemma}}.
+
+== Quellen und Literatur zu A ==
+
+* Raum B ist in den Quellen nicht erwähnt und in der Literatur kaum bekannt.
+
+* BSB, Clm 12536, fol. 20–23, 60r.
+* Hauntinger, 1800.
+* KDB I OB (8), S. 2620.
+* Krausen 1977, S. 25.
+* Kreilinger, S. 16.
+* Kupferschmied, S. 52f. und 89f.
